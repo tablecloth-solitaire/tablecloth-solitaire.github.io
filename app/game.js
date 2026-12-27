@@ -80,8 +80,8 @@ function draw() {
     });
   });
   if (most < 0.93) { deepD = 6; deepU = 0; }
-  board.style.setProperty('--d', deepD);
-  board.style.setProperty('--u', deepU);
+  board.style.setProperty('--deep-d', deepD);
+  board.style.setProperty('--deep-u', deepU);
   const refill = !g.s.length && g.w.length > 0;
   deck.textContent = refill ? 'Go again' : '';
   deck.setAttribute('aria-label', g.s.length ? 'Deck, ' + g.s.length + ' cards left. Turn one over.' : refill ? 'Go again through the deck' : 'The deck is empty');

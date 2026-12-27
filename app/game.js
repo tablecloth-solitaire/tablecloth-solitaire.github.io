@@ -74,7 +74,7 @@ function draw() {
     let d = 0, u = 0;
     col.forEach((x, i) => {
       place(x.id, { k: 't', c, i }, c, 1, d, u, i + 1, x.up, !x.up, 'column ' + (c + 1));
-      const depth = d * 0.155 + u * 0.44;
+      const depth = d * 0.155 + u * 0.5;
       if (depth > most) { most = depth; deepD = d; deepU = u; }
       if (x.up) u++; else d++;
     });

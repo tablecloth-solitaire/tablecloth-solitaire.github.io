@@ -1,5 +1,5 @@
 // Change VERSION each time any file changes. Phones and computers then fetch the new copy.
-const VERSION = '6';
+const VERSION = '7';
 const CACHE = 'tablecloth-word-search-' + VERSION;
 const FILES = ['./', 'index.html', 'play.html', 'manifest.webmanifest', 'app/style.css', 'app/words.js', 'app/rules.js', 'app/game.js', 'app/offline.js', 'app/install.js',
   'fonts/atkinson-hyperlegible-latin-400-normal.woff2', 'fonts/atkinson-hyperlegible-latin-700-normal.woff2',

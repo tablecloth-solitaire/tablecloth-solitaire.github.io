@@ -32,8 +32,8 @@ button{font:inherit;font-weight:700;cursor:pointer;touch-action:manipulation}
 .marks{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
 .marks rect{stroke-width:.075;fill:rgba(255,210,94,.34);stroke:var(--red)}
 .marks .trail,.marks .mark{fill:var(--butter);stroke:var(--blue)}
-.marks .fresh{stroke-dasharray:1;animation:pen .55s ease-out}
-@keyframes pen{from{stroke-dashoffset:1;fill:rgba(255,210,94,0)}}
+.marks .fresh{stroke-dasharray:1.1;animation:pen .55s ease-out}
+@keyframes pen{from{stroke-dashoffset:1.1;fill:rgba(255,210,94,0)}}
 
 .game footer{position:sticky;bottom:0;display:flex;flex-direction:column;align-items:center;gap:10px;background:var(--deep);padding:10px max(12px,env(safe-area-inset-right)) calc(12px + env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}
 .game footer p{margin:0;min-height:1.3em;font-size:min(19px,5.2vw);line-height:1.3;text-align:center}

@@ -2,9 +2,9 @@
 const Rules = (() => {
 const ACROSS_DOWN = [[1, 0], [0, 1]];
 const SIZES = {
-  easy: { cols: 8, rows: 8, count: 6, longest: 7, dirs: ACROSS_DOWN, diagonal: false, ways: 'They run across and down.' },
-  medium: { cols: 9, rows: 9, count: 8, longest: 8, dirs: [...ACROSS_DOWN, [1, 1], [1, -1]], diagonal: true, ways: 'They run across, down and on a slant.' },
-  hard: { cols: 10, rows: 10, count: 10, longest: 9, dirs: [[1, 0], [0, 1], [1, 1], [1, -1], [-1, 0], [0, -1], [-1, -1], [-1, 1]], diagonal: true, ways: 'They run in every direction, even backward.' },
+  easy: { cols: 8, rows: 8, count: 6, longest: 7, dirs: ACROSS_DOWN, slanting: 0, diagonal: false, ways: 'They run across and down.' },
+  medium: { cols: 9, rows: 9, count: 8, longest: 8, dirs: [...ACROSS_DOWN, [1, 1], [1, -1]], slanting: 3, diagonal: true, ways: 'They run across, down and on a slant.' },
+  hard: { cols: 10, rows: 10, count: 10, longest: 9, dirs: [[1, 0], [0, 1], [1, 1], [1, -1], [-1, 0], [0, -1], [-1, -1], [-1, 1]], slanting: 4, diagonal: true, ways: 'They run in every direction, even backward.' },
 };
 const ALL = SIZES.hard.dirs;
 // Filler letters, in roughly the mix English uses, without the rare ones that would stand out.
@@ -32,7 +32,7 @@ function spots(grid, cols, rows, word) {
 }
 
 function makePuzzle(topic, list, size, random) {
-  const { cols, rows, count, longest, dirs } = SIZES[size];
+  const { cols, rows, count, longest, dirs, slanting } = SIZES[size];
   const below = (n) => random() % n;
   const shuffle = (a) => { for (let i = a.length - 1; i > 0; i--) { const j = below(i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   for (;;) {
@@ -43,13 +43,16 @@ function makePuzzle(topic, list, size, random) {
       if (!words.some((v) => v.includes(w) || w.includes(v) || flip(v).includes(w) || w.includes(flip(v)))) words.push(w);
     }
     if (words.length < count) throw new Error('Too few words for ' + topic);
-    // Lay them down, longest first, crossing where the letters agree.
+    // Lay them down, crossing where the letters agree. The slanted ones go first, because a crowded grid leaves them no room later.
+    const slants = dirs.filter(([dx, dy]) => dx && dy), straight = dirs.filter(([dx, dy]) => !dx || !dy);
+    const slanted = new Set(words.slice(0, slanting));
     const grid = Array(cols * rows).fill('');
     const placed = [];
-    for (const w of [...words].sort((a, b) => b.length - a.length)) {
+    for (const w of [...words].sort((a, b) => slanted.has(b) - slanted.has(a) || b.length - a.length)) {
+      const ways = slanted.has(w) ? slants : straight;
       let done = null;
       for (let t = 0; t < 300 && !done; t++) {
-        const [dx, dy] = dirs[below(dirs.length)];
+        const [dx, dy] = ways[below(ways.length)];
         const n = w.length - 1;
         if (n >= cols && dx || n >= rows && dy) continue;
         const x = below(cols - Math.abs(dx) * n) + (dx < 0 ? n : 0);
@@ -80,7 +83,7 @@ function makePuzzle(topic, list, size, random) {
       if (stuck) break;
     }
     if (!clean) continue;
-    return { topic, size, grid: grid.join(''), words: words.map((w) => { const { cells } = placed.find((p) => p.w === w); return { w, a: cells[0], b: cells[cells.length - 1] }; }) };
+    return { topic, size, grid: grid.join(''), words: shuffle(words).map((w) => { const { cells } = placed.find((p) => p.w === w); return { w, a: cells[0], b: cells[cells.length - 1] }; }) };
   }
 }
 

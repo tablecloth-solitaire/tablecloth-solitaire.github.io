@@ -1,0 +1,109 @@
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:400;font-display:swap;src:url(../fonts/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:700;font-display:swap;src:url(../fonts/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2")}
+:root{color-scheme:light;--blue:#17405A;--deep:#0F2E42;--ink:#12283A;--butter:#FFD25E;--red:#B3202A;--black:#14181C}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Atkinson Hyperlegible",Verdana,sans-serif;color:var(--ink);-webkit-text-size-adjust:100%}
+button{font:inherit;font-weight:700;cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:4px solid var(--butter);outline-offset:3px}
+.cloth{background-color:var(--blue);background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.045) 0 22px,transparent 22px 44px),repeating-linear-gradient(90deg,rgba(255,255,255,.045) 0 22px,transparent 22px 44px)}
+
+/* The game */
+.game{--cols:8;--rows:8;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;color:#fff;overflow-x:hidden}
+.game header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:calc(10px + env(safe-area-inset-top)) max(10px,env(safe-area-inset-right)) 10px max(10px,env(safe-area-inset-left))}
+.game h1{margin:0;font-size:clamp(17px,4.8vw,26px);line-height:1.15}
+.game h1 a{color:inherit;text-decoration:none}
+.game header p{margin:2px 0 0;font-size:18px;line-height:1.2;color:var(--butter)}
+.game header button{flex:none;min-height:48px;padding:0 14px;border:2px solid #fff;border-radius:10px;background:var(--blue);color:#fff;font-size:18px}
+.find{padding:0 max(10px,env(safe-area-inset-right)) 6px max(10px,env(safe-area-inset-left))}
+.find ul{margin:0 auto;padding:0;max-width:640px;list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:0 18px;font-size:20px;font-weight:700;line-height:1.45}
+.find li{padding:0 2px;border-bottom:3px solid transparent}
+.find .got{text-decoration:line-through;text-decoration-thickness:2px;opacity:.72}
+.find .hint{border-color:var(--butter)}
+
+/* The placemat: white paper with a scalloped edge, 0.35 of a square wide. It is drawn in squares, not pixels, so the scallops always meet.
+   The letters never get smaller than 30 pixels a square; a short screen scrolls instead. */
+.table{flex:1 0 auto;display:grid;place-items:center;min-height:calc((var(--rows) + .7)*30px + 6px);container-type:size}
+.mat{--cell:min((100vw - 6px)/(var(--cols) + .7),44px);position:relative;padding:calc(var(--cell)*.35)}
+/* iPads too old for these units keep the plain size above. */
+@supports (width:1cqh){.mat{--cell:min((100cqw - 6px)/(var(--cols) + .7),(100cqh - 6px)/(var(--rows) + .7),76px)}}
+.paper{position:absolute;inset:0;width:100%;height:100%;fill:#fff;filter:drop-shadow(0 3px 6px rgba(0,0,0,.35))}
+.board{position:relative;display:grid;grid-template-columns:repeat(var(--cols),var(--cell));grid-auto-rows:var(--cell);width:calc(var(--cell)*var(--cols));height:calc(var(--cell)*var(--rows));touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.board button{position:relative;margin:0;padding:0;border:0;border-radius:50%;background:transparent;color:var(--black);font-size:calc(var(--cell)*.68);line-height:1;touch-action:none;-webkit-tap-highlight-color:transparent}
+.board :focus-visible{outline:3px solid var(--blue);outline-offset:-2px}
+.marks{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.marks rect{stroke-width:.075;fill:rgba(255,210,94,.34);stroke:var(--red)}
+.marks .trail,.marks .mark{fill:var(--butter);stroke:var(--blue)}
+.marks .fresh{stroke-dasharray:1;animation:pen .55s ease-out}
+@keyframes pen{from{stroke-dashoffset:1;fill:rgba(255,210,94,0)}}
+
+.game footer{position:sticky;bottom:0;display:flex;flex-direction:column;align-items:center;gap:10px;background:var(--deep);padding:10px max(12px,env(safe-area-inset-right)) calc(12px + env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}
+.game footer p{margin:0;min-height:1.3em;font-size:min(19px,5.2vw);line-height:1.3;text-align:center}
+.game footer button{min-height:60px;padding:0 4px;border:0;border-radius:12px;background:var(--butter);color:var(--ink);font-size:20px}
+.keys{width:100%;max-width:640px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+[hidden]{display:none!important}
+
+dialog{width:calc(100% - 32px);max-width:560px;max-height:calc(100% - 32px);overflow:auto;padding:28px 24px;border:0;border-radius:18px;background:#fff;color:var(--ink);font-size:20px;line-height:1.4}
+dialog::backdrop{background:rgba(6,22,33,.72)}
+dialog h2{margin:0 0 16px;font-size:30px;line-height:1.15}
+dialog p{margin:0 0 16px}
+dialog button{display:block;width:100%;min-height:60px;margin-top:12px;border:2px solid var(--blue);border-radius:12px;background:var(--blue);color:#fff;font-size:22px}
+dialog button.plain{background:#fff;color:var(--blue)}
+dialog :focus-visible{outline-color:#D98A00}
+dialog label{display:flex;align-items:center;gap:14px;min-height:48px;cursor:pointer}
+dialog input{width:30px;height:30px;flex:none;margin:0;accent-color:var(--blue)}
+dialog h3{margin:24px 0 0;font-size:22px}
+dialog fieldset{margin:0 0 8px;padding:0;border:0}
+dialog legend{padding:0;font-weight:700}
+.topics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+dialog .topics button{margin:0;min-height:56px;padding:4px 6px;font-size:18px;line-height:1.15}
+#won{text-align:center;max-width:460px}
+#won h2{font-size:40px}
+.hooray{position:relative;display:inline-block;margin:4px 0 20px;padding:4px 16px 4px 24px;border:4px solid var(--red);border-radius:99px;background:rgba(255,210,94,.34);color:var(--black);font-size:34px;font-weight:700;line-height:1.3;letter-spacing:.24em}
+
+/* Wide screens, and a phone turned sideways: the list and buttons sit beside the puzzle */
+@media (orientation:landscape){
+.game{display:grid;grid-template-columns:minmax(0,760px) minmax(290px,360px);grid-template-rows:auto 1fr auto;justify-content:center}
+.table{grid-area:1/1/4/2;margin-left:env(safe-area-inset-left)}
+.game header{grid-area:1/2;padding-left:10px}
+.find{grid-area:2/2;padding-left:10px}
+.find ul{justify-content:flex-start}
+.game footer{grid-area:3/2;border-radius:14px 14px 0 0}
+}
+@media (orientation:landscape) and (min-height:600px){
+.game header{padding-top:32px;flex-wrap:wrap}
+.find{padding-top:20px}
+.find ul{flex-direction:column;font-size:24px}
+.find li{align-self:flex-start}
+}
+@media (orientation:landscape) and (max-height:500px){
+.find ul{font-size:18px}
+.game footer p{font-size:18px}
+.game footer button{min-height:48px}
+}
+
+/* The start page */
+.home{background:#fff}
+.wrap{max-width:1120px;margin:0 auto;padding:48px 24px 24px}
+.hero{color:#fff;overflow:hidden}
+.hero .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:48px;padding:56px 24px}
+.hero .words{flex:1 1 420px;min-width:0}
+.hero .name{margin:0 0 22px;font-size:24px;font-weight:700}
+.hero h1{margin:0 0 22px;font-size:clamp(44px,6vw,76px);line-height:1.02;letter-spacing:-.02em}
+.hero p{margin:0 0 26px;max-width:30em;font-size:22px;line-height:1.45}
+.play{display:inline-flex;align-items:center;justify-content:center;min-height:76px;padding:0 44px;border-radius:14px;background:var(--butter);color:var(--ink);font-size:28px;font-weight:700;text-decoration:none}
+.go{display:flex;flex-wrap:wrap;gap:16px}
+.go button{min-height:76px;padding:0 32px;border:2px solid #fff;border-radius:14px;background:var(--blue);color:#fff;font-size:24px}
+.play:focus-visible{outline-color:#fff}
+.home h2{margin:0 0 20px;font-size:34px;line-height:1.15}
+.home section:not(.hero){font-size:21px;line-height:1.4}
+.never{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:16px 40px}
+.warn{margin:28px 0 0;padding:20px 24px;border-radius:14px;background:#FFF0C2}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:32px 40px;margin:24px 0 32px}
+.steps div{border-top:3px solid var(--blue);padding-top:14px}
+.steps h3{margin:0 0 8px;font-size:24px}
+.steps ol{margin:0;padding-left:26px}
+
+.hero .mat{--cell:min(10.5vw,58px);flex:none;margin:0 auto;transform:rotate(3deg)}
+.hero .board span{display:grid;place-items:center;font-size:calc(var(--cell)*.68);font-weight:700;color:var(--black);line-height:1;position:relative}
+
+@media (prefers-reduced-motion:reduce){.marks .fresh{animation:none}}

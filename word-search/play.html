@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Play Placemat Word Search: free, no ads</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- The browser refuses anything that isn't one of this app's own files, so no ad or tracker can load. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Play free word search puzzles in your browser, with big letters and hints. No ads and no sign-up.">
+<meta name="theme-color" content="#17405A">
+<link rel="canonical" href="https://tablecloth-solitaire.github.io/word-search/play.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Placemat Word Search">
+<meta property="og:title" content="Play Placemat Word Search: free, no ads">
+<meta property="og:description" content="Play free word search puzzles in your browser, with big letters and hints. No ads and no sign-up.">
+<meta property="og:url" content="https://tablecloth-solitaire.github.io/word-search/play.html">
+<meta property="og:image" content="https://tablecloth-solitaire.github.io/word-search/icons/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A word search on a white paper placemat, with three words ringed in red, on a blue checked tablecloth">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="app/style.css">
+</head>
+<body class="game cloth">
+<header>
+<div>
+<h1><a href="./">Placemat Word Search</a></h1>
+<p id="topic"></p>
+</div>
+<button type="button" id="help-open">How to play</button>
+</header>
+<section class="find" aria-label="Words to find"><ul id="list"></ul></section>
+<main class="table">
+<div class="mat"><svg class="paper" id="paper" preserveAspectRatio="none" aria-hidden="true"><path/></svg><div class="board" id="board" role="group" aria-label="The puzzle"><svg class="marks" id="marks" aria-hidden="true"></svg></div></div>
+<noscript><p>The game needs JavaScript turned on in your browser.</p></noscript>
+</main>
+<footer>
+<p id="msg" aria-live="polite"></p>
+<div class="keys">
+<button type="button" id="hint">Hint</button>
+<button type="button" id="new">New puzzle</button>
+</div>
+</footer>
+
+<dialog id="help" aria-labelledby="help-title">
+<h2 id="help-title">How to play</h2>
+<p><strong>Find the words</strong> listed with the puzzle. <span id="ways"></span></p>
+<p><strong>To ring a word,</strong> drag your finger across it. Or tap its first letter, then its last.</p>
+<p><strong>When you’re stuck,</strong> tap Hint to see where a word starts. Tap it again to see where it ends.</p>
+<p><strong>For bigger or smaller letters,</strong> tap New puzzle.</p>
+<button type="button" data-close>Back to my puzzle</button>
+</dialog>
+
+<dialog id="choose" aria-labelledby="choose-title">
+<h2 id="choose-title">New puzzle</h2>
+<fieldset>
+<legend>How hard?</legend>
+<label><input type="radio" name="size" id="size-easy" value="easy"> <span><strong>Easy:</strong> 6 words, biggest letters</span></label>
+<label><input type="radio" name="size" id="size-medium" value="medium"> <span><strong>Medium:</strong> 8 words, some on a slant</span></label>
+<label><input type="radio" name="size" id="size-hard" value="hard"> <span><strong>Hard:</strong> 10 words, some backward</span></label>
+</fieldset>
+<button type="button" id="surprise">Surprise me</button>
+<button type="button" class="plain" id="keep" data-close>Keep doing this one</button>
+<h3>Or pick a topic</h3>
+<div class="topics" id="topics"></div>
+</dialog>
+
+<dialog id="won" aria-labelledby="won-title">
+<div class="hooray" aria-hidden="true">HOORAY</div>
+<h2 id="won-title">All done!</h2>
+<p id="won-text"></p>
+<button type="button" id="next">Next puzzle</button>
+<button type="button" class="plain" id="pick">Pick a topic</button>
+</dialog>
+
+<script src="app/words.js"></script>
+<script src="app/rules.js"></script>
+<script src="app/game.js"></script>
+<script src="app/offline.js"></script>
+</body>
+</html>

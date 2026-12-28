@@ -98,3 +98,10 @@ dialog input{width:30px;height:30px;flex:none;margin:0;accent-color:var(--blue)}
 .steps ol{margin:0;padding-left:26px}
 
 @media (prefers-reduced-motion:reduce){.card{transition:none}}
+
+/* More free games */
+.more{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:8px 40px}
+.more a{display:block;padding:12px 0;color:var(--ink);text-decoration:none}
+.more strong{display:block;color:var(--blue);font-size:24px;text-decoration:underline;text-underline-offset:4px}
+.more a:focus-visible{outline-color:#D98A00}
+/* End of more free games */

@@ -69,6 +69,13 @@ function lay() {
     li.textContent = k.w;
     return li;
   }));
+  fit();
+}
+// The biggest squares that fit the room between the word list and the buttons.
+function fit() {
+  const mat = board.parentNode, { cols, rows } = size();
+  const w = mat.parentNode.clientWidth, h = mat.parentNode.clientHeight;
+  if (w && h) mat.style.setProperty('--cell', Math.min((w - 6) / (cols + 0.7), (h - 6) / (rows + 0.7), 76).toFixed(2) + 'px');
 }
 // The paper: a rectangle with a whole number of circles along each side, so none is ever cut off.
 function scallops(w, h) {
@@ -240,4 +247,6 @@ if (!Object.hasOwn(R.SIZES, pick)) pick = 'easy';
 try { recent = JSON.parse(load('recent')); } catch (e) { recent = null; }
 recent = Array.isArray(recent) ? recent.filter((t) => TOPICS.includes(t)).slice(0, 12) : [];
 resume();
+if (window.ResizeObserver) new ResizeObserver(fit).observe(board.parentNode.parentNode);
+else addEventListener('resize', fit);
 })();

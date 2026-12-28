@@ -22,10 +22,9 @@ button{font:inherit;font-weight:700;cursor:pointer;touch-action:manipulation}
 
 /* The placemat: white paper with a scalloped edge, 0.35 of a square wide. It is drawn in squares, not pixels, so the scallops always meet.
    The letters never get smaller than 30 pixels a square; a short screen scrolls instead. */
-.table{flex:1 0 auto;display:grid;place-items:center;min-height:calc((var(--rows) + .7)*30px + 6px);container-type:size}
-.mat{--cell:min((100vw - 6px)/(var(--cols) + .7),44px);position:relative;padding:calc(var(--cell)*.35)}
-/* iPads too old for these units keep the plain size above. */
-@supports (width:1cqh){.mat{--cell:min((100cqw - 6px)/(var(--cols) + .7),(100cqh - 6px)/(var(--rows) + .7),76px)}}
+.table{position:relative;flex:1 0 auto;min-height:calc((var(--rows) + .7)*30px + 6px)}
+/* game.js measures the room there is and sets --cell. Chrome left the puzzle at no size when CSS worked it out from the height. */
+.mat{--cell:min((100vw - 6px)/(var(--cols) + .7),44px);position:absolute;inset:0;margin:auto;width:calc(var(--cell)*(var(--cols) + .7));height:calc(var(--cell)*(var(--rows) + .7));padding:calc(var(--cell)*.35)}
 .paper{position:absolute;inset:0;width:100%;height:100%;fill:#fff;filter:drop-shadow(0 3px 6px rgba(0,0,0,.35))}
 .board{position:relative;display:grid;grid-template-columns:repeat(var(--cols),var(--cell));grid-auto-rows:var(--cell);width:calc(var(--cell)*var(--cols));height:calc(var(--cell)*var(--rows));touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .board button{position:relative;margin:0;padding:0;border:0;border-radius:50%;background:transparent;color:var(--black);font-size:calc(var(--cell)*.68);line-height:1;touch-action:none;-webkit-tap-highlight-color:transparent}
@@ -103,7 +102,7 @@ dialog .topics button{margin:0;min-height:56px;padding:4px 6px;font-size:18px;li
 .steps h3{margin:0 0 8px;font-size:24px}
 .steps ol{margin:0;padding-left:26px}
 
-.hero .mat{--cell:min(10.5vw,58px);flex:none;margin:0 auto;transform:rotate(3deg)}
+.hero .mat{position:relative;inset:auto;--cell:min(10.5vw,58px);flex:none;margin:0 auto;transform:rotate(3deg)}
 .hero .board span{display:grid;place-items:center;font-size:calc(var(--cell)*.68);font-weight:700;color:var(--black);line-height:1;position:relative}
 
 @media (prefers-reduced-motion:reduce){.marks .fresh{animation:none}}

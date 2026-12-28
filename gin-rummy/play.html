@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Play Gingham Rummy: free gin rummy, no ads</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- The browser refuses anything that isn't one of this app's own files, so no ad or tracker can load. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Play free gin rummy against the computer in your browser, with big cards and hints. No ads, no coins and no sign-up.">
+<meta name="theme-color" content="#17405A">
+<link rel="canonical" href="https://tablecloth-solitaire.github.io/gin-rummy/play.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gingham Rummy">
+<meta property="og:title" content="Play Gingham Rummy: free gin rummy, no ads">
+<meta property="og:description" content="Play free gin rummy against the computer in your browser, with big cards and hints. No ads, no coins and no sign-up.">
+<meta property="og:url" content="https://tablecloth-solitaire.github.io/gin-rummy/play.html">
+<meta property="og:image" content="https://tablecloth-solitaire.github.io/gin-rummy/icons/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Playing cards standing in a yellow gingham pocket on a blue checked tablecloth, beside the words Free gin rummy with no ads">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="app/style.css">
+</head>
+<body class="game cloth">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<path id="spades" d="M12 2C17 7.5 22 10.5 22 14.6 22 17.2 20 19 17.6 19 15.8 19 14.2 18.2 13.2 16.8 13.4 19 14.2 21 15.6 22H8.4C9.8 21 10.6 19 10.8 16.8 9.8 18.2 8.2 19 6.4 19 4 19 2 17.2 2 14.6 2 10.5 7 7.5 12 2Z"/>
+<path id="hearts" d="M12 21.5C5 15.5 2 11.8 2 8 2 5 4.2 3 6.8 3 9 3 11 4.2 12 6.2 13 4.2 15 3 17.2 3 19.8 3 22 5 22 8 22 11.8 19 15.5 12 21.5Z"/>
+<path id="clubs" d="M12 2A5 5 0 0 1 16.3 9.6A5 5 0 1 1 13.3 16.6C13.5 19 14.2 21 15.6 22H8.4C9.8 21 10.5 19 10.7 16.6A5 5 0 1 1 7.7 9.6A5 5 0 0 1 12 2Z"/>
+<path id="diamonds" d="M12 1.5L20.5 12L12 22.5L3.5 12Z"/>
+</defs></svg>
+<header>
+<h1><a href="./">Gingham Rummy</a> <small id="level"></small></h1>
+<button type="button" id="new">New</button>
+<button type="button" id="help-open">Help</button>
+</header>
+<p class="score"><span>You <strong id="me">0</strong></span> <span>Computer <strong id="it">0</strong></span> <span>First to 100</span></p>
+<main>
+<div class="board" id="board">
+<div class="slot" id="slot"></div>
+<div id="trays" aria-hidden="true"></div>
+<button type="button" class="deck" id="deck"></button>
+<div class="pocket" id="pocket"></div>
+<div class="piles" id="piles" aria-hidden="true"><span id="left"></span><span>Face up</span></div>
+<div class="about" id="about"><span id="loose"></span><button type="button" id="sort"></button></div>
+</div>
+<noscript><p>The game needs JavaScript turned on in your browser.</p></noscript>
+</main>
+<footer>
+<p id="msg" aria-live="polite"></p>
+<div class="keys">
+<button type="button" id="hint">Hint</button>
+<button type="button" id="throw">Throw away</button>
+<button type="button" id="knock">Knock</button>
+</div>
+</footer>
+
+<dialog id="help" aria-labelledby="help-title">
+<h2 id="help-title">How to play</h2>
+<p><strong>What you’re after:</strong> sets and runs. A set is three or four of the same number, like three 7s. A run is three or more in a row of one suit, like the 4, 5 and 6 of hearts. The ace only goes below the 2.</p>
+<p><strong>On your turn,</strong> take a card from the deck or the face-up pile. Then tap a card you don’t want and press Throw away. The game keeps your sets and runs together in yellow.</p>
+<p><strong>Loose cards</strong> count against you. An ace is 1 point, face cards are 10, and the rest are what they say.</p>
+<p><strong>Knock</strong> to end the hand once your loose cards add up to 10 or less. Whoever has fewer points left over wins the difference.</p>
+<p><strong>Gin</strong> is no loose cards at all. It’s worth 25 extra. If you knock and the other side has no more than you, they win the hand and 25 extra.</p>
+<p><strong>The first card:</strong> each hand starts with one card face up. You can each take it or pass.</p>
+<p><strong>To win the game,</strong> be the first to 100 points. The cards are shuffled fairly, and the computer can’t see yours.</p>
+<label><input type="checkbox" id="four"> <span>Give every suit its own color</span></label>
+<button type="button" data-close>Back to my game</button>
+</dialog>
+
+<dialog id="ask" aria-labelledby="ask-title">
+<h2 id="ask-title">Start a new game?</h2>
+<p>The score goes back to nothing. How well should the computer play?</p>
+<button type="button" class="plain" data-level="easy">Easy<small>Slow to knock, and careless now and then</small></button>
+<button type="button" class="plain" data-level="medium">Medium<small>Plays a steady game</small></button>
+<button type="button" class="plain" data-level="hard">Hard<small>Remembers every card it has seen</small></button>
+<button type="button" data-close autofocus>Keep playing this one</button>
+</dialog>
+
+<dialog id="sure" aria-labelledby="sure-title">
+<h2 id="sure-title">Knock now?</h2>
+<p id="knock-text"></p>
+<button type="button" id="do-knock">Yes, knock</button>
+<button type="button" class="plain" data-close>Not yet</button>
+</dialog>
+
+<dialog id="end" aria-labelledby="end-title">
+<h2 id="end-title" tabindex="-1" autofocus></h2>
+<div id="end-body"></div>
+<p class="totals"><span>You <strong id="end-me"></strong></span><span>Computer <strong id="end-it"></strong></span><span>To win <strong>100</strong></span></p>
+<button type="button" id="end-next">Next hand</button>
+<div id="end-new"><p style="margin:16px 0 0">Another game?</p><button type="button" class="plain" data-level="easy">Easy<small>Slow to knock, and careless now and then</small></button>
+<button type="button" class="plain" data-level="medium">Medium<small>Plays a steady game</small></button>
+<button type="button" class="plain" data-level="hard">Hard<small>Remembers every card it has seen</small></button></div>
+</dialog>
+
+<script src="app/rules.js"></script>
+<script src="app/game.js"></script>
+<script src="app/offline.js"></script>
+</body>
+</html>

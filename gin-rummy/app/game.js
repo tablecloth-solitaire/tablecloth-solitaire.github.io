@@ -6,6 +6,9 @@ const RANKS = ['A', '2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K']
 const SUITS = ['spades', 'hearts', 'clubs', 'diamonds'];
 const LEVELS = { easy: 'Easy', medium: 'Medium', hard: 'Hard' };
 const $ = (id) => document.getElementById(id);
+// Opening a window puts the keyboard on one of its buttons, which can scroll a
+// tall window down past its own title. Start every window at the top.
+function show(id) { $(id).showModal(); $(id).scrollTop = 0; }
 const pip = (s) => '<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#' + SUITS[s] + '"></use></svg>';
 const board = $('board'), deck = $('deck');
 const the = (id) => 'the ' + R.nameOf(id);
@@ -256,7 +259,7 @@ $('knock').addEventListener('click', () => {
   knocking = picked !== null && R.canKnock(game, picked) ? picked : low.id;
   const n = R.points(R.without(game.hands[0], knocking));
   $('knock-text').textContent = 'You’ll throw away ' + the(knocking) + ' and show your cards, with ' + pts(n) + ' left over. If the computer ends up with ' + n + ' or fewer, it wins the hand instead.';
-  $('sure').showModal();
+  show('sure');
 });
 $('do-knock').addEventListener('click', () => {
   $('sure').close();
@@ -361,8 +364,7 @@ function showEnd() {
   $('end-next').hidden = winner >= 0;
   $('end-new').hidden = winner < 0;
   $('end').classList.toggle('four', four.checked);
-  $('end').showModal();
-  $('end').scrollTop = 0;
+  show('end');
 }
 $('end-next').addEventListener('click', () => { $('end').close(); deal(R.nextHand(game, below)); });
 // Esc shouldn't leave a finished hand on the table with nothing to press, so the window comes back.
@@ -376,8 +378,8 @@ function deal(next) {
   commit(next, game.turn === 0 ? yours('') : 'You dealt, so the computer goes first.');
 }
 document.querySelectorAll('[data-level]').forEach((b) => b.addEventListener('click', () => { b.closest('dialog').close(); deal(R.newGame(b.dataset.level, below)); }));
-$('new').addEventListener('click', () => $('ask').showModal());
-$('help-open').addEventListener('click', () => $('help').showModal());
+$('new').addEventListener('click', () => show('ask'));
+$('help-open').addEventListener('click', () => show('help'));
 document.querySelectorAll('[data-close]').forEach((b) => b.addEventListener('click', () => b.closest('dialog').close()));
 
 /* Dragging: a card from your hand onto the pile throws it away, and a card from the deck or pile down to your hand takes it.

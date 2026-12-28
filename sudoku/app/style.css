@@ -1,0 +1,134 @@
+/* The same tablecloth, lettering and colors as Tablecloth Solitaire. */
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:400;font-display:swap;src:url(../fonts/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:700;font-display:swap;src:url(../fonts/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2")}
+:root{color-scheme:light;--blue:#17405A;--deep:#0F2E42;--ink:#12283A;--butter:#FFD25E;--cream:#FFF1C4;--mine:#1D4FB8;--red:#B3202A;--key:50px;--act:48px;--rest:294px}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Atkinson Hyperlegible",Verdana,sans-serif;color:var(--ink);-webkit-text-size-adjust:100%}
+button{font:inherit;font-weight:700;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:4px solid var(--butter);outline-offset:2px}
+[hidden]{display:none!important}
+.cloth{background-color:var(--blue);background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.045) 0 22px,transparent 22px 44px),repeating-linear-gradient(90deg,rgba(255,255,255,.045) 0 22px,transparent 22px 44px)}
+
+/* The page: name and buttons, the board, then the numbers. The board takes the height that's left over. */
+.game{--safe:calc(env(safe-area-inset-top,0px) + env(safe-area-inset-bottom,0px));--b:clamp(288px,min(100vw - 12px,100vh - var(--rest) - var(--safe)),680px);min-height:100vh;display:flex;flex-direction:column;color:#fff}
+@supports (height:100dvh){.game{--b:clamp(288px,min(100vw - 12px,100dvh - var(--rest) - var(--safe)),680px);min-height:100dvh}}
+.game header{display:flex;align-items:center;gap:8px;padding:calc(4px + env(safe-area-inset-top,0px)) max(10px,env(safe-area-inset-right,0px)) 4px max(10px,env(safe-area-inset-left,0px))}
+.game h1{flex:1;min-width:0;margin:0;font-size:clamp(17px,5.2vw,22px);line-height:1.1;white-space:nowrap}
+.game h1 a{color:inherit;text-decoration:none}
+.game h1 small{display:block;font-size:17px;font-weight:400}
+.game header button{min-height:46px;padding:0 12px;border:2px solid #fff;border-radius:10px;background:var(--blue);color:#fff;font-size:18px;white-space:nowrap}
+main{margin:auto;padding:4px 0 8px}
+
+/* The board. Every other box is tinted, like the checks in the cloth. */
+.board{width:var(--b);height:var(--b);display:grid;grid-template:repeat(9,minmax(0,1fr))/repeat(9,minmax(0,1fr));border:3px solid var(--ink);border-radius:6px;background:var(--ink);overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.board button{position:relative;display:flex;align-items:center;justify-content:center;min-width:0;min-height:0;margin:0;padding:0;border:0 solid #7D8B96;border-width:0 1px 1px 0;border-radius:0;background:#fff;color:var(--mine);font-size:calc(var(--b)*.077);line-height:1}
+.board button.tint{background:#E3ECF3}
+.board button:nth-child(3n){border-right:3px solid var(--ink)}
+.board button:nth-child(9n){border-right:0}
+.board button.over{border-bottom:3px solid var(--ink)}
+.board button.last{border-bottom:0}
+.board button.given{color:var(--ink)}
+.board button.near{background:var(--cream)}
+.board button.same{background:var(--butter)}
+.board button.mark{background:#fff repeating-linear-gradient(135deg,var(--butter) 0,var(--butter) 4px,#fff 4px,#fff 10px)}
+.board button.wrong{color:var(--red);background:#FBDAD7 linear-gradient(to top right,rgba(179,32,42,0) 47%,var(--red) 47%,var(--red) 52%,rgba(179,32,42,0) 52%)}
+.board button.picked{box-shadow:inset 0 0 0 4px var(--ink)}
+.board button.picked:not(.wrong){background:var(--butter)}
+.board button:focus-visible{outline:4px solid #D98A00;outline-offset:-4px;z-index:1}
+.board .notes{display:grid;grid-template:repeat(3,1fr)/repeat(3,1fr);width:100%;height:100%;padding:2px;font-size:calc(var(--b)*.0345);color:var(--ink)}
+.board .notes i{display:flex;align-items:center;justify-content:center;font-style:normal}
+.board .new{animation:drop .16s ease-out}
+@keyframes drop{from{transform:scale(1.5);opacity:.3}}
+.board.done button{animation:glow .5s ease-in-out both;animation-delay:calc(var(--k)*45ms)}
+@keyframes glow{50%{background:var(--butter);transform:scale(1.08)}}
+
+/* What's happening, the numbers and the tools */
+.game footer{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--deep);padding:6px max(9px,env(safe-area-inset-right,0px)) calc(8px + env(safe-area-inset-bottom,0px)) max(9px,env(safe-area-inset-left,0px))}
+#msg{display:flex;align-items:center;justify-content:center;width:100%;max-width:640px;min-height:44px;margin:0;font-size:18px;line-height:1.2;text-align:center;text-wrap:balance}
+.pad{width:100%;max-width:640px;display:grid;grid-template-columns:repeat(15,minmax(0,1fr));row-gap:7px}
+.pad button{grid-column:span 3;margin:0 3px;padding:0;min-height:var(--key);border:0;border-radius:10px;background:#fff;color:var(--ink);font-size:30px;line-height:1}
+.pad .tool{grid-column:span 5;min-height:var(--act);background:var(--butter);font-size:19px}
+.pad #erase{grid-column:span 3;min-height:var(--key);font-size:18px}
+.pad button[aria-disabled=true]{background:transparent;color:#9FB4C2;box-shadow:inset 0 0 0 2px #4C6B80}
+.pad.noting .n{background:var(--cream);font-size:19px}
+.pad #notes[aria-pressed=true]{background:#fff;box-shadow:inset 0 0 0 4px var(--butter)}
+
+/* A tall phone or a tablet has room for bigger buttons */
+@media (min-height:760px){
+.game{--key:60px;--act:56px;--rest:330px}
+#msg{font-size:20px;min-height:50px}
+.pad button{font-size:34px}
+.pad .tool{font-size:20px}
+}
+/* A short phone puts all nine numbers in one row, so the board can stay big */
+@media (max-height:619px) and (orientation:portrait){
+.game{--key:54px;--act:46px;--rest:238px}
+.pad{grid-template-columns:repeat(36,minmax(0,1fr))}
+.pad button{grid-column:span 4;margin:0 2px;font-size:27px}
+.pad .tool,.pad #erase{grid-column:span 9;min-height:var(--act);font-size:18px}
+}
+/* Sideways, and on a computer: the board on the left, everything else beside it */
+@media (orientation:landscape) and (min-width:620px){
+.game{--b:clamp(270px,min(100vw - 330px,100vh - 16px - var(--safe)),760px);display:grid;grid-template-areas:"board head" "board foot";grid-template-columns:auto minmax(280px,420px);grid-template-rows:auto auto;justify-content:center;align-content:center;column-gap:20px;min-height:100vh;padding:8px}
+.game header{grid-area:head;align-self:end;padding:0}
+main{grid-area:board;margin:0;padding:0}
+.game footer{grid-area:foot;align-self:start;margin-top:8px;padding:8px;border-radius:14px}
+}
+@media (orientation:landscape) and (min-width:620px) and (max-height:499px){
+.game{--key:52px;--act:46px}
+.pad button{font-size:27px}
+.pad .tool{font-size:18px}
+#msg{font-size:17px;min-height:42px}
+}
+@media (orientation:landscape) and (min-width:900px) and (min-height:600px){
+.game{--key:72px;--act:62px;--b:clamp(270px,min(100vw - 440px,100vh - 64px),760px);column-gap:40px}
+.game h1{font-size:30px}
+.game h1 small{font-size:20px}
+.game footer{margin-top:20px;padding:18px 14px;gap:16px}
+#msg{font-size:22px;min-height:80px}
+.pad{row-gap:10px}
+.pad button{font-size:38px;margin:0 5px}
+.pad .tool,.pad #erase{font-size:22px}
+}
+
+/* The windows that open over the game */
+dialog{width:calc(100% - 24px);max-width:560px;max-height:calc(100% - 24px);overflow:auto;padding:24px 20px;border:0;border-radius:18px;background:#fff;color:var(--ink);font-size:20px;line-height:1.35}
+dialog::backdrop{background:rgba(6,22,33,.72)}
+dialog h2{margin:0 0 14px;font-size:30px;line-height:1.15}
+dialog p{margin:0 0 14px}
+dialog button{display:block;width:100%;min-height:60px;margin-top:12px;padding:8px 14px;border:2px solid var(--blue);border-radius:12px;background:var(--blue);color:#fff;font-size:22px;line-height:1.2}
+dialog button.plain{background:#fff;color:var(--blue)}
+dialog button small{display:block;font-size:18px;font-weight:400;color:var(--ink)}
+dialog :focus-visible{outline-color:#D98A00}
+dialog label{display:flex;align-items:center;gap:14px;min-height:48px;cursor:pointer}
+dialog input{width:30px;height:30px;flex:none;margin:0;accent-color:var(--blue)}
+#won{text-align:center;max-width:460px}
+#won h2{font-size:44px}
+.trio{display:grid;grid-template:repeat(3,44px)/repeat(3,44px);justify-content:center;margin-bottom:16px;font-size:28px;font-weight:700;line-height:44px}
+.trio span:nth-child(odd){background:var(--butter)}
+.trio span:nth-child(even){background:#E3ECF3}
+
+/* The start page */
+.home{background:#fff}
+.wrap{max-width:1120px;margin:0 auto;padding:48px 24px 24px}
+.hero{color:#fff;overflow:hidden}
+.hero .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:48px;padding:56px 24px}
+.hero .words{flex:1 1 420px;min-width:0}
+.hero .name{margin:0 0 22px;font-size:24px;font-weight:700}
+.hero h1{margin:0 0 22px;font-size:clamp(44px,6vw,76px);line-height:1.02;letter-spacing:-.02em}
+.hero p{margin:0 0 26px;max-width:30em;font-size:22px;line-height:1.45}
+.play{display:inline-flex;align-items:center;justify-content:center;min-height:76px;padding:0 44px;border-radius:14px;background:var(--butter);color:var(--ink);font-size:28px;font-weight:700;text-decoration:none}
+.go{display:flex;flex-wrap:wrap;gap:16px}
+.go button{min-height:76px;padding:0 32px;border:2px solid #fff;border-radius:14px;background:var(--blue);color:#fff;font-size:24px}
+.play:focus-visible{outline-color:#fff}
+.trivet{flex:0 1 340px;width:min(340px,100%);height:auto;margin:0 auto;overflow:visible}
+.home h2{margin:0 0 20px;font-size:34px;line-height:1.15}
+.home section:not(.hero){font-size:21px;line-height:1.4}
+.never{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:16px 40px}
+.warn{margin:28px 0 0;padding:20px 24px;border-radius:14px;background:#FFF0C2}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:32px 40px;margin:24px 0 32px}
+.steps div{border-top:3px solid var(--blue);padding-top:14px}
+.steps h3{margin:0 0 8px;font-size:24px}
+.steps ol{margin:0;padding-left:26px}
+
+@media (prefers-reduced-motion:reduce){.board .new,.board.done button{animation:none}}

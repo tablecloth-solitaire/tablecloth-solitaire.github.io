@@ -1,0 +1,141 @@
+/* The same tablecloth, lettering and colors as the other games. */
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:400;font-display:swap;src:url(../fonts/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:700;font-display:swap;src:url(../fonts/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2")}
+:root{color-scheme:light;--blue:#17405A;--deep:#0F2E42;--ink:#12283A;--butter:#FFD25E;--cream:#FFF1C4;--red:#B3202A;--act:52px;--msg:72px;--rest:230px}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Atkinson Hyperlegible",Verdana,sans-serif;color:var(--ink);-webkit-text-size-adjust:100%}
+button{font:inherit;font-weight:700;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:4px solid var(--butter);outline-offset:2px}
+[hidden]{display:none!important}
+.cloth{background-color:var(--blue);background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.045) 0 22px,transparent 22px 44px),repeating-linear-gradient(90deg,rgba(255,255,255,.045) 0 22px,transparent 22px 44px)}
+
+/* The page: name and buttons, the board, then the tools. The board takes the height that's left over. */
+.game{--safe:calc(env(safe-area-inset-top,0px) + env(safe-area-inset-bottom,0px));--b:clamp(280px,min(100vw - 12px,100vh - var(--rest) - var(--safe)),680px);min-height:100vh;display:flex;flex-direction:column;color:#fff}
+@supports (height:100dvh){.game{--b:clamp(280px,min(100vw - 12px,100dvh - var(--rest) - var(--safe)),680px);min-height:100dvh}}
+.game header{display:flex;align-items:center;gap:8px;padding:calc(4px + env(safe-area-inset-top,0px)) max(10px,env(safe-area-inset-right,0px)) 4px max(10px,env(safe-area-inset-left,0px))}
+.game h1{flex:1;min-width:0;margin:0;font-size:clamp(17px,5.2vw,22px);line-height:1.1;white-space:nowrap}
+.game h1 a{color:inherit;text-decoration:none}
+.game h1 small{display:block;font-size:17px;font-weight:400}
+.game header button{min-height:46px;padding:0 12px;border:2px solid #fff;border-radius:10px;background:var(--blue);color:#fff;font-size:18px;white-space:nowrap}
+main{margin:auto;padding:4px 0 8px}
+
+/* The board: one drawing of the cloth, with a clear button over each square */
+.board{position:relative;width:var(--b);height:var(--b);display:grid;grid-template:repeat(var(--n),minmax(0,1fr))/repeat(var(--n),minmax(0,1fr));border:4px solid var(--ink);border-radius:12px;background:var(--ink);overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.cloth-art{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none}
+.cloth-art path{fill:none}
+.thin{stroke:#5A6B78;stroke-width:1}
+.seam{stroke:var(--ink);stroke-width:4;stroke-linecap:round}
+.thread{stroke:var(--ink);stroke-opacity:.42;stroke-width:1;stroke-dasharray:3.6 2.6}
+.board button{position:relative;display:block;min-width:0;min-height:0;margin:0;padding:0;border:0;border-radius:0;background:transparent;color:var(--ink)}
+.game{touch-action:manipulation}
+.board,.board button{touch-action:none}
+.board button svg,.key span svg{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none}
+.cat{padding:3%}
+.cat .edge{fill:#fff;stroke:#fff;stroke-width:3.6;stroke-linejoin:round}
+.cat .body{fill:var(--blue)}
+.cat .face{stroke:#fff;stroke-width:1.5;stroke-linejoin:round}
+.cat .line{fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round}
+.cat .stripe{fill:none;stroke:#7FB2D6;stroke-width:1.9;stroke-linecap:round}
+.cat .nose{fill:var(--butter)}
+.cross path{fill:none;stroke:var(--ink);stroke-width:3;stroke-linecap:round}
+.board .mark{background:repeating-linear-gradient(135deg,rgba(18,40,58,.45) 0,rgba(18,40,58,.45) 3px,rgba(18,40,58,0) 3px,rgba(18,40,58,0) 9px)}
+.board .circled::before{content:"";position:absolute;left:9%;top:9%;width:82%;height:82%;border:3px solid var(--ink);border-radius:50%;background:#fff}
+.board .target{box-shadow:inset 0 0 0 4px var(--ink),inset 0 0 0 8px #fff}
+.board .wrong .body{fill:var(--red)}
+.board .wrong .stripe{stroke:#F3BFC2}
+.board .wrong::after{content:"";position:absolute;left:0;top:0;width:100%;height:100%;background:linear-gradient(to top right,rgba(179,32,42,0) 45%,#fff 45%,#fff 46.5%,var(--red) 46.5%,var(--red) 53.5%,#fff 53.5%,#fff 55%,rgba(179,32,42,0) 55%)}
+.board button:focus-visible{outline:4px solid var(--ink);outline-offset:-4px;box-shadow:inset 0 0 0 7px #fff;z-index:1}
+.board .new svg{animation:drop .18s ease-out}
+@keyframes drop{from{transform:translateY(-30%) scale(1.25);opacity:.3}}
+.board.done .cat{animation:breathe .9s ease-in-out both;animation-delay:calc(var(--k)*50ms);transform-origin:50% 90%}
+.board.done .cross{opacity:0;transition:opacity .4s}
+@keyframes breathe{50%{transform:scale(1.04,1.14)}}
+
+/* What's happening, what a tap does, and the tools */
+.game footer{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--deep);padding:6px max(9px,env(safe-area-inset-right,0px)) calc(8px + env(safe-area-inset-bottom,0px)) max(9px,env(safe-area-inset-left,0px))}
+#msg{display:flex;align-items:center;justify-content:center;width:100%;max-width:640px;min-height:var(--msg);margin:0;font-size:18px;line-height:1.25;text-align:center;text-wrap:balance}
+.pad{width:100%;max-width:640px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.pad button{position:relative;display:flex;align-items:center;justify-content:center;gap:8px;margin:0;padding:0;min-height:var(--act);border:2px solid #9FB4C2;border-radius:10px;background:transparent;color:#fff;font-size:20px;line-height:1}
+.pad .tool{border-color:var(--butter);background:var(--butter);color:var(--ink)}
+.pad button[aria-pressed=true]{border:5px solid var(--butter);background:#fff;color:var(--ink)}
+.pad span{position:relative;display:block;width:38px;height:38px;flex:none}
+
+/* A tall phone or a tablet has room for bigger buttons */
+@media (min-height:760px){
+.game{--act:60px;--msg:84px;--rest:260px}
+#msg{font-size:20px}
+.pad button{font-size:22px}
+}
+/* A short phone gets a slightly smaller message, so the board can stay big */
+@media (max-height:639px) and (orientation:portrait){
+.game{--act:54px;--msg:66px;--rest:226px}
+#msg{font-size:17px}
+}
+/* Sideways, and on a computer: the board on the left, everything else beside it */
+@media (orientation:landscape) and (min-width:620px){
+.game{--b:clamp(270px,min(100vw - 330px,100vh - 16px - var(--safe)),760px);display:grid;grid-template-areas:"board head" "board foot";grid-template-columns:auto minmax(280px,420px);grid-template-rows:auto auto;justify-content:center;align-content:center;column-gap:20px;min-height:100vh;padding:8px}
+.game header{grid-area:head;align-self:end;padding:0}
+main{grid-area:board;margin:0;padding:0}
+.game footer{grid-area:foot;align-self:start;margin-top:8px;padding:8px;border-radius:14px}
+#msg{min-height:92px}
+}
+@media (orientation:landscape) and (min-width:900px) and (min-height:600px){
+.game{--act:72px;--b:clamp(270px,min(100vw - 440px,100vh - 64px),760px);column-gap:40px}
+.game h1{font-size:30px}
+.game h1 small{font-size:20px}
+.game footer{margin-top:20px;padding:18px 14px;gap:16px}
+#msg{font-size:22px;min-height:112px}
+.pad{gap:12px}
+.pad button{font-size:24px}
+}
+
+/* The windows that open over the game */
+dialog{width:calc(100% - 24px);max-width:560px;max-height:calc(100% - 24px);overflow:auto;padding:24px 20px;border:0;border-radius:18px;background:#fff;color:var(--ink);font-size:20px;line-height:1.35}
+dialog::backdrop{background:rgba(6,22,33,.72)}
+dialog h2{margin:0 0 14px;font-size:30px;line-height:1.15}
+dialog p{margin:0 0 14px}
+dialog button{display:block;width:100%;min-height:60px;margin-top:12px;padding:8px 14px;border:2px solid var(--blue);border-radius:12px;background:var(--blue);color:#fff;font-size:22px;line-height:1.2}
+dialog button.plain{background:#fff;color:var(--blue)}
+dialog button small{display:block;font-size:18px;font-weight:400;color:var(--ink)}
+dialog :focus-visible{outline-color:#D98A00}
+dialog label{display:flex;align-items:center;gap:14px;min-height:48px;cursor:pointer}
+dialog input{width:30px;height:30px;flex:none;margin:0;accent-color:var(--blue)}
+.key{position:relative;width:200px;height:200px;margin:0 auto 16px;display:grid;grid-template:repeat(5,1fr)/repeat(5,1fr);border:3px solid var(--ink);border-radius:10px;overflow:hidden}
+.key span{position:relative}
+#won{text-align:center;max-width:460px}
+#won h2{font-size:44px}
+#won .catpic{position:relative;display:block;width:110px;height:110px;margin:0 auto 8px}
+#won .catpic svg{width:100%;height:100%}
+
+/* The start page */
+.home{background:#fff}
+.wrap{max-width:1120px;margin:0 auto;padding:48px 24px 24px}
+.hero{color:#fff;overflow:hidden}
+.hero .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:48px;padding:56px 24px}
+.hero .words{flex:1 1 420px;min-width:0}
+.hero .name{margin:0 0 22px;font-size:24px;font-weight:700}
+.hero h1{margin:0 0 22px;font-size:clamp(44px,6vw,76px);line-height:1.02;letter-spacing:-.02em}
+.hero p{margin:0 0 26px;max-width:30em;font-size:22px;line-height:1.45}
+.play{display:inline-flex;align-items:center;justify-content:center;min-height:76px;padding:0 44px;border-radius:14px;background:var(--butter);color:var(--ink);font-size:28px;font-weight:700;text-decoration:none}
+.go{display:flex;flex-wrap:wrap;gap:16px}
+.go button{min-height:76px;padding:0 32px;border:2px solid #fff;border-radius:14px;background:var(--blue);color:#fff;font-size:24px}
+.play:focus-visible{outline-color:#fff}
+.home h2{margin:0 0 20px;font-size:34px;line-height:1.15}
+.home section:not(.hero){font-size:21px;line-height:1.4}
+.never{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:16px 40px}
+.warn{margin:28px 0 0;padding:20px 24px;border-radius:14px;background:#FFF0C2}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:32px 40px;margin:24px 0 32px}
+.steps div{border-top:3px solid var(--blue);padding-top:14px}
+.steps h3{margin:0 0 8px;font-size:24px}
+.steps ol{margin:0;padding-left:26px}
+.quilt{display:block;flex:none;width:min(80vw,380px);height:auto;margin:0 auto;overflow:visible}
+@media (max-width:700px){.hero .wrap{gap:28px;padding:36px 24px}}
+
+@media (prefers-reduced-motion:reduce){.board .new svg,.board.done .cat{animation:none}.board.done .cross{transition:none}}
+
+/* More free games */
+.more{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:8px 40px}
+.more a{display:block;padding:12px 0;color:var(--ink);text-decoration:none}
+.more strong{display:block;color:var(--blue);font-size:24px;text-decoration:underline;text-underline-offset:4px}
+.more a:focus-visible{outline-color:#D98A00}
+/* End of more free games */

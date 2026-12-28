@@ -1,6 +1,6 @@
 // Change VERSION each time any file changes. Phones and computers then fetch the new copy.
 // The games share one web address, so this only ever touches copies whose name starts with OURS.
-const VERSION = '4';
+const VERSION = '5';
 const OURS = 'tablecloth-sudoku-';
 const CACHE = OURS + VERSION;
 const FILES = ['./', 'index.html', 'play.html', 'manifest.webmanifest', 'app/style.css', 'app/rules.js', 'app/game.js', 'app/offline.js', 'app/install.js',

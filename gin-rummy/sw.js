@@ -1,5 +1,5 @@
 // Change VERSION each time any file changes. Phones and computers then fetch the new copy.
-const VERSION = '5';
+const VERSION = '6';
 const CACHE = 'tablecloth-gin-rummy-' + VERSION;
 const FILES = ['./', 'index.html', 'play.html', 'manifest.webmanifest', 'app/style.css', 'app/rules.js', 'app/game.js', 'app/offline.js', 'app/install.js',
   'fonts/atkinson-hyperlegible-latin-400-normal.woff2', 'fonts/atkinson-hyperlegible-latin-700-normal.woff2',

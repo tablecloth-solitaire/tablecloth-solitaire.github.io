@@ -8,6 +8,18 @@ const $ = (id) => document.getElementById(id);
 const random = () => crypto.getRandomValues(new Uint32Array(1))[0] / 4294967296;
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 R.unpack(WORDS);
+// Words of 12 letters or more only fit the full tray, so they're fetched the first time someone plays on it.
+let longToo = false;
+function wordsFor(size, then) {
+  if (size !== 'full' || longToo) return then();
+  const got = () => { longToo = true; R.unpack(WORDS, LONG_WORDS); then(); };
+  if (typeof LONG_WORDS === 'string') return got();
+  const s = document.createElement('script');
+  s.src = 'app/words-long.js';
+  s.onload = got;
+  s.onerror = () => { s.remove(); then(); }; // offline before they came: play without them
+  document.head.append(s);
+}
 
 // Saved in this browser only, so a game is still there after the app is closed.
 const load = (key) => { try { return localStorage.getItem(key); } catch (e) { return null; } };
@@ -16,7 +28,7 @@ const store = (key, value) => { try { localStorage.setItem(key, value); } catch 
 const seat = () => (two() ? game.turn : 0);
 const save = () => { game.hands[seat()] = slots.map((s) => s.c); store(SAVE, JSON.stringify(game)); };
 
-// game: who ('easy', 'medium', 'hard' or 'two'), size ('regular' or 'big', the tray), names, board, hands, bowl, scores, turns, turn, last, dull, best, over
+// game: who ('easy', 'medium', 'hard' or 'two'), size ('regular', 'big' or 'full', the tray), names, board, hands, bowl, scores, turns, turn, last, dull, best, over
 // slots: the hand being played. Each one is { c: letter, i: square or -1, as: the letter it stands for }.
 let covered = false;
 let game, slots, picked, cursor, down, lit, hinted, drop, msg, clock;
@@ -40,7 +52,7 @@ function begin(who, names, size) {
 // Picks up the hand to show.
 function take(keep) {
   slots = game.hands[seat()].map((c) => ({ c, i: -1, as: '' }));
-  picked = -1; cursor = -1; down = false; lit = []; hinted = null; if (!keep) drop = false;
+  picked = -1; cursor = -1; down = false; lit = []; hinted = null; near = null; if (!keep) drop = false;
 }
 function resume() {
   try {
@@ -74,6 +86,7 @@ function lay() { // sets out the squares for this game's tray
   });
   $('board').replaceChildren(...cells);
   $('board').classList.toggle('big', R.N > 9);
+  $('board').classList.toggle('full', R.N > 11);
   document.body.style.setProperty('--n', R.N);
   fit();
 }
@@ -84,6 +97,7 @@ const SAY = { '+5': '5 extra points', '+10': '10 extra points', '2×': 'doubles 
 
 function draw() {
   lay();
+  move();
   const put = laid(), at = new Map(put.map((p) => [p.i, p.c]));
   cells.forEach((b, i) => {
     const mine = at.get(i), c = mine || game.board[i], mark = R.MARKS[i], here = i === cursor && !c;
@@ -148,7 +162,7 @@ function clearHint() { lit = []; hinted = null; }
 
 function place(k, i, then) {
   const s = slots[k];
-  const put = (as) => { s.i = i; s.as = as; picked = -1; cursor = then ? onward(i) : -1; clearHint(); weigh(); };
+  const put = (as) => { s.i = i; s.as = as; picked = -1; cursor = then ? onward(i) : -1; clearHint(); closeTo(cursor >= 0 ? cursor : i); weigh(); };
   if (s.c === '?') askLetter(put); else put(s.c);
 }
 function giveBack(i) {
@@ -168,6 +182,7 @@ function tapSquare(i) {
     const side = taken(beside(i, -1)) || taken(beside(i, 1)), above = taken(beside(i, -R.N)) || taken(beside(i, R.N));
     if (side !== above) down = above;
   }
+  closeTo(i);
   weigh();
 }
 function tapHand(k) {
@@ -178,7 +193,7 @@ function tapHand(k) {
 }
 function takeBack() {
   slots.forEach((s) => { s.i = -1; s.as = ''; });
-  picked = -1; cursor = -1; clearHint();
+  picked = -1; cursor = -1; near = null; clearHint();
 }
 let answer = null;
 function askLetter(done) { answer = done; $('which').showModal(); }
@@ -216,7 +231,7 @@ function under(x, y) {
   const box = $('board').getBoundingClientRect(), c = Math.floor((x - box.left) / box.width * R.N), r = Math.floor((y - box.top) / box.height * R.N);
   return r >= 0 && c >= 0 && r < R.N && c < R.N ? r * R.N + c : -1;
 }
-let slide = null; // a finger moving over the tray, not holding a letter
+let slide = null; // a finger moving over the tray, not holding a letter. from: where it started. pan: where the tray was, when an empty square is pulled to look around
 function slidWord(x, y) { // the played word that the slide has gone along
   const wide = Math.abs(x - slide.x) >= Math.abs(y - slide.y), a = slide.from, b = wide ? under(x, slide.y) : under(slide.x, y);
   if (b < 0) return slide.word;
@@ -228,17 +243,24 @@ function slidWord(x, y) { // the played word that the slide has gone along
 addEventListener('pointerdown', (e) => {
   if (slide || covered || e.button > 0 || document.querySelector('dialog[open]') || !e.target.closest || !e.target.closest('#board button')) return;
   const from = under(e.clientX, e.clientY);
-  if (from >= 0 && !slots.some((s) => s.i === from)) slide = { id: e.pointerId, from, x: e.clientX, y: e.clientY, word: null };
+  if (from >= 0 && !slots.some((s) => s.i === from)) slide = { id: e.pointerId, from, x: e.clientX, y: e.clientY, word: null, pan: near && !game.board[from] ? { ...near } : null, moved: false };
 });
 addEventListener('pointermove', (e) => {
   if (!slide || e.pointerId !== slide.id) return;
+  if (slide.pan) {
+    const dx = e.clientX - slide.x, dy = e.clientY - slide.y;
+    if (!slide.moved && Math.hypot(dx, dy) < 9) return;
+    slide.moved = true; $('window').classList.add('held');
+    return frame(slide.pan.x - dx, slide.pan.y - dy);
+  }
   slide.word = slidWord(e.clientX, e.clientY);
   cells.forEach((b, i) => { if (game.board[i]) b.firstChild.classList.toggle('looked', Boolean(slide.word && slide.word.includes(i))); });
 });
 function slid(e, cancelled) {
   if (!slide || e.pointerId !== slide.id) return;
-  const { word } = slide;
+  const { word, moved } = slide;
   slide = null;
+  if (moved) { dragged = Date.now(); $('window').classList.remove('held'); }
   if (!word) return;
   dragged = Date.now();
   if (cancelled) draw(); else look([word]);
@@ -246,14 +268,48 @@ function slid(e, cancelled) {
 addEventListener('pointerup', (e) => slid(e, false));
 addEventListener('pointercancel', (e) => slid(e, true));
 
+// ---- On a phone the full tray's squares are small, so it comes closer where a word is being put ----
+let cell = 40, near = null; // near: how far the zoomed tray is moved, or null when all of it shows
+const CLOSE = 42; // how wide a square gets
+const canZoom = () => R.N > 11 && cell < 34;
+const inWindow = (x, y, spare) => { const w = $('window').getBoundingClientRect(); return x > w.left - spare && x < w.right + spare && y > w.top - spare && y < w.bottom + spare; };
+function move() {
+  if (!canZoom()) near = null;
+  $('board').style.transform = near ? 'translate(' + -near.x + 'px,' + -near.y + 'px) scale(' + CLOSE / cell + ')' : '';
+  $('window').classList.toggle('near', Boolean(near));
+  $('zoom').textContent = near ? 'Show the whole tray' : 'Zoom in';
+}
+function frame(x, y) {
+  const most = (CLOSE - cell) * R.N, keep = (v) => Math.max(0, Math.min(most, v));
+  near = { x: keep(x), y: keep(y) };
+  move();
+}
+function closeTo(i) {
+  if (!canZoom()) return;
+  const c = i % R.N + .5, r = Math.floor(i / R.N) + .5;
+  // Coming closer, the square stays where it is, so it's still under the finger.
+  if (!near) return frame(c * (CLOSE - cell), r * (CLOSE - cell));
+  // Already close: move only as far as it takes to show the square with some room around it.
+  const shows = cell * R.N, fitIn = (at, from, ahead) => Math.max(at * CLOSE + (ahead ? 2.5 : 1.5) * CLOSE - shows, Math.min(at * CLOSE - 1.5 * CLOSE, from));
+  frame(fitIn(c, near.x, !down), fitIn(r, near.y, down));
+}
+$('zoom').addEventListener('click', () => {
+  if (near) near = null;
+  else { const put = laid(); closeTo(cursor >= 0 ? cursor : put.length ? put[0].i : game.last.length ? game.last[0] : R.MIDDLE); }
+  move();
+});
+// Tabbing to a square must not scroll the tray inside its frame.
+$('window').addEventListener('scroll', () => { $('window').scrollLeft = 0; $('window').scrollTop = 0; });
+
 // Dragging: from the hand or the tray, to a square, back to the hand, or along the hand to change the order.
 let drag = null;
 function spot(x, y) { // the empty square nearest to a point, if there's one close by
   const box = $('board').getBoundingClientRect(), size = box.width / R.N;
-  let best = -1, near = size * 1.1;
+  if (near && !inWindow(x, y, size * .6)) return -1;
+  let best = -1, least = size * 1.1;
   for (let i = 0; i < R.N * R.N; i++) {
     const dx = x - box.left - (i % R.N + .5) * size, dy = y - box.top - (Math.floor(i / R.N) + .5) * size, far = Math.hypot(dx, dy);
-    if (far < near && (free(i) || i === slots[drag.k].i)) { near = far; best = i; }
+    if (far < least && (free(i) || i === slots[drag.k].i)) { least = far; best = i; }
   }
   return best;
 }
@@ -274,14 +330,26 @@ addEventListener('pointermove', (e) => {
     drag.ghost.className = 'lump ghost'; drag.ghost.textContent = cap(s.as || s.c);
     document.body.append(drag.ghost);
   }
-  const x = e.clientX, y = e.clientY - drag.up;
-  drag.ghost.style.transform = 'translate(' + (x - 29) + 'px,' + (y - 29) + 'px)';
+  drag.at = { x: e.clientX, y: e.clientY - drag.up };
+  hover();
+  // Held at the edge of a zoomed tray, a letter moves the tray along.
+  if (near && !drag.clock) drag.clock = setInterval(() => {
+    const w = $('window').getBoundingClientRect(), { x, y } = drag.at, by = (p, a, z) => (p < a + 24 ? -7 : p > z - 24 ? 7 : 0);
+    if (!near || !inWindow(x, y, 12)) return;
+    const dx = by(x, w.left, w.right), dy = by(y, w.top, w.bottom);
+    if (dx || dy) { $('window').classList.add('held'); frame(near.x + dx, near.y + dy); hover(); }
+  }, 30);
+});
+function hover() { // the letter under the finger, and the square it would land on
+  const { x, y } = drag.at, wide = canZoom() && !near && inWindow(x, y, 20) ? cell * 1.35 : 58;
+  Object.assign(drag.ghost.style, { width: wide + 'px', height: wide + 'px', fontSize: wide * .69 + 'px', transform: 'translate(' + (x - wide / 2) + 'px,' + (y - wide / 2) + 'px)' });
   const over = spot(x, y);
   cells.forEach((b, i) => b.classList.toggle('lit', i === over));
-});
+}
 let dragged = 0;
 function letGo(e, cancelled) {
   if (!drag || e.pointerId !== drag.id) return;
+  clearInterval(drag.clock); $('window').classList.remove('held');
   const { k, ghost, up } = drag, over = ghost && !cancelled ? spot(e.clientX, e.clientY - up) : -1;
   drag = null;
   if (!ghost) return;
@@ -289,7 +357,7 @@ function letGo(e, cancelled) {
   dragged = Date.now();
   if (over >= 0) {
     const s = slots[k];
-    if (s.i >= 0) { s.i = over; cursor = -1; clearHint(); weigh(); } else place(k, over, false);
+    if (s.i >= 0) { s.i = over; cursor = -1; clearHint(); closeTo(over); weigh(); } else place(k, over, false);
     return;
   }
   const box = $('hand').getBoundingClientRect();
@@ -468,7 +536,7 @@ $('swap-go').addEventListener('click', () => {
 });
 $('swap-skip').addEventListener('click', () => { $('swap-box').close(); pass((two() ? game.names[game.turn] : 'You') + ' skipped a turn.'); });
 
-const fresh = (who, names) => { begin(who, names, size); draw(); save(); };
+const fresh = (who, names) => wordsFor(size, () => { begin(who, names, size); draw(); save(); });
 let size; // the tray picked for the next game
 function pickSize(s) { size = s; document.querySelectorAll('[data-size]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.size === s))); }
 document.querySelectorAll('[data-size]').forEach((b) => b.addEventListener('click', () => pickSize(b.dataset.size)));
@@ -501,14 +569,14 @@ addEventListener('keydown', (e) => {
     e.preventDefault();
     let j = cursor < 0 ? R.MIDDLE : beside(cursor, move);
     while (j >= 0 && !free(j)) j = beside(j, move);
-    if (j >= 0) { cursor = j; picked = -1; weigh(); cells[j].focus(); }
+    if (j >= 0) { cursor = j; picked = -1; closeTo(j); weigh(); cells[j].focus({ preventScroll: true }); }
   } else if (/^[a-z]$/i.test(e.key) && cursor >= 0) {
     const l = e.key.toLowerCase(), find = (c) => slots.findIndex((s) => s.i < 0 && s.c === c);
     const k = find(l);
     if (k >= 0) return place(k, cursor, true);
     const b = find('?');
     if (b < 0) return say('You don’t have ' + ('AEFHILMNORSX'.includes(l.toUpperCase()) ? 'an ' : 'a ') + cap(l) + '.');
-    slots[b].i = cursor; slots[b].as = l.toUpperCase(); cursor = onward(cursor); clearHint(); weigh();
+    slots[b].i = cursor; slots[b].as = l.toUpperCase(); cursor = onward(cursor); clearHint(); if (cursor >= 0) closeTo(cursor); weigh();
   } else if (e.key === 'Backspace') {
     e.preventDefault();
     const mine = laid().map((p) => p.i).sort((a, b) => a - b).pop();
@@ -521,18 +589,30 @@ addEventListener('keydown', (e) => {
 function fit() {
   const wide = matchMedia('(orientation: landscape)').matches, high = innerHeight, across = document.documentElement.clientWidth || innerWidth;
   const tall = (el) => el.getBoundingClientRect().height;
-  const rim = $('board').parentNode.offsetWidth - $('board').offsetWidth || 16;
-  const w = wide ? across - 320 - (high >= 600 ? 160 : 24) : across - 4;
-  const h = wide ? high - 12 : high - tall(document.querySelector('header')) - tall(document.querySelector('.scores')) - tall(document.querySelector('footer')) - 4;
-  document.body.style.setProperty('--cell', Math.max(R.N > 9 ? 26 : 32, Math.min(68, Math.floor(Math.min(w - rim, h - rim) / R.N * 4) / 4)) + 'px');
+  const rim = $('window').parentNode.offsetWidth - $('window').offsetWidth || 16;
+  const measure = () => {
+    const w = wide ? across - 320 - (high >= 600 ? 160 : 24) : across - 4;
+    const h = wide ? high - 12 : high - tall(document.querySelector('header')) - tall(document.querySelector('.scores')) - tall(document.querySelector('footer')) - 4;
+    cell = Math.max({ 9: 32, 11: 26, 15: 20 }[R.N], Math.min(68, Math.floor(Math.min(w - rim, h - rim) / R.N * 4) / 4));
+  };
+  $('zoom').hidden = true;
+  measure();
+  if (canZoom()) { $('zoom').hidden = false; measure(); }
+  document.body.style.setProperty('--cell', cell + 'px');
+  $('window').classList.toggle('zooms', canZoom());
+  if (near) frame(near.x, near.y); else move();
 }
 addEventListener('resize', fit);
-resume();
-draw();
-save();
-fit();
-if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
-if (!two()) tellIfStuck();
+let was = null;
+try { was = JSON.parse(load(SAVE)).size; } catch (e) { /* no game yet */ }
+wordsFor(was, () => {
+  resume();
+  draw();
+  save();
+  fit();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+  if (!two()) tellIfStuck();
+});
 // Once the game is up and quiet, put the meanings by for later.
 setTimeout(Meanings.keep, 4000);
 })();

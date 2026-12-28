@@ -66,6 +66,7 @@ abbot	the superior of an abbey of monks
 abbotship	the state or office of an abbot
 abbreviate	to reduce in scope while retaining essential elements
 abbreviated	very short
+abbreviation	a shortened form of a word or phrase
 abcee	the alphabet from its first letters; a first reading-book , hence fig
 abcoulomb	a unit of electrical charge equal to 10 coulombs
 abdicable	capable of being discarded or renounced or relinquished
@@ -184,6 +185,7 @@ abrader	a tool or machine used for wearing down or smoothing or polishing
 abraid	to awake; to arouse; to stir or start up; also, to shout out
 abrasion	an abraded area where the skin is torn or worn off
 abrasive	a substance that abrades or wears down; also causing abrasion
+abrasiveness	the roughness of a substance that causes abrasions
 abraxas	a mystic word, or an amulet, consisting of a gem engraved therewith on some part of it, often bearing …
 abray	to start out of sleep; to awake
 abreact	to discharge bad feelings or tension through verbalization
@@ -247,10 +249,13 @@ abstinence	the trait of abstaining
 abstinent	a person who refrains from drinking intoxicating beverages; also self-restraining; not indulging an appetite especially for food or drink
 abstract	to consider a concept without thinking of a specific example; consider abstractly or theoretically
 abstracted	lost in thought; showing preoccupation
+abstractedly	in an absentminded or preoccupied manner
 abstraction	a concept or idea not associated with any specific instance
 abstractly	in abstract terms
+abstractness	the quality of being considered apart from a specific instance or object
 abstruse	difficult to penetrate; incomprehensible to one of ordinary understanding or knowledge
 abstrusely	in a manner difficult to understand
+abstruseness	the quality of being unclear or abstruse and hard to understand
 absurd	inconsistent with reason or logic or common sense; also a situation in which life seems irrational and meaningless
 absurdity	a message whose content is at variance with reason
 absurdly	in an absurd manner or to an absurd degree
@@ -289,6 +294,7 @@ academe	the academic world
 academia	the academic world
 academic	associated with academia or an academy; also an educator who works at a college or university
 academical	belonging to the school or philosophy of Plato
+academically	in regard to academic matters
 academician	someone elected to honorary membership in an academy
 academism	orthodoxy of a scholastic variety
 academist	a member of an academy, or, specially, of the French Academy, or the Royal Academy in London
@@ -324,6 +330,7 @@ accede	to yield to another's wish or opinion
 accedence	the act of acceding
 accelerate	to move faster
 accelerated	speeded up, as of an academic course
+acceleration	an increase in rate of change
 accelerator	a pedal that controls the throttle valve
 accend	to kindle
 accension	the act of kindling or the state of being kindled; ignition
@@ -333,7 +340,9 @@ accenting	the act of giving special importance or significance to something
 accentor	small sparrow-like songbird of mountainous regions of Eurasia
 accentual	of or pertaining to accent or stress
 accentuate	to stress, single out as important
+accentuation	the use or application of an accent; the relative prominence of syllables in a phrase or utterance
 accept	to consider or hold as true
+acceptability	satisfactoriness by virtue of conforming to approved standards
 acceptable	worthy of acceptance or satisfactory
 acceptably	in an acceptable manner
 acceptance	the mental attitude that something is believable and should be accepted as true
@@ -344,6 +353,7 @@ acceptive	inclined to accept rather than reject
 acceptor	in the formation of a coordinate bond it is the compound to which electrons are donated
 access	the right to enter
 accessary	someone who helps another person commit a crime; also aiding and abetting in a crime
+accessibility	the quality of being at hand when needed
 accessible	capable of being reached
 accessibly	in an accessible manner
 accession	a process of increasing by addition; also to make a record of additions to a collection, such as a library
@@ -351,6 +361,7 @@ accessory	clothing that is worn or carried, but not part of your main clothing; 
 accidence	the part of grammar that deals with the inflections of words
 accident	an unfortunate mishap; especially one causing damage or injury
 accidental	a musical notation that makes a note sharp or flat or natural although that is not part of the key …
+accidentally	without advance planning
 accidie	sloth; torpor
 accipiter	a genus of rapacious birds; one of the Accipitres or Raptores
 accite	to cite or call, to summon
@@ -358,6 +369,7 @@ acclaim	to praise vociferously; also enthusiastic approval
 acclamation	enthusiastic approval
 acclimate	to get used to a certain climate
 acclimation	adaptation to a new climate
+acclimatization	adaptation to a new climate
 acclimatize	to get used to a certain climate
 acclivity	an upward slope or grade
 acclivous	rising as an acclivity
@@ -366,11 +378,17 @@ accoast	to fly near the earth
 accoil	to gather together
 accolade	a tangible symbol signifying approval or distinction
 accommodate	to be agreeable or acceptable to
+accommodating	helpful in bringing about a harmonious adaptation
+accommodation	making or becoming suitable; adjusting to circumstances
 accompanied	having companions or an escort
+accompaniment	an event or situation that happens at the same time as or in connection with another
 accompanist	a person who provides musical accompaniment
 accompany	to be present or associated with an event or entity
+accompanying	occurring with or following as a consequence
 accomplice	a person who joins with another in carrying out some plan
 accomplish	to put in effect
+accomplished	highly skilled
+accomplishment	the action of accomplishing something
 accompt	another form of ACCOUNT: a record or narrative description of past events
 accord	to go together; also harmony of people's opinions or actions or characters
 accordance	concurrence of opinion
@@ -380,6 +398,7 @@ accordingly	because of the reason given
 accordion	a portable box-shaped free-reed instrument
 accost	to speak to someone
 account	a record or narrative description of past events
+accountability	responsibility to someone or for some activity
 accountable	liable to account for one's actions
 accountancy	the occupation of maintaining and auditing records and preparing financial reports for a business
 accountant	someone who maintains and audits business accounts
@@ -391,6 +410,7 @@ accoutre	to provide with military equipment
 accoutred	provided with necessary articles of equipment for a specialized purpose
 accoy	to still or quieten; to soothe; to subdue
 accredit	to grant credentials to
+accreditation	the act of granting credit or recognition
 accredited	given official approval to act
 accrete	to grow together
 accretion	an increase by natural growth or addition
@@ -400,10 +420,12 @@ accroides	an alcohol-soluble resin from Australian trees; used in varnishes and 
 accrual	the act of accumulating
 accrue	to grow by addition
 accrued	periodically accumulated over time
+acculturation	the adoption of the behavior patterns of the surrounding culture
 accumbent	lying down; in a position of comfort or rest
 accuracy	the quality of being near to the true value
 accurate	conforming exactly or almost exactly to fact or to a standard or performing with total accuracy
 accurately	with few mistakes
+accurateness	the state or quality of being accurate; accuracy; exactness; nicety; precision
 accurse	to curse or declare to be evil or anathema or threaten with divine punishment
 accursed	under a curse
 accurst	under a curse
@@ -440,6 +462,7 @@ acescency	the quality of being acescent; the process of acetous fermentation; a 
 acescent	turning sour; readily becoming tart or acid; slightly sour
 acetal	any organic compound formed by adding alcohol molecules to aldehyde molecules
 acetamide	a colorless solid amide of acetic acid used as a solvent and in the synthesis of organic compounds
+acetaminophen	an analgesic for mild pain but not for inflammation; also used as an antipyretic
 acetate	a salt or ester of acetic acid
 acetic	relating to or containing acetic acid
 acetifier	an apparatus for hastening acetification
@@ -503,6 +526,8 @@ ack	a sound of alarm or dismay
 ackee	red pear-shaped tropical fruit with poisonous seeds; flesh is poisonous when unripe or overripe
 acknow	to know, to recognise
 acknowledge	to declare to be true or admit the existence or reality or truth of
+acknowledged	recognized or made known or admitted
+acknowledgment	the state or quality of being recognized or acknowledged
 acknown	known or acquainted
 aclinic	without inclination, applied to the magnetic equator
 acme	the highest level or degree attainable; the highest stage of development
@@ -523,6 +548,7 @@ acosmist	one who denies the existence of the universe, or of a universe as disti
 acouchy	a small species of agouti
 acoustic	a remedy for hearing loss or deafness; also of or relating to the science of acoustics
 acoustical	of or relating to the science of acoustics
+acoustically	with respect to acoustics
 acoustics	the study of the physical properties of sound
 acquaint	to cause to come to know personally
 acquaintance	personal knowledge or information about someone or something
@@ -539,6 +565,7 @@ acquirer	a person who acquires something
 acquiring	the act of acquiring something
 acquisition	the act of contracting or assuming or acquiring possession of something
 acquisitive	eager to acquire and possess things especially material possessions or ideas
+acquisitiveness	strong desire to acquire and possess
 acquist	another form of ACQUEST: an acquisition or thing acquired
 acquit	to pronounce not guilty of criminal charges
 acquittal	a judgment of not guilty
@@ -611,6 +638,7 @@ actual	presently existing in fact and not merely potential or possible
 actualise	to make real or concrete; give reality or substance to
 actualist	one who deals with or considers actually existing facts and conditions, rather than fancies or theories
 actuality	the state of actually existing objectively
+actualization	making real or giving the appearance of reality
 actualize	to make real or concrete; give reality or substance to
 actually	in actual fact
 actuarial	of or relating to the work of an actuary
@@ -644,6 +672,7 @@ adamance	resoluteness by virtue of being unyielding and inflexible
 adamant	impervious to pleas, persuasion, requests, reason; also very hard native crystalline carbon valued as a gem
 adamantly	inflexibly; unshakably
 adapt	to make fit for, or change to suit a new purpose
+adaptability	the ability to change to fit changed circumstances
 adaptable	capable of adapting to a particular situation or use
 adaptation	a written work that has been recast in a new form
 adapted	changed in order to improve or made more fit for a particular purpose
@@ -670,6 +699,7 @@ addiction	being abnormally tolerant to and dependent on something that is psycho
 addictive	causing or characterized by addiction
 addition	a component that is added to something to improve it
 additional	further or added
+additionally	in addition, by way of addition; furthermore
 additive	something added to enhance food or gasoline or paint or medicine; also designating or involving an equation whose terms are of the first degree
 additory	tending to add; making some addition
 addle	to mix up or confuse
@@ -727,6 +757,7 @@ adjacency	the attribute of being so near as to be touching
 adjacent	nearest in space or position; immediately adjoining without intervening space
 adjacently	so as to be adjacent
 adjectival	of or relating to or functioning as an adjective
+adjectivally	as an adjective; in an adjectival manner
 adjective	a word that expresses an attribute of something; also of or relating to or functioning as an adjective
 adjoin	to lie adjacent to another or share a boundary
 adjoint	a civil officer who assists a French maire; an assistant professor in a French college
@@ -734,6 +765,7 @@ adjourn	to close at the end of a session
 adjournment	the termination of a meeting
 adjudge	to declare to be
 adjudicate	to put on trial or hear a case and sit as the judge at the trial of
+adjudication	the final judgment in a legal proceeding; the act of pronouncing judgment based on the evidence presented
 adjudicator	a person who studies and settles conflicts and disputes
 adjunct	something added to another thing but not an essential part of it; also furnishing added support
 adjunctly	in connection with
@@ -755,6 +787,10 @@ admeasure	to determine the quantity of someone's share
 admen	>adman
 adminicle	help or support; an auxiliary
 administer	to work in an administrative capacity; supervise or be in charge of
+administrate	to work in an administrative capacity; supervise or be in charge of
+administration	a method of tending to or managing the affairs of a some group of people
+administrative	of or relating to or responsible for administration
+administrator	someone who administers a business
 admirable	deserving of the highest esteem or admiration
 admirably	in an admirable manner
 admiral	the supreme commander of a fleet; ranks above a vice admiral and below a fleet admiral
@@ -765,6 +801,7 @@ admire	to feel admiration for
 admired	regarded with admiration
 admirer	a person who backs a politician or a team etc
 admiringly	with admiration
+admissibility	acceptability by virtue of being admissible
 admissible	deserving to be admitted
 admission	the act of admitting someone to enter
 admissive	characterized by or allowing admission
@@ -775,6 +812,7 @@ admix	to mix or blend
 admixture	the state of impairing the quality or reducing the value of something
 admonish	to advise or counsel in terms of someone's behavior
 admonishing	expressing reproof or reproach especially as a corrective
+admonishment	a firm rebuke
 admonition	cautionary advice about something imminent
 admonitor	admonisher; monitor
 admonitory	serving to warn
@@ -839,6 +877,8 @@ adult	a fully developed person from maturity onward; also fully developed
 adulterant	any substance that lessens the purity or effectiveness of a substance; also making impure or corrupt by adding extraneous materials
 adulterate	to corrupt, debase, or make impure by adding a foreign or inferior substance
 adulterated	mixed with impurities
+adulterating	making impure or corrupt by adding extraneous materials
+adulteration	being mixed with extraneous material; the product of adulterating
 adulterer	a man guilty of adultery
 adulteress	a woman adulterer
 adulterous	characterized by adultery
@@ -859,16 +899,21 @@ advancement	encouragement of the progress or growth or acceptance of something
 advancer	someone who advances
 advancing	moving forward
 advantage	the quality of having a superior or more favorable position; also to give an advantage to
+advantageous	giving an advantage
+advantageously	in a manner affording benefit or advantage
 advect	to convey by horizontal mass movement of a fluid
 advection	the horizontal transfer of heat or other atmospheric properties
 advective	of or relating to advection
 advene	to accede; to be superadded to
 advent	arrival that has been awaited
+adventitious	associated by chance and not an integral part
 adventive	not native and not fully established; locally or temporarily naturalized
 adventure	a wild and exciting undertaking; also to take a risk in the hope of a favorable outcome
 adventurer	a person who enjoys taking risks
+adventuresome	willing to undertake or seeking out new and daring enterprises
 adventuress	a woman adventurer
 adventurous	willing to undertake or seeking out new and daring enterprises
+adventurously	in an adventurous manner; venturesomely; boldly; daringly
 adverb	the word class that qualifies verbs or clauses
 adverbial	of or relating to or functioning as an adverb; also a word or group of words function as an adverb
 adversary	someone who offers opposition
@@ -884,6 +929,7 @@ advertising	a public promotion of some product or service
 advertize	to make publicity for; try to sell
 advice	a proposal for an appropriate course of action
 adviceful	AVIZE'FULL
+advisability	the quality of being advisable
 advisable	worthy of being recommended or suggested; prudent or wise
 advisably	with advice; wisely
 advise	to give advice to
@@ -937,6 +983,7 @@ aerobics	exercise that increases the need for oxygen
 aerobus	an aeroplane or airship designed to carry passengers
 aerodrome	an airfield equipped with control tower and hangars as well as accommodations for passengers and cargo
 aerodynamic	of or relating to aerodynamics
+aerodynamics	the branch of mechanics that deals with the motion of gases and their effects on bodies in the flow
 aerofoil	a device that provides reactive force when in motion relative to the surrounding air
 aerogram	a letter sent by air mail
 aerolite	a stony meteorite consisting of silicate minerals
@@ -947,6 +994,7 @@ aeromancy	divination by means of atmospheric phenomena; weather forecasting
 aerometer	an instrument for measuring the weight or density of air and gases
 aerometry	the measuring of the air, now called pneumatics
 aeronaut	someone who operates an aircraft
+aeronautical	of or pertaining to aeronautics
 aeronautics	the theory and practice of navigation through air or space
 aerophyte	plant that derives moisture and nutrients from the air and rain
 aeroplane	an aircraft that has a fixed wing and is powered by propellers or jets
@@ -962,6 +1010,7 @@ aesthesia	mental responsiveness and awareness
 aesthesis	an unelaborated elementary awareness of stimulation
 aesthete	one who professes great sensitivity to the beauty of art and nature
 aesthetic	relating to or dealing with the subject of aesthetics; also a philosophical theory as to what is beautiful
+aesthetically	in a tasteful way
 aesthetics	the branch of philosophy dealing with beauty and taste
 aestival	of or occurring in summer
 aestivate	to sleep during summer
@@ -984,6 +1033,8 @@ affectation	a deliberate pretense or exaggerated display
 affected	acted upon; influenced
 affecting	arousing affect
 affection	a positive feeling of liking
+affectionate	having or displaying warmth or affection
+affectionately	with affection
 affective	characterized by emotion
 affeer	to fix the market value of; to reduce to a certain fixed sum
 affeered	confirmed
@@ -1004,6 +1055,7 @@ affirm	to establish or strengthen as with new evidence or facts
 affirmant	one who affirms or asserts
 affirmation	a statement asserting the existence or the truth of something
 affirmative	a reply of affirmation; also affirming or giving assent
+affirmatively	in an affirmative manner
 affirmer	someone who claims to speak the truth
 affix	to attach to; also a linguistic element added to a word to produce an inflected or derived form
 affixal	of or pertaining to a linguistic affix
@@ -1026,6 +1078,7 @@ afforce	to reinforce a jury or other deliberative body by specially skilled pers
 afford	to be able to spare or give up
 affordable	that you have the financial means for
 afforest	to establish a forest on previously unforested land
+afforestation	the conversion of bare or cultivated land into forest
 affrap	to strike, or strike down
 affray	noisy quarrel
 affret	a furious onset
@@ -1048,7 +1101,9 @@ aflutter	excited in anticipation
 afoot	on foot; walking; also traveling by foot
 afore	beforehand, previously
 aforehand	before the regular time of accomplishment; in advance
+aforementioned	being the one previously mentioned or spoken of
 aforesaid	being the one previously mentioned or spoken of
+aforethought	with planning and intention
 aforetime	in former or past times
 afoul	especially of a ship's lines etc
 afraid	filled with fear or apprehension
@@ -1075,6 +1130,7 @@ afternoon	the part of the day between noon and evening
 afters	a dish served as the last course of a meal
 aftershock	a tremor occurring after the main shock of an earthquake
 aftertaste	an afterimage of a taste
+afterthought	thinking again about a choice previously made
 afterward	happening at a time subsequent to a reference time
 afterwards	happening at a time subsequent to a reference time
 afterword	a short piece at the end of a book
@@ -1120,10 +1176,14 @@ agential	of or relating to an agent or agency
 ageratum	rhizomatous plant of central and southeastern United States and West Indies having large showy heads …
 agger	an earthwork; a mound; a raised work
 agglomerate	to form into one cluster; also volcanic rock consisting of large fragments fused together
+agglomerated	clustered together but not coherent
+agglomeration	a jumbled collection or mass
 agglutinate	to string together; also united as if by glue
+agglutination	a clumping of bacteria or red cells when held together by antibodies
 aggrace	to grace, to favour
 aggrade	to build up to a level by depositing sediment
 aggrandize	to add details to
+aggrandizement	the act of increasing the wealth or prestige or power or scope of something
 aggrate	to gratify or please
 aggravate	to make worse
 aggravated	made more severe or intense especially in law
@@ -1135,6 +1195,8 @@ aggregation	several things grouped together or considered as a whole
 aggress	to commit the first act of hostility or offense; to begin a quarrel or controversy; to make an attack
 aggression	a disposition to behave aggressively
 aggressive	having or showing determination and energetic pursuit of your ends
+aggressively	in an aggressive manner
+aggressiveness	the quality of being bold and enterprising
 aggressor	someone who attacks
 aggri	applied to a kind of variegated glass beads of ancient manufacture
 aggrieve	to infringe on the rights of
@@ -1218,6 +1280,9 @@ agreeably	in an enjoyable manner
 agreed	united by being of the same opinion
 agreement	the statement of an exchange of promises
 agrestic	characteristic of the fields or country
+agribusiness	a large-scale farming enterprise
+agricultural	relating to or used in or promoting agriculture or farming
+agriculturalist	someone concerned with the science or art or business of cultivating the soil
 agriculture	a large-scale farming enterprise
 agrimony	a plant of the genus Agrimonia having spikelike clusters of small yellow flowers
 agrin	on the grin
@@ -1483,6 +1548,7 @@ algate	always; wholly; everywhere
 algates	always, altogether, at all events, nevertheless
 algebra	the mathematics of generalized arithmetical operations
 algebraic	of or relating to algebra
+algebraically	in an algebraic manner
 algid	chilly
 algidity	prostration characterized by cold and clammy skin and low blood pressure
 algidness	algidity
@@ -1585,6 +1651,7 @@ allegiance	the act of binding yourself to a course of action
 allegiant	steadfast in devotion
 allegoric	used in or characteristic of or containing allegory
 allegorical	used in or characteristic of or containing allegory
+allegorically	in an allegorical manner
 allegory	a short moral story
 allegro	a brisk and lively tempo; also fast
 allele	either of a pair of alternative forms of a gene that can occupy the same locus on a particular …
@@ -1614,6 +1681,8 @@ allies	an alliance of nations joining together to fight a common enemy
 alligate	to tie; to unite by some tie
 alligator	leather made from alligator's hide; also to crack and acquire the appearance of alligator hide, as from weathering or improper application
 allis	European shad
+alliteration	use of the same consonant at the beginning of each stressed syllable in a line of verse
+alliterative	having the same consonant at the beginning of each stressed syllable
 allium	a genus of plants, including the onion, garlic, leek, chive, etc
 allness	totality; completeness
 allnight	light, fuel, or food for the whole night
@@ -1717,7 +1786,11 @@ alpenhorn	a long powerful horn, wide and curved at the mouth, used chiefly by Al
 alpha	the 1st letter of the Greek alphabet; also first in order of importance
 alphabet	a character set that includes letters and is used to write a language
 alphabetic	relating to or expressed by a writing system that uses an alphabet
+alphabetical	relating to or expressed by a writing system that uses an alphabet
+alphabetically	in alphabetical order
 alphabetize	to arrange in alphabetical order
+alphabetized	having been put in alphabetical order
+alphanumeric	of or pertaining to alphanumeric characters
 alphorn	a curved wooden horn about three feet long, with a cupped mouthpiece and a bell
 alpine	relating to or characteristic of alps
 alpinist	a mountain climber who specializes in difficult climbs
@@ -1749,6 +1822,7 @@ alternately	in an alternating sequence or position
 alternating	reversing direction
 alternation	successive change from one thing or state to another and back again
 alternative	one of a number of things from which only one can be chosen; also serving or used in place of another
+alternatively	in place of, or as an alternative to
 alternator	an old term for an electric generator that produces alternating current
 althaea	any of various plants of the genus Althaea; similar to but having smaller flowers than genus Alcea
 althea	any of various plants of the genus Althaea; similar to but having smaller flowers than genus Alcea
@@ -1767,6 +1841,7 @@ altricial	naked and blind and dependent on parents for food
 altruism	the quality of unselfish concern for the welfare of others
 altruist	someone who makes charitable donations intended to increase human well-being
 altruistic	showing unselfish concern for the welfare of others
+altruistically	in an altruistic manner
 alu	potato, in Indian cooking
 aludel	one of the pear-shaped pots open at both ends
 alula	scalelike structure between the base of the wing and the halter of a two-winged fly
@@ -1807,6 +1882,7 @@ amain	at full speed; with great haste
 amalgam	an alloy of mercury with another metal used by dentists to fill cavities in teeth
 amalgamate	to bring or combine together or with something else; also joined together into a whole
 amalgamated	joined together into a whole
+amalgamation	the combination of two or more commercial companies
 amandine	a kind of cold cream prepared from sweet almonds
 amanita	a genus of poisonous fungi of the family Agaricace, characterized by having a volva, an annulus
 amanuensis	someone skilled in the transcription of speech
@@ -1841,11 +1917,15 @@ ambages	roundabout or mysterious ways of action
 ambagious	roundabout and unnecessarily wordy
 ambary	a valuable East Indian fiber plant, or its fiber
 ambassador	a diplomat of the highest rank; accredited as representative from one country to another
+ambassadorial	of or relating to or characteristic of ambassadors
+ambassadorship	the post of ambassador
 amber	of a medium to dark brownish yellow color; also a deep yellow color
 ambergris	waxy substance secreted by the sperm whale and found floating at sea or washed ashore; used in perfume
 amberite	a smokeless powder
 amberjack	any of several amber to coppery fork-tailed warm-water carangid fishes
 ambiance	a particular environment or surrounding influence
+ambidextrous	equally skillful with each hand
+ambidextrously	in an ambidextrous manner; cunningly
 ambience	a particular environment or surrounding influence
 ambient	completely enveloping
 ambiguity	an expression whose meaning cannot be determined from its context
@@ -1855,6 +1935,7 @@ ambit	an area in which something acts or operates or has power or control: "the 
 ambition	a cherished desire; also to have as one's ambition
 ambitious	having a strong desire for success or achievement
 ambitiously	with ambition; in an ambitious and energetic manner
+ambitiousness	a strong drive for success
 ambivalence	mixed feelings or emotions
 ambivalent	uncertain or unable to decide about what course to follow
 amble	to walk leisurely; also a leisurely walk
@@ -1888,6 +1969,8 @@ ameboid	like an amoeba
 ameer	an independent ruler or chieftain
 amelcorn	a variety of wheat from which starch is produced
 ameliorate	to make better
+ameliorating	tending to ameliorate
+amelioration	the act of relieving ills and changing for the better
 amen	so let it be!
 amenable	disposed or willing to conform
 amenably	in an amenable manner
@@ -1961,6 +2044,7 @@ amnestic	of or relating to or caused by amnesia
 amnesty	a period during which offenders are exempt from punishment; also to grant a pardon to
 amnic	of or related to the amnion or characterized by developing an amnion
 amnio	extraction by centesis of amniotic fluid from a pregnant woman to aid in the diagnosis of fetal …
+amniocentesis	extraction by centesis of amniotic fluid from a pregnant woman to aid in the diagnosis of fetal …
 amnion	thin innermost membranous sac enclosing the developing embryo of higher vertebrates
 amnionic	of or related to the amnion or characterized by developing an amnion
 amnios	thin innermost membranous sac enclosing the developing embryo of higher vertebrates
@@ -1996,6 +2080,7 @@ amorphism	a state of being amorphous or without crystallisation even in the minu
 amorphous	having no definite form or distinct shape
 amort	utterly cast down
 amortise	to liquidate gradually
+amortization	the reduction of the value of an asset by prorating its cost over a period of years
 amortize	to liquidate gradually
 amotion	removal; ousting; especially, the removal of a corporate officer from his office
 amount	a quantity of money
@@ -2016,11 +2101,13 @@ amphigory	nonsensical writing
 amphioxus	small translucent lancet-shaped burrowing marine animal; primitive forerunner of the vertebrates
 amphipod	a kind of malacostracan crustacean
 amphipods	an order of small sessile-eyed crustaceans, a familiar example is the sand-hopper
+amphitheater	a sloping gallery with seats for spectators
 amphora	an ancient jar with two handles and a narrow neck; used to hold oil or wine
 amphoral	pertaining to, or resembling, an amphora
 amphoric	the sound heard in auscultation resembling the hollow sound made by blowing across the mouth of a bottle
 ample	more than enough in size or scope or capacity
 ampleness	the property of being more than sufficient; comfortable sufficiency
+amplification	addition of extra material or illustration or clarifying detail
 amplifier	electronic equipment that increases strength of signals passing through it
 amplify	to increase in size, volume or significance
 amplitude	the maximum displacement of a periodic wave
@@ -2072,6 +2159,7 @@ anabolism	the synthesis in living organisms of more complex substances from simp
 anabranch	a branch of a river that reenters, or anastomoses with, the main stream
 anacharis	a fresh-water weed of the frog's-bit family, native to America
 anachronism	something located at a time when it could not have existed or occurred
+anachronistic	chronologically misplaced
 anaclinal	of valleys and rivers; progressing in a direction opposite to the dip in surrounding rock strata
 anaclisis	relationship marked by strong dependence on others
 anaclitic	of or related to relationships that are characterized by the strong dependence of one person on another
@@ -2118,6 +2206,7 @@ analysis	an investigation of the component parts of a whole and their relations 
 analyst	someone who is skilled at analyzing data
 analytic	using or subjected to a methodology using algebra and calculus
 analytical	using or skilled in using analysis
+analytically	by virtue of analysis
 analyze	to consider in detail and subject to an analysis in order to discover essential features or meaning
 analyzed	examined carefully and methodically; broken down for consideration of constituent parts
 analyzer	an instrument that performs analyses
@@ -2139,6 +2228,7 @@ anaplasty	surgery concerned with therapeutic or cosmetic reformation of tissue
 anarch	one who promotes anarchy
 anarchal	lawless; anarchical
 anarchic	without law or control
+anarchically	in a lawless rebellious manner
 anarchism	a political theory favoring the abolition of governments
 anarchist	an advocate of anarchism
 anarchistic	of or related to anarchism or tending toward anarchism
@@ -2151,6 +2241,7 @@ anastatic	furnished with characters standing up, or raised in relief, esp
 anathema	a detested person
 anatomic	of or relating to the structure of the body
 anatomical	of or relating to the structure of the body; also an expression that relates to anatomy
+anatomically	with respect to anatomy
 anatomise	to dissect in order to analyze
 anatomist	an expert in anatomy
 anatomize	to dissect in order to analyze
@@ -2170,6 +2261,7 @@ anchoret	one who has withdrawn from the world, especially for religious reasons
 anchorite	one retired from society for religious reasons
 anchorman	a television reporter who coordinates a broadcast to which several correspondents contribute
 anchormen	>anchorman
+anchorperson	a television reporter who coordinates a broadcast to which several correspondents contribute
 anchovy	tiny fishes usually canned or salted; used for hors d'oeuvres or as seasoning in sauces
 anchusa	any of various Old World herbs of the genus Anchusa having one-sided clusters of trumpet-shaped flowers
 anchusin	a resinoid coloring matter obtained from alkanet root
@@ -2220,6 +2312,7 @@ anergia	lack of energy; inactivity
 anergy	reduction or lack of an immune response to a specific antigen
 aneroid	a barometer that measures pressure without using fluids; also containing no liquid or actuated without the use of liquid
 anesthesia	loss of bodily sensation with or without loss of consciousness
+anesthesiology	the branch of medical science that studies and applies anesthetics
 anesthetic	a drug that causes temporary loss of bodily sensations; also relating to or producing insensibility
 anesthetist	a specialist who administers an anesthetic to a patient before he is treated
 anesthetize	to administer an anesthetic drug to
@@ -2358,6 +2451,8 @@ annexment	addition; the thing annexed
 annicut	a Tamil name for a dam or weir across a river
 annihilate	to kill in large numbers
 annihilated	destroyed completely
+annihilating	wreaking or capable of wreaking complete destruction
+annihilation	destruction by annihilating something
 annihilator	a total destroyer
 anniversary	the date on which an event occurred in some previous year
 annotate	to add explanatory notes to or supply with critical comments
@@ -2366,6 +2461,7 @@ annotation	a comment or instruction
 annotator	a commentator who writes notes to a text
 announce	to make known; make an announcement
 announced	declared publicly; made widely known
+announcement	a formal public statement
 announcer	someone who proclaims a message publicly
 annoy	to cause annoyance in; disturb, especially by minor irritations
 annoyance	the psychological state of being irritated or annoyed
@@ -2443,6 +2539,7 @@ anta	a species of pier produced by thickening a wall at its termination, treated
 antacid	an agent that counteracts or neutralizes acidity; also acting to neutralize acid
 antagonism	a state of deep-seated ill-will
 antagonist	someone who offers opposition
+antagonistic	indicating opposition or resistance
 antagonize	to provoke the hostility of
 antalgic	alleviating pain
 antalkali	anything that counteracts the action of an alkali
@@ -2458,6 +2555,7 @@ antecedent	someone from whom you are descended; also preceding in time or order
 antechamber	a large entrance or reception room or area
 antechoir	a space inclosed or reserved at the entrance to the choir, for the clergy and choristers
 antedate	to be earlier in time; go back further
+antediluvian	any of the early patriarchs who lived prior to the Noachian deluge; also of or relating to the period before the biblical flood
 antefix	carved ornament at the eaves of a tile roof concealing the joints between tiles
 antefixes	AN'TEFIXA
 antelope	graceful Old World ruminant with long legs and horns directed upward and backward; includes gazelles
@@ -2492,9 +2590,15 @@ anthracic	AN'THRACOID
 anthracite	a hard natural coal that burns slowly and gives intense heat
 anthrax	a highly infectious animal disease; it can be transmitted to people
 anthropic	relating to mankind or the period of mankind's existence
+anthropocentric	human-centered
 anthropoid	person who resembles a nonhuman primate; also resembling apes
+anthropological	of or concerned with the science of anthropology
+anthropologist	a social scientist who specializes in anthropology
+anthropology	the social science that studies the origins and social relationships of human beings
+anthropomorphic	suggesting human characteristics for animals or inanimate things
 anthurium	any of various tropical American plants cultivated for their showy foliage and flowers
 anti	not in favor of; also a person who is opposed
+antiaircraft	artillery designed to shoot upward at airplanes; also designed for defense from a surface position against air attack
 antiar	the upas-tree (see UPAS
 antiarin	a poisonous principle obtained from antiar
 antibiotic	of or relating to antibiotic drugs; also a chemical substance derivable from a mold or bacterium that can kill microorganisms and cure bacterial …
@@ -2504,13 +2608,18 @@ antic	ludicrously odd; also to act as or like a clown
 antichlor	a substance used in the making of paper to free the pulp from the injurious after-effects of chlorine
 anticipate	to regard something as probable or likely
 anticipated	expected hopefully
+anticipation	an expectation
+anticipatory	in anticipation
 anticivic	opposed to citizenship, esp
 anticize	to play antics
+anticlimactic	of or relating to a sudden change from an impressive to a ludicrous style
 anticlimax	a disappointing decline after a previous rise
 anticline	a structure of bedded rocks in which the beds on both sides of an axis or axial plane dip away …
+anticlockwise	in the direction opposite to the rotation of the hands of a clock; also in a direction opposite to the direction in which the hands of a clock move
 anticly	oddly; grotesquely
 anticous	facing toward the axis of the flower, as in the introrse anthers of the water lily
 anticyclone	winds spiraling outward from a high pressure center
+antidepressant	any of a class of drugs used to treat depression; often have undesirable side effects
 antidotal	counteracting the effects of a poison
 antidote	a remedy that stops or controls the effects of a poison
 antifreeze	a liquid added to the water in a cooling system to lower its freezing point
@@ -2518,6 +2627,7 @@ antigen	any substance that stimulates an immune response in the body
 antigenic	of or relating to antigens
 antihelix	the inner curved ridge of the pinna of the ear
 antihero	a protagonist who lacks the characteristics that would make him a hero
+antihistamine	a medicine used to treat allergies and hypersensitive reactions and colds
 antiknock	any of various compounds that are added to gasoline to reduce engine knocking
 antilog	the number of which a given number is the logarithm
 antilogy	a contradiction
@@ -2531,9 +2641,13 @@ antimycin	a crystalline antibiotic active against various fungi
 antinode	the point of maximum displacement in a periodic system
 antinomy	a contradiction between two statements that seem equally reasonable
 antipapal	opposed to the pope or to popery
+antiparticle	a particle that has the same mass as another particle but has opposite values for its other properties
 antipasti	Italian starters, served before the meal
 antipasto	an Italian starter, served before the meal
+antipathetic	strongly opposed
 antipathy	a feeling of intense dislike
+antipersonnel	designed to inflict death or personal injury rather than material destruction
+antiperspirant	an astringent substance applied to the skin to reduce perspiration
 antiphon	a verse or song to be chanted or sung in response
 antiphonal	bound collection of antiphons; also containing or using responses; alternating
 antiphony	alternate singing by a choir in two parts
@@ -2552,6 +2666,7 @@ antique	made in or typical of earlier times and valued for its age; also an elde
 antiquely	in an antique manner
 antiquity	the historic period preceding the Middle Ages in Europe
 antiseptic	thoroughly clean and free of or destructive to disease-causing organisms
+antiseptically	by means of antiseptics
 antiserum	blood serum containing antibodies against specific antigens; provides immunity to a disease
 antisocial	shunning contact with others
 antisolar	opposite to the sun
@@ -2560,6 +2675,8 @@ antitank	designed for defense against armored vehicles
 antitheses	>antithesis
 antithesis	exact opposite
 antithet	an instance of antithesis
+antithetical	sharply contrasted in character or purpose
+antithetically	with antithesis; in an antithetical manner
 antitoxic	counteracting a toxin or poison
 antitoxin	an antibody that can neutralize a specific toxin
 antitrade	winds blowing from west to east and lying above the trade winds in the tropics
@@ -2629,6 +2746,7 @@ apartheid	a social policy or racial segregation involving political and economic
 apartment	a suite of rooms usually on one floor of an apartment house
 apartness	the quality of standing apart
 apathetic	showing little or no emotion or animation
+apathetically	in an apathetic manner
 apathy	an absence of emotion or enthusiasm
 apatite	a common complex mineral consisting of calcium fluoride phosphate or calcium chloride phosphate
 apatosaur	huge quadrupedal herbivorous dinosaur common in North America in the late Jurassic
@@ -2737,6 +2855,7 @@ apograph	an exact copy
 apolitical	politically neutral
 apollo	the Greek sun-god, a representative of youthful manly beauty
 apologetic	offering or expressing apology
+apologetically	in an apologetic manner
 apologia	a formal written defense of something you believe in strongly
 apologise	to defend, explain, clear away, or make excuses for by reasoning
 apologist	a person who argues to defend or justify some policy or institution
@@ -2810,7 +2929,9 @@ appellor	the person who institutes an appeal, or prosecutes another for a crime
 append	to add to the very end
 appendage	an external body part that projects from the body
 appendant	affixed as an appendage
+appendectomy	surgical removal of the vermiform appendix
 appendices	>appendix
+appendicitis	inflammation of the vermiform appendix
 appendix	supplementary material that is collected and appended at the back of a book
 appertain	to be a part or attribute of
 appetence	a feeling of craving something
@@ -2833,6 +2954,7 @@ applesauce	puree of stewed apples usually sweetened and spiced
 applet	a Java application; an application program that uses the client's web browser to provide a user interface
 appliable	that may be applied; compliant, well disposed
 appliance	a device or control that is very useful for a particular job
+applicability	relevance by virtue of being applicable to the matter at hand
 applicable	capable of being applied; having relevance
 applicant	a person who requests or seeks something such as assistance or employment or admission
 applicate	put to practical use, applied
@@ -2850,11 +2972,14 @@ appointment	the act of putting a person into a non-elective position
 appointor	the person who selects the appointee
 apportion	to distribute according to a plan or set apart for a special purpose
 apportioned	given out in portions
+apportioning	the act of distributing by allotting or apportioning; distribution according to a plan
+apportionment	the act of distributing by allotting or apportioning; distribution according to a plan
 apposable	capable of being placed opposite to something
 appose	to place side by side or in close proximity
 apposed	placed in apposition; mutually fitting, as the mandibles of a bird's beak
 apposer	an examiner; one whose business is to put questions
 apposite	being of striking appropriateness and pertinence
+appositeness	appropriateness for the occasion
 apposition	a grammatical relation between a word and a noun phrase that follows
 appositive	relating to or being in apposition
 appraisal	the classification of someone or something with respect to its worth
@@ -2865,21 +2990,32 @@ appreciable	enough to be estimated or measured
 appreciably	to a noticeable degree
 appreciate	to recognize with gratitude; be grateful for
 appreciated	fully understood or grasped
+appreciation	understanding of the nature or meaning or quality or magnitude of something
+appreciative	feeling or expressive of gratitude
+appreciatively	with appreciation; in a grateful manner
 apprehend	to get the meaning of something
 apprehended	fully understood or grasped
+apprehension	fearful expectation or anticipation
+apprehensive	quick to understand
+apprehensively	with anxiety or apprehension
 apprentice	works for an expert to learn a trade; also to be or work as an apprentice
 apprenticed	bound by contract
+apprenticeship	the position of apprentice
 appressed	pressed close to or lying flat against something
 apprise	to inform of something
 apprize	to inform of something
 apprizer	a creditor for whom an appraisal is made
 appro	an informal British abbreviation of approval
 approach	to move towards; also ideas or actions intended to deal with a problem or situation
+approachable	capable of being read with comprehension
 approaching	the event of one object coming closer to another; also of the relatively near future
 approbate	to approve or sanction officially
 approbation	official approval
 approof	trial, proof; sanction, approbation
 appropriate	suitable for a particular person or place or condition etc; also to give or assign a resource to a particular person or cause
+appropriately	in accordance with what is appropriate or suitable for the circumstances
+appropriateness	appropriate conduct; doing the right thing
+appropriation	money set aside for a specific purpose
 approval	the formal act of approving
 approve	to give sanction to
 approved	established by authority; given authoritative approval
@@ -2887,9 +3023,12 @@ approver	an authority with power to approve
 approving	the formal act of approving; also expressing or manifesting praise or approval
 approvingly	in an approving manner
 approximate	to be close or similar; also not quite exact or correct
+approximately	imprecise but fairly close to correct
+approximation	an approximate calculation of quantity or degree or worth
 appui	the reciprocal action between the mouth of the horse and the rider's hand., vs.t
 appulse	a striking against; the approach of a planet to a conjunction with the sun or a star
 appulsive	striking against; impinging
+appurtenance	equipment consisting of miscellaneous articles needed for a particular operation or sport etc
 apractic	having uncoordinated muscular movements, symptomatic of a CNS disorder
 apraxia	inability to make purposeful movements
 apraxic	having uncoordinated muscular movements, symptomatic of a CNS disorder
@@ -2965,6 +3104,7 @@ arbiter	someone with the power to settle matters at will
 arbitrage	a kind of hedged investment meant to capture slight differences in price
 arbitral	relating to or resulting from arbitration
 arbitrarily	in a random manner
+arbitrariness	the trait of acting unpredictably and more from whim or caprice than from reason or judgment
 arbitrary	based on or subject to individual discretion or preference or sometimes impulse or caprice
 arbitrate	to act between parties with a view to reconciling differences
 arbitration	the hearing and determination of a dispute by an impartial referee agreed to by both parties
@@ -2999,6 +3139,8 @@ arccosine	the inverse function of the cosine; the angle that has a cosine equal 
 arced	forming or resembling an arch
 arch	to form an arch or curve; also a curved shape in the vertical plane that spans an opening
 archaean	of or relating to the earliest known rocks formed during the Precambrian Eon
+archaeological	related to or dealing with or devoted to archaeology
+archaeologist	an anthropologist who studies prehistoric people and their culture
 archaeology	the branch of anthropology that studies prehistoric people and their cultures
 archaic	so extremely old as seeming to belong to an earlier period
 archaical	archaic
@@ -3008,6 +3150,7 @@ archaist	a person who archaizes
 archaize	to give an archaic appearance of character to
 archangel	an angel ranked above the highest rank in the celestial hierarchy
 archbishop	a bishop of highest rank
+archbishopric	the territorial jurisdiction of an archbishop
 archdeacon	an ecclesiastical dignitary usually ranking just below a bishop
 archdiocese	the diocese of an archbishop
 archducal	belonging to or befitting an archduke or his archduchy
@@ -3029,6 +3172,9 @@ archine	a Russian unit of length
 arching	forming or resembling an arch
 archipelago	a group of many islands in a large body of water
 architect	someone who creates plans to be used in making something
+architectural	of or pertaining to the art and science of architecture
+architecturally	with regard to architecture
+architecture	an architectural product or work
 archival	of or relating to or contained in or serving as an archive
 archive	a depository containing historical records and documents; also to put into an archive
 archives	collection of records especially about an institution
@@ -3117,6 +3263,8 @@ argufy	to have a disagreement over something
 arguing	a contentious speech act; a dispute where there is strong disagreement
 argulus	a genus of copepod Crustacea, parasitic of fishes; a fish louse
 argument	a fact or assertion offered as evidence that something is true
+argumentation	a discussion in which reasons are advanced for and against some proposition or proposal
+argumentative	given to or characterized by argument
 argus	large brilliantly patterned East Indian pheasant
 argute	shrill in sound; keen; shrewd
 argutely	in a subtle; shrewdly
@@ -3148,7 +3296,10 @@ arista	bristlelike process near the tip of the antenna of certain flies
 aristate	having awns
 aristocracy	a privileged class holding hereditary titles
 aristocrat	a member of the aristocracy
+aristocratic	belonging to or characteristic of the nobility or aristocracy
 arithmetic	the branch of pure mathematics dealing with the theory of numerical calculations
+arithmetical	relating to or involving arithmetic
+arithmetically	with respect to arithmetic
 ark	the boat Noah built
 arkite	belonging to the ark
 arkose	a sandstone derived from the disintegration of granite or gneiss, and characterized by feldspar fragments
@@ -3202,6 +3353,7 @@ aroid	any plant of the family Araceae; have small flowers massed on a spadix sur
 aroint	away! begone! used only twice in the phrase, 'Aroint thee, witch:' to bid begone (arch
 arolla	the stone pine
 aroma	any property detected by the olfactory system
+aromatherapy	the therapeutic use of aromatic plant extracts and essential oils in baths or massage
 aromatic	of or relating to or containing one or more benzene rings
 aromatise	to fill or impregnate with an odor
 aromatize	to fill or impregnate with an odor
@@ -3306,15 +3458,21 @@ articled	bound by contract
 articular	relating to or affecting the joints of the body
 articulate	to provide with a joint; also expressing yourself easily or characterized by clear expressive language
 articulated	consisting of segments held together by joints
+articulately	with eloquence
+articulateness	the quality of being facile in speech and writing
+articulation	the aspect of pronunciation that involves bringing articulatory organs together so as to shape …
 artifact	a man-made object taken as a whole
 artifice	a deceptive maneuver
 artificer	someone who is the first to think of or make something
 artificial	contrived by art rather than nature
+artificiality	the quality of being produced by people and not occurring naturally
+artificially	not according to nature; not by natural means
 artillery	large but transportable armament
 artisan	a skilled worker who practices some trade or handicraft
 artist	a person whose creative work shows sensitivity and imagination
 artiste	a public performer
 artistic	relating to or characteristic of art or artists
+artistically	in an artistic manner
 artistry	a superior skill that you can learn by study and practice and observation
 artless	characterized by an inability to mask your feelings; not devious
 artlessly	in a crude and unskilled manner
@@ -3349,6 +3507,7 @@ ascension	a movement upward
 ascensive	tending or directed upward
 ascent	an upward slope or grade
 ascertain	to establish after a calculation, investigation, experiment, survey, or study
+ascertainable	capable of being ascertained or found out
 ascertained	discovered or determined by scientific observation
 ascesis	rigorous self-denial and active self-restraint
 ascetic	someone who practices self denial as a spiritual discipline; also pertaining to or characteristic of an ascetic or the practice of rigorous self-discipline
@@ -3440,6 +3599,8 @@ asphodel	any of various chiefly Mediterranean plants of the genera Asphodeline a
 asphyxia	a condition in which insufficient or no oxygen and carbon dioxide are exchanged on a ventilatory basis
 asphyxiate	to deprive of oxygen and prevent from breathing
 asphyxiated	in a state of asphyxia
+asphyxiating	tending to deprive of oxygen
+asphyxiation	the condition of being deprived of oxygen
 asphyxy	apparent death, or suspended animation; the condition which results from interruption of respiration
 aspic	savory jelly based on fish or meat stock used as a mold for meats or vegetables
 aspick	a venomous serpent
@@ -3466,6 +3627,8 @@ assailant	someone who attacks
 assart	the act or offense of grubbing up trees and bushes
 assassin	a murderer who kills by a surprise attack and often is hired to do the deed
 assassinate	to murder; especially of socially prominent persons
+assassinated	murdered by surprise attack for political reasons
+assassination	an attack intended to ruin someone's reputation
 assault	to attack someone physically or emotionally; also close fighting during the culmination of a military attack
 assaulter	someone who attacks
 assay	an appraisal of the state of affairs; also to analyze
@@ -3479,6 +3642,8 @@ assembling	the act of gathering something together
 assembly	a group of machine parts that fit together to form a self-contained unit
 assemblyman	someone who is a member of a legislative assembly
 assemblymen	>assemblyman
+assemblywoman	a woman assemblyman
+assemblywomen	>assemblywoman
 assent	agreement with a statement or proposal to do something; also to agree or express agreement
 assenter	a person who assents
 assenting	agreeing with or consenting to
@@ -3491,6 +3656,7 @@ asserting	relating to the use of or having the nature of a declaration
 assertion	a declaration that is made emphatically
 assertive	aggressively self-assured
 assertively	in an assertive manner
+assertiveness	aggressive self-assurance; given to making bold assertions
 assertor	a champion, one who makes a positive statement
 assertory	affirmative
 assess	to evaluate or estimate the nature, quality, ability, extent, or significance of
@@ -3503,6 +3669,7 @@ asseverate	to state categorically
 assiduity	great and constant diligence and attention
 assiduous	marked by care and persistent effort
 assiduously	with care and persistence
+assiduousness	great and constant diligence and attention
 assiege	to besiege
 assign	to give an assignment to to a post, or assign a task to
 assignable	legally transferable to the ownership of another
@@ -3513,6 +3680,8 @@ assigning	the act of distributing something to designated places or persons
 assignment	a duty that you are assigned to perform
 assignor	the party who makes an assignment
 assimilate	to take up mentally
+assimilating	capable of taking into a solution
+assimilation	the state of being assimilated
 assist	to give help or assistance; be of service; also the activity of contributing to the fulfillment of a need or furtherance of an effort or purpose
 assistance	the activity of contributing to the fulfillment of a need or furtherance of an effort or purpose
 assistant	a person who contributes to the fulfillment of a need or furtherance of an effort or purpose
@@ -3583,6 +3752,8 @@ astonied	filled with the emotional impact of overwhelming surprise or shock
 astonish	to affect with wonder
 astonished	filled with the emotional impact of overwhelming surprise or shock
 astonishing	surprising greatly
+astonishingly	in an amazing manner; to everyone's surprise
+astonishment	the feeling that accompanies something extremely surprising
 astony	to stun; to bewilder; to astonish; to dismay
 astoop	in a stooping or inclined position
 astound	to affect with wonder
@@ -3607,12 +3778,18 @@ astrodome	a transparent dome on top of an airplane where the navigator can make 
 astrofell	a bitter herb, probably the same as aster, or starwort
 astrolabe	an early form of sextant
 astrologer	someone who predicts the future by the positions of the planets and sun and Moon
+astrological	relating to or concerned with astrology
 astrology	a pseudoscience claiming divination by the positions of the planets and sun and moon
 astronaut	a person trained to travel in a spacecraft
+astronautics	the theory and practice of navigation through air or space
 astronomer	a physicist who studies astronomy
 astronomic	relating or belonging to the science of astronomy
+astronomical	relating or belonging to the science of astronomy
+astronomically	enormously
 astronomy	the branch of physics that studies celestial bodies and the universe as a whole
 astrophel	a name applied by Spenser to some kind of bitter herb
+astrophysicist	an astronomer who studies the physical properties of celestial bodies
+astrophysics	the branch of astronomy concerned with the physical and chemical properties of celestial bodies
 astrut	in a strutting manner
 astucious	subtle; cunning; astute
 astucity	craftiness; astuteness
@@ -3631,9 +3808,13 @@ aswing	swinging
 aswoon	in a swoon
 asylum	a shelter from danger or hardship
 asymmetric	characterized by asymmetry in the spatial arrangement or placement of parts or components
+asymmetrical	characterized by asymmetry in the spatial arrangement or placement of parts or components
+asymmetrically	in an asymmetrical manner
 asymmetry	a lack of symmetry
 asymptote	a straight line that is the limiting value of a curve; can be considered as tangent at infinity
 asymptotic	relating to or of the nature of an asymptote
+asymptotically	toward an asymptote
+asynchronous	pertaining to a transmission technique that does not require a common clock between the communicating …
 asyndetic	lacking conjunctions
 asyndeton	the omission of conjunctions where they would normally be used
 asynergia	absence of coordination of organs or body parts that usually work together harmoniously
@@ -3677,6 +3858,7 @@ atheology	opposition to theology
 atheous	atheistic
 atherine	a genus of small fishes, allied to the Gray Mullet family, abundant in the Mediterranean, one species  …
 atheroma	a fatty deposit in the intima of an artery; can obstruct blood flow
+atherosclerosis	a stage of arteriosclerosis involving fatty deposits inside the arterial walls, thus narrowing …
 athetize	to set aside or reject as spurious, as by marking with an obelus
 athetosis	a continuous succession of slow, writhing, involuntary movements of the hands and feet and other body …
 athirst	extremely desirous
@@ -3698,6 +3880,7 @@ atmolyze	to subject to atmolysis; to separate by atmolysis
 atmometer	an instrument that measures rate of evaporation of water
 atmosphere	a particular environment or surrounding influence
 atmospheric	relating to or located in the atmosphere
+atmospherically	in relation to the atmosphere
 atoll	an island consisting of a circular coral reef surrounding a lagoon
 atom	the smallest component of an element having the chemical properties of the element
 atomic	of or relating to or comprising atoms
@@ -3733,6 +3916,7 @@ atrip	just clear of the bottom
 atrium	any chamber that is connected to other chambers or passageways
 atrocious	shockingly brutal or cruel
 atrociously	in a terrible manner
+atrociousness	the quality of being shockingly cruel and inhumane
 atrocity	the quality of being shockingly cruel and inhumane
 atrophic	relating to or characterized by atrophy
 atrophied	diminished in size or strength as a result of disease or injury or lack of use
@@ -3775,6 +3959,7 @@ attentat	an attempt; an assault
 attention	the process whereby a person concentrates on some features of the environment to the exclusion of others
 attentive	giving care or attention
 attentively	with attention; in an attentive manner
+attentiveness	paying particular notice
 attenuant	anything possessing this property
 attenuate	to weaken the consistency of; also reduced in strength
 attenuated	of an electrical signal; reduced in amplitude with little or no distortion
@@ -3793,6 +3978,7 @@ atticize	to conform or make conformable to the language, customs, etc., of Attic
 attire	clothing of a distinctive style or for a particular occasion; also to put on special clothes to appear particularly appealing and attractive
 attired	dressed or clothed especially in fine attire; often used in combination
 attitude	a complex mental state involving beliefs and feelings and values and dispositions to act in certain ways
+attitudinize	to assume certain affected attitudes
 attollent	lifting up, raising
 attonce	at once; together
 attorn	to acknowledge a new land owner as one's landlord
@@ -3801,12 +3987,16 @@ attract	to direct toward itself or oneself by means of some psychological power 
 attracter	an entertainer who attracts large audiences
 attraction	the force by which one object attracts another
 attractive	pleasing to the eye or mind especially through beauty or charm
+attractively	in a beautiful manner
+attractiveness	the quality of arousing interest; being attractive or something that attracts
 attractor	an entertainer who attracts large audiences
 attrahent	attracting or drawing
 attrap	to adorn with trappings; to dress or array
+attributable	capable of being attributed
 attribute	to attribute or credit to; also a construct whereby objects or individuals can be distinguished
 attribution	assigning some quality or character to a person or thing
 attributive	of adjectives; placed before the nouns they modify
+attributively	in an attributive manner
 attrist	to sadden
 attrite	worn by rubbing or friction; repentant through fear of punishment, not yet from the love of God
 attrited	worn by rubbing or friction
@@ -3829,6 +4019,7 @@ auctioneer	an agent who conducts an auction; also to sell at an auction
 auctorial	of or by or typical of an author
 audacious	invulnerable to fear or intimidation
 audaciously	in an audacious manner
+audaciousness	fearless daring
 audacity	fearless daring
 audad	wild sheep of northern Africa
 audibility	quality or fact or degree of being audible or perceptible by the ear
@@ -3859,6 +4050,7 @@ aught	a quantity of no importance
 augite	dark-green to black glassy mineral of the pyroxene group containing large amounts of aluminum and iron …
 augitic	of or relating to or containing the mineral augite
 augment	to enlarge or increase
+augmentation	the amount by which something increases
 augmented	added to or made greater in amount or number or strength
 augur	to indicate, as with a sign or an omen; also a religious official who interpreted omens to guide public policy
 augurship	the office, or period of office, of an augur
@@ -3904,6 +4096,8 @@ auspex	a religious official who interpreted omens to guide public policy
 auspicate	to indicate, as with a sign or an omen
 auspice	a favorable omen
 auspicious	auguring favorable circumstances and good luck
+auspiciously	in an auspicious manner
+auspiciousness	the favorable quality of strongly indicating a successful result
 austenite	a solid solution of ferric carbide or carbon in iron; cools to form pearlite or martensite
 austere	severely simple
 austerely	in an austere fashion
@@ -3916,13 +4110,22 @@ autarkic	of countries; not relying on imports
 autarky	economic independence as a national policy
 auteur	a filmmaker who has a personal style and keeps creative control over his or her works
 authentic	conforming to fact and therefore worthy of belief
+authentically	genuinely; with authority
+authenticate	to establish the authenticity of something
+authenticated	established as genuine
+authentication	a mark on an article of trade to indicate its origin and authenticity
+authenticity	undisputed credibility
 author	writes professionally; also to be the author of
 authoress	a woman author
 authorial	of or by or typical of an author
 authorise	to give or delegate power or authority to
 authorism	state or quality of being an author
+authoritarian	characteristic of an absolute ruler or absolute rule; having absolute sovereignty
+authoritative	having authority or ascendancy or influence
+authoritatively	in an authoritative and magisterial manner
 authorities	the organization that is the governing authority of a political unit
 authority	the power or right to give orders or make decisions
+authorization	a document giving an official instruction or command
 authorize	to grant authorization or clearance for
 authorized	endowed with authority
 authorship	the act of creating written works
@@ -3930,6 +4133,7 @@ autism	an abnormal absorption with the self
 autistic	characteristic of or affected with autism
 auto	a motor vehicle with four wheels; usually propelled by an internal combustion engine
 autobahn	an expressway in a German-speaking country
+autobiography	a biography of yourself
 autobus	a vehicle carrying many passengers; used for public transport
 autocar	a vehicle for the road moved from within by steam, electric power, and so on
 autoclave	a device for heating substances above their boiling point; also to subject to the action of an autoclave
@@ -3937,6 +4141,7 @@ autocoid	any physiologically active internal secretion especially one of uncerta
 autocracy	a political system governed by a single individual
 autocrat	a cruel and oppressive dictator
 autocratic	characteristic of an absolute ruler or absolute rule; having absolute sovereignty
+autocratically	in an overbearingly domineering manner; as a dictator
 autocue	a device that displays words for people to read
 autoecism	quality of being autocious
 autofocus	an optical device for focussing a camera or other instrument automatically
@@ -3961,6 +4166,7 @@ automata	>automaton
 automate	to make automatic or control or operate automatically
 automated	operated by automation
 automatic	operating with minimal human intervention; independent of external control
+automatically	in a reflex manner
 automation	the act of implementing the control of equipment with advanced technology
 automaton	someone who acts or responds in a mechanical or apathetic way
 automen	>automan
@@ -4001,6 +4207,7 @@ auxometer	an instrument for measuring the magnifying power of a lens or system o
 ava	native name in the Sandwich Islands for a species of cordyline yielding an intoxicating drink, also …
 avadavat	red Asian weaverbirds often kept as cage birds
 avail	to use to one's advantage; also a means of serving
+availability	the quality of being at hand when needed
 available	obtainable or accessible and ready for use or service
 availably	in an available manner; profitably; advantageously; efficaciously
 avalanche	a slide of large masses of snow and ice and mud down a mountain; also to gather into a huge mass and roll down a mountain, of snow
@@ -4008,6 +4215,7 @@ avale	to descend
 avant	in combination, as in AV'ANT-COUR'IER, one who runs before, in pl
 avarice	reprehensible acquisitiveness; insatiable desire for wealth
 avaricious	immoderately desirous of acquiring e.g. wealth
+avariciously	in a greedy manner
 avascular	without blood vessels
 avast	hold fast! stop!
 avatar	a new personification of a familiar idea
@@ -4161,6 +4369,7 @@ axinite	a borosilicate of alumina, iron, and lime, commonly found in glassy, bro
 axiology	the study of values and value judgments
 axiom	a saying that is widely accepted on its own merits
 axiomatic	evident without proof or argument
+axiomatically	on the basis of axioms
 axis	a straight line through a body or figure that satisfies certain conditions
 axle	a shaft on which a wheel rotates
 axletree	a dead axle on a carriage or wagon that has terminal spindles on which the wheels revolve
@@ -4246,12 +4455,14 @@ babymoon	a trip taken before a baby is born
 babysit	to look after someone else’s children
 babysitter	a person engaged to care for children when the parents are not home
 bac	a broad, flatbottomed ferryboat, usually worked by a rope
+baccalaureate	a farewell sermon to a graduating class at their commencement ceremonies
 baccara	a French game of cards played by any number of betters and a banker
 baccarat	a card game played in casinos in which two or more punters gamble against the banker
 baccare	back! stand back!
 baccate	resembling a berry
 baccated	having many berries
 bacchanal	someone who engages in drinking bouts; also used of riotously drunken merrymaking
+bacchanalian	used of riotously drunken merrymaking
 bacchant	someone who engages in drinking bouts
 bacchante	a priestess or votary of Bacchus
 bacchic	used of riotously drunken merrymaking
@@ -4279,6 +4490,7 @@ backbiter	one who attacks the reputation of another by slander or libel
 backboard	a raised vertical board with basket attached; used to play basketball
 backbond	an instrument which, in conjunction with another making an absolute disposition, constitutes a trust
 backbone	a central cohesive source of support and stability
+backbreaking	characterized by effort to the point of exhaustion; especially physical effort
 backcast	anything which brings misfortune upon one, or causes failure in an effort or enterprise; a reverse
 backchat	light teasing repartee
 backcloth	scenery hung at back of stage
@@ -4340,6 +4552,7 @@ backtalk	an impudent or insolent rejoinder
 backtrack	to retrace one's course
 backup	an accumulation caused by clogging or a stoppage
 backward	at or to or toward the back or rear; also directed or facing toward the back or rear
+backwardness	lack of normal development of intellectual capacities
 backwards	at or to or toward the back or rear
 backwash	the flow of air that is driven backwards by an aircraft propeller
 backwater	a body of water that was created by a flood or tide or by being held or forced back by a dam
@@ -4349,6 +4562,9 @@ bacon	back and sides of a hog salted and dried or smoked; usually sliced thin an
 bacteria	>bacterium
 bacterial	relating to or caused by bacteria
 bacterin	a bacterial vaccine
+bacteriological	of or relating to bacteriology
+bacteriologist	a biologist who studies bacteria
+bacteriology	the branch of medical science that studies bacteria in relation to disease
 bacterise	to subject to the action of bacteria
 bacterium	single-celled or noncellular spherical or spiral or rod-shaped organisms lacking chlorophyll …
 bacterize	to subject to the action of bacteria
@@ -4614,6 +4830,7 @@ banquette	an upholstered bench
 banshee	a female spirit who wails to warn of impending death
 banshie	a female spirit who wails to warn of impending death
 bantam	any of various small breeds of fowl; also very small
+bantamweight	weighs 115-126 pounds
 banteng	wild ox of the Malay Archipelago
 banter	light teasing repartee; also to be silly or tease one another
 bantering	cleverly amusing in tone
@@ -4949,6 +5166,7 @@ batting	the batter's attempt to get on base
 battle	a hostile meeting of opposing military forces in the course of a war; also to battle or contend against in or as if in a battle
 battleaxe	-AX, a kind of axe once used in battle
 battlefield	a region where a battle is being fought
+battleground	a region where a battle is being fought
 battlement	a rampart built around the top of a castle with regular gaps for firing arrows or guns
 battler	someone who fights
 battleship	large and heavily armoured warship
@@ -5075,6 +5293,7 @@ beaten	formed or made thin by hammering
 beater	a worker who rouses wild game from under cover for a hunter
 beath	to bathe
 beatific	experiencing or bestowing celestial joy
+beatification	a state of supreme happiness
 beatified	Roman Catholic; proclaimed one of the blessed and thus worthy of veneration
 beatify	to fill with sublime emotion
 beating	the act of overcoming or outdoing
@@ -5088,6 +5307,7 @@ beauish	like a beau; characteristic of a beau; foppish; fine
 beaut	an outstanding example of its kind
 beauteous	beautiful, especially to the sight
 beautician	someone who works in a beauty parlor
+beautification	the act of making something more beautiful
 beautiful	delighting the senses or exciting intellectual or emotional admiration
 beautifully	in a beautiful manner
 beautify	to make more beautiful
@@ -5351,6 +5571,7 @@ belching	the forceful expulsion of something from inside
 beldam	an ugly evil-looking old woman
 beldame	an ugly evil-looking old woman
 beleaguer	to annoy persistently
+beleaguering	the action of an armed force that surrounds a fortified place and isolates it while continuing to attack
 belee	to place on the lee-side of
 belemnite	a conical calcareous fossil tapering to a point at one end and with a conical cavity at the other end …
 belfry	a bell tower; usually stands alone unattached to a building
@@ -5377,7 +5598,10 @@ bellibone	a beautiful and good woman
 bellicose	having or showing a ready disposition to fight
 bellicosity	a natural disposition to fight
 bellied	having a belly; often used in combination
+belligerence	hostile or warlike attitude or nature
+belligerency	hostile or warlike attitude or nature
 belligerent	characteristic of an enemy or one eager to fight; also someone who fights
+belligerently	with hostility; in a belligerent hostile manner
 belling	a noisy mock serenade to a newly married couple
 bellman	someone employed as an errand boy and luggage carrier around hotels
 bellmen	>bellman
@@ -5453,17 +5677,21 @@ benedight	blessed
 benefact	to help as a benefactor
 benefaction	a contribution of money or assistance
 benefactor	a person who helps people or institutions
+benefactress	a woman benefactor
 benefic	exerting a favorable or beneficent influence
 benefice	an endowed church office giving income to its holder; also to endow with a benefice
 beneficed	having a benefice
 beneficence	doing good; feeling beneficent
 beneficent	doing or producing good
+beneficently	in a beneficent manner; with beneficence
 beneficial	promoting or enhancing well-being
+beneficially	in a beneficial manner
 beneficiary	the recipient of funds or other benefits; also having or arising from a benefice
 benefit	financial assistance in time of need; also to derive a benefit from
 benet	to catch in a net, to ensnare
 benevolence	disposition to do good
 benevolent	intending or showing kindness
+benevolently	in a benevolent manner
 benight	to overtake with darkness or night
 benighted	overtaken by night or darkness
 benign	not dangerous to health; not recurrent or progressive
@@ -5707,6 +5935,7 @@ bewet	to wet or moisten
 bewig	BEWIGGED'
 bewilder	to be a mystery or bewildering to
 bewildered	perplexed by many conflicting situations or statements; filled with bewilderment
+bewilderment	confusion resulting from failure to understand
 bewitch	to attract; cause to be enamored
 bewitched	captured, as if under a spell
 bewitching	capturing interest as if by a spell
@@ -5752,6 +5981,10 @@ bibless	lacking a bib
 biblical	of or pertaining to or contained in or in accordance with the Bible
 biblicism	biblical doctrine, learning, or literature
 biblicist	one versed in biblical learning; one who makes Scripture the sole rule of faith
+bibliographer	someone trained in compiling bibliographies
+bibliographic	relating to or dealing with bibliography
+bibliographical	relating to or dealing with bibliography
+bibliography	a list of writings with time and place of publication
 bibliophile	someone who loves books
 bibliotic	of or relating to bibliotics
 biblist	one versed in biblical learning; one who makes Scripture the sole rule of faith
@@ -5759,6 +5992,7 @@ bibulous	given to or marked by the consumption of alcohol
 bicameral	composed of two legislative bodies
 bicaudal	having, or terminating in, two tails
 bice	a pale blue or green paint
+bicentennial	the 200th anniversary; also of or relating to or completing a period of 200 years
 bicentric	having two centers
 biceps	any skeletal muscle having two origins
 bichir	a remarkable ganoid fish found in the Nile and other African rivers
@@ -5960,7 +6194,10 @@ bioassay	appraisal of the biological activity of a substance by testing its effe
 bioblast	a formative cell, a minute mass of bioplasm or protoplasm about to become a definite cell
 biochemical	of or relating to biochemistry; involving chemical processes in living organisms
 biochemist	someone with special training in biochemistry
+biochemistry	the organic chemistry of compounds and processes occurring in organisms
 biochip	a microchip that uses tiny strands of DNA to latch onto and quickly recognize thousands of genes …
+biodegradable	capable of being decomposed by e.g. bacteria
+biodiversity	the diversity of plant and animal life in a particular habitat
 bioethics	the branch of ethics that studies moral values in the biomedical sciences
 biofeedback	a training program in which a person is given information about physiological processes that is not …
 biogen	bioplasm
@@ -5969,10 +6206,12 @@ biogenous	producing or produced by living things
 biogeny	the production of living organisms from other living organisms
 biograph	a name sometimes applied to a form of the zoetrope contrived so as to exhibit the successive movements …
 biographer	someone who writes an account of a person's life
+biographical	of or relating to or being biography
 biography	an account of the series of events making up a person's life
 biohazard	hazard to humans or the environment resulting from biological agents or conditions
 biologic	pertaining to biology or to life and living things
 biological	pertaining to biology or to life and living things
+biologically	with respect to biology
 biologism	use of biological principles in explaining human especially social behavior
 biologist	a scientist who studies living organisms
 biology	the science that studies living organisms
@@ -5990,6 +6229,7 @@ bionomy	physiology
 biont	a discrete unit of living matter
 biophor	one of the smaller vital units of a cell, the bearer of vitality and heredity
 biophore	one of the smaller vital units of a cell, the bearer of vitality and heredity
+biophysicist	a physicist who applies the methods of physics to biology
 biophysics	physics as applied to biological problems
 biopiracy	biological theft; illegal collection of indigenous plants by corporations who patent them for their own …
 bioplasm	the germinal matter of all living beings
@@ -6001,6 +6241,7 @@ bioscope	a South African movie theater
 biosphere	the regions of the surface and atmosphere of the Earth where living organisms exist
 biota	all the plant and animal life of a particular region
 biotech	the branch of molecular biology that studies the use of microorganisms to perform specific industrial …
+biotechnology	the branch of molecular biology that studies the use of microorganisms to perform specific industrial …
 biotic	of or relating to living organisms
 biotin	a B vitamin that aids in body growth
 biotite	dark brown to black mica found in igneous and metamorphic rock
@@ -6148,6 +6389,7 @@ bizjet	a small jet for business travel
 bizonal	relating to or concerned with the combined affairs of two administrative zones
 blab	to divulge confidential information or secrets
 blabber	one who reveals confidential information in return for money; also to speak rapidly and incessantly
+blabbermouth	someone who gossips indiscreetly
 blabby	unwisely talking too much
 black	being of the achromatic color of maximum darkness; also the quality or state of the achromatic color of least lightness
 blackball	the act of excluding someone by a negative vote or veto; also to expel from a community or group
@@ -6184,6 +6426,7 @@ blacksmith	a smith who forges and shapes iron with a hammer and anvil
 blacktail	mule deer of western Rocky Mountains
 blackthorn	a thorny Eurasian bush with plumlike fruits
 blacktop	a black bituminous material used for paving roads or other areas; usually spread over crushed rock
+blacktopping	a black bituminous material used for paving roads or other areas; usually spread over crushed rock
 blackwash	an attack intended to ruin someone's reputation; also to bring out of concealment
 blackwood	very dark wood of any of several blackwood trees
 blad	a fragment of anything, a good lump
@@ -6212,6 +6455,7 @@ blanched	anemic looking from illness or emotion
 blancmange	sweet almond-flavored milk pudding thickened with gelatin or cornstarch; usually molded
 bland	lacking taste or flavor or tang
 blandish	to praise somewhat dishonestly
+blandishment	flattery intended to persuade
 blandly	in a bland manner
 blandness	the trait of exhibiting no personal embarrassment or concern
 blank	not written or printed on; also a blank character used to separate successive words in writing or printing
@@ -6227,6 +6471,7 @@ blash	watery stuff
 blaspheme	to speak of in an irreverent or impious manner
 blasphemer	a person who speaks disrespectfully of sacred things
 blasphemous	grossly irreverent toward what is held to be sacred
+blasphemously	in a blasphemous manner
 blasphemy	blasphemous language
 blast	to make a strident sound; also a very long fly ball
 blasted	expletives used informally as intensifiers
@@ -6333,6 +6578,7 @@ blip	a sudden minor shock or meaningless interruption
 bliss	a state of extreme happiness
 blissful	completely happy and contented
 blissfully	in a blissful manner
+blissfulness	a state of extreme happiness
 blissless	without bliss
 blist	wounded; struck
 blister	to get blistered; also a flaw on a surface resulting when an applied substance does not adhere
@@ -6467,6 +6713,7 @@ blueprint	something intended as a guide for making something else; also to make 
 blues	a type of folksong that originated among Black Americans at the beginning of the 20th century
 bluesmen	>bluesman
 bluestem	tall grass with smooth bluish leaf sheaths grown for hay in the United States
+bluestocking	a woman having literary or intellectual interests
 bluestone	bluish-grey sandstone used for paving and building
 bluetick	a very fast American hound; white mottled with bluish grey
 blueweed	a coarse prickly European weed with spikes of blue flowers; naturalized in United States
@@ -6512,6 +6759,7 @@ board	a committee having supervisory powers; also to get on board of
 boardable	that can be boarded, as a ship
 boarder	a tenant in someone's house
 boarding	the act of passengers and crew getting aboard a ship or aircraft
+boardinghouse	a private house that provides accommodations and meals for paying guests
 boardmen	>boardman
 boardroom	a room where a committee meets
 boards	the stage of a theater
@@ -6523,6 +6771,7 @@ boast	to show off; also speaking of yourself in superlatives
 boaster	a very boastful and talkative person
 boastful	exhibiting self-importance
 boastfully	in a boastful manner
+boastfulness	outspoken conceit
 boasting	speaking of yourself in superlatives
 boastless	without boasting
 boat	a small vessel for traveling on water
@@ -6584,6 +6833,7 @@ boding	a feeling of evil to come
 bodkin	a dagger with a slender blade
 bodle	a Scotch copper coin, equal to about one-sixth of an English penny, the smallest coin
 body	all of a person or animal, from head to foot
+bodybuilding	exercise that builds muscles through tension
 bodyguard	someone who escorts and protects a prominent person
 bodywork	the exterior body of a motor vehicle
 boeuf	meat from an adult domestic bovine
@@ -6620,6 +6870,8 @@ boilery	a place and apparatus for boiling, as for evaporating brine in salt maki
 boiling	the application of heat to change something from a liquid to a gas; also extremely
 boilingly	with boiling or ebullition
 boisterous	noisy and lacking in restraint or discipline
+boisterously	in a carefree manner
+boisterousness	a turbulent and stormy state of the sea
 bok	a South African antelope
 boke	to poke; to thrust
 bokeh	the soft blur behind the subject of a photo
@@ -6957,6 +7209,7 @@ boughless	having no boughs
 bought	>buy
 boughten	purchased; not homemade
 bougie	an instrument made of elastic, gum, wax, or metal, for distending contracted mucous canals
+bouillabaisse	highly seasoned Mediterranean soup or stew made of several kinds of fish and shellfish with tomatoes …
 bouilli	boiled or stewed meat
 bouillon	a clear seasoned broth
 bouk	the body
@@ -7131,8 +7384,10 @@ brainpan	the part of the skull that encloses the brain
 brainsick	affected with madness or insanity
 brainstem	the part of the brain continuous with the spinal cord and comprising the medulla oblongata and pons …
 brainstorm	the clear understanding of a complex situation; also to try to solve a problem by thinking intensely about it
+brainstorming	a group problem-solving technique in which members spontaneously share ideas and solutions
 brainwash	to persuade completely, often through coercion
 brainwashed	subjected to intensive forced indoctrination resulting in the rejection of old beliefs and acceptance …
+brainwashing	forcible indoctrination into a new set of attitudes and beliefs
 brainwave	rapid fluctuations of voltage between parts of the cerebral cortex that are detectable …
 brainy	having or marked by unusual and impressive intelligence
 braird	the first shoots of corn or other crop
@@ -7251,6 +7506,7 @@ breaking	the act of breaking something
 breakneck	moving at very high speed
 breakout	an escape from jail
 breakroom	the room where workers take a rest
+breakthrough	a productive insight
 breakup	the termination or disintegration of a relationship
 breakwater	a protective structure of stone or concrete
 bream	flesh of various freshwater fishes of North America or of Europe; also to clean with heat
@@ -7267,6 +7523,9 @@ breather	a short respite
 breathful	full of breath or air, also full of scent or odour
 breathing	the bodily process of inhalation and exhalation; also passing or able to pass air in and out of the lungs normally; sometimes used in combination
 breathless	not breathing or able to breathe except with difficulty
+breathlessly	in a breathless manner
+breathlessness	a dyspneic condition
+breathtaking	tending to cause suspension of regular breathing
 breccia	a rudaceous rock consisting of sharp fragments embedded in clay or sand
 brecciate	to form into breccia
 bred	>breed
@@ -7395,6 +7654,7 @@ brinish	like brine; somewhat salt
 brinjal	hairy upright herb native to southeastern Asia but widely cultivated for its large glossy edible fruit …
 brinjarry	a travelling dealer in grain and salt in Southern India
 brink	a region marking a boundary
+brinkmanship	the policy of pushing a dangerous situation to the brink of disaster
 brinkmen	>brinkman
 briny	any very large body of water; also slightly salty
 brio	quality of being active or spirited or alive and vigorous
@@ -7437,6 +7697,7 @@ broadbill	tropical American heron related to night herons
 broadbrim	a hat with a broad brim, such as those worn by Quakers; a Quaker
 broadcast	message that is transmitted by radio or television; also to broadcast over the airwaves, as in radio or television
 broadcaster	someone who broadcasts on radio or television
+broadcasting	a medium that disseminates via telecommunications
 broadcloth	a densely textured woolen fabric with a lustrous finish
 broaden	to make broader
 broadening	the act of making something wider
@@ -7477,6 +7738,7 @@ broiling	cooking by direct exposure to radiant heat
 brokage	the business of a broker; the commission charged by a broker
 broke	lacking funds
 broken	>break
+brokenhearted	full of sorrow
 brokenly	in a broken, interrupted manner; in a broken state; in broken language
 broker	a businessman who buys or sells for another in exchange for a commission
 brokerage	a stock broker's business; charges a fee to act as intermediary between buyer and seller
@@ -7505,6 +7767,7 @@ bronchus	either of the two main branches of the trachea
 bronco	an unbroken or imperfectly broken mustang
 brond	a sword
 brontosaur	huge quadrupedal herbivorous dinosaur common in North America in the late Jurassic
+brontosaurus	huge quadrupedal herbivorous dinosaur common in North America in the late Jurassic
 bronze	an alloy of copper and tin and sometimes other elements; also of the color of bronze
 bronzed	having a tan color from exposure to the sun
 bronzify	to make into bronze
@@ -7623,6 +7886,7 @@ bubonic	of or evidencing buboes
 bubukle	a ridiculous word of Fluellen's for a red pimple, corrupted from bubo and carbuncle
 buccal	of or relating to or toward the cheek
 buccaneer	someone who robs at sea or plunders the land from the sea without having a commission from any sovereign …
+buccaneering	hijacking on the high seas or in similar contexts
 bucentaur	a mythical monster half man and half bull
 buchu	a South African shrub with small leaves that are dotted with oil dlands; also, the leaves themselves
 buck	a male deer; also a dollar
@@ -7743,6 +8007,7 @@ bulletin	a brief report; also to make public by bulletin
 bulletproof	to make bulletproof; also without flaws or loopholes
 bullfight	a Spanish or Portuguese or Latin American spectacle
 bullfighter	someone who fights bulls
+bullfighting	the activity at a bullfight
 bullfinch	common European finch mostly black and white with red throat and breast
 bullfrog	largest North American frog; highly aquatic with a deep-pitched voice
 bullhead	freshwater sculpin with a large flattened bony-plated head with hornlike spines
@@ -7852,6 +8117,7 @@ burdock	any of several erect biennial herbs of temperate Eurasia having stout ta
 bureau	an administrative unit of government
 bureaucracy	nonelective government officials
 bureaucrat	an official of a bureaucracy
+bureaucratic	of or relating to or resembling a bureaucrat or bureaucracy
 bureaux	BUREAUS (b
 buret	measuring instrument consisting of a graduated glass tube with a tap at the bottom; used for titration
 burette	measuring instrument consisting of a graduated glass tube with a tap at the bottom; used for titration
@@ -7948,12 +8214,16 @@ bushmen	>bushman
 bushtit	active grey titmice of western North America
 bushwhack	to wait in hiding to attack
 bushwhacker	a Confederate guerrilla during the American Civil War
+bushwhacking	lying in ambush
 bushwomen	>bushwoman
 bushy	used of hair; thick and poorly groomed
 busily	in a busy manner
 business	a commercial or industrial enterprise and the people who constitute it
+businesslike	exhibiting methodical and systematic characteristics that would be useful in business
 businessman	a person engaged in commercial or industrial business
 businessmen	>businessman
+businesswoman	a female businessperson
+businesswomen	>businesswoman
 busk	to play music in a public place and solicit money for it
 busked	wearing a busk
 busker	a person who entertains people for money in public places, usually while asking for money
@@ -8000,10 +8270,12 @@ butter	a soft yellow food made from cream
 butterbur	small Eurasian herb having broad leaves and lilac-pink rayless flowers; found in moist areas
 buttercup	any of various plants of the genus Ranunculus
 butterfat	the fatty substance of milk from which butter is made
+butterfingers	someone who drops things
 butterfly	diurnal insect typically having a slender body with knobbed antennae and broad colorful wings
 butterine	an artificial fatty compound sold as a substitute for butter
 buttermilk	residue from making butter from sour raw milk; or pasteurized milk curdled by adding a culture
 butternut	North American walnut tree having light-brown wood and edible nuts; source of a light-brown dye
+butterscotch	a hard brittle candy made with butter and brown sugar
 buttery	a small storeroom for storing foods or wines; also unpleasantly and excessively suave or ingratiating in manner or speech
 buttinsky	a meddler who tends to butt in
 buttock	either of the two large fleshy masses of muscular tissue that form the human rump
@@ -8100,6 +8372,7 @@ caber	a heavy wooden pole that is tossed as a test of strength
 cabezon	a California fish, allied to the sculpin
 cabin	small room on a ship or boat where people sleep; also to confine to a small space, such as a cabin
 cabinet	a piece of furniture resembling a cupboard with doors and shelves and drawers; for storage or display
+cabinetmaker	a woodworker who specializes in making furniture
 cabinetry	the craft of making furniture
 cable	a telegram sent abroad; also to send cables, wires, or telegrams
 cablegram	a telegram sent abroad
@@ -8317,6 +8590,7 @@ caliph	the civil and religious leader of a Muslim state considered to be a repre
 caliphate	the territorial jurisdiction of a caliph
 calisaya	Peruvian shrub or small tree having large glossy leaves and cymes of fragrant yellow to green or red …
 calisthenic	of or relating to calisthenics
+calisthenics	the practice of calisthenic exercises
 caliver	a kind of light musket
 calix	the outer covering or cup of a flower, its separate leaves termed sepals
 calk	a spur on a shoe to stop slipping; also to seal a crack
@@ -8330,6 +8604,7 @@ caller	a social or business visitor; also providing coolness
 callet	a scold, a woman of bad character, a trull
 callid	shrewd
 callidity	shrewdness
+calligrapher	someone skilled in penmanship
 calligraphy	beautiful handwriting
 calling	the particular occupation for which you are trained
 calliope	a musical instrument consisting of a series of steam whistles played from a keyboard
@@ -8485,6 +8760,7 @@ cancan	a high-kicking dance of French origin performed by a female chorus line
 cancel	to postpone indefinitely or annul something that was scheduled; also a notation cancelling a previous sharp or flat
 canceleer	the turn of a hawk upon the wing to recover herself, when she misses her aim in the stoop
 cancelier	to turn in flight
+cancellation	the act of cancelling; calling off some arrangement
 cancelled	no longer planned or scheduled
 cancelli	cross-pieces forming a lattice-work or grating
 cancer	any malignant growth or tumor caused by abnormal and uncontrolled cell division
@@ -8543,6 +8819,7 @@ cannelure	a groove or a fluting; a groove round the cylindrical part of a bullet
 cannery	a factory where food is canned
 cannibal	a person who eats human flesh
 cannibalism	the practice of eating the flesh of your own kind
+cannibalistic	characteristic of cannibals or exhibiting cannibalism
 cannibalize	to eat human flesh
 cannikin	a wooden bucket
 cannily	with foresight
@@ -8569,6 +8846,7 @@ canonical	appearing in a biblical canon
 canonise	to treat as a sacred person
 canonised	accorded sacrosanct or authoritative standing
 canonist	pertaining to or characteristic of a body of rules and principles accepted as axiomatic
+canonization	the act of admitting a deceased person into the canon of saints
 canonize	to declare to be a saint
 canonized	accorded sacrosanct or authoritative standing
 canonry	the benefice of a canon
@@ -8583,6 +8861,8 @@ cantabile	smooth and flowing
 cantala	hard fiber used in making coarse twine; from Philippine agave plants
 cantaloup	a variety of muskmelon vine having fruit with a tan rind and orange flesh
 cantaloupe	a variety of muskmelon vine having fruit with a tan rind and orange flesh
+cantankerous	stubbornly obstructive and unwilling to cooperate
+cantankerously	in a bad mood
 cantar	a weight used in southern Europe and East for heavy articles
 cantata	a musical composition for voices and orchestra based on a religious text
 canted	departing or being caused to depart from the true vertical or horizontal
@@ -8629,6 +8909,7 @@ capable	having capacity or ability
 capably	with competence; in a competent capable manner
 capacious	large in capacity
 capaciously	in a capacious manner or degree; comprehensively
+capaciousness	intellectual breadth
 capacitance	an electrical phenomenon whereby an electric charge is stored
 capacitor	an electrical device characterized by its capacity to store an electric charge
 capacity	capability to perform or produce
@@ -8646,6 +8927,8 @@ capillary	a tube of small internal diameter; holds liquid by capillary action; a
 capital	assets available for use in the production of further assets
 capitalism	an economic system based on private ownership of capital
 capitalist	of or relating to capitalism or capitalists; also a conservative advocate of capitalism
+capitalistic	favoring or practicing capitalism
+capitalization	writing in capital letters
 capitalize	to draw advantages from
 capitally	chiefly; principally; excellently; by capital punishment
 capitan	the chief admiral of the Turkish fleet
@@ -8655,6 +8938,7 @@ capitol	a building occupied by a state legislature
 capitula	another form of CAPITULUM: a dense cluster of flowers or foliage
 capitular	of or pertaining to an ecclesiastical chapter
 capitulate	to surrender under agreed conditions
+capitulation	a document containing the terms of surrender
 capitulum	a dense cluster of flowers or foliage
 capiz	marine bivalve common in Philippine coastal waters characterized by a large thin flat translucent shell
 caple	a horse
@@ -8676,6 +8960,8 @@ capric	in CAPRIC ACID, a fatty acid obtained from butter, and so on, having a sl
 capriccio	an instrumental composition that doesn't adhere to rules for any specific musical form and is played …
 caprice	a sudden desire
 capricious	changeable
+capriciously	unpredictably
+capriciousness	the quality of being guided by sudden unpredictable impulses
 caprifig	wild variety of the common fig used to facilitate pollination of certain figs
 caprifole	the woodbine or honeysuckle
 capriform	goat-shaped
@@ -8750,6 +9036,7 @@ carbamide	the chief solid component of mammalian urine
 carbide	a binary compound of carbon with a more electropositive element
 carbine	light automatic rifle
 carbineer	a soldier who is armed with a carbine
+carbohydrate	an essential structural component of living cells and source of energy for animals
 carbolic	pertaining to, or designating, an acid derived from coal tar and other sources
 carbolize	to apply carbonic acid to; to wash or treat with carbolic acid
 carbon	an abundant nonmetallic tetravalent element occurring in three allotropic forms
@@ -8779,6 +9066,7 @@ carcase	the dead body of an animal especially one slaughtered and dressed for fo
 carcass	the dead body of an animal especially one slaughtered and dressed for food
 carceral	belonging a prison
 carcinogen	any substance that produces cancer
+carcinogenic	causing or tending to cause cancer
 carcinoid	a small tumor arising from the mucosa of the gastrointestinal tract
 carcinoma	any malignant tumor derived from epithelial tissue; one of the four major types of cancer
 card	one of a set of small pieces of stiff paper marked in various ways and used for playing games …
@@ -8797,7 +9085,10 @@ cardigan	knitted jacket that is fastened up the front with buttons or a zipper
 cardinal	serving as an essential component; also one of a group of more than 100 prominent bishops in the Sacred College who advise the Pope and elect …
 cardiogram	a graphical recording of the cardiac cycle produced by an electrocardiograph
 cardioid	an epicycloid in which the rolling circle equals the fixed circle
+cardiologist	a specialist in cardiology; a specialist in the structure and function and disorders of the heart
 cardiology	the branch of medicine dealing with the heart and its diseases
+cardiopulmonary	of or pertaining to or affecting both the heart and the lungs and their functions
+cardiovascular	of or pertaining to or involving the heart and blood vessels
 carditis	inflammation of the heart
 cardoon	southern European plant having spiny leaves and purple flowers cultivated for its edible leafstalks …
 cards	a game played with playing cards
@@ -8816,6 +9107,7 @@ carefulness	the trait of being cautious; being attentive to possible danger
 caregiver	a person who helps in identifying or preventing or treating illness or disability
 careless	marked by lack of attention or consideration or forethought or thoroughness; not careful
 carelessly	without care or concern
+carelessness	the quality of not being careful or taking pains
 caress	to touch or stroke lightly in a loving or endearing manner; also a gentle affectionate stroking
 caret	a mark used by an author or editor to indicate where something is to be inserted into a text
 caretaker	a custodian who is hired to take care of something
@@ -8832,6 +9124,7 @@ cariama	a South American bird of prey of large size
 caribe	small voraciously carnivorous freshwater fishes of South America that attack and destroy living animals
 caribou	Arctic deer with large antlers in both sexes; called 'reindeer' in Eurasia and 'caribou' in North America
 caricature	to represent in or produce a caricature of; also a representation of a person that is exaggerated for comic effect
+caricaturist	someone who parodies in an exaggerated manner
 caries	soft decayed area in a tooth; progressive decay can lead to the death of a tooth
 carillon	set of bells hung in a bell tower
 carina	any of various keel-shaped structures or ridges such as that on the breastbone of a bird or that formed …
@@ -8909,6 +9202,8 @@ carpentry	the craft of a carpenter: making things out of wood
 carper	someone who constantly criticizes in a petty way
 carpet	floor covering consisting of a piece of thick heavy fabric; also to form a carpet-like cover
 carpetbag	traveling bag made of carpet; widely used in 19th century; also following the practices or characteristic of carpetbaggers
+carpetbagger	an outsider who seeks power or success presumptuously
+carpetbagging	presumptuously seeking success or a position in a new locality
 carpeted	covered with or as if with carpeting or with carpeting as specified; often used in combination
 carpeting	floor covering consisting of a piece of thick heavy fabric
 carpi	>carpus
@@ -8949,9 +9244,11 @@ cartel	a consortium of independent organizations formed to limit competition by 
 carter	someone whose work is driving carts
 carthorse	draft horse kept for pulling carts
 cartilage	tough elastic tissue; mostly converted to bone in adults
+cartilaginous	of or relating to cartilage
 carting	the work of taking something away in a cart or truck and disposing of it
 cartload	the quantity that a cart holds
 cartogram	a map showing geographically, by shades or curves, statistics of various kinds; a statistical map
+cartographer	a person who makes maps
 cartography	the making of maps and charts
 carton	the quantity contained in a carton
 cartoon	a humorous or satirical drawing published in a newspaper or magazine; also to draw cartoons of
@@ -9097,6 +9394,7 @@ catarhine	pertaining to that one of the two divisions of Quadrumana, including a
 catarrh	inflammation of the nose and throat with increased production of mucus
 catarrhal	of or relating to a catarrh
 catastrophe	an event resulting in great loss and misfortune
+catastrophic	extremely harmful; bringing physical or financial ruin
 catatonia	extreme tonus; muscular rigidity; a common symptom in catatonic schizophrenia
 catatonic	characterized by catatonia especially either rigidity or extreme laxness of limbs
 catbird	any of various birds of the Australian region whose males build ornamented structures resembling bowers …
@@ -9126,7 +9424,9 @@ catechize	to examine through questioning and answering
 catechu	extract of the heartwood of Acacia catechu used for dyeing and tanning and preserving fishnets and sails
 categoric	relating to or included in a category or categories
 categorical	relating to or included in a category or categories
+categorically	in an unqualified manner
 categories	the highest classes under which objects of philosophy can be systematically arranged, understood …
+categorization	a group of people or things arranged by class or category
 categorize	to place into or assign to a category
 categorized	arranged into categories
 category	a collection of things sharing a common attribute
@@ -9244,6 +9544,7 @@ cautionary	warding off
 cautionry	the act of giving security for another
 cautious	showing careful forethought; also people who are fearful and cautious
 cautiously	as if with kid gloves; with caution or prudence or tact
+cautiousness	the trait of being cautious; being attentive to possible danger
 cavalcade	a procession of people traveling on horseback
 cavalero	a cavalier; a gallant; a libertine
 cavalier	a gallant or courtly gentleman; also given to haughty disregard of others
@@ -9402,8 +9703,10 @@ centipede	chiefly nocturnal predacious arthropod having a flattened body of 15 t
 centner	a unit of weight equal to 100 kilograms
 cento	a name applied to literary trivialities in the form of poems manufactured by putting together distinct …
 central	serving as an essential component; also a workplace that serves as a telecommunications facility where lines from telephones can be connected …
+centralization	the act of consolidating power under a central control
 centralize	to make central
 centralized	drawn toward a center or brought under the control of a central authority
+centralizing	tending to draw to a central point
 centrally	in or near or toward a center or according to a central role or function
 centre	to move into the center; also an area that is approximately central within some larger region
 centric	having or situated at or near a center
@@ -9453,7 +9756,9 @@ cerebrum	anterior portion of the brain consisting of two hemispheres; dominant p
 cerecloth	a waterproof waxed cloth once used as a shroud
 cerement	burial garment in which a corpse is wrapped
 ceremonial	a formal event performed on a special occasion; also marked by pomp or ceremony or formality
+ceremonially	in a ceremonious manner
 ceremonious	characterized by pomp and ceremony and stately display
+ceremoniously	in a ceremonious manner
 ceremony	a formal event performed on a special occasion
 cereous	waxen; like wax
 ceres	the Roman name for the Greek Demeter, goddess of tillage and corn
@@ -9480,6 +9785,8 @@ certainty	the state of being certain
 certes	certainly; in sooth
 certifiable	fit to be certified as insane
 certificate	a document attesting to the truth of certain stated facts; also to present someone with a certificate
+certificated	furnished with or authorized by a certificate: "certificated teachers"
+certification	the act of certifying or bestowing a franchise on
 certified	endorsed authoritatively as having met certain requirements
 certify	to provide evidence for; stand as proof of; show by one's behavior, attitude, or external attributes
 certitude	total certainty or greater certainty than circumstances warrant
@@ -9565,6 +9872,7 @@ chairbed	a kind of chair capable of being turned into a bed
 chairdays	used figuratively to denote the evening of life
 chairlift	a ski lift on which riders are seated and carried up or down a mountainside
 chairman	the officer who presides at the meetings of an organization; also to act or preside as chair, as of an academic department in a university
+chairmanship	the position of chairman
 chairmen	>chairman
 chairperson	the officer who presides at the meetings of an organization
 chairwoman	the officer who presides at the meetings of an organization
@@ -9616,6 +9924,7 @@ champaign	extensive tract of level open land
 champart	the division of the produce of land, the right of the feudal lord
 champerty	an unethical agreement between an attorney and client that the attorney would sue and pay the costs …
 champion	someone who has won first place in a competition; also to protect or fight for as a champion
+championship	the status of being a champion
 champleve	having areas separated by metal and filled with colored enamel and fired
 chance	a possibility due to a favorable combination of circumstances; also occurring or appearing or singled out by chance
 chanceful	of uncertain outcome; especially fraught with risk
@@ -9691,6 +10000,8 @@ characid	any freshwater fish of the family Characinidae
 characin	any freshwater fish of the family Characinidae
 charact	a distinctive mark; a character; a letter or sign
 character	an imaginary person represented in a work of fiction
+characteristic	typical or distinctive; also a prominent attribute or aspect of something
+characterize	to describe or portray the character or the qualities or peculiarities of
 charade	a word acted out in an episode of the game of charades
 charades	guessing game in which one player pantomimes a word or phrase for others to guess
 charbroil	to grill over charcoal
@@ -9784,6 +10095,7 @@ chaussure	a general name for boots and shoes
 chauvin	CHAU'VINIST
 chauvinism	fanatical patriotism
 chauvinist	a person with a prejudiced belief in the superiority of his or her own kind
+chauvinistic	of or relating to persons convinced of the superiority of their own gender or kind
 chavender	the chub or cheven
 chaw	a wad of something chewable as tobacco; also to chew without swallowing
 chawbacon	a person who is not very intelligent or interested in culture
@@ -9804,6 +10116,7 @@ checkbook	a book issued to holders of checking accounts
 checkbox	a small square to tick on a form
 checked	patterned with alternating squares of color
 checker	an attendant who checks coats or baggage; also to mark into squares or draw squares on; draw crossed lines on
+checkerboard	a board having 64 squares of two alternating colors
 checkered	patterned with alternating squares of color
 checkers	a checkerboard game for two players who each have 12 pieces
 checkless	that can not be checked or restrained
@@ -9828,6 +10141,7 @@ cheer	a cry or shout of approval; also to give encouragement to
 cheerer	a spectator who shouts encouragement
 cheerful	being full of or promoting cheer; having or showing good spirits
 cheerfully	in a cheerful manner
+cheerfulness	the quality of being cheerful and dispelling gloom
 cheerily	in a cheerful manner
 cheeriness	the state of being cheery
 cheering	encouragement in the form of cheers from spectators; also providing freedom from worry
@@ -9836,9 +10150,11 @@ cheerlead	to act as a cheerleader in a sports event
 cheerleader	an enthusiastic and vocal supporter
 cheerless	causing sad feelings of gloom and inadequacy
 cheerlessly	in an unhappy manner
+cheerlessness	a feeling of dreary or pessimistic sadness
 cheerly	cheerful
 cheery	bright and pleasant; promoting a feeling of cheer
 cheese	a food made from milk
+cheeseburger	a hamburger with melted cheese on it
 cheesecake	made with sweetened cream cheese and eggs and cream baked in a crumb crust
 cheesecloth	a coarse loosely woven cotton gauze; originally used to wrap cheeses
 cheesevat	a vat or wooden case in which curds are pressed
@@ -9866,6 +10182,7 @@ chemisorb	to take up a substance by chemisorption
 chemist	a scientist who specializes in chemistry
 chemistry	the science of matter; the branch of the natural sciences dealing with the composition of substances …
 chemitype	the chemical process for obtaining casts in relief from an engraving
+chemotherapy	the use of chemical agents to treat or control disease
 chenille	a soft tufted cord used in embroidery
 cheque	a written order directing a bank to pay money; also to withdraw money by writing a check
 chequer	one of the flat round pieces used in playing the game of checkers; also to mark into squares or draw squares on; draw crossed lines on
@@ -9971,6 +10288,7 @@ chikara	a four-horned goat-like antelope of Bengal
 chilblain	inflammation of the hands and feet caused by exposure to cold and moisture
 chilblains	inflammation of the hands and feet caused by exposure to cold and moisture
 child	a young person
+childbearing	the parturition process in human beings; having a baby; the process of giving birth to a child
 childbed	concluding state of pregnancy; from the onset of contractions to the birth of a child
 childbirth	the parturition process in human beings; having a baby; the process of giving birth to a child
 childcare	looking after children
@@ -9978,7 +10296,9 @@ childe	a cognomen formerly prefixed to his name by the oldest son, until he succ
 childhood	the time of person's life when they are a child
 childish	indicating a lack of maturity
 childishly	in a childlike manner
+childishness	a property characteristic of a child
 childless	without offspring
+childlessness	the condition of being without offspring
 childlike	befitting a young child
 childly	befitting a young child
 childness	what is natural to a child; puerility
@@ -10050,6 +10370,8 @@ chirology	telling fortunes by lines on the palm of the hand
 chironomy	the art of moving the hands in oratory or in pantomime; gesture
 chiropodist	a specialist in care for the feet
 chiropody	the branch of medicine concerned with the feet
+chiropractic	a method of treatment that manipulates body structures to relieve low back pain or even headache or high …
+chiropractor	a therapist who practices chiropractic
 chirp	to make high-pitched sounds; also a sharp sound made by small birds or insects
 chirpily	in a cheerfully buoyant manner
 chirpy	characterized by or tending to chirp
@@ -10070,9 +10392,11 @@ chitlings	small intestines of hogs prepared as food
 chitlins	small intestines of hogs prepared as food
 chiton	a woolen tunic worn by men and women in ancient Greece
 chitter	to make high-pitched sounds, as of birds
+chitterlings	small intestines of hogs prepared as food
 chitty	full of chits or sprouts
 chivalric	characteristic of the time of chivalry and knighthood in the Middle Ages
 chivalrous	being attentive to women like an ideal knight
+chivalrously	in a gallant manner
 chivalry	courtesy towards women
 chivaree	a noisy mock serenade to a newly married couple
 chive	perennial having hollow cylindrical leaves used for seasoning
@@ -10088,6 +10412,7 @@ chlorella	any alga of the genus Chlorella
 chloric	pertaining to, or obtained from, chlorine
 chloride	any compound containing a chlorine atom
 chlorinate	to treat or combine with chlorine
+chlorination	the addition or substitution of chlorine in organic compounds
 chlorine	a common nonmetallic element belonging to the halogens
 chlorite	a generally green or black mineral
 chloritic	pertaining to, or containing, chlorite
@@ -10167,6 +10492,9 @@ chorea	chorea in dogs
 choree	a trochee
 choremen	>choreman
 choreograph	to compose a sequence of dance steps, often to music
+choreographer	someone who creates new dances
+choreographic	of or concerned with choreography
+choreography	a show involving artistic dancing
 choreus	a trochee
 choriamb	a metrical foot of four syllables, the first and last long, the two others short
 choric	relating to or written for or in the style of a Greek chorus
@@ -10217,10 +10545,13 @@ chronical	chronic
 chronically	in a habitual and longstanding manner
 chronicle	to record in chronological order; make a historical record; also a record or narrative description of past events
 chronicler	someone who writes chronicles
+chronological	relating to or arranged according to temporal order
+chronologically	with respect to chronology
 chronology	an arrangement of events in time
 chronometer	an accurate clock
 chrysalid	CHRYS'ALOID
 chrysalis	pupa of a moth or butterfly enclosed in a cocoon
+chrysanthemum	the flower of a chrysanthemum plant
 chthonian	dwelling beneath the surface of the earth
 chthonic	dwelling beneath the surface of the earth
 chub	European freshwater game fish with a thick spindle-shaped body
@@ -10261,6 +10592,7 @@ churidars	tight trousers worn by people from the Indian subcontinent
 churl	a crude uncouth ill-bred person lacking culture or refinement
 churlish	rude and boorish
 churlishly	in a churlish manner
+churlishness	rudeness of manners or temper; lack of kindness or courtesy
 churn	to stir vigorously in order to make butter; also a vessel in which cream is agitated to separate butterfat from buttermilk
 churning	moving with or producing or produced by vigorous agitation
 churr	to make a vibrant sound, as of some birds
@@ -10331,6 +10663,8 @@ cinder	a fragment of incombustible matter left after a wood or coal or charcoal 
 cindery	resembling, or composed of, cinders; full of cinders
 cinema	a medium that disseminates moving pictures
 cinematic	of or pertaining to or characteristic of the cinema
+cinematographer	a photographer who operates a movie camera
+cinematography	the act of making a film
 cineraria	herb of Canary Islands widely cultivated for its blue or purple or red or variegated daisylike flowers
 cinerary	containing or used for ashes of the cremated dead
 cinerea	gray or cellular, as distinguished from white or fibrous, nerve tissue
@@ -10362,9 +10696,21 @@ circulating	passing from one to another
 circulation	the dissemination of copies of periodicals
 circulatory	of or relating to circulation
 circumcise	to cut the skin over the clitoris
+circumcision	the act of circumcising; surgical removal of the foreskin of males
+circumference	the size of something as given by the distance around it
 circumflex	a diacritical mark placed above a vowel in some languages to indicate a special phonetic quality
+circumlocution	a style that involves indirect ways of expressing things
+circumnavigate	to travel around, either by plane or ship
+circumscribe	to draw a line around
+circumscribed	subject to limits or subjected to limits
+circumscription	the act of circumscribing
 circumspect	heedful of potential consequences
+circumspection	knowing how to avoid embarrassment or distress
+circumstance	a condition that accompanies or influences some event or activity
+circumstances	your overall circumstances or condition in life
+circumstantial	fully detailed and specific about particulars
 circumvent	to surround so as to force to give up
+circumvention	the act of evading by going around
 circus	a travelling company of entertainers; including trained animals
 cirque	a steep-walled semicircular basin in a mountain; may contain a lake
 cirrate	like a cirrus
@@ -10441,6 +10787,7 @@ civilise	to teach or refine to be discriminative in taste or judgment
 civilised	having a high state of culture and development both social and technological
 civilist	one versed in civil law
 civility	formal or perfunctory politeness
+civilization	a society in an advanced state of social development
 civilize	to teach or refine to be discriminative in taste or judgment
 civilized	having a high state of culture and development both social and technological
 civilly	in a civil manner
@@ -10461,6 +10808,7 @@ claggy	sticky
 claim	to assert or affirm strongly; state to be true or existing; also an assertion of a right
 claimable	that can be claimed
 claimant	someone who claims a benefit or right or title
+clairvoyance	apparent power to perceive things that are not present to the senses
 clairvoyant	someone who has the power of clairvoyance; also perceiving things beyond the natural range of the senses
 clam	burrowing marine mollusk living on sand or mud; the shell closes with viselike firmness
 clamancy	urgency
@@ -10505,6 +10853,7 @@ claqueur	a member of the claque
 clarence	a closed carriage with four wheels and seats for four passengers
 clarendon	a form of type having a heavy face
 claret	a dark purplish-red color; also to drink claret
+clarification	an interpretation that removes obstacles to understanding
 clarify	to make clear and comprehensible
 clarifying	that makes clear
 clarinet	a single-reed instrument with a straight tube
@@ -10529,7 +10878,9 @@ classically	in the manner of Greek and Roman culture
 classicism	a movement in literature and art during the 17th and 18th centuries in Europe that favored rationality …
 classicist	an artistic person who adheres to classicism
 classics	study of the literary works of ancient Greece and Rome
+classifiable	capable of being classified
 classific	denoting classes
+classification	the act of distributing things into classes or categories of the same type
 classified	arranged into classes; also a short ad in a newspaper or magazine and appearing along with other ads of the same type
 classify	to arrange or order by classes or categories
 classless	favoring social equality
@@ -10549,6 +10900,8 @@ claught	to snatch
 clausal	of or relating to or functioning as a clause
 clause	an expression including a subject and predicate functioning as a part of a complex sentence
 claustral	cloistral, secluded, pertaining to a claustrum
+claustrophobia	a morbid fear of being closed in a confined space
+claustrophobic	uncomfortably closed or hemmed in
 claustrum	a layer of grey matter in the brain adjacent to the lenticular nucleus
 clausular	pertaining to, or consisting of, a clause or clauses
 claut	a kind of rake; what is raked, a rakeful
@@ -10598,6 +10951,7 @@ clearcole	a priming of size mixed with whiting or white lead, used in house pain
 cleared	rid of objects or obstructions such as e.g. trees and brush
 cleareyed	clear-sighted, discerning
 clearing	a tract of land with few or no trees in the middle of a wooded area
+clearinghouse	a place in London where such clearing business is done
 clearly	without doubt or question
 clearness	free from obscurity and easy to understand; the comprehensibility of clear expression
 clearway	a road on which you are not allowed to stop
@@ -10765,6 +11119,7 @@ closed	not open or affording passage or access
 closedown	termination of operations
 closefisted	unwilling to part with money
 closely	in a close relation or position in time or space
+closemouthed	inclined to secrecy or reticence about divulging information
 closeness	a feeling of being intimate and belonging together
 closeout	a sale intended to dispose of all remaining stock
 closer	within a shorter distance; also a person who closes something
@@ -10816,6 +11171,7 @@ clown	a person who amuses others by ridiculous behavior; also to act as or like 
 clownery	a clown's performance
 clowning	acting like a clown or buffoon
 clownish	like a clown
+clownishness	the manners of a clown; coarseness or rudeness of behavior
 cloy	to supply or feed to surfeit
 cloying	overly sweet
 cloyingly	in an overly sweet manner
@@ -11073,6 +11429,7 @@ codfish	lean white flesh of important North Atlantic food fish; usually baked or
 codger	used affectionately to refer to an eccentric but amusing old man
 codices	>codex
 codicil	a supplement to a will; a testamentary instrument intended to alter an already executed will
+codification	the act of codifying; arranging in a systematic order
 codified	enacted by a legislative body
 codify	to organize into a code or system, such as a body of law
 codilla	the coarsest part of hemp or flax, sorted out and separated from the rest
@@ -11085,6 +11442,7 @@ codon	a specific sequence of three adjacent nucleotides on a strand of DNA or RN
 codpiece	a flap for the crotch of men's tight-fitting breeches
 coed	having both men and women
 coeducation	education of men and women in the same institutions
+coeducational	attended by members of both sexes
 coefficient	a constant number that serves as a measure of some property or characteristic
 coehorn	a small mortar for throwing grenades
 coeliac	of or in or belonging to the cavity of the abdomen
@@ -11158,6 +11516,7 @@ coherently	in a coherent manner
 cohesible	capable of cohesion
 cohesion	the state of cohering or sticking together
 cohesive	causing cohesion
+cohesiveness	the state of cohering or sticking together
 cohibit	to restrain
 coho	fatty pinkish flesh of small salmon caught in the Pacific and Great Lakes
 cohobate	to repeat the distillation of, pouring the liquor back upon the matter remaining in the vessel
@@ -11182,6 +11541,8 @@ coinage	coins collectively
 coincide	to go with, fall together
 coincidence	an event that might have been arranged although it was really accidental
 coincident	occurring or operating at the same time
+coincidental	occurring or operating at the same time
+coincidentally	happening at the same time
 coinciding	occurring or operating at the same time
 coiner	a maker of counterfeit coins
 coinhere	to inhere together
@@ -11219,6 +11580,9 @@ coliseum	an oval large stadium with tiers of seats; an arena in which contests a
 colitis	inflammation of the colon
 coll	to embrace or fondle by taking round the neck
 collaborate	to work together on a common enterprise of project
+collaboration	act of working jointly
+collaborative	accomplished by collaboration
+collaborator	someone who assists in a plot
 collage	a paste-up made by sticking together pieces of paper or photographs to form an artistic image
 collagen	a fibrous scleroprotein in bone and cartilage and tendon and other connective tissue
 collapse	to break down, literally or metaphorically; also an abrupt failure of function or complete physical exhaustion
@@ -11240,6 +11604,11 @@ collectible	things considered to be worth collecting; also subject to or requiri
 collecting	the act of gathering something together
 collection	several things grouped together or considered as a whole
 collective	done by or characteristic of individuals acting together; also members of a cooperative enterprise
+collectively	in conjunction with; combined
+collectivism	Soviet communism
+collectivist	a person who belongs to the political left; also subscribing to the socialistic doctrine of ownership by the people collectively
+collectivize	to bring under collective control; of farms and industrial enterprises
+collectivized	characterized by the principle of ownership by the state or the people of the means of production
 collector	a person who collects things
 colleen	an Irish girl
 college	the body of faculty and students of a college
@@ -11268,6 +11637,7 @@ colloidal	of or relating to or having the properties of a colloid
 collop	a slice of meat, fried or otherwise
 colloque	to hold colloquy
 colloquial	characteristic of informal spoken language or conversation
+colloquialism	a colloquial expression; characteristic of spoken or written communication that seeks to imitate …
 colloquially	with the use of colloquial expressions
 colloquium	an academic meeting or seminar usually led by a different lecturer and on a different topic at each …
 colloquy	a conversation especially a formal one
@@ -11295,6 +11665,7 @@ colonised	inhabited by colonists
 coloniser	someone who helps to found a colony
 colonist	a person who settles in a new colony or moves into new country
 colonitis	inflammation of the colon
+colonization	the act of colonizing; the establishment of colonies
 colonize	to settle as a colony; of countries in the developing world
 colonized	inhabited by colonists
 colonizer	someone who helps to found a colony
@@ -11413,6 +11784,7 @@ comfortably	in mental comfort; without stress
 comforted	made comfortable or more comfortable in a time of distress
 comforter	a person who commiserates with someone who has had misfortune
 comforting	providing freedom from worry
+comfortingly	in a comforting or consoling manner
 comforts	things that make you comfortable and at ease
 comfrey	perennial herbs of Europe and Iran; make rapidly growing groundcover for shaded areas
 comfy	providing or experiencing physical well-being or relief
@@ -11434,26 +11806,42 @@ commanding	used of a height or viewpoint
 commandment	something that is commanded
 commando	a member of a military unit trained as shock troops for hit-and-run raids
 commemorate	to celebrate by some ceremony or observation
+commemorating	intended as a commemoration
+commemoration	a ceremony to honor the memory of someone or something
+commemorative	an object made to mark an event or honor a person; also intended as a commemoration
 commence	to take the first step or steps in carrying out an action
+commencement	the time at which something is supposed to begin
 commend	to express approval of
 commendable	worthy of high praise; also in an admirable manner
 commendam	a manner of holding an ecclesiastical benefice till a proper pastor was provided for it
+commendation	an official award usually given as formal public statement
 commensal	either of two different animal or plant species living in close association but not interdependent
+commensurable	capable of being measured by a common standard
+commensurate	corresponding in size or degree or extent
 comment	a statement that expresses a personal opinion or belief or adds information
 commentary	a written explanation or criticism or illustration that is added to a book or other textual material
 commentate	to make a commentary on
 commentator	an expert who observes and comments on something
 commerce	transactions having the objective of supplying commodities
 commercial	connected with or engaged in or sponsored by or used in commerce or commercial enterprises
+commercialism	transactions having the objective of supplying commodities
+commercialize	to exploit for maximal profit, usually by sacrificing quality
+commercialized	organized principally for financial gain
+commercially	in a commercial manner
 commerge	to coincide, agree
 commie	a socialist who advocates communism
 comminate	to curse or declare to be evil or anathema or threaten with divine punishment
 commingle	to mix or blend
 comminute	to reduce to small pieces or particles by pounding or abrading
 commiserate	to feel or express sympathy or compassion
+commiseration	a feeling of sympathy and sorrow for the misfortunes of others
 commissar	an official of the Communist Party who was assigned to teach party principles to a military unit
+commissariat	a stock or supply of foods
 commissary	a retail store that sells equipment and provisions
 commission	a special group delegated to consider some matter; also to put into commission; equip for service; of ships
+commissioned	holding by virtue of a commission a rank of second lieutenant or ensign or above
+commissioner	a government administrator
+commissioning	the act of granting authority to undertake certain functions
 commit	to perform an act, usually with a negative connotation
 commitment	the trait of sincere and steadfast fixity of purpose
 committal	the official act of consigning a person to confinement
@@ -11470,6 +11858,7 @@ commoner	a person who holds no title
 commonly	under normal conditions
 commonplace	a trite or obvious remark; also completely ordinary and unremarkable
 commons	a piece of open land for recreational use in an urban area
+commonwealth	the official name of some states in the United States and associated territories
 commorant	ordinarily residing; inhabiting
 commote	to commove; to disturb; to stir up
 commotion	a disorderly outburst or tumult
@@ -11477,8 +11866,14 @@ commove	to cause to be agitated, excited, or roused
 communal	for or by a group rather than individuals
 communally	by a group of people rather than an individual
 commune	the smallest administrative district of several European countries; also to communicate intimately with; be in a state of heightened, intimate receptivity
+communicable	capable of being transmitted by infection
 communicant	a person entitled to receive Communion
 communicate	to transmit information
+communicating	the activity of communicating; the activity of conveying information
+communication	the activity of communicating; the activity of conveying information
+communications	the discipline that studies the principles of transmiting information and the methods by which it …
+communicative	of or relating to communication
+communicator	a person who communicates with others
 communion	sharing thoughts and feelings
 communique	an official report
 communise	to make Communist or bring in accord with Communist principles
@@ -11503,10 +11898,15 @@ compactness	the spatial property of being crowded together
 compage	a structure of many parts
 compages	a structure of many parts
 companion	a friend who is frequently in the company of another; also to be a companion to somebody
+companionable	suggestive of companionship
+companionship	the state of being with someone
+companionway	a stairway or ladder that leads from one deck to another on a ship
 company	an institution created to conduct business
+comparability	qualities that are comparable
 comparable	able to be compared or worthy of comparison
 comparably	in a comparable manner or to a comparable degree
 comparative	relating to or based on or involving comparison; also the comparative form of an adjective or adverb
+comparatively	in a relative manner; by comparison to something else
 compare	to examine and note the similarities or differences of
 comparing	the act of examining resemblances
 comparison	the act of examining resemblances
@@ -11514,6 +11914,9 @@ compart	to lay out in parts according to a plan
 compartment	a space into which an area is subdivided
 compass	navigational instrument for finding directions; also to bring about; accomplish
 compassion	a deep awareness of and sympathy for another's suffering
+compassionate	to share the suffering of; also showing or having compassion
+compassionately	in a compassionate manner
+compatibility	a feeling of sympathetic understanding
 compatible	able to exist and perform in harmonious or agreeable combination
 compatibly	with compatibility
 compatriot	a person from your own country
@@ -11525,6 +11928,8 @@ compend	a shortening or abridgment; a book or treatise containing the substance 
 compendium	a publication containing a variety of works
 compensate	to adjust for
 compensated	receiving or eligible for compensation
+compensation	something given or received as payment or reparation
+compensatory	giving compensation
 compere	British term for someone who introduces television acts or cabarets etc
 compesce	to restrain
 compete	to compete for something; engage in a contest; measure oneself against others
@@ -11534,6 +11939,8 @@ competent	properly or sufficiently qualified or capable or efficient
 competently	with competence; in a competent capable manner
 competition	a business relation in which two parties compete to gain customers
 competitive	involving competition or competitiveness
+competitively	in competition
+competitiveness	an aggressive willingness to compete
 competitor	the contestant you hope to defeat
 compilation	something that is compiled
 compile	to get or gather together
@@ -11542,18 +11949,22 @@ compiling	the act of compiling
 complacence	the feeling you have when you are satisfied with yourself
 complacency	the feeling you have when you are satisfied with yourself
 complacent	contented to a fault with oneself or one's actions
+complacently	in a self-satisfied manner
 complain	to express complaints, discontent, displeasure, or unhappiness
 complainant	a person who brings an action in a court of law
 complainer	a person given to excessive complaints and crying and whining
 complaining	expressing pain or dissatisfaction of resentment
 complaint	an often persistent bodily disorder or disease; a cause for complaining
+complaisance	a disposition or tendency to yield to the will of others
 complaisant	showing a cheerful willingness to do favors for others
 complect	to be interwoven or interconnected
 complected	interwoven
 complement	a word or phrase used to complete a grammatical construction; also to make complete or perfect; supply what is wanting or form the complement to
+complementary	either one of two chromatic colors that when mixed together give white or grey
 complete	having every necessary or normal part or component or step; also to come or bring to a finish or an end
 completed	successfully completed or brought to an end
 completely	to a complete degree or to the full or entire extent
+completeness	the state of being complete and entire; having everything that is needed
 completing	acting as or providing a complement
 completion	a successful forward pass in football
 complex	complicated in structure; consisting of interconnected parts; also a conceptual whole made up of complicated and related parts
@@ -11565,9 +11976,11 @@ compliance	acting according to certain accepted standards
 compliant	inclined to comply
 complicate	to make more complicated
 complicated	difficult to analyze or understand
+complication	the act or process of complicating
 complice	an associate; an accomplice
 complicity	guilt as an accomplice in a crime or offense
 compliment	a remark expressing praise and admiration; also to say something to someone that expresses praise
+complimentary	conveying or resembling a compliment
 compliments	a polite expression of desire for someone's welfare
 complin	last of the seven canonical hours just before retiring
 compline	last of the seven canonical hours just before retiring
@@ -11597,6 +12010,11 @@ compounded	combined into or constituting a chemical compound
 compounding	the act of combining things to form a new whole
 comprador	a kind of steward or agent
 comprehend	to get the meaning of something
+comprehended	fully understood or grasped
+comprehensible	capable of being comprehended or understood
+comprehension	an ability to understand the meaning or importance of something
+comprehensive	including all or everything; also an intensive examination testing a student's proficiency in some special field of knowledge
+comprehensively	in an all-inclusive manner
 compress	to make more compact by or as if by pressing; also a cloth pad or dressing applied firmly to some part of the body
 compressed	pressed tightly together
 compressing	applying pressure
@@ -11606,6 +12024,7 @@ comprint	to share in printing, of the former privilege shared with the Stationer
 comprisal	the act of comprising
 comprise	to be composed of
 compromise	a middle way between two extremes; also to make a compromise; arrive at a compromise
+compromising	making or willing to make concessions
 compt	account; reckoning; computation
 compter	a counter
 comptible	accountable; responsible; sensitive
@@ -11613,10 +12032,15 @@ compulse	to compel
 compulsed	compelled
 compulsion	an urge to do or say something that might be better left undone or unsaid
 compulsive	caused by or suggestive of psychological compulsion; also a person with a compulsive disposition; someone who feels compelled to do certain things
+compulsively	in a compulsive manner
+compulsiveness	the trait of acting compulsively
+compulsorily	in a manner that cannot be evaded
 compulsory	required by rule
 compunction	a feeling of deep regret
 computant	a calculator
 computation	the procedure of calculating; determining something by mathematical or logical methods
+computational	of or involving computation or computers
+computationally	with regard to computation
 compute	to make a mathematical calculation or computation
 computer	a machine for performing calculations automatically
 computing	the branch of engineering science that studies computable processes and structures
@@ -11632,6 +12056,7 @@ conarium	the pineal gland of the brain
 conation	the faculty of free agency, including desire and volition
 conatus	an effort; an impulse
 concatenate	to combine two strings to form a single one
+concatenation	the state of being linked together as in a chain; union in a linked series
 concause	a co-operating cause
 concave	curving inward
 concavely	in a concave way
@@ -11651,11 +12076,16 @@ conceiver	someone who creates new things
 concent	a harmony or concord of sounds; concert of voices
 concenter	to bring into focus or alignment; to converge or cause to converge; of ideas or emotions
 concentrate	to make denser, stronger, or purer
+concentrated	gathered together or made less diffuse
+concentration	the strength of a solution; number of molecules of a substance in a given volume
 concentre	to bring into focus or alignment; to converge or cause to converge; of ideas or emotions
 concentric	having a common center
+concentrically	in a concentric manner
 concept	an abstract or general idea inferred or derived from specific instances
 conception	an abstract or general idea inferred or derived from specific instances
 conceptual	being or characterized by concepts or their formation
+conceptualize	to have the idea for
+conceptually	in a conceptual manner
 conceptus	an animal organism in the early stages of growth and differentiation that in higher forms merge …
 concern	to be relevant to; also something that interests you because it is important or affects you
 concerned	feeling or showing worry or solicitude
@@ -11664,6 +12094,7 @@ concerted	involving the joint activity of two or more
 concertina	coiled barbed wire used as an obstacle; also to collapse like a concertina
 concerto	a composition for orchestra and a soloist
 concession	a contract granting the right to operate a subsidiary business
+concessionaire	someone who holds or operates a concession
 concetto	an ingenious turn of expression; a conceit
 conch	any of various edible tropical marine gastropods of the genus Strombus having a brightly-colored spiral …
 concha	a structure that resembles a shell in shape
@@ -11672,7 +12103,9 @@ conchoid	a plane curve invented to solve the problem of trisecting a plane angle
 concierge	a French caretaker of apartments or a hotel
 conciliar	pertaining to a council
 conciliate	to cause to be more favorably inclined; gain the good will of
+conciliation	the state of manifesting goodwill and cooperation after being reconciled
 conciliator	someone who tries to bring peace
+conciliatory	making or willing to make concessions
 concise	expressing much in few words
 concisely	in a concise manner; in a few words
 conciseness	terseness and economy in writing and speaking achieved by expressing a great deal in just a few words
@@ -11683,6 +12116,7 @@ concluded	having come or been brought to a conclusion
 concluding	occurring at or forming an end or termination
 conclusion	a position or opinion or judgment reached after consideration
 conclusive	forming an end or termination; especially putting an end to doubt or question
+conclusively	in a conclusive way
 concoct	to make a concoction by mixing
 concoction	any foodstuff made by combining different ingredients
 concomitant	an event or situation that happens at the same time as or in connection with another
@@ -11701,26 +12135,35 @@ concur	to be in accord; be in agreement
 concurrence	agreement of results or opinions
 concurrency	agreement of results or opinions
 concurrent	occurring or operating at the same time
+concurrently	overlapping in duration
 concurring	being of the same opinion
 concuss	to shake violently
 concussion	injury to the brain caused by a blow; usually resulting in loss of consciousness
 concyclic	lying on the circumference of one circle
 cond	to con, as a ship
 condemn	to express strong disapproval of
+condemnation	an expression of strong disapproval; pronouncing as wrong or morally culpable
+condemnatory	containing or imposing condemnation or censure
 condemning	containing or imposing condemnation or censure
+condensation	an unconscious process whereby two ideas or images combine into a single symbol; especially in dreams
 condense	to undergo condensation; change from a gaseous to a liquid state and fall in drops
 condenser	an electrical device characterized by its capacity to store an electric charge
 condensing	the act of increasing the density of something
 conder	one who watches shoals of fish; a balker
 condescend	to behave in a patronizing and condescending manner
+condescending	characteristic of those who treat others with condescension
+condescendingly	with condescension; in a patronizing manner
+condescension	the trait of displaying arrogance by patronizing those considered inferior
 condiddle	to steal
 condign	fitting or appropriate and deserved; used especially of punishment
 condignly	according to merit
 condiment	a preparation to enhance flavor or enjoyment
 condition	a state at a particular time; also to establish a conditioned response
 conditional	qualified by reservations
+conditionally	subject to a condition
 conditioned	established by conditioning or learning
 conditioner	exercise that conditions the body
+conditioning	a learning process in which an organism's behavior becomes dependent on the occurrence of a stimulus …
 conditions	the prevailing context that influences the performance or the outcome of a process
 condo	one of the dwelling units in a condominium
 condole	to express one's sympathetic grief, on the occasion of someone's death
@@ -11734,6 +12177,7 @@ conduct	to direct the course of; manage or control; also manner of acting or con
 conducting	the way of administering a business
 conduction	the transmission of heat or electricity or sound
 conductive	having the quality or power of conducting heat or electricity or sound; exhibiting conductivity
+conductivity	the transmission of heat or electricity or sound
 conductor	the person who leads a musical group
 conduit	a passage through which water or electric wires can pass
 condylar	of or relating to or resembling a condyle
@@ -11748,8 +12192,11 @@ coney	black-spotted usually dusky-colored fish with reddish fins
 confab	an informal conversation; also to talk socially without exchanging too much information
 confect	a rich sweet made of flavored sugar and often combined with fruit or nuts
 confection	a food rich in sugar; also to make into a confection
+confectioner	someone who makes candies and other sweets
+confectionery	candy and other sweets considered collectively
 confederacy	a union of political organizations
 confederate	to form a group or unite; also someone who assists in a plot
+confederation	the state of being allied or confederated
 confer	to have a conference in order to talk something over
 conferee	a person on whom something is bestowed
 conference	a prearranged meeting for consultation or exchange of information or discussion
@@ -11761,6 +12208,7 @@ conferva	any of various algae of the genus Tribonema
 confess	to confess to a punishable or reprehensible deed, usually under pressure
 confessedly	as acknowledged
 confession	an admission of misdeeds or faults
+confessional	a booth where a priest sits to hear confessions
 confessor	a priest who hears confession and gives absolution
 confest	admitted; avowed; evident
 confetti	small pieces or streamers of colored paper that are thrown around on festive occasions
@@ -11769,8 +12217,12 @@ confidante	a female confidant
 confide	to reveal in private; tell confidentially
 confidence	freedom from doubt; belief in yourself and your abilities
 confident	having or marked by confidence or assurance
+confidential	entrusted with private information and the confidence of another
+confidentiality	the state of being secret
+confidentially	in a confidential manner
 confidently	with confidence; in a confident manner
 confiding	willing to entrust personal matters
+configuration	an arrangement of parts or elements
 configure	to set up for a particular purpose
 configured	organized so as to give configuration to
 confine	to place limits on
@@ -11779,14 +12231,18 @@ confinement	concluding state of pregnancy; from the onset of contractions to the
 confines	a bounded scope
 confining	restricting the scope or freedom of action
 confirm	to establish or strengthen as with new evidence or facts
+confirmation	additional proof that something that was believed is correct
+confirmatory	serving to support or corroborate
 confirmed	of persons; not subject to change
 confirmee	one to whom anything is confirmed
 confirming	indicating existence or presence of a suspected condition or pathogen
 confiscate	to take temporary possession of as a security, by legal authority; also surrendered as a penalty
+confiscation	seizure by the government
 confit	a piece of meat cooked slowly in its own fat
 confiteor	a form of prayer or confession used in the Latin Church
 confiture	preserved or candied fruit
 confix	to fix firmly
+conflagration	a very intense and uncontrolled fire
 conflate	to mix together different elements
 conflict	an open clash between two opposing groups
 conflicting	in disagreement
@@ -11796,6 +12252,7 @@ conflux	a flowing together
 confocal	having the same foci
 conform	to be similar, be in line with
 conformance	correspondence in form or appearance
+conformation	a symmetrical arrangement of the parts of a thing
 conforming	adhering to established customs or doctrines
 conformist	someone who conforms to established standards of conduct; also marked by convention and conformity to customs or rules or styles
 conformity	correspondence in form or appearance
@@ -11804,6 +12261,8 @@ confounded	perplexed by many conflicting situations or statements; filled with b
 confounding	that confounds or contradicts or confuses
 confrere	a person who is member of one's class or profession
 confront	to oppose, as in hostility or a competition
+confrontation	a bold challenge
+confrontational	of or relating to confrontation
 confuse	to mistake one thing for another
 confused	perplexed by many conflicting situations or statements; filled with bewilderment
 confusedly	in a confused manner
@@ -11819,6 +12278,7 @@ congealed	congealed into jelly; solidified by cooling
 congee	a Chinese rice gruel eaten for breakfast; also to depart after obtaining formal permission
 congener	a minor chemical constituent that gives a wine or liquor its distinctive character
 congenial	suitable to your needs
+congeniality	compatibility between persons
 congenially	in a congenial manner
 congenital	present at birth but not necessarily hereditary; acquired during fetal development
 conger	large dark-colored scaleless marine eel found in temperate and tropical coastal waters
@@ -11830,14 +12290,26 @@ congestive	relating to or affected by an abnormal collection of blood or other f
 congiary	a gift to the Roman people or soldiery, originally in corn, oil
 congius	a British imperial capacity measure equal to 4 quarts or 4.545 liters
 conglobe	to assume a globular shape
+conglomerate	a composite rock made up of particles of varying size; also to collect or gather
+conglomeration	a rounded spherical form
 congo	black tea grown in China
 congou	black tea grown in China
+congratulate	to say something to someone that expresses praise
+congratulation	the act of acknowledging that someone has an occasion for celebration
+congratulations	an expression of approval and commendation
+congratulatory	expressive of sympathetic pleasure or joy on account of someone's success or good fortune
 congree	to agree together; to accord
 congreet	to salute mutually
 congregate	to come together, usually for a purpose
+congregating	the act of congregating
+congregation	a group of people who adhere to a common faith and habitually attend a given church
+congregational	relating to or conducted or participated in by a congregation
 congress	a meeting of elected or appointed representatives
+congressional	of or relating to congress
 congressman	a member of the United States House of Representatives
 congressmen	>congressman
+congresswoman	a member of the United States House of Representatives
+congresswomen	>congresswoman
 congrue	to agree
 congruence	the quality of agreeing; being suitable and appropriate
 congruent	corresponding in character or kind
@@ -11869,6 +12341,7 @@ conjugation	the state of being joined together
 conjunct	progressing melodically by intervals of a second
 conjunction	the temporal property of two things happening at the same time
 conjunctive	an uninflected function word that serves to conjoin words or phrases or clauses or sentences
+conjunctivitis	inflammation of the conjunctiva of the eye
 conjuncture	a critical combination of events or circumstances
 conjure	to summon into action or bring into existence, often as if by magic
 conjurer	someone who performs magic tricks to amuse an audience
@@ -11889,6 +12362,7 @@ connected	being joined in close association
 connecter	an instrumentality that connects
 connection	a relation between things or events
 connective	connecting or tending to connect; also an uninflected function word that serves to conjoin words or phrases or clauses or sentences
+connectivity	the property of being connected or the degree to which something has connections
 connector	an instrumentality that connects
 connexion	a connecting shape
 connexive	binding together
@@ -11912,28 +12386,46 @@ conquering	the act of conquering
 conqueror	someone who is victorious by force of arms
 conquest	the act of conquering
 conquistador	an adventurer
+consanguinity	related by blood
 conscience	motivation deriving logically from ethical or moral principles that govern a person's thoughts …
 conscient	conscious
+conscientious	characterized by extreme care and great effort
+conscientiously	with extreme conscientiousness
 conscious	intentionally conceived
 consciously	with awareness
+consciousness	an alert cognitive state in which you are aware of yourself and your situation
 conscribe	to enlist by conscription
 conscript	to enroll into service compulsorily; also someone who is drafted into military service
+conscription	compulsory military service
 consecrate	to appoint to a clerical posts; also solemnly dedicated to or set apart for a high or sacred purpose
 consecrated	solemnly dedicated to or set apart for a high or sacred purpose
+consecration	a solemn commitment of your life or your time to some cherished purpose
 consecutive	one after the other; also in a consecutive manner
+consecutively	in a consecutive manner
 consensual	existing by consent
 consensus	agreement in the judgment or opinion reached by a group as a whole
 consent	permission to do something; also to give an affirmative reply to; respond favorably to
 consenting	having given consent
 consequence	a phenomenon that follows and is caused by some previous phenomenon
 consequent	occurring with or following as a consequence
+consequential	having important issues or results
 consequently	because of the reason given
+conservation	an occurrence of improvement by virtue of preventing loss or injury or other change
+conservationist	someone who works to protect the environment from destruction or pollution
+conservatism	a political or theological orientation advocating the preservation of the best in society and opposing …
+conservative	resistant to change, particularly in relation to politics or religion; also a person who is reluctant to accept changes and new ideas
+conservatively	in a conservative manner
 conservator	the custodian of a collection
+conservatory	the faculty and students of a school specializing in one of the fine arts
 conserve	fruit preserved by cooking with sugar; also to keep constant through physical or chemical reactions or evolutionary change
 conserved	protected from harm or loss
 conserves	fruit preserved by cooking with sugar
 consider	to deem to be
+considerable	large or relatively large in number or amount or extent or degree
+considerably	to a great extent or degree
 considerate	showing concern for the rights and feelings of others
+considerately	in a considerate manner
+consideration	the process of giving careful thought to something
 considered	carefully weighed
 consign	to commit forever; commit irrevocably
 consignee	the person to whom merchandise is delivered over
@@ -11943,11 +12435,14 @@ consignor	the person who delivers over or commits merchandise
 consist	to originate
 consistency	the property of holding together and retaining its shape
 consistent	in agreement or consistent or reliable
+consistently	in a systematic or consistent manner
 consol	a consolidated annuity
 consolate	to console
 consolation	the comfort you feel when consoled in times of disappointment
 console	to give moral or emotional strength to; also a small table fixed to a wall or designed to stand against a wall
 consolidate	to unite into one
+consolidated	joined together into a whole
+consolidation	combining into a solid mass
 consoling	affording comfort or solace
 consomme	clear soup usually of beef or veal or chicken
 consonance	the repetition of consonants especially at the ends of words
@@ -11956,27 +12451,42 @@ consonous	harmonious
 consort	to keep company with; hang out with; also the husband or wife of a reigning monarch
 consortium	an association of companies for some definite purpose
 conspicuous	obvious to the eye or mind
+conspicuously	in a manner tending to attract attention
 conspiracy	a secret agreement between two or more people to perform an unlawful act
 conspirator	a member of a conspiracy
+conspiratorial	relating to or characteristic of conspiracy or conspirators
 conspire	to engage in plotting or enter into a conspiracy, swear together
 constable	a lawman with less authority and jurisdiction than a sheriff
 constancy	the quality of being enduring and free from change or variation
 constant	unvarying in nature; also a quantity that does not vary
 constantly	without variation or change, in every case
 constate	to ascertain; to verify; to establish; to prove
+constellation	an arrangement of parts or elements
+consternation	fear resulting from the awareness of danger
 constipate	to impede with a clog or as if with a clog
 constipated	have difficult or incomplete or infrequent evacuation of the bowels
+constipation	irregular and infrequent or difficult evacuation of the bowels
+constituency	the body of voters who elect a representative for their area
 constituent	an artifact that is one of the individual parts of which a composite entity is made up
 constitute	to form or compose
 constituted	brought about or set up or accepted; especially long established
+constitution	law determining the fundamental political principles of a government
+constitutional	a regular walk taken as a form of exercise; also of benefit to or intended to benefit your physical makeup
 constrain	to compel to behave in a certain way
 constrained	lacking spontaneity; not natural
+constraining	restricting the scope or freedom of action
 constraint	the state of being physically constrained
 constrict	to squeeze or press together
 constricted	especially tense; especially in some dialects
+constricting	tending to constrict freedom
+constriction	a narrowing that reduces the flow through a channel
+constrictive	tending to constrict freedom
 constrictor	any of various large nonvenomous snakes that kill their prey by crushing it in its coils
 construal	an interpretation of the meaning of something; the act of construing
 construct	to make by combining materials and parts
+construction	the act of constructing something
+constructive	constructing or tending to construct or improve or promote development
+constructively	in a constructive manner
 constructor	someone who contracts for and supervises construction
 construe	to make sense of; assign a meaning to
 consul	a diplomat appointed by a government to protect its commercial interests and help its citizens …
@@ -11987,6 +12497,8 @@ consult	to get or ask advice from
 consulta	a meeting of council
 consultancy	the practice of giving expert advice within a particular field
 consultant	an expert who gives advice
+consultation	a conference
+consultative	giving advice
 consultee	the person consulted
 consumable	may be used up
 consume	to eat up completely, as with great appetite
@@ -11995,6 +12507,7 @@ consumerism	the theory that an increasing consumption of goods is economically b
 consuming	very strong; urgently felt
 consummate	to make perfect; bring to perfection; also having or revealing supreme mastery or skill
 consummated	brought to completion
+consummation	the act of bringing to completion or fruition
 consumption	the process of taking food into the body through the mouth
 consumptive	tending to consume or use often wastefully; also a person with pulmonary tuberculosis
 contact	close interaction; also to be in or establish communication with
@@ -12010,6 +12523,9 @@ container	any object that can be used to hold things
 containment	a policy of creating strategic alliances in order to check the expansion of a hostile power or ideology …
 contaminant	a substance that contaminates
 contaminate	to make impure
+contaminated	corrupted by contact or association
+contaminating	spreading pollution or contamination; especially radioactive contamination
+contamination	the state of being contaminated
 contango	a percentage paid by the buyer to the seller of stock for keeping back its delivery to the next …
 conte	a short narrative or tale, esp
 conteck	another form of CONTEST: an occasion on which a winner is selected from among two or more contestants
@@ -12017,12 +12533,22 @@ contemn	to look down on with disdain
 contemner	one who contemns; a despiser; a scorner
 contemper	to blend together, to qualify by mixture; to adapt to anything
 contemplate	to look at thoughtfully; observe deep in thought
+contemplation	a long and thoughtful observation
+contemplative	deeply or seriously thoughtful; also a person devoted to the contemplative life
+contemporaneous	occurring in the same period of time
+contemporaries	all the people living at the same time or of approximately the same age
+contemporary	characteristic of the present; also a person of nearly the same age as another
 contempt	lack of respect accompanied by a feeling of intense dislike
+contemptible	deserving of contempt or scorn
+contemptibly	in a manner deserving contempt
+contemptuous	expressing extreme contempt
+contemptuously	without respect; in a disdainful manner
 contend	to maintain or assert
 contender	the contestant you hope to defeat
 content	everything that is included in a collection and that is held or included in something
 contented	satisfied or showing satisfaction with things as they are
 contentedly	with equanimity
+contentedness	the state of being contented with your situation in life
 contention	a point asserted as part of an argument
 contentious	inclined or showing an inclination to dispute or disagree, even to engage in law suits
 contently	in a contented manner
@@ -12046,12 +12572,14 @@ continua	>continuum
 continual	recurring regularly or frequently in a prolonged and closely spaced series
 continually	seemingly without interruption
 continuance	the act of continuing an activity without interruption
+continuation	the act of continuing an activity without interruption
 continue	to continue a certain state, condition, or activity
 continued	without stop or interruption
 continuing	remaining in force or being carried on without letup
 continuity	uninterrupted connection or union
 continuo	a bass part written out in full and accompanied by numbers to indicate the chords to be played
 continuous	continuing in time or space without interruption
+continuously	at every point
 continuum	a continuous nonspatial whole or extent or succession in which no part or portion is distinct …
 contline	in the stowage of casks the space between them
 conto	1 conto equals 1,000 escudos in Portugal
@@ -12059,9 +12587,12 @@ contorno	contour or outline
 contort	to twist and press out of shape
 contorted	twisted
 contortion	the act of twisting or deforming the shape of something
+contortionist	an acrobat able to twist into unusual positions
 contour	a line drawn on a map connecting points of equal height; also to form the contours of
 contra	and prep
 contraband	distributed or sold illicitly; also goods whose importation or exportation or possession is prohibited by law
+contraception	birth control by the use of devices or drugs or surgery
+contraceptive	an agent or device intended to prevent conception; also capable of preventing conception or impregnation
 contract	a binding agreement between two or more persons that is enforceable by law
 contracted	reduced in size or pulled together
 contractile	capable of contracting or being contracted
@@ -12069,20 +12600,30 @@ contracting	becoming infected
 contraction	a shortening or tensing of a part or organ
 contractor	someone who contracts to build things
 contractual	relating to or part of a binding legal agreement
+contractually	by virtue of a contract
 contradict	to be in contradiction with
+contradiction	opposition between two conflicting forces or ideas
+contradictory	of words or propositions so related that both cannot be true and both cannot be false
 contrail	an artificial cloud created by an aircraft
 contralto	a woman singer having a contralto voice; also of or being the lowest female voice
 contraption	a device or control that is very useful for a particular job
+contrapuntal	relating to or characteristic of or according to the rules of counterpoint
 contrarily	in a contrary disobedient manner
+contrariness	deliberate and stubborn unruliness and resistance to guidance or discipline
+contrariwise	in a contrary disobedient manner
 contrary	very opposed in nature or character or purpose; also a relation of direct opposition
 contrast	the opposition or dissimilarity of things that are compared; also to put in opposition to show or emphasize differences
 contrasting	strikingly different; tending to contrast
 contrasty	having sharp differences between black and white
 contrate	having cogs or teeth arranged in a manner contrary to the usual one, or projecting parallel to the axis
 contravene	to go against, as of rules and laws
+contravention	coming into conflict with
 contretemps	an awkward clash
 contribute	to bestow a quality on
+contributing	tending to bring about; being partly responsible for
+contribution	the effort contributed by a person in bringing about a result
 contributor	someone who contributes a sum of money
+contributory	tending to bring about; being partly responsible for
 contrist	to sadden
 contrite	feeling or expressing pain or sorrow for sins or offenses
 contritely	in a rueful manner
@@ -12092,8 +12633,11 @@ contrive	to make or work out a plan for; devise
 contrived	showing effects of planning or manipulation
 contriver	a person who makes plans
 control	to exercise authoritative control or power over; also power to direct or determine
+controversial	marked by or capable of arousing controversy
+controversially	involving controversy
 controversy	a contentious speech act; a dispute where there is strong disagreement
 controvert	to be resistant to
+contumacious	wilfully obstinate; stubbornly disobedient
 contumacy	willful refusal to appear before a court or comply with a court order
 contumely	a rude expression intended to offend or hurt
 contund	to bruise or pound
@@ -12105,21 +12649,30 @@ conurbation	an aggregation or continuous network of urban communities
 conure	an American parrakeet of the genus Conurus
 conus	a cone
 convalesce	to get over an illness or shock
+convalescence	gradual healing after sickness or injury
+convalescent	a person who is recovering from illness; also returning to health after illness or debility
 convect	to circulate hot air by convection
 convection	the transfer of heat through a fluid caused by molecular motion
 convector	a space heater that transfers heat to the surrounding air by convection
 convene	to meet formally
 convener	the member of a group whose duty it is to convene meetings
 convenience	the state of being suitable or opportune
+conveniences	things that make you comfortable and at ease
 convenient	suited to your comfort or purpose or needs
+conveniently	in a convenient manner
 convening	the act of convening
 convent	a religious residence especially for nuns
 convention	a large formal assembly
+conventional	following accepted customs and proprieties
+conventionality	conformity with conventional thought and behavior
+conventionally	in a conventional manner
 converge	to be adjacent or come together
 convergence	the occurrence of two or more things coming together
 convergent	tending to come together from different directions
 converging	the act of converging
 conversant	well informed about or knowing thoroughly
+conversation	the use of speech for informal exchange of views or ideas or information etc
+conversational	characteristic of informal spoken language or conversation
 converse	to carry on a conversation; also a proposition obtained by conversion
 conversely	with the terms of the relation reversed
 conversion	an event that results in a transformation
@@ -12140,8 +12693,10 @@ conviction	an unshakable belief in something without need for proof or evidence
 convince	to make agree, understand, or realize the truth or validity of something
 convinced	persuaded of; very sure
 convincing	causing one to believe the truth of something
+convincingly	in a convincing manner
 convive	to feast together
 convivial	occupied with or fond of the pleasures of good company
+conviviality	a jovial nature
 convo	a conversation, in slang
 convocate	to convoke; to call together
 convocation	a group gathered in response to a summons
@@ -12154,6 +12709,7 @@ convoy	a procession of land vehicles traveling together; also to escort in trans
 convulse	to make someone convulse with laughter
 convulsion	a sudden uncontrollable attack
 convulsive	affected by involuntary jerky muscular contractions; resembling a spasm
+convulsively	with convulsions, in a convulsive way
 cony	any of several small ungulate mammals of Africa and Asia with rodent-like incisors and feet …
 coo	the sound made by a pigeon; also to speak softly or lovingly
 cooccur	to go with, fall together
@@ -12201,10 +12757,13 @@ cooperage	the work or workshop of a cooper; the sum paid for a cooper's work
 cooperate	to work together on a common enterprise of project
 cooperation	joint operation or action
 cooperative	involving the joint activity of two or more; also a jointly owned commercial enterprise that produces and distributes goods and services and is run …
+cooperatively	in close cooperation
 coopery	the business of a cooper
 coopt	to elect into any body by the votes of its members
 coordinate	to bring order and organization to; also a number that identifies a position relative to an axis
 coordinated	operating as a unit
+coordinating	serving to connect two grammatical constituents of identical construction
+coordination	the skillful and effective interaction of movements
 coordinator	someone whose task is to see that work goes harmoniously
 coost	kust, a Scotch form of CAST
 coot	slate-black slow-flying birds somewhat resembling ducks
@@ -12324,6 +12883,7 @@ coregent	a joint-regent
 coreless	without core; pithless; hollow
 coreopsis	any of numerous plants of the genus Coreopsis having a profusion of showy usually yellow daisylike …
 corer	a device for removing the core from apples
+corespondent	the codefendant charged with adultery with the estranged spouse in a divorce proceeding
 corf	another form of CORB: an iron basket used in raising coal
 corgi	either of two Welsh breeds of long-bodied short-legged dogs with erect ears and a fox-like head
 coriander	Old World herb with aromatic leaves and seed resembling parsley
@@ -12448,12 +13008,18 @@ correlated	mutually related
 correlation	a reciprocal relation between two or more things
 correlative	either of two or more related or complementary variables; also mutually related
 correspond	to be compatible, similar or consistent; coincide in their characteristics
+correspondence	communication by the exchange of letters
+correspondent	someone who communicates by means of letters; also similar or equivalent in some respects though otherwise dissimilar
+corresponding	accompanying
+correspondingly	in a corresponding manner
 corrida	a Spanish or Portuguese or Latin American spectacle
 corridor	an enclosed passageway; rooms usually open onto it
 corrie	a steep-walled semicircular basin in a mountain; may contain a lake
 corrigent	corrective
 corrival	a fellow-rival; a competitor; an equal
 corroborate	to establish or strengthen as with new evidence or facts
+corroboration	confirmation that some fact or statement is true through the use of documentary evidence
+corroborative	serving to support or corroborate
 corrode	to cause to deteriorate due to the action of water, air, or an acid
 corroded	eaten away as by acid or oxidation
 corrodent	having the power of corroding
@@ -12529,6 +13095,8 @@ cosine	ratio of the adjacent side to the hypotenuse of a right-angled triangle
 cosiness	a state of warm snug comfort
 cosmea	any of various mostly Mexican herbs of the genus Cosmos having radiate heads of variously colored …
 cosmetic	a toiletry designed to beautify the body; also serving an esthetic rather than a useful purpose
+cosmetically	for cosmetic purposes to improve appearance
+cosmetologist	an expert in the use of cosmetics
 cosmetology	the practice of beautifying the face and hair and skin
 cosmic	of or from or pertaining to or characteristic of the cosmos or universe
 cosmical	cosmic; happening at sunrise; rising with the sun
@@ -12540,9 +13108,11 @@ cosmocrat	ruler of the world
 cosmogeny	the branch of astrophysics that studies the origin and evolution and structure of the universe
 cosmogony	the branch of astrophysics that studies the origin and evolution and structure of the universe
 cosmoline	a substance obtained from the residues of the distillation of petroleum, essentially the same …
+cosmological	pertaining to the branch of astronomy dealing with the origin and history and structure and dynamics …
 cosmologist	an astronomer who studies the evolution and space-time relations of the universe
 cosmology	the metaphysical study of the origin and nature of the universe
 cosmonaut	a person trained to travel in a spacecraft
+cosmopolitan	a sophisticated person who has travelled in many countries; also growing or occurring in many parts of the world
 cosmorama	a view, or a series of views, of different parts of the world
 cosmos	everything that exists anywhere
 cosmotron	a large proton synchrotron; uses frequency modulation of an electric field to accelerate protons
@@ -12634,6 +13204,8 @@ council	a body serving in an administrative capacity
 councilman	a man who is a council member
 councilmen	>councilman
 councilor	a member of a council
+councilwoman	a woman who is a council member
+councilwomen	>councilwoman
 counsel	a lawyer who pleads cases in court; also to give advice to
 counseling	something that provides direction or advice as to a decision or course of action
 counselor	someone who gives advice about problems
@@ -12643,13 +13215,25 @@ countdown	counting backward from an arbitrary number to indicate the time remain
 countenance	the appearance conveyed by a person's face
 counter	table consisting of a horizontal surface over which business is transacted
 counteract	to act in opposition to
+counteraction	action intended to nullify the effects of some previous action
+counterattack	an attack by a defending force against an attacking enemy force in order to regain lost ground or cut …
+counterbalance	a weight that balances another weight; also to adjust for
+counterbalanced	brought into equipoise by means of a weight or force that offsets another
+counterclaim	a claim filed in opposition to another claim in a legal action; also to set up a claim in opposition to a previous claim
+counterculture	a culture with lifestyles and values opposed to those of the established culture
+counterexample	refutation by example
 counterfeit	a copy that is represented as the original; also to make a copy of with the intent to deceive
+counterfeiter	someone who makes copies illegally
 countermand	a contrary command cancelling or reversing a previous command; also to cancel officially
+counteroffer	an offer made by someone who has rejected a prior offer
 counterpane	decorative cover for a bed
 counterpart	a person or thing having the same function or characteristics as another
+counterpoint	a musical form involving the simultaneous sound of two or more melodies
 countersign	a secret word or phrase known only to a restricted group; also to add one's signature to after another's to attest authenticity
 countersink	a hole with the top part enlarged so that a screw or bolt will fit into it and lie below the surface
 countersunk	chamfered at the top
+countertenor	a male singer with a voice above that of a tenor; also of or being the highest male voice; having a range above that of tenor
+counterweight	a weight that balances another weight; also to constitute a counterweight or counterbalance to
 countess	female equivalent of a count or earl
 counting	the act of counting; reciting numbers in ascending order
 countless	too numerous to be counted
@@ -12658,6 +13242,8 @@ country	a politically organized body of people under a single government
 countryman	a man from your own country
 countrymen	>countryman
 countryside	rural regions
+countrywoman	a woman who lives in the country and has country ways
+countrywomen	>countrywoman
 countship	a count's dignity or domain (also used as a title
 county	a region created by territorial division for the purpose of local government
 coup	a sudden and decisive change of government illegally or by force
@@ -12672,6 +13258,7 @@ coupon	a negotiable certificate that can be detached and redeemed as needed
 coupure	an entrenchment made by the besieged behind a breach; a passage cut to facilitate sallies
 courage	a quality of spirit that enables you to face danger or pain without showing fear
 courageous	possessing or displaying courage; able to face and deal with danger or fear without flinching
+courageously	in a courageous manner
 courant	in a running attitude
 courante	a court dance of the 16th century; consisted of short advances and retreats
 couranto	a sprightly dance; a coranto; a courant
@@ -12687,6 +13274,7 @@ coursing	hunting with dogs that are trained to chase game by sight instead of by
 court	an assembly to conduct judicial business; also to make amorous advances towards
 courteous	exhibiting courtesy and politeness
 courteously	in a polite manner
+courteousness	kurt'-
 courtesan	a woman who cohabits with an important man
 courtesy	a courteous or respectful or considerate act
 courthouse	a government building that houses the offices of a county government
@@ -12740,6 +13328,7 @@ coveted	greatly desired
 covetise	covetousness; ardent desire
 covetous	showing extreme cupidity; painfully desirous of another's advantages
 covetously	with jealousy; in an envious manner
+covetousness	an envious eagerness to possess something
 covey	a small collection of people
 covin	a compact; a conspiracy
 covinous	deceitful
@@ -12748,6 +13337,7 @@ cowage	pods of the cowage plant or the stinging hairs covering them
 cowan	a mason who never served an apprenticeship; one who tries to enter a mason's lodge
 coward	a person who shows fear or timidity
 cowardice	the trait of lacking courage
+cowardliness	the trait of lacking courage
 cowardly	lacking courage; ignobly timid and faint-hearted
 cowbane	the water-hemlock, often destructive to cattle
 cowbell	a bell hung around the neck of cow so that the cow can be easily located
@@ -12849,6 +13439,7 @@ craftily	in an artful manner
 craftiness	shrewdness as demonstrated by being skilled in deception
 craftless	free from craft
 craftsman	a professional whose work is consistently of high quality
+craftsmanship	skill in an occupation or trade
 craftsmen	>craftsman
 crafty	marked by skill in deception
 crag	a steep rugged rock or cliff
@@ -12972,6 +13563,7 @@ creation	the human act of creating
 creationism	the literal belief in the account of Creation given in the Book of Genesis
 creative	having the ability or power to create
 creatively	in a creative manner
+creativeness	the ability to create
 creativity	the ability to create
 creator	a person who grows or makes or invents things
 creatress	she who creates
@@ -13096,6 +13688,7 @@ criminally	in a shameful manner
 criminate	to bring an accusation against; level a charge against
 crimine	an ejaculation of surprise or impatience
 crimini	an ejaculation of surprise or impatience
+criminologist	a specialist in criminology
 criminology	the scientific study of crime and criminal behavior and law enforcement
 criminous	criminal
 crimp	an angular or rounded shape made by folding; also to make ridges into by pinching together
@@ -13134,6 +13727,7 @@ crispness	a pleasing firmness and freshness
 crispy	tender and brittle
 crissal	pertaining to the crissum
 crisscross	to cross in a pattern, often random; also a marking that consists of lines that cross each other
+crisscrossed	marked with crossing lines
 crissum	that part of a bird, or the feathers, surrounding the cloacal opening; the under tail coverts
 crista	a crest
 cristate	crested
@@ -13211,6 +13805,7 @@ crossbones	two crossed bones used as a symbol danger or death
 crossbow	a bow fixed transversely on a wooden stock grooved to direct the arrow
 crossbred	bred from parents of different varieties or species
 crossbreed	an organism that is the offspring of genetically dissimilar parents or stock
+crossbreeding	the act of mixing different species or varieties of animals or plants and thus to produce hybrids
 crosscut	a diagonal path; also to cut using a diagonal line
 crosse	a long racket with a triangular frame; used in playing lacrosse
 crossed	placed crosswise
@@ -13376,10 +13971,16 @@ cryptical	of an obscure nature
 cryptically	in a cryptic manner
 cryptogam	formerly recognized taxonomic group including all flowerless and seedless plants that reproduce by means …
 cryptogram	a piece of writing in code or cipher
+cryptographer	decoder skilled in the analysis of codes and cryptograms
+cryptography	the science of analyzing and deciphering codes and ciphers and cryptograms
 cryptonym	a secret name
 crystal	a solid formed by the solidification of a chemical and having a highly regular atomic structure
 crystalline	consisting of or containing or of the nature of crystals
+crystallization	the formation of crystals
 crystallize	to cause to take on a definite and clear shape
+crystallized	having become fixed and definite in form
+crystallizing	the formation of crystals
+crystallography	the branch of science that studies the formation and structure of crystals
 ctene	a locomotor organ consisting of a row of strong cilia whose bases are fused
 ctenidium	comb-like respiratory structure serving as the gill of certain mollusks
 ctenoid	resembling a comb; having projections like the teeth of a comb
@@ -13699,6 +14300,7 @@ customarily	by custom; according to common practice
 customary	in accordance with convention or custom
 customer	someone who pays for goods or services
 customise	to make to specifications
+customization	changing something to suit you
 customize	to make to specifications
 customs	money collected under a tariff
 custos	one who has care, esp
@@ -13914,6 +14516,7 @@ dagger	a short knife with a pointed blade used for piercing or stabbing
 daggle	to trail, so as to wet or befoul; to make wet and limp; to moisten
 daglock	a dirty or clotted lock of wool on a sheep; a taglock
 dagoba	in Ceylon, a dome-like structure of solid masonry, containing relics of a Buddhist saint
+daguerreotype	a photograph made by an early photographic process
 dah	the longer of the two telegraphic signals used in Morse code
 dahabeah	a nile boat
 dahabeeah	a Nile-boat with oars, one or two masts, and lateen sails
@@ -14131,6 +14734,7 @@ daunted	caused to show discomposure
 daunting	discouraging through fear
 dauntless	invulnerable to fear or intimidation
 dauntlessly	without fear
+dauntlessness	resolute courageousness
 daunton	to subdue; to dare
 dauphin	formerly, the eldest son of the King of France and direct heir to the throne
 dauphine	the title of the wife of the dauphin
@@ -14274,6 +14878,8 @@ debenture	the ability of a customer to obtain goods or services before payment, 
 debile	lacking bodily or muscular strength or vitality
 debilitate	to make weak
 debilitated	lacking energy or vitality
+debilitating	impairing the strength and vitality
+debilitation	serious weakening and loss of energy
 debility	the state of being weak in health or body
 debit	an accounting entry acknowledging sums that are owing; also to enter as debit
 debitor	a person who owes a creditor; someone who has the obligation of paying a debt
@@ -14308,6 +14914,7 @@ decadence	the state of being degenerate in mental or moral qualities
 decadency	the state of being degenerate in mental or moral qualities
 decadent	luxuriously self-indulgent; also a person who has fallen into a decadent state
 decaf	coffee with the caffeine removed
+decaffeinate	to remove caffeine from
 decagon	a polygon with 10 sides and 10 angles
 decagonal	pertaining to a decagon; having ten sides
 decagram	10 grams
@@ -14327,6 +14934,7 @@ decantate	to decant
 decanter	a bottle with a stopper; for serving wine or water
 decapitate	to cut the head of
 decapitated	having had the head cut off
+decapitation	execution by cutting off the victim's head
 decapod	crustaceans characteristically having five pairs of locomotor appendages each joined to a segment …
 decapodal	DECA'PODOUS
 decastere	a measure of capacity, equal to ten steres, or ten cubic meters
@@ -14343,9 +14951,11 @@ decedent	someone who is no longer alive
 deceit	the quality of being fraudulent
 deceitful	intended to deceive
 deceitfully	in a corrupt and deceitful manner
+deceitfulness	the quality of being crafty
 deceive	to be false to; be dishonest with
 deceiver	someone who leads you to believe something that is not true
 decelerate	to lose velocity; move more slowly
+deceleration	a decrease in rate of change
 decemvir	one of ten magistrates who at one time had absolute power in ancient Rome
 decemvirs	or DECEMVIRI (d
 decency	the quality of conforming to standards of propriety and morality
@@ -14354,9 +14964,13 @@ decennial	consisting of or happening every ten years
 decennium	a period of 10 years
 decent	socially or conventionally correct; refined or virtuous; also in the right manner; correctly; suitably
 decently	in a decent manner
+decentralize	to make less central
+decentralized	withdrawn from a center or place of concentration
+decentralizing	tending away from a central point
 deception	a misleading falsehood
 deceptive	causing one to believe what is not true or fail to believe what is true
 deceptively	in a misleading way
+deceptiveness	the quality of being deceptive
 deceptory	tending to deceive
 decern	to perceive, discern, or decide
 decertify	to cause to be no longer approved or accepted
@@ -14385,10 +14999,12 @@ decime	a French coin, the tenth part of a franc, equal to about two cents
 decimeter	a metric unit of length equal to one tenth of a meter
 decimetre	a metric unit of length equal to one tenth of a meter
 decipher	to convert code into ordinary language
+decipherable	easily deciphered
 deciphered	converted from cryptic to intelligible language
 decision	the act of making up your mind about something
 decisive	determining or having the power to determine an outcome
 decisively	with firmness
+decisiveness	the trait of resoluteness as evidenced by firmness of character or purpose
 decisory	decisive
 deck	the floor of a ship; also a pack of cards
 deckchair	a light chair of spars and canvas, to be used on board ship
@@ -14408,6 +15024,7 @@ declare	to state emphatically and authoritatively
 declared	made known or openly avowed
 declarer	the bridge player in contract bridge who wins the bidding and can declare which suit is to be trumps
 declass	to remove from a class; to separate or degrade from one's class
+declassified	having had security classification removed
 declassify	to lift the restriction on and make available again
 declaw	to remove the claws from
 declension	the inflection of nouns and pronouns and adjectives in Indo-European languages
@@ -14429,12 +15046,21 @@ decoherer	a device for restoring a coherer to its normal condition after it has 
 decoke	to remove carbon from
 decollate	to cut the head of
 decollete	having a low-cut neckline
+decolonization	the action of changing from colonial to independent status
 decolonize	to grant independence to
 decolor	to remove color from
 decolour	to remove color from
+decommission	to withdraw from active service
 decomplex	repeatedly compound
 decompose	to separate into constituent elements or parts
+decomposition	the analysis of a vector field
 decompress	to restore to its uncompressed form
+decompressing	relieving pressure
+decompression	restoring compressed information to its normal form for use or display
+decongestant	a drug that decreases pulmonary congestion
+deconstruction	a philosophical theory of criticism that seeks to expose deep-seated contradictions in a work by delving …
+decontaminate	to rid of contamination
+decontamination	the removal of contaminants
 decontrol	to relax or remove controls of
 decor	decoration consisting of the layout and furnishings of a livable interior
 decorate	to make more attractive by adding ornament, colour, etc
@@ -14464,6 +15090,7 @@ decretive	having the force of a decree
 decretory	established by a decree; determining; judicial
 decrew	to decrease
 decrial	a crying down; a clamorous censure; condemnation by censure
+decriminalize	to make legal
 decrown	to discrown
 decry	to express strong disapproval of
 decrypt	to convert code into ordinary language
@@ -14550,10 +15177,12 @@ defenseless	lacking protection or support; also without defense
 defensible	capable of being defended
 defensive	intended or appropriate for defending against or deterring aggression or attack
 defensively	in an apologetic and defensive manner
+defensiveness	excessive sensitivity to criticism
 defer	to hold back to a later time
 deference	a courteous expression of esteem or regard
 deferent	showing deference
 deferential	showing deference
+deferentially	in a servile manner
 deferment	act of putting off to a future time
 deferral	a state of abeyance or suspended business
 defiance	intentionally contemptuous behavior or attitude
@@ -14573,8 +15202,10 @@ defined	clearly characterized or delimited
 defining	any process serving to define the shape of something
 definite	precise; explicit and clearly defined
 definitely	without question and beyond doubt
+definiteness	the quality of being predictable with great confidence
 definition	a concise explanation of the meaning of a word or phrase or symbol
 definitive	clearly defined or formulated
+definitively	in a definitive manner
 deflate	to collapse by releasing contained air or gas
 deflated	brought low in spirit
 deflation	the erosion of soil as a consequence of sand and dust and loose rocks being removed by the wind
@@ -14597,6 +15228,7 @@ defoliated	deprived of leaves
 defoliation	the loss of foliage
 deforce	to keep out of possession by force; to resist an officer of the law in the execution of his duty
 deforest	to remove the trees from
+deforestation	the state of being clear of trees
 deform	to make formless
 deformation	a change for the worse
 deformed	so badly formed or out of shape as to be ugly
@@ -14624,6 +15256,8 @@ degauss	to make nonmagnetic; take away the magnetic properties
 degender	to degenerate
 degeneracy	the state of being degenerate in mental or moral qualities
 degenerate	to grow worse; also unrestrained by convention or morality
+degeneration	the process of declining from a higher to a lower level of effective power or vitality or essential …
+degenerative	marked by gradual deterioration of organs and cells along with loss of function
 degerm	to extract the germs from, as from wheat grains
 deglaze	to dissolve cooking juices or solid food in by adding liquid and stirring
 deglazing	the process of giving a dull or ground surface to glass by acid or by mechanical means
@@ -14643,8 +15277,10 @@ dehiscent	opening spontaneously at maturity to release seeds
 dehorn	to prevent the growth of horns of certain animals
 dehort	to exhort from, to dissuade
 dehorter	a dissuader; an adviser to the contrary
+dehumanization	the act of degrading people with respect to their best qualities
 dehumanize	to deprive of human qualities
 dehumanized	divested of human qualities or attributes
+dehumidifier	an applicance to extract moisture from the air and make the environment more comfortable
 dehumidify	to make less humid
 dehydrate	to preserve by removing all water and liquids from
 dehydrated	suffering from excessive loss of water from the body
@@ -14714,18 +15350,23 @@ delftware	pottery made at the city of Delft in Holland; hence: Earthenware made 
 deli	a shop selling ready-to-eat food products
 delibate	to sip
 deliberate	carefully thought out in advance; also to think about carefully; weigh
+deliberately	with intention; in an intentional manner
+deliberation	discussion of all sides of a question
 delible	capable of being deleted
 delicacy	the quality of being beautiful and delicate in appearance
 delicate	exquisitely fine and subtle and pleasing; susceptible to injury
 delicately	in a delicate manner
+delicatessen	ready-to-eat food products
 delice	flower delice, the iris
 delices	delicacies; delights
 delicious	greatly pleasing or entertaining
 deliciously	in a very pleasurable manner
+deliciousness	extreme appetizingness
 delict	a transgression, a misdemeanour
 delight	a feeling of extreme pleasure or satisfaction; also to give pleasure to or be pleasing to
 delighted	greatly pleased
 delightful	greatly pleasing or entertaining
+delightfully	in a delightful manner
 delimit	to determine the essential quality of
 delimited	having the limits or boundaries established
 delineate	to show the form or outline of; also represented accurately or precisely
@@ -14765,6 +15406,7 @@ delusive	inappropriate to reality or facts
 delusory	causing one to believe what is not true or fail to believe what is true
 deluxe	ostentatiously rich and superior in quality
 delve	to turn up, loosen, or remove earth
+demagnetization	the process of removing magnetization
 demagnetize	to erase
 demagog	a political leader who seeks support by appealing to popular passions and prejudices
 demagogic	characteristic of or resembling a demagogue
@@ -14798,6 +15440,7 @@ demersion	the act of plunging into a fluid; a drowning
 demesne	extensive landed property retained by the owner for his own use
 demigod	a person with great powers and abilities
 demijohn	large bottle with a short narrow neck; often has small handles at neck and is enclosed in wickerwork
+demilitarize	to do away with the military organization and potential of
 demilune	a half-moon; an old name for Ravelin
 demimonde	a class of woman not considered respectable because of indiscreet or promiscuous behavior
 demirep	a woman of dubious reputation
@@ -14815,10 +15458,13 @@ demiurgic	pertaining to a demiurge; formative; creative
 demivolt	a half-turn of a horse, the forelegs being raised in the air
 demo	a visual presentation showing how something works; also to give an exhibition of to an interested audience
 demob	to retire from military service
+demobilization	act of changing from a war basis to a peace basis including disbanding or discharging troops
 demobilize	to release from military service or remove from the active list of military service
 democracy	the political orientation of those who favor government by the people or by their elected representatives
 democrat	an advocate of democratic principles
 democratic	characterized by or advocating or based upon the principles of democracy or social equality
+democratically	in a democratic manner; based on democratic principles
+democratization	the action of making something democratic
 democratize	to become democratic; of nations
 democraty	democracy
 demode	out of fashion
@@ -14840,9 +15486,18 @@ demonism	a belief in and reverence for devils
 demonist	a believer in demons
 demonize	to make into a demon
 demonry	demoniacal influence
+demonstrable	necessarily or demonstrably true
+demonstrably	in an obvious and provable manner
 demonstrate	to give an exhibition of to an interested audience
+demonstrated	having been demonstrated or verified beyond doubt
+demonstration	a show or display; the act of presenting something to sight or view
+demonstrative	a pronoun that points out an intended referent; also given to or marked by the open expression of emotion
+demonstratively	in a demonstrative manner
+demonstrator	a teacher or teacher's assistant who demonstrates the principles that are being taught
+demoralization	destroying the moral basis for a doctrine or policy
 demoralize	to corrupt morally or by intemperance or sensuality
 demoralized	made less hopeful or enthusiastic
+demoralizing	destructive of morale and self-reliance
 demote	to assign to a lower position; reduce in rank
 demotic	of or for the common people
 demotics	the department of knowledge relative to the care and culture of the people
@@ -14884,6 +15539,8 @@ denitrify	to remove nitrogen from
 denizen	a person who inhabits a particular place
 dennet	a light gig
 denominate	to assign a name or title to
+denomination	a group of religious congregations having its own organization and a distinctive faith
+denominational	relating to or characteristic of a particular religious denomination
 denominator	the divisor of a fraction
 denotable	capable of being denoted or marked
 denotate	to mark off; to denote
@@ -14892,6 +15549,7 @@ denote	to be a sign or indication of
 denotive	having the power of explicitly denoting or designating or naming
 denouement	the outcome of a complex sequence of events
 denounce	to speak out against
+denouncement	a public act of denouncing
 dense	permitting little if any light to pass through because of denseness of matter
 densely	in a stupid manner
 denseness	the quality of being mentally slow and limited
@@ -14923,6 +15581,7 @@ denturist	someone who makes dental appliances
 denudate	to lay bare; also without the natural or usual covering
 denude	to lay bare
 denuded	without the natural or usual covering
+denunciation	a public act of denouncing
 deny	to declare untrue; contradict
 denyingly	in the manner of one denies a request
 deodand	in old English law, a personal chattel which had been the immediate, accidental cause of the death …
@@ -14940,10 +15599,12 @@ depart	to move away from a place into another direction
 departed	someone who is no longer alive; also well in the past; former
 departer	someone who leaves
 department	a specialized division of a large organization
+departmental	of or relating to a department
 departure	the act of departing
 depasture	to eat bare
 depeinct	to paint
 depend	to be contingent upon
+dependability	the quality of being dependable or reliable
 dependable	worthy of reliance or trust
 dependably	in a faithful manner
 dependant	a person who relies on another person for support; also contingent on something else
@@ -14977,6 +15638,7 @@ depone	to make a deposition; declare under oath
 deponent	a person who testifies or gives a deposition
 depopulate	to reduce in population
 depopulated	having lost inhabitants as by war or disease
+depopulation	the condition of having reduced numbers of inhabitants
 deport	to behave in a certain manner
 deportation	the act of expelling a person from their native land
 deportee	a person who is expelled from home or country by authority
@@ -14997,6 +15659,8 @@ deprecate	to express strong disapproval of; deplore
 deprecation	a prayer to avert or remove some evil or disaster
 deprecatory	tending to avert evil by prayer; having the form of prayer
 depreciate	to belittle
+depreciating	tending to decrease or cause a decrease in value
+depreciation	a decrease in price or value
 depredate	to plunder or prey upon; to rob; to lay waste; to devour
 depredation	an act of plundering and pillaging and marauding
 deprehend	to catch, seize; to apprehend
@@ -15004,6 +15668,7 @@ depress	to lower someone's spirits; make downhearted
 depressant	a drug that reduces excitability and calms a person; also capable of depressing physiological or psychological activity or response by a chemical agent
 depressed	lower than previously
 depressing	causing sad feelings of gloom and inadequacy
+depressingly	in a depressing manner or to a depressing degree
 depression	a mental state characterized by a pessimistic sense of inadequacy and a despondent lack of activity
 depressive	someone suffering psychological depression
 depressor	any skeletal muscle that draws a body part down
@@ -15033,6 +15698,8 @@ deray	to derange
 derby	a felt hat that is round and hard with a narrow brim
 dere	to hurt; to harm; to injure
 deregulate	to lift the regulations on
+deregulating	the act of freeing from regulation
+deregulation	the act of freeing from regulation
 derelict	a person without a home, job, or property; also worn and broken down by hard use
 dereliction	a tendency to be negligent and uncaring
 deride	to treat or speak of with contempt
@@ -15054,6 +15721,7 @@ dermal	of or relating to a cuticle or cuticula
 dermatic	pertaining to the skin; consisting of skin
 dermatitis	inflammation of the skin; skin becomes itchy and may develop blisters
 dermatoid	resembling
+dermatologist	a doctor who specializes in the physiology and pathology of the skin
 dermatology	the branch of medicine dealing with the skin and its diseases
 dermatome	a surgical instrument used to cut very thin slices of skin
 dermic	of or relating to or located in the dermis
@@ -15075,6 +15743,7 @@ derth	another form of DEARTH: an acute insufficiency
 derv	diesel oil used in cars and lorries with diesel engines; from d e r v
 dervish	an ascetic Muslim monk; a member of an order noted for devotional exercises involving bodily movements
 desalinate	to remove salt from
+desalination	the removal of salt
 desalt	to remove salt from
 descale	to remove the scales from
 descant	a decorative musical accompaniment added above a basic melody; also to sing in descant
@@ -15089,6 +15758,7 @@ describe	to give a description of
 described	represented in words especially with sharpness and detail
 description	a statement that represents something in words
 descriptive	serving to describe or inform or characterized by description
+descriptively	by giving a description
 descriptor	the phonological or orthographic sound or appearance of a word that can be used to describe or identify …
 descrive	another form of DESCRIBE: to give a description of
 descry	to catch sight of
@@ -15096,7 +15766,10 @@ desecrate	to violate the sacred character of a place or language
 desecrated	treated with disrespect and contempt
 desecration	blasphemous behavior; the act of depriving something of its sacred character
 desegregate	to open to members of all races and ethnic groups
+desegregation	the action of incorporating a racial or religious group into a community
+desensitization	the process of reducing sensitivity
 desensitize	to cause not to be sensitive
+desensitizing	making less susceptible or sensitive to either physical or emotional stimuli
 desert	to leave someone who needs or counts on you; leave in the lurch; also arid land with little or no vegetation
 deserted	forsaken by owner or inhabitants
 deserter	a disloyal person who betrays or deserts his cause or religion or political party or friend etc
@@ -15124,6 +15797,7 @@ desine	to denote
 desinence	termination; ending
 desinent	ending; forming an end; lowermost
 desipient	foolish
+desirability	the quality of being worthy of desiring
 desirable	worth having or seeking or achieving
 desirably	in a desirable manner
 desire	the feeling that accompanies an unsatisfied state; also to feel or have a desire for; want strongly
@@ -15143,11 +15817,13 @@ desmodium	a genus of leguminous plants to which the D
 desmoid	arranged in bundles
 desolate	providing no shelter or sustenance; also to leave someone who needs or counts on you; leave in the lurch
 desolately	in grief-stricken loneliness; without comforting circumstances or prospects
+desolateness	the state of being desolate
 desolation	the state of being decayed or destroyed
 desolator	another form of DESOLATER: one who, or that which, desolates or lays waste
 desorb	to go away from the surface to which is adsorbed
 despair	a state in which all hope is lost or absent; also to abandon hope; give up hope; lose heart
 despairing	arising from or marked by despair or loss of hope
+despairingly	with desperation
 despatch	to send away towards a designated goal; also an official report
 desperado	a bold outlaw
 desperate	arising from or marked by despair or loss of hope; also a person who is frightened and in need of help
@@ -15167,6 +15843,7 @@ despoiler	someone who takes spoils or plunder
 despond	to lose confidence or hope; become dejected
 despondency	feeling downcast and disheartened and hopeless
 despondent	without or almost without hope
+despondently	with desperation
 despot	a cruel and oppressive dictator
 despotat	a territory governed by a despot
 despotic	belonging to or having the characteristics of a despot
@@ -15187,8 +15864,11 @@ destroy	to do away with, cause the destruction or undoing of
 destroyed	spoiled or ruined or demolished
 destroyer	a small fast lightly armored but heavily armed warship
 destruct	to destroy
+destructible	easily destroyed
 destruction	the termination of something by causing so much damage to it that it cannot be repaired or no longer …
 destructive	causing destruction or much damage
+destructively	in a destructive manner
+destructiveness	the quality of causing destruction
 desuetude	a state of inactivity or disuse
 desulphur	to free of sulphur; to take sulphur out of the ore, also DESUL'PHURATE, DESUL'PHURISE
 desultory	marked by lack of definite plan or regularity or purpose; jumping from one thing to another
@@ -15217,14 +15897,18 @@ deter	to try to prevent; show opposition to
 deterge	to wipe away; to wash off or out, cleanse; chiefly in medical use: to clear away foul matter from the body
 detergent	a surface-active chemical widely used in industry and laundering; also having cleansing power
 deteriorate	to become worse or disintegrate
+deterioration	a symptom of reduced quality or strength
 determent	a communication that makes you afraid to try something
+determinable	capable of being determined or limited or fixed
 determinant	a determining or causal element or factor; also having the power or quality of deciding
 determinate	precisely determined or limited or defined; especially fixed by rule or by a specific and constant cause
+determination	the act of determining the properties of something, usually by research or calculation
 determine	to establish after a calculation, investigation, experiment, survey, or study
 determined	characterized by great determination
 determiner	an argument that is conclusive
 determining	having the power or quality of deciding
 determinism	a philosophical theory holding that all events are inevitable consequences of antecedent sufficient …
+deterministic	an inevitable consequence of antecedent sufficient causes
 deterrence	a negative motivational influence
 deterrent	something immaterial that interferes with or delays action or progress; also tending to deter
 detersion	act of cleansing
@@ -15233,6 +15917,7 @@ detest	to dislike intensely; feel antipathy or aversion towards
 detestation	hate coupled with disgust
 detested	treated with dislike or contempt
 dethrone	to remove a monarch from the throne
+dethronement	the act of deposing someone; removing a powerful person from a position or office
 detick	to free of ticks
 detinue	a person or thing detained; a form of action for the recovery of a personal chattel wrongfully detained
 detonate	to cause to burst with a violent release of energy
@@ -15243,6 +15928,7 @@ detort	to distort
 detortion	the act of detorting, or the state of being detorted; a twisting or warping
 detour	a roundabout road; also to travel via a detour
 detox	the hospital ward or clinic in which patients are detoxified; also to treat for alcohol or drug dependence
+detoxification	a treatment for addiction to drugs or alcohol intended to remove the physiological effects …
 detoxify	to remove poison from
 detract	to take away a part from; diminish
 detraction	the act of discrediting or detracting from someone's reputation
@@ -15276,6 +15962,7 @@ developed	being changed over time so as to be e.g. stronger or more complete or 
 developer	someone who develops real estate
 developing	relating to societies in which capital needed to industrialize is in short supply
 development	act of improving by expanding or enlarging or refining
+developmental	of or relating to or constituting development
 devest	to alienate; to deprive of; to strip
 deviance	a state or condition markedly different from the norm
 deviant	markedly different from an accepted norm
@@ -15372,6 +16059,7 @@ diablerie	magic; the black art; sorcery
 diablery	magic; the black art; sorcery
 diabolic	showing the cunning or ingenuity or wickedness typical of a devil
 diabolical	showing the cunning or ingenuity or wickedness typical of a devil
+diabolically	as a devil; in an evil manner
 diabolise	to turn into a devil or make devilish
 diabolism	a belief in and reverence for devils
 diabolist	an adherent of Satan or Satanism
@@ -15399,10 +16087,12 @@ diagnoses	>diagnosis
 diagnosing	identifying the nature or cause of some phenomenon
 diagnosis	identifying the nature or cause of some phenomenon
 diagnostic	concerned with diagnosis; used for furthering diagnosis
+diagnostician	a doctor who specializes in medical diagnosis
 diagnostics	the branch of medical science dealing with the classification of disease
 diagonal	connecting two nonadjacent corners of a plane figure or any two corners of a solid that are not …
 diagonally	in a diagonal manner
 diagram	a drawing intended to explain how something works; a drawing showing the relation between the parts
+diagrammatic	shown or represented by diagrams
 diagramming	providing a chart or outline of a system
 diagraph	an instrument for enabling unskilled persons to draw objects in outline
 dial	the face of a clock; also to call a phone number
@@ -15434,6 +16124,7 @@ diameter	the length of a straight line passing through the center of a circle an
 diametral	related to or along a diameter
 diametric	related to or along a diameter
 diametrical	related to or along a diameter
+diametrically	as from opposite ends of a diameter
 diamide	any compound containing two amido groups united with one or more acid or negative radicals
 diamine	any organic compound containing two amino groups
 diamond	a transparent piece of diamond that has been cut and polished and is valued as a precious gem
@@ -15528,6 +16219,7 @@ dictated	determined or decided upon as by an authority
 dictation	an authoritative direction or instruction to do something
 dictator	a speaker who dictates to a secretary or a recording machine
 dictatorial	of or characteristic of a dictator
+dictatorship	a form of government in which the ruler is an absolute dictator
 dictatory	dogmatical; overbearing; dictatorial
 dictatrix	a dictatress
 dictature	office of a dictator; dictatorship
@@ -15580,6 +16272,10 @@ dif	a difference
 differ	to be different
 difference	the quality of being unlike or dissimilar
 different	unlike in nature or quality or form or degree
+differential	the result of mathematical differentiation; the instantaneous change of one quantity relative to another
+differentiate	to mark as different
+differentiated	made different or shown to be different
+differentiation	a discrimination between things as different and distinct on the basis of their characteristics …
 differently	in another and different manner
 difficile	difficult; hard to manage; stubborn
 difficult	not easy; requiring great physical or mental effort to accomplish or comprehend or endure
@@ -15627,6 +16323,7 @@ digitate	resembling a finger
 digitated	having several leaflets arranged, like the fingers of the hand, at the extremity of a stem or petiole
 digitise	to put into digital form, as for use in a computer
 digitiser	device for converting analogue signals into digital signals
+digitization	conversion of analog information into digital information
 digitize	to put into digital form, as for use in a computer
 digitizer	device for converting analogue signals into digital signals
 digitoxin	digitalis preparation used to treat congestive heart failure or cardiac arrhythmia
@@ -15651,6 +16348,7 @@ dihybrid	a hybrid produced by parents that differ only at two gene loci that hav
 dika	African tree with edible yellow fruit resembling mangos
 dike	to enclose with a dike; also a barrier constructed to contain the flow of water or to keep out the sea
 dilapidated	in deplorable condition
+dilapidation	a state of deterioration due to old age or long use
 dilatable	that may be dilated or expanded
 dilatancy	expansion
 dilatator	a muscle which dilates any part; a dilator
@@ -15662,6 +16360,7 @@ dilator	a muscle or nerve that dilates or widens a body part
 dilatory	wasting time
 dilemma	state of uncertainty or perplexity especially as requiring a choice between equally unfavorable options
 dilettante	an amateur who engages in an activity without serious intentions and who pretends to have knowledge
+dilettantism	DILETTAN'TEISM
 diligence	conscientiousness in paying proper attention to a task
 diligent	quietly and steadily persevering especially in detail or exactness
 diligently	with diligence; in a diligent manner
@@ -15681,6 +16380,7 @@ dimble	a bower; a dingle
 dime	a United States coin worth one tenth of a dollar
 dimension	the magnitude of something in a particular direction
 dimensional	of or relating to dimensions
+dimensionless	without dimensions; having no appreciable or noteworthy extent
 dimer	a compound whose molecules are composed of two identical monomers
 dimerous	consisting of two parts; with two members in each whorl; having two-jointed tarsi
 dimeter	containing two metres or measures
@@ -15777,6 +16477,7 @@ diplomat	an official engaged in international negotiations
 diplomata	>diploma
 diplomate	medical specialist whose competence has been certified by a diploma granted by an appropriate …
 diplomatic	relating to or characteristic of diplomacy
+diplomatically	with diplomacy; in a diplomatic manner
 diplopia	visual impairment in which an object is seen as two objects
 diplopod	one of the Diplopoda
 diplotene	the fourth stage of the prophase of meiosis
@@ -15842,31 +16543,52 @@ disabuse	to free somebody
 disabused	freed of a mistaken or misguided notion
 disaccord	to be different from one another
 disadorn	to deprive of ornaments
+disadvantage	the quality of having an inferior or less favorable position; also to put at a disadvantage; hinder, harm
+disadvantaged	marked by deprivation especially of the necessities of life or healthful environmental influences
+disadvantageous	involving or creating circumstances detrimental to success or effectiveness
 disaffect	to arouse hostility or indifference in where there had formerly been love, affection, or friendliness
 disaffected	discontented as toward authority
+disaffection	the feeling of being alienated from other people
 disaffirm	to deny; to contradict
 disagree	to be of different opinions
+disagreeable	not to your liking
+disagreeably	in a disagreeable manner
+disagreement	a conflict of people's opinions or actions or characters
 disallow	to command against
 disally	to break the alliance of; to separate, sunder
+disambiguate	to state unambiguously or remove ambiguities from
+disambiguation	clarification that follows from the removal of ambiguity
 disanchor	to free from the anchor
 disannex	to disjoin
 disannul	to annul completely
 disanoint	to undo the anointing or consecration of
 disappear	to get lost, as without warning or explanation
+disappearance	the act of leaving secretly or without explanation
+disappearing	the act of leaving secretly or without explanation
 disappoint	to fail to meet the hopes or expectations of
+disappointed	disappointingly unsuccessful
+disappointing	not up to expectations
+disappointingly	in a disappointing manner
+disappointment	a feeling of dissatisfaction that results when your expectations are not realized
+disapprobation	an expression of strong disapproval; pronouncing as wrong or morally culpable
 disapproval	a feeling of disliking something or what someone is doing
 disapprove	to consider bad or wrong
+disapproving	expressing or manifesting disapproval
+disapprovingly	showing disapproval
 disarm	to make less hostile; win over
 disarmament	act of reducing or depriving of arms
 disarmer	someone opposed to violence as a means of settling disputes
 disarming	act of reducing or depriving of arms; also capable of allaying hostility
 disarrange	to destroy the arrangement or order of
 disarranged	having the arrangement disturbed; not in order
+disarrangement	a condition in which an orderly system has been disrupted
 disarray	a mental state characterized by a lack of clear and orderly thought and behavior
 disarrayed	in disarray
 disassemble	to take apart into its constituent pieces
+disassociate	to part; cease or break association with
 disaster	a state of extreme ruin and misfortune
 disastrous	having extremely unfortunate or dire consequences; bringing ruin
+disastrously	in a disastrous manner
 disattire	to divest of attire or dress; to undress
 disattune	to put out of harmony
 disavouch	to disavow
@@ -15878,6 +16600,7 @@ disbark	to land from a ship; to disembark
 disbarment	the act of expelling a lawyer from the practice of law
 disbelief	doubt about the truth of something
 disbelieve	to reject as false; refuse to accept
+disbelieving	denying or questioning the tenets of especially a religion
 disbench	to drive from a bench or seat; to deprive of the privilege of a bencher (e.g
 disbodied	disembodied
 disbosom	to make known, reveal
@@ -15910,6 +16633,8 @@ discide	to cut asunder, to divide
 disciform	having a round or oval shape like a disc
 discinct	ungirded
 disciple	someone who believes and helps to spread the doctrine of another
+disciplinarian	someone who demands exact conformity to rules and forms
+disciplinary	relating to discipline in behavior
 discipline	to develop behavior by instruction and practice; especially to teach self-control
 disciplined	obeying the rules
 disclaim	to renounce a legal claim or title to
@@ -15922,26 +16647,51 @@ disco	popular dance music; melodic with a regular bass beat; intended mainly for
 discoid	having a flat circular shape
 discoidal	having a flat circular shape
 discolor	to lose color or turn colorless
+discoloration	a soiled or discolored appearance
 discolour	to change color, often in an undesired manner
+discombobulate	to cause to be confused emotionally
+discombobulated	having self-possession upset; thrown into confusion
 discomfit	to cause to lose one's composure
 discomfited	people who are defeated; also disappointingly unsuccessful
+discomfiture	anxious embarrassment
 discomfort	the state of being tense and feeling pain
 discommode	to cause inconvenience or discomfort to
 discommon	to deprive of the right of common, or, at Oxford and Cambridge, of dealing with undergraduates
 discompose	to cause to lose one's composure
 discomposed	having your composure disturbed
+discomposure	anxious embarrassment
 disconcert	to cause to feel embarrassment
+disconcerted	having self-possession upset; thrown into confusion
+disconcerting	causing an emotional disturbance
 disconnect	to pull the plug of and render inoperable; also an unbridgeable disparity
+disconnected	marked by or composed of disconnected parts or sounds; cut short crisply
+disconnection	state of being disconnected
+disconsolate	sad beyond comforting; incapable of being consoled
+disconsolately	in grief-stricken loneliness; without comforting circumstances or prospects
 discontent	a longing for something better than the present situation; also to make dissatisfied
+discontented	showing or experiencing dissatisfaction or restless longing
+discontentedly	with discontent; in a discontented manner
+discontentment	a longing for something better than the present situation
+discontinuance	the act of discontinuing or breaking off; an interruption
+discontinuation	the act of discontinuing or breaking off; an interruption
 discontinue	to put an end to a state or an activity
+discontinued	stopped permanently or temporarily
+discontinuity	lack of connection or continuity
+discontinuous	of a function or curve; possessing one or more discontinuities
 discord	lack of agreement or harmony; also to be different from one another
 discordant	not in agreement or harmony
 discotheque	a public dance hall for dancing to recorded popular music
 discount	to bar from attention or consideration; also the act of reducing the selling price of merchandise
+discountenance	to look with disfavor on
 discourage	to try to prevent; show opposition to
 discouraged	made less hopeful or enthusiastic
+discouragement	the feeling of despair in the face of obstacles
+discouraging	depriving of confidence or hope or enthusiasm and hence often deterring action
+discouragingly	in a discouraging manner
 discoure	to discover
 discourse	extended verbal expression in speech or writing; also to consider or examine in speech or writing
+discourteous	showing no courtesy; rude
+discourteously	in an impolite manner
 discourtesy	an expression of lack of respect
 discover	to discover or determine the existence, presence, or fact of
 discovered	discovered or determined by scientific observation
@@ -15949,12 +16699,19 @@ discoverer	someone who is the first to think of or make something
 discovert	not under the bonds of matrimony, either of a spinster or widow
 discovery	the act of discovering something
 discredit	the state of being held in low esteem; also to cause to be distrusted or disbelieved
+discreditable	tending to bring discredit or disrepute; blameworthy
 discredited	being unjustly brought into disrepute
 discreet	marked by prudence or modesty and wise self-restraint
 discreetly	with discretion; prudently and with wise self-restraint
 discrepancy	a difference between conflicting facts or claims or opinions
 discrete	constituting a separate entity or part
 discretion	freedom to act or judge on one's own
+discretionary	having or using the ability to act or decide according to your own discretion or judgment
+discriminant	the eliminant of the n partial differentials of any homogenous function of n variables
+discriminate	to recognize or perceive the difference; also marked by the ability to see or make fine distinctions
+discriminating	showing or indicating careful judgment and discernment especially in matters of taste
+discrimination	unfair treatment of a person or group on the basis of prejudice
+discriminatory	being biased or having a belief or attitude formed beforehand
 discrown	to deprive of a crown
 discumber	to disencumber
 discure	to discover
@@ -15966,22 +16723,32 @@ discussant	a participant in a formal discussion
 discussion	an extended communication dealing with some particular topic
 disdain	lack of respect accompanied by a feeling of intense dislike; also to look down on with disdain
 disdainful	expressing extreme contempt
+disdainfully	in a proud and domineering manner
 disease	an impairment of health or a condition of abnormal functioning
 diseased	caused by or altered by or manifesting disease or pathology
 disedge	to deprive of the edge; to blunt; to dull
 disembark	to go ashore
+disembarkation	the act of passengers and crew getting off of a ship or aircraft
 disembodied	not having a material body
 disembody	to free from a body or physical form or reality
 disembowel	to remove the entrails of
 disemploy	to relieve of employment
 disenable	to make unable to perform a certain action
 disenchant	to free from enchantment
+disenchanted	freed from enchantment
+disenchanting	freeing from illusion or false belief
+disenchantment	freeing from false belief or illusions
 disencumber	to release from entanglement of difficulty
 disendow	to take away the endowments (esp
+disenfranchise	to deprive of voting rights
+disenfranchised	deprived of the rights of citizenship especially the right to vote
 disengage	to release from something that holds fast, connects, or entangles
+disengagement	the act of releasing from an attachment or connection
 disenrol	to remove from a roll
 disentail	to break the entail of; to divest
 disentangle	to release from entanglement of difficulty
+disentangled	straightened out
+disentanglement	the act of releasing from a snarled or tangled condition
 disentomb	to take out from a tomb
 disesteem	the state in which esteem has been lost; also to have little or no respect for; hold in contempt
 disfame	evil reputation
@@ -15989,9 +16756,12 @@ disfavor	the state of being out of favor; also to put at a disadvantage; hinder,
 disfavour	the state of being out of favor; also to put at a disadvantage; hinder, harm
 disfigure	to mar or spoil the appearance of
 disfigured	having the appearance spoiled
+disfigurement	an appearance that has been spoiled or is misshapen
 disflesh	to deprive of flesh, to disembody
 disforest	to remove the trees from
 disform	to alter the form of
+disfranchise	to deprive of voting rights
+disfranchised	deprived of the rights of citizenship especially the right to vote
 disfrock	to unfrock, deprive of clerical garb
 disgavel	to relieve from the tenure of gavelkind
 disgest	to digest
@@ -16000,6 +16770,7 @@ disgorge	to cause or allow to flow or run out or over
 disgrace	a state of dishonor; also to bring shame or dishonor upon
 disgraced	suffering shame
 disgraceful	giving offense to moral sensibilities and injurious to reputation
+disgracefully	in a dishonorable manner or to a dishonorable degree
 disgrade	to deprive of any rank or status
 disgruntle	to put into a bad mood or into bad humour
 disgruntled	in a state of sulky dissatisfaction
@@ -16008,13 +16779,17 @@ disguised	having its true character concealed with the intent of misleading
 disgust	strong feelings of dislike; also to fill with distaste
 disgusted	having a strong distaste from surfeit
 disgustedly	with disgust
+disgustingly	in a disgusting manner or to a disgusting degree
 dish	a piece of dishware normally used as a container for holding or serving food
 dishabit	to drive from a habitation
 dishallow	to desecrate
+disharmonious	lacking in harmony
 disharmony	a lack of harmony
 dishcloth	a cloth for washing dishes
 dishclout	DISH'-CLOTH
 dishearten	to take away the enthusiasm of
+disheartened	made less hopeful or enthusiastic
+disheartening	destructive of morale and self-reliance
 dished	shaped like a dish or pan
 dishelm	to divest of a helmet
 disherit	to disinherit
@@ -16026,6 +16801,8 @@ dishonest	deceptive or fraudulent; disposed to cheat or defraud or deceive
 dishonestly	in a corrupt and deceitful manner
 dishonesty	the quality of being dishonest
 dishonor	to bring shame or dishonor upon; also a state of shame or disgrace
+dishonorable	lacking honor or integrity; deserving dishonor
+dishonorably	in a dishonorable manner
 dishonored	suffering shame
 dishonour	to bring shame or dishonor upon; also a state of shame or disgrace
 dishorn	to deprive of horns
@@ -16040,15 +16817,29 @@ dishwasher	a machine for washing dishes
 dishwater	water in which dishes and cooking utensils are washed
 disillude	to free from illusion
 disillusion	freeing from false belief or illusions; also to free from enchantment
+disillusioned	freed from illusion
+disillusioning	freeing from illusion or false belief
+disillusionment	freeing from false belief or illusions
 disimmure	to release from imprisonment
+disincentive	a negative motivational influence
+disinclination	that toward which you are inclined to feel dislike
 disincline	to make unwilling
 disinclined	unwilling because of mild dislike or disapproval
 disinfect	to destroy microorganisms or pathogens by cleansing
+disinfectant	an agent that destroys microorganisms that might carry disease; also preventing infection by inhibiting the growth or action of microorganisms
 disinfest	to rid of vermin
+disinformation	misinformation that is deliberately disseminated in order to influence or confuse rivals
+disingenuous	not straightforward or candid; giving a false appearance of frankness
 disinherit	to prevent deliberately from inheriting
+disinherited	deprived of your rightful heritage
 disinhume	to take out of the earth, to disinter
+disintegrate	to break into parts or components or lose cohesion or unity
+disintegration	in a decomposed state
 disinter	to dig up for reburial or for medical investigation; of dead bodies
 disinterest	tolerance attributable to a lack of involvement
+disinterested	unaffected by self-interest
+disinterestedly	without bias; without selfish motives
+disinterment	the act of digging something up out of the ground where it has been buried
 disinure	to render unfamiliar
 disinvest	to deprive of status or authority
 disjaskit	jaded, worn out
@@ -16056,6 +16847,7 @@ disjoin	to make disjoint, separated, or disconnected; undo the joining of
 disjoined	have the connection undone; having become separate
 disjoint	to part; cease or break association with; also having no elements in common
 disjointed	lacking orderly continuity
+disjointedly	in a disjointed manner
 disjunct	progressing melodically by intervals larger than a major second
 disjune	a Scotch form of dejeune, dejeuner
 disk	something with a round shape resembling a flat circular plate; also to draw a harrow over
@@ -16097,32 +16889,43 @@ dismaying	causing consternation
 dismayl	to deprive of mail; to break open one's coat of mail
 disme	a tenth; the number ten
 dismember	to separate the limbs from the body
+dismemberment	the removal of limbs; being cut to pieces
 dismiss	to bar from attention or consideration
 dismissal	a judgment disposing of the matter without a trial
 dismissed	having lost your job
 dismissive	showing indifference or disregard
 dismount	to alight from; also the act of dismounting
 disnest	to dislodge from a nest
+disobedience	the failure to obey
 disobedient	not obeying or complying with commands of those in authority
+disobediently	in a disobedient manner
 disobey	to refuse to go along with; refuse to follow; be disobedient
 disoblige	to cause inconvenience or discomfort to
 disobliging	intentionally unaccommodating
 disorbed	thrown from its orbit, as a star
 disorder	a physical condition in which there is a disturbance of normal functioning
 disordered	thrown into a state of disarray or confusion
+disorderliness	a condition in which things are not in their expected places
 disorderly	undisciplined and unruly
+disorganization	a condition in which an orderly system has been disrupted
 disorganize	to remove the organization from
+disorganized	lacking order or methodical arrangement or function
 disorient	to cause to be lost or disoriented
+disorientation	a wild delusion
 disoriented	having lost your bearings; confused as to time or place or personal identity
+disorienting	causing loss of physical or intellectual bearings
 disown	to prevent deliberately from inheriting
 disowning	refusal to acknowledge as one's own
 dispace	to pace to and fro, to range about
 disparage	to express a negative opinion of
+disparagement	a communication that belittles somebody or something
 disparaging	expressive of low opinion
 disparate	fundamentally different or distinct in quality or kind
 disparity	inequality or difference in some respect
 dispark	to throw open enclosed ground
 dispart	to part asunder; to divide, to separate
+dispassionate	unaffected by strong emotion or prejudice
+dispassionately	in an impartially dispassionate manner
 dispatch	to send away towards a designated goal; also an official report
 dispatcher	the official who signals the beginning of a race or competition
 dispathy	difference of feeling, the opposite of sympathy
@@ -16133,6 +16936,7 @@ dispence	dis-pens'
 dispend	to expend, pay out
 dispensable	capable of being dispensed with or done without
 dispensary	clinic where medicine and medical supplies are dispensed
+dispensation	an exemption from some rule or obligation
 dispense	to administer or bestow, as in small portions
 dispensed	distributed or weighted out in carefully determined portions
 dispenser	a container so designed that the contents can be used in prescribed amounts
@@ -16145,6 +16949,7 @@ dispirit	to lower someone's spirits; make downhearted
 dispirited	marked by low spirits; showing no enthusiasm
 dispiriting	destructive of morale and self-reliance
 displace	to cause to move, usually with force or pressure
+displacement	act of taking the place of another especially using underhanded tactics
 displant	to remove anything from where it has been planted or placed; to drive from an abode
 display	to show, make visible or apparent; also something intended to communicate a particular impression
 disple	to discipline, chastise
@@ -16166,6 +16971,8 @@ dispose	to give, sell, or transfer to another
 disposed	having made preparations
 disposition	your usual mood
 dispossess	to deprive of the possession of real estate
+dispossessed	physically or spiritually homeless or deprived of security
+dispossession	the expulsion of someone from the possession of land by process of law
 dispost	to displace
 disposure	the act of disposing; power to dispose of; disposal; direction
 dispraise	the act of speaking contemptuously of
@@ -16174,6 +16981,7 @@ disprison	to set free
 disprize	to set a low price upon; to undervalue
 disprofit	loss, damage
 disproof	any evidence that helps to establish the falsity of something
+disproportion	lack of proportion; imbalance among the parts of something
 disproval	act of disproving; disproof
 disprove	to prove to be false
 disprover	a debater who refutes or disproves by offering contrary evidence or argument
@@ -16183,10 +16991,13 @@ dispurvey	to deprive of provisions
 disputable	capable of being disproved
 disputant	a person who disputes; who is good at or enjoys controversy
 disputation	the formal presentation of a stated proposition and the opposition to it
+disputatious	inclined or showing an inclination to dispute or disagree, even to engage in law suits
 dispute	a disagreement or argument about something important; also to take exception to
 disputed	subject to disagreement and debate
+disqualification	unfitness that bars you from participation
 disqualified	disqualified by law or rule or provision
 disqualify	to make unfit or unsuitable
+disqualifying	depriving of legal right; rendering legally disqualified
 disquiet	a feeling of mild anxiety about possible developments; also to disturb in mind or make uneasy or cause to be worried or alarmed
 disquieted	afflicted with or marked by anxious uneasiness or trouble or grief
 disquieting	causing mental discomfort
@@ -16195,10 +17006,15 @@ disrank	to reduce to a lower rank; to throw into confusion
 disrate	to reduce to a lower rating or rank, as a petty officer
 disregard	to refuse to acknowledge; also lack of attention and due care
 disregarded	not noticed inadvertently
+disregarding	in spite of everything; without regard to drawbacks
 disrelish	want of relish; dislike; distaste; a slight degree of disgust
 disrepair	in need of repairs
+disreputable	lacking respectability in character or behavior or appearance
+disreputably	in a disreputable manner
 disrepute	the state of being held in low esteem
 disrespect	an expression of lack of respect; also to show a lack of respect for
+disrespectful	exhibiting lack of respect; rude and discourteous
+disrespectfully	in a disrespectful manner
 disrobe	to get undressed
 disroot	to tear up by the roots
 disrupt	to make a break in
@@ -16206,6 +17022,8 @@ disrupted	marked by breaks or gaps
 disruption	an act of delaying or interrupting the continuity
 disruptive	characterized by unrest or disorder or insubordination
 diss	to treat, mention, or speak to rudely
+dissatisfaction	the feeling of being displeased and discontent
+dissatisfied	in a state of sulky dissatisfaction
 dissatisfy	to fail to satisfy
 disseat	to deprive of, or remove from, a seat
 dissect	to cut open or cut apart
@@ -16219,11 +17037,13 @@ disseizor	one who wrongfully disseizes, or puts another out of possession of a f
 dissemble	to make believe with the intent to deceive
 dissembling	pretending with intention to deceive
 disseminate	to cause to become widely known
+dissemination	the opening of a subject to widespread discussion and debate
 dissension	disagreement among those expected to cooperate
 dissent	the difference of one judge's opinion from that of the majority; also to withhold assent
 dissenter	a person who dissents from some established policy
 dissenting	disagreeing, especially with a majority
 dissert	to discourse or dispute; to discuss
+dissertation	a treatise advancing a new point of view resulting from research
 disserve	to do the opposite of serving; to injure
 disservice	an act intended to help that turns out badly
 dissever	to separate into parts or portions
@@ -16232,14 +17052,17 @@ dissidence	disagreement; especially disagreement with the government
 dissident	a person who dissents from some established policy; also characterized by departure from accepted beliefs or standards
 dissight	an unsightly object
 dissimilar	not similar
+dissimilarity	the quality of being dissimilar
 dissimile	the opposite of a simile, a comparison by contrast
 dissipate	to cause to separate and go in different directions
 dissipated	unrestrained by convention or morality
 dissipation	breaking up and scattering by dispersion
 dissocial	not social
 dissociate	to part; cease or break association with
+dissociation	the act of removing from association
 dissolute	unrestrained by convention or morality
 dissolutely	in a dissolute way
+dissoluteness	indiscipline with regard to sensuous pleasures
 dissolution	separation into component parts
 dissolve	to become weaker
 dissolved	reduced to a liquid form
@@ -16259,6 +17082,7 @@ distant	separated in space or coming from or going to a distance
 distantly	from or at a distance
 distaste	a feeling of intense dislike
 distasteful	not pleasing in odor or taste
+distastefully	in a disgusting manner or to a disgusting degree
 distemper	any of various infectious viral diseases of animals; also to paint with distemper
 distend	to become wider
 distension	the act of expanding by pressure from within
@@ -16270,13 +17094,18 @@ distich	two items of the same kind
 distil	to undergo condensation; change from a gaseous to a liquid state and fall in drops
 distill	to remove impurities from, increase the concentration of, and separate through the process of distillation
 distillate	a purified liquid produced by condensation from a vapor during distilling; the product of distilling
+distillation	the process of purifying a liquid by boiling it and condensing its vapors
 distiller	someone who distills alcoholic liquors
 distillery	a plant and works where alcoholic drinks are made by distillation
 distinct	not alike; different in nature or quality
 distinction	a discrimination between things as different and distinct on the basis of their characteristics …
 distinctive	of a feature that helps to distinguish a person or thing
+distinctively	in an identifiably distinctive manner
+distinctiveness	a distinguishing trait
 distinctly	clear to the mind; with distinct mental discernment
 distinguish	to mark as different
+distinguishable	capable of being perceived as different or distinct
+distinguished	standing above others in character or attainment or reputation
 distort	to make false by mutilation or addition; as of a message or story
 distorted	so badly formed or out of shape as to be ugly
 distortion	a change for the worse
@@ -16291,18 +17120,23 @@ distress	psychological suffering; also to bring into difficulties or distress, e
 distressed	facing or experiencing financial trouble or difficulty
 distressful	causing distress or worry or anxiety
 distressing	causing distress or worry or anxiety
+distressingly	unpleasantly
 distribute	to administer or bestow, as in small portions
 distributed	spread out or scattered about or divided up
+distribution	an arrangement of values of a variable showing their observed or theoretical frequency of occurrence
+distributive	serving to distribute or allot or disperse
 distributor	someone who markets merchandise
 district	a region marked off for administrative or other purposes; also to regulate housing in; of certain areas of towns
 distrust	to regard as untrustworthy; regard with suspicion; have no faith or confidence in
 distrustful	having or showing distrust
+distrustfully	with distrust
 distune	to put out of tune
 disturb	to move deeply
 disturbance	activity that is a malfunction, intrusion, or interruption
 disturbed	having the place or position changed
 disturber	a troubler who interrupts or interferes with peace and quiet; someone who causes disorder and commotion
 disturbing	causing distress or worry or anxiety
+disturbingly	in a disturbing manner
 distyle	a portico with two columns
 disunion	the termination or destruction of union
 disunite	to part; cease or break association with
@@ -16356,9 +17190,11 @@ diverging	tending to move apart in different directions
 divers	many and different
 diverse	many and different
 diversely	in diverse ways
+diversification	the act of introducing variety
 diversified	having variety of character or form or components; or having increased variety
 diversify	to make diverse
 diversion	an activity that diverts or amuses or stimulates
+diversionary	likely or designed to confuse or deceive
 diversity	noticeable heterogeneity
 divert	to turn aside; turn away from
 diverted	pleasantly occupied
@@ -16385,6 +17221,7 @@ diving	an athletic competition that involves diving into water
 divinify	to render divine; to deify
 divinity	any supernatural being worshipped as controlling some part of the world or some aspect of life or who …
 divinize	to invest with a divine character; to deify
+divisibility	the quality of being divisible
 divisible	capable of being or liable to be divided or separated
 division	an army unit large enough to sustain combat
 divisional	of or relating to a military division
@@ -16458,6 +17295,7 @@ doctrine	a belief accepted as authoritative by some group or school
 docudrama	a film or TV program presenting the facts about a person or event
 document	writing that provides information; also to record in detail
 documentary	a film or TV program presenting the facts about a person or event; also relating to or consisting of or derived from documents
+documentation	confirmation that some fact or statement is true through the use of documentary evidence
 documented	furnished with or supported by documents
 dod	to cut the hair or wool off
 dodded	polled, hornless
@@ -16517,6 +17355,7 @@ doglike	resembling a dog; especially in devotion
 dogma	a religious doctrine that is proclaimed as true without proof
 dogmata	>dogma
 dogmatic	characterized by assertion of unproved or unprovable principles
+dogmatically	in a narrow-minded dogmatic manner
 dogmatise	to state as a dogma
 dogmatism	the intolerance and prejudice of a bigot
 dogmatist	a stubborn person of arbitrary or arrogant opinions
@@ -16583,7 +17422,10 @@ dome	a round roof shaped like half a ball
 domed	having a hemispherical vault or dome
 domesday	a book compiled by order of William the Conqueror, containing a survey of all the lands in England …
 domestic	of concern to or concerning the internal affairs of a nation
+domestically	with respect to the internal affairs of a government
 domesticate	to adapt to the environment
+domesticated	converted or adapted to domestic use
+domestication	adaptation to intimate association with human beings
 domesticity	the quality of being domestic or domesticated
 domett	a kind of baize of which the ward is cotton and the weft woolen
 domical	having a dome
@@ -16908,6 +17750,7 @@ draftee	someone who is drafted into military service
 drafter	a writer of a draft
 drafting	writing a first version to be filled out and polished later
 draftsman	a skilled worker who draws plans of buildings or machines
+draftsmanship	the creation of artistic pictures or diagrams
 draftsmen	>draftsman
 drafty	not airtight
 drag	to pull, as against a resistance; also the phenomenon of resistance to motion through a fluid
@@ -16940,9 +17783,11 @@ drake	adult male of a wild or domestic duck
 dram	a unit of apothecary weight equal to an eighth of an ounce or to 60 grains
 drama	a dramatic work intended for performance by actors on a stage
 dramatic	suitable to or characteristic of drama
+dramatically	in a very impressive manner
 dramatics	participation in theatrical productions as an extracurricular activity
 dramatise	to put into dramatic form
 dramatist	someone who writes plays
+dramatization	conversion into dramatic form
 dramatize	to put into dramatic form
 dramming	the practice of drinking drams
 drammock	meal and water mixed raw
@@ -17485,6 +18330,7 @@ dyschroa	discoloration of the skin from disease
 dyscrasia	an abnormal or physiologically unbalanced state of the body
 dysentery	an infection of the intestines marked by severe diarrhea
 dysfunction	any disturbance in the functioning of an organ or body part or a disturbance in the functioning …
+dysfunctional	impaired in function; especially of a bodily system or organ
 dysgenic	pertaining to or causing degeneration in the offspring produced
 dysgenics	the study of the operation of factors causing degeneration in the type of offspring produced
 dyslectic	a person who has dyslexia; also having impaired ability to comprehend written words usually associated with a neurologic disorder
@@ -17575,6 +18421,7 @@ earpiece	electro-acoustic transducer for converting electric signals into sounds
 earplug	an earphone that is inserted into the ear canal
 earring	jewelry to ornament the ear; usually clipped to the earlobe or fastened through a hole in the lobe
 earshot	the range within which a voice can be heard
+earsplitting	loud enough to cause hearing loss
 earst	another form of ERST: at a previous time
 earth	the 3rd planet from the sun; the planet we live on
 earthborn	of earthly origin
@@ -17592,6 +18439,7 @@ earthmen	>earthman
 earthnut	any of various highly prized edible subterranean fungi of the genus Tuber
 earthpea	the hog-peanut
 earthquake	shaking and vibration at the surface of the earth resulting from underground movement along a fault …
+earthshaking	loud enough to shake the very earth
 earthstar	any fungus of the family Geastraceae
 earthward	toward the earth
 earthwork	an earthen rampart
@@ -17637,6 +18485,7 @@ eau	water, in French
 eaves	the overhang at the lower edge of a roof
 eavesdrip	the water which falls from the eaves of a house; the place where the drops fall
 eavesdrop	to listen without the speaker's knowledge
+eavesdropper	a secret listener to private conversations
 ebb	to flow back or recede; also a gradual decline
 ebbing	a gradual decline
 ebbtide	the tide while water is flowing out
@@ -17659,8 +18508,12 @@ ecbole	a digression; the raising or sharping of a tone
 ecbolic	promoting parturition
 ecce	latin word for 'behold.', ECCE HOMO, behold the man (John, xix
 eccentric	conspicuously or grossly unconventional or unusual; also a person with an unusual or odd personality
+eccentrically	in an eccentric or bizarre manner
+eccentricity	strange and unconventional behavior
 ecclesia	the public legislative assembly of the Athenians
 ecclesial	ecclesiastical
+ecclesiastic	a clergyman or other person in religious orders; also of or associated with a church
+ecclesiastical	of or associated with a church
 eccrine	producing a clear aqueous secretion without releasing part of the secreting cell
 eccrisis	expulsion of waste or morbid matter
 eccritic	a medicine having this property
@@ -17692,6 +18545,7 @@ eclampsia	a toxic condition characterized by convulsions and possibly coma durin
 eclampsy	another form of ECLAMPSIA
 eclat	enthusiastic approval
 eclectic	selecting what seems best of various styles or ideas; also someone who selects according to the eclectic method
+eclectically	in an eclectic manner; by an eclectic method
 eclecticism	making decisions on the basis of what seems best instead of following some single doctrine or style
 eclipse	one celestial body obscures another; also to be greater in significance than
 eclipsis	omission or suppression of parts of words or sentences
@@ -17701,11 +18555,13 @@ eclogue	a short poem descriptive of rural or pastoral life
 eco	to do with the natural world
 ecologic	characterized by the interdependence of living organisms in an environment
 ecological	characterized by the interdependence of living organisms in an environment
+ecologically	with respect to ecology
 ecologist	a biologist who studies the relation between organisms and their environment
 ecology	the environment as it relates to living organisms
 econometric	of or relating to econometrics
 economic	of or relating to an economy, the system of production and management of material wealth
 economical	using the minimum of time or resources necessary for effectiveness
+economically	with respect to economic science
 economics	the branch of social science that deals with the production and distribution and consumption of goods …
 economise	to spend sparingly, avoid the waste of
 economist	an expert in the science of economics
@@ -17720,6 +18576,7 @@ ecraseur	an instrument for removing tumours
 ecru	a very light brown
 ecstasy	a state of being carried away by overwhelming emotion
 ecstatic	feeling great rapture or delight
+ecstatically	in an ecstatic manner
 ectasia	dilatation or distension of a hollow organ
 ectasis	dilatation or distension of a hollow organ
 ecthyma	a pustular disease of the skin, in which the pustules often reach the size of a pea
@@ -17786,6 +18643,7 @@ editing	putting something into acceptable form
 edition	the form in which a text is published
 editor	a person responsible for the editorial aspects of publication
 editorial	an article giving opinions or perspectives; also of or relating to an article stating opinions or giving perspectives
+editorialize	to insert personal opinions into an objective statement
 editorially	by means of an editorial
 editorship	the position of editor
 editress	a female editor
@@ -17794,6 +18652,7 @@ educate	to give an education to
 educated	possessing an education
 education	the activities of educating or instructing; activities that impart knowledge or skill
 educational	relating to the process of education
+educationally	in an educational manner
 educative	resulting in education
 educator	someone who educates young people
 educe	to deduce or construe
@@ -17826,6 +18685,7 @@ effected	settled securely and unconditionally
 effecter	one who brings about a result or event; one who accomplishes a purpose
 effective	producing or capable of producing an intended result or having a striking effect
 effectively	in an effective manner
+effectiveness	power to be effective; the quality of being able to bring about an effect
 effector	one who brings about a result or event; one who accomplishes a purpose
 effects	property of a personal character that is portable but not used in business
 effectual	producing or capable of producing an intended result or having a striking effect
@@ -17838,8 +18698,12 @@ effendi	a former Turkish term of respect; especially for government officials
 effere	another form of AFFAIR: a vaguely specified concern
 efferent	a nerve that conveys impulses toward or to muscles or glands; also of nerves and nerve impulses; conveying information away from the CNS
 effervesce	to become bubbly or frothy or foaming
+effervescence	the process of bubbling as gas escapes
+effervescent	used of wines and waters; charged naturally or artificially with carbon dioxide
+effervescing	emitting or filled with bubbles as from carbonation or fermentation
 effete	affected, overrefined, and effeminate
 efficacious	marked by qualities giving the power to produce an intended effect
+efficaciously	in an effective manner
 efficacy	capacity or power to produce a desired effect
 efficiency	the ratio of the output to the input of any system
 efficient	being effective without wasting time or effort or expense
@@ -17857,6 +18721,7 @@ efforce	to compel
 effort	earnest and conscientious activity intended to do or accomplish something
 effortful	requiring great physical effort
 effortless	requiring or apparently requiring no effort
+effortlessly	without effort or apparent effort
 effray	another form of AFFRAY: noisy quarrel
 effrontery	audacious behavior that you have no right to
 effulge	to shine forth; to beam
@@ -17866,12 +18731,14 @@ effuse	to pour out
 effusion	an unrestrained expression of emotion
 effusive	uttered with unrestrained enthusiasm
 effusively	in an effusive manner
+effusiveness	a friendly open trait of a talkative person
 eft	a newt in its terrestrial stage of development
 eftsoon	again; anew; a second time; at once; speedily
 eftsoons	soon afterwards, forthwith
 egad	a minced oath
 egal	equal; impartial
 egalitarian	a person who believes in the equality of all people; also favoring social equality
+egalitarianism	the doctrine of the equality of mankind and the desirability of political and economic and social …
 egalite	social and political equality
 egality	social and political equality
 egence	exigence
@@ -17911,6 +18778,7 @@ egotism	an exaggerated opinion of your own importance
 egotist	a conceited and self-centered person
 egotistic	characteristic of those having an inflated idea of their own importance
 egotistical	characteristic of those having an inflated idea of their own importance
+egotistically	in an egotistical manner
 egotize	to talk or write as an egotist
 egregious	conspicuously and outrageously bad or reprehensible
 egregiously	greatly; enormously; shamefully
@@ -17963,6 +18831,7 @@ el	a railroad that runs above the street; also the letter L
 elaborate	marked by complexity and richness of detail; also to add details, as to an account or idea; clarify the meaning of and discourse in a learned way
 elaborated	developed or executed with care and in minute detail
 elaborately	with elaboration
+elaborateness	marked by elaborately complex detail
 elaboration	addition of extra material or illustration or clarifying detail
 elaeolite	a variety of hephelite, usually massive, of greasy luster, and gray to reddish color
 elain	another form of OLEIN: a naturally occurring glyceride of oleic acid that is found in fats and oils
@@ -18006,6 +18875,7 @@ elect	to select by a vote for an office or membership; also an exclusive group o
 elected	subject to popular election
 election	a vote to select the winner of a position or political office
 electioneer	to work actively for a political candidate or a party
+electioneering	persuasion of voters in a political campaign
 elective	a course that the student can select from among alternatives; also subject to popular election
 elector	a citizen who has a legal right to vote
 electoral	of or relating to elections
@@ -18013,18 +18883,30 @@ electorate	the body of enfranchised citizens; those qualified to vote
 electress	the wife or widow of an elector in the old German empire
 electric	using or providing or producing or transmitting or operated by electricity
 electrical	relating to or concerned with electricity
+electrically	by electricity
 electrician	a person who installs or repairs electrical or telephone lines
 electricity	a physical phenomenon associated with stationary or moving electrons and protons
+electrification	the activity of thrilling or markedly exciting some person or group
 electrify	to excite suddenly and intensely
+electrifying	causing a surge of emotion or excitement
 electrise	to electrify
 electrize	to electricity
 electro	an electrotype
 electrocute	to kill by electric shock
+electrocution	execution by electricity
 electrode	a conductor used to make electrical contact with some part of a circuit
+electrodynamics	the branch of physics which treats of the action of electricity
+electrolysis	a chemical decomposition reaction produced by passing an electric current through a solution containing …
 electrolyte	a solution that conducts electricity
+electrolytic	a fixed capacitor consisting of two electrodes separated by an electrolyte
+electromagnet	a temporary magnet made by coiling wire around an iron core
+electromagnetic	pertaining to or exhibiting magnetism produced by electric charge in motion
 electron	an elementary particle with negative charge
 electronic	of or relating to electronics
+electronically	by electronic means
 electronics	the branch of physics that deals with the emission and effects of electrons and with the use …
+electroplate	any artifact that has been plated with a thin coat of metal by electrolysis
+electrostatic	concerned with or producing or caused by static electricity
 electrum	an alloy of gold and silver
 electuary	a composition of medicinal powders with honey or sugar
 elegance	a refined quality of gracefulness and good taste
@@ -18087,6 +18969,7 @@ ellipsis	omission or suppression of parts of words or sentences
 ellipsoid	a surface whose plane sections are all ellipses or circles; also having the nature or shape of an ellipsoid
 elliptic	in the form of an ellipse
 elliptical	rounded like an egg
+elliptically	in the form of an ellipse
 ellops	a kind of serpent or fish
 ellwand	a measuring rod
 elm	any of various trees of the genus Ulmus: important timber or shade trees
@@ -18095,6 +18978,7 @@ elmwood	hard tough wood of an elm tree; used for e.g. implements and furniture
 elmy	abounding with elms
 elocute	to declaim in an elocutionary manner
 elocution	an expert manner of speaking involving control of voice and gesture
+elocutionist	a public speaker trained in voice production and gesture and delivery
 eloge	a panegyrical funeral oration
 elogist	one who pronounces an eloge
 elogium	the praise bestowed on a person or thing; panegyric; eulogy
@@ -18150,8 +19034,10 @@ emanative	issuing forth; effluent
 emanatory	emanative; of the nature of an emanation
 emancipate	to give equal rights to; of women and minorities
 emancipated	free from traditional social restraints
+emancipation	freeing someone from the control of another
 emancipator	someone who frees others from bondage
 emasculate	to deprive of strength or vigor; also having unsuitable feminine qualities
+emasculation	loss of power and masculinity
 embace	another form of EMBASE: to bring down; to degrade., p
 embale	to make up, as into a bale; to bind up; to enclose
 emball	to encircle; ensphere
@@ -18165,6 +19051,9 @@ embark	to go on board
 embarkation	the act of passengers and crew getting aboard a ship or aircraft
 embarrass	to cause to be embarrassed; cause to feel self-conscious
 embarrassed	feeling or caused to feel ill at ease or self-conscious or ashamed
+embarrassing	hard to deal with; especially causing pain or embarrassment
+embarrassingly	causing embarrassment
+embarrassment	the shame you feel when your inadequacy or guilt is made public
 embase	to bring down; to degrade., p
 embassade	EM'BASSAGE (same as AMBASSAGE
 embassage	an embassy
@@ -18178,9 +19067,11 @@ embed	to fix or set securely or deeply
 embedded	enclosed firmly in a surrounding mass
 embedment	the act of embedding; state of being embedded
 embellish	to add details to
+embellishment	elaboration of an interpretation by the use of decorative detail
 ember	a hot fragment of wood or coal that is left from a fire and is glowing or smoldering
 embezzle	to appropriate fraudulently to one's own use
 embezzled	taken for your own use in violation of a trust
+embezzlement	the fraudulent appropriation of funds or property entrusted to your care but actually owned by someone …
 embezzler	someone who violates a trust by taking for his own use
 embiggen	to make bigger
 embitter	to cause to be bitter or resentful
@@ -18237,6 +19128,7 @@ embrown	to cause to darken
 embrue	another form of IMBRUE: to permeate or impregnate
 embrute	to brutify; to imbrute
 embryo	a minute rudimentary plant contained within a seed or an archegonium
+embryologist	a physician who specializes in embryology
 embryology	the branch of biology that studies the formation and early development of living organisms
 embryon	another form of EMBRYO: a minute rudimentary plant contained within a seed or an archegonium
 embryonal	of an organism prior to birth or hatching
@@ -18307,6 +19199,7 @@ emote	to give expression or emotion to, in a stage or movie role
 emoticon	a representation of a facial expression created by typing a sequence of characters in sending email
 emotion	any strong feeling
 emotional	determined or actuated by emotion rather than reason
+emotionalism	emotional nature or quality
 emotionally	in an emotional manner
 emotive	characterized by emotion
 emotivity	emotiveness
@@ -18334,6 +19227,7 @@ emphasize	to stress, single out as important
 emphasized	spoken with emphasis
 emphasizing	the act of giving special importance or significance to something
 emphatic	spoken with emphasis
+emphatically	without question and beyond doubt
 emphlysis	a vesicular tumour
 emphysema	an abnormal condition of the lungs marked by decreased respiratory function
 empierce	to pierce
@@ -18432,6 +19326,7 @@ encamp	to live in or as if in a tent
 encampment	a site where people on holiday can pitch a tent
 encanthis	a small tumour of the inner angle of the eye
 encapsulate	to enclose in a capsule or other small container
+encapsulation	the condition of being enclosed
 encarpus	a festoon ornamenting a frieze
 encase	to enclose in, or as if in, a case
 encased	covered or protected with or as if with a case
@@ -18439,6 +19334,7 @@ encash	to turn into cash; to cash
 encaustic	a paint consisting of pigment mixed with melted beeswax; it is fixed with heat after application
 encave	to hide in a cave
 enceinte	in an advanced stage of pregnancy
+encephalitis	inflammation of the brain usually caused by a virus
 enchafe	to make warm
 enchafing	heating; burning
 enchain	to restrain or bind with chains
@@ -18447,6 +19343,7 @@ enchant	to hold spellbound
 enchanted	influenced as by charms or incantations
 enchanter	a sorcerer or magician
 enchanting	capturing interest as if by a spell
+enchantingly	in a bewitching manner
 enchantment	a feeling of great liking for something wonderful and unusual
 enchantress	a woman who is considered to be dangerously seductive
 encharge	to enjoin; to entrust
@@ -18460,6 +19357,7 @@ enchoric	belonging to, or used in, a country; native; domestic; popular; common
 encipher	to convert ordinary language into code
 encircle	to form or draw a circle around
 encircled	confined on all sides
+encirclement	a war measure that isolates some area of importance to the enemy
 encircling	being all around the edges; enclosing
 enclasp	to clasp
 enclave	an enclosed territory that is culturally distinct from the foreign territory that surrounds it
@@ -18480,11 +19378,14 @@ encomiast	one who utters or writes encomiums; a praiser
 encomion	encomium; panegyric
 encomium	a formal expression of praise
 encompass	to include in scope; include as part of something broader; have as one's sphere or territory
+encompassing	broad in scope or content
 encore	an extra or repeated performance; usually given in response to audience demand
 encounter	to come together; also a minor short-term fight
 encourage	to contribute to the progress or growth of
 encouraged	inspired with confidence
+encouragement	the expression of approval and support
 encouraging	giving courage or confidence or hope
+encouragingly	in an encouraging manner
 encradle	to lay in a cradle
 encrease	another form of INCREASE: to become bigger or greater in amount; also a quantity that is added
 encrimson	to make crimson
@@ -18493,7 +19394,9 @@ encrinic	relating to or containing encrinites
 encrinite	a common fossil crinoid, found thick in limestone and marble, called also Stone-lily
 encroach	to advance beyond the usual limit
 encroaching	gradually intrusive without right or permission
+encroachment	any entry into an area not previously occupied
 encrust	to cover or coat with a crust
+encrustation	the formation of a crust
 encrusted	having a hardened crust as a covering
 encrypt	to convert ordinary language into code
 encryption	the activity of converting data or information into code
@@ -18503,6 +19406,8 @@ encumbrance	an onerous or difficult concern
 encurtain	to curtain, to veil
 encyclic	sent to many persons or places; intended for many, or for a whole order of men; general; circular
 encyclical	a letter from the pope sent to all Roman Catholic bishops throughout the world
+encyclopedia	a reference work containing articles on various topics dealing with the entire range of human knowledge …
+encyclopedic	comprehensive in scope or content
 encyst	to inclose in a cyst
 encysted	enclosed in a cyst
 end	to have an end, in a temporal, spatial, or quantitative sense; either spatial or metaphorical
@@ -18586,6 +19491,7 @@ ene	an old word for evening
 enema	a liquid medicine thrown into the rectum; an injection
 enemy	an opposing military force
 energetic	possessing or exerting or displaying energy
+energetically	in an energetic manner
 energic	exhibiting energy
 energid	a biological unit consisting of a nucleus and the body of cytoplasm with which it interacts
 energise	to raise to a higher energy level
@@ -18626,6 +19532,7 @@ enforest	to turn into forest
 enform	to fashion
 enframe	to put in a frame
 enfranchise	to grant voting rights
+enfranchised	endowed with the rights of citizenship especially the right to vote
 enfree	to set free, to give freedom to
 enfreedom	to set free
 enfreeze	to freeze; turn to ice
@@ -18693,6 +19600,7 @@ enhydros	a variety of chalcedony containing water
 enhydrous	containing water or other fluid
 enigma	something that baffles understanding and cannot be explained
 enigmatic	not clear to the understanding
+enigmatically	in a cryptic manner
 enisle	to isolate
 enisled	placed alone or apart, as if on an island; severed, as an island
 enjoin	to issue an injunction
@@ -18714,6 +19622,8 @@ enlarger	photographic equipment consisting of an optical projector used to enlar
 enlight	to illumine; to enlighten
 enlighten	to make understand
 enlightened	having knowledge and spiritual insight; also people who have been introduced to the mysteries of some field or activity
+enlightening	tending to increase knowledge or dissipate ignorance
+enlightenment	education that results in understanding and the spread of knowledge
 enlink	to connect closely
 enlist	to join the military
 enlistee	any new member or supporter
@@ -18750,6 +19660,7 @@ enorm	enormous
 enormity	the quality of being outrageous
 enormous	extraordinarily large in size or extent or amount or power or degree
 enormously	extremely
+enormousness	unusual largeness in size or extent or number
 enosis	the union of Greece and Cyprus
 enough	as much as necessary; also sufficient for the purpose
 enounce	to speak, pronounce, or utter in a certain way
@@ -18818,6 +19729,7 @@ entail	to have as a logical consequence; also land received by fee tail
 entame	to tame
 entangle	to entrap
 entangled	deeply involved especially in something complicated
+entanglement	an intricate trap that entangles or ensnares its victim
 entasis	a slight convexity in the shaft of a column
 entastic	relating to any disease characterized by tonic spasms
 entelechy	the state of something that is fully realized; actuality as opposed to potentiality
@@ -18832,9 +19744,13 @@ entering	a movement into or inward
 enteritis	inflammation of the intestine; usually characterized by diarrhea
 enteron	the alimentary canal
 enterprise	a purposeful or industrious undertaking
+enterprising	marked by imagination, initiative, and readiness to undertake new projects
 entertain	to provide entertainment for
 entertained	pleasantly occupied
 entertainer	a person who tries to please or amuse
+entertaining	agreeably diverting
+entertainingly	in an entertaining manner
+entertainment	an activity that is diverting and that holds the attention
 entertake	to entertain
 enthalpy	a thermodynamic quantity equal to the internal energy of a system plus the product of its volume …
 enthetic	caused by a morbifie virus implanted in the system
@@ -18843,9 +19759,11 @@ enthrall	to hold spellbound
 enthralled	filled with wonder and delight
 enthralling	capturing interest as if by a spell
 enthrone	to provide with power and authority
+enthronement	the ceremony of installing a new monarch
 enthuse	to cause to feel enthusiasm
 enthusiasm	a feeling of excitement
 enthusiast	an ardent and enthusiastic supporter of some person or activity
+enthusiastic	having or showing great excitement and interest
 enthymeme	an argument consisting of only two propositions, an antecedent and a consequent
 entice	to provoke someone to do something through promises or persuasion
 enticement	something that seduces or has the quality to seduce
@@ -18863,6 +19781,8 @@ entoil	to entangle or ensnare
 entomb	to place in a grave or tomb
 entombment	the ritual placing of a corpse in a grave
 entomic	-AL, relating to insects
+entomological	of or relating to the biological science of entomology
+entomologist	a zoologist who studies insects
 entomology	the branch of zoology that studies insects
 entophyte	a parasitic plant which grows in a living animal
 entoptic	relating to objects situated within the eye; esp., relating to the perception of objects in one's own eye
@@ -18890,7 +19810,10 @@ entree	the principal dish of a meal
 entremets	a dish that is served with, but is subordinate to, a main course
 entrench	to fix firmly or securely
 entrenched	dug in
+entrenchment	an entrenched fortification; a position protected by trenches
 entrepot	a port where merchandise can be imported and then exported without paying import duties
+entrepreneur	someone who organizes a business venture and assumes the risk for it
+entrepreneurial	of or relating to an entrepreneur
 entresol	intermediate floor just above the ground floor
 entropion	inversion of the edge of the eyelid
 entropium	the inversion or turning in of the border of the eyelids
@@ -18925,6 +19848,8 @@ enviously	with jealousy; in an envious manner
 enviousness	a feeling of grudging admiration and desire to have something that is possessed by another
 environ	to extend on all sides of simultaneously; encircle
 environment	the totality of surrounding conditions
+environmental	of or relating to the external conditions or surroundings
+environmentally	for the environment
 environs	the area in which something exists or lives
 envisage	to form a mental image of something that is not present or that is not the case
 envision	to imagine; conceive of; see in one's mind
@@ -19006,6 +19931,7 @@ epicurize	to profess or tend towards the doctrines of Epicurus
 epicycle	a circle that rolls around another circle; generates an epicycloid or hypocycloid
 epicyclic	of or relating to an epicycle
 epidemic	a widespread outbreak of an infectious disease; many people are infected at the same time
+epidemiology	the branch of medical science dealing with the transmission and control of disease
 epiderm	the epidermis
 epidermal	of or relating to a cuticle or cuticula
 epidermic	of or relating to a cuticle or cuticula
@@ -19023,6 +19949,7 @@ epiglottis	a flap of cartilage that covers the windpipe while swallowing
 epigon	an inferior imitator of some distinguished writer, artist, or musician
 epigone	an inferior imitator of some distinguished writer, artist, or musician
 epigram	a witty saying
+epigrammatic	terse and witty and like a maxim
 epigraph	a quotation at the beginning of some piece of writing
 epigraphy	the study of ancient inscriptions
 epigynous	growing upon the top of the ovary
@@ -19069,6 +19996,7 @@ epispore	the thickish outer coat of certain spores
 epistasis	the suppression of a gene by the effect of an unrelated gene
 epistaxis	bleeding from the nose
 epistemic	of or relating to epistemology
+epistemology	the philosophical theory of knowledge
 epistle	a specially long, formal letter
 epistolary	written in the form of or carried on by letters or correspondence
 epistoler	a letter-writer
@@ -19337,6 +20265,7 @@ esophagi	>esophagus
 esophagus	the passage between the pharynx and the stomach
 esoteric	confined to and understandable by only an enlightened inner circle
 esoterica	secrets known only to an initiated minority
+esoterically	in an esoteric manner
 esoterism	the holding of esoteric opinions
 esotery	mystery; esoterics
 esotropia	strabismus in which one or both eyes turn inward toward the nose
@@ -19401,6 +20330,7 @@ estradiol	the most powerful female hormone that occurs naturally
 estragon	aromatic perennial of southeastern Russia
 estrange	to remove from customary environment or associations
 estranged	caused to be unloved
+estrangement	separation resulting from hostility
 estranging	making one feel out of place or alienated
 estrapade	the action of a horse, when, to get rid of his rider, he rears, plunges, and kicks furiously
 estray	a beast found within a manor or lordship, and not owned
@@ -19467,6 +20397,7 @@ ethnical	denoting or deriving from or distinctive of the ways of living built up
 ethnically	with respect to ethnicity
 ethnicism	heathenism
 ethnicity	an ethnic quality or affiliation resulting from racial or cultural ties
+ethnological	of or relating to ethnology
 ethnologist	an anthropologist who studies ethnology
 ethnology	the branch of anthropology that deals with the division of humankind into races and with their origins …
 ethnos	people of the same race or nationality who share a distinctive culture
@@ -19491,6 +20422,7 @@ etude	a short composition for a solo instrument; intended as an exercise or to d
 etui	small ornamental ladies' bag for small articles
 etwee	a small case for holding valuables
 etymic	relating to the etymon
+etymological	based on or belonging to etymology
 etymologist	a lexicographer who specializes in etymology
 etymology	a history of a word
 etymon	a simple form inferred as the common basis from which related words in several languages can be derived …
@@ -19539,6 +20471,7 @@ eupeptic	having good digestion
 euphemise	to refer to something with a euphemism
 euphemism	a gentler word used in place of a harsh one
 euphemistic	of or the nature of euphemism
+euphemistically	in a euphemistic manner
 euphemize	to refer to something with a euphemism
 euphonic	of or relating to or characterized by euphony
 euphonise	to make euphonious
@@ -19595,6 +20528,7 @@ evangelic	-AL, of or pertaining to the gospel; relating to the four gospels
 evangelical	relating to or being a Christian church believing in personal conversion and the inerrancy of the Bible …
 evangelism	zealous preaching and advocacy of the gospel
 evangelist	a preacher of the Christian gospel
+evangelistic	relating to or promoting the preaching and dissemination of the Christian gospel
 evangelize	to preach the gospel
 evangely	the gospel
 evanish	to vanish; to die away
@@ -19660,6 +20594,7 @@ evincible	that may be evinced or made evident
 evincive	tending to evince, prove, or demonstrate
 evirate	to castrate; to render weak or unmanly
 eviscerate	to surgically remove a part of a structure or an organ; also having been disembowelled
+evisceration	surgical removal of an organ from a patient
 evitable	capable of being avoided or warded off
 evitate	to shun; to avoid
 evitation	the act of shunning
@@ -19674,6 +20609,7 @@ evoke	to call forth
 evoked	called forth from a latent or potential state by stimulation
 evolute	an original curve from which another curve is described by the end of a thread gradually unwound …
 evolution	a process in which something passes by degrees to a different stage
+evolutionary	of or relating to or produced by evolution
 evolvable	that can be drawn out
 evolve	to work out
 evolvent	the involute of a curve
@@ -19689,6 +20625,8 @@ eww	a sound of disgust
 ex	a former husband, wife or sweetheart; also the letter X
 exabyte	a unit of information equal to 1000 petabytes or 10^18 bytes
 exacerbate	to make worse
+exacerbating	making worse
+exacerbation	action that makes a problem or a disease worse
 exact	marked by strict and particular and complete accordance with fact; also to claim as due or just
 exacta	a bet that you can pick the first and second finishers in the right order
 exacting	having complicated nutritional requirements; especially growing only in special artificial cultures
@@ -19700,6 +20638,7 @@ exactor	-ER, one who exacts; an extortioner; one who claims rights, often too st
 exactress	a woman who is an exactor
 exaggerate	to enlarge beyond bounds or the truth
 exaggerated	represented as greater than is true or reasonable
+exaggeration	extravagant exaggeration
 exalt	to praise, glorify, or honor
 exaltation	a state of being carried away by overwhelming emotion
 exalted	of high moral or intellectual value; elevated in nature or style
@@ -19723,6 +20662,8 @@ exarch	a bishop in one of several Eastern Orthodox Churches in North America
 exarchate	a diocese of the Eastern Orthodox Church
 exasperate	to exasperate or irritate
 exasperated	greatly annoyed; out of patience
+exasperating	extremely annoying or displeasing
+exasperation	an exasperated feeling of annoyance
 excamb	to exchange
 excambion	legal term for the exchange of lands, also EXCAM'BIUM
 excambium	exchange; barter
@@ -19741,7 +20682,9 @@ excelsior	thin curly wood shavings used for packing or stuffing
 except	leaving out; other than
 exceptant	making exception
 exception	a deliberate act of omission
+exceptionable	liable to objection or debate; used of something one might take exception to
 exceptional	far beyond what is usual in magnitude or degree
+exceptionally	to an exceptional degree
 exceptive	including, making, or being an exception
 exceptor	one who takes exceptions
 excerpt	a passage selected from a larger work; also to take out of a literary work in order to cite or copy
@@ -19750,6 +20693,7 @@ excess	a quantity much larger than is needed; also more than is needed, desired,
 excessive	beyond normal limits
 excessively	to a degree exceeding normal or proper limits
 exchange	chemical process in which one atom or ion or group changes places with another
+exchangeable	suitable to be exchanged
 exchanged	changed for something different
 exchanger	one whose business is to exchange the money of one country for that of another country
 excheat	another form of ESCHEAT: a reversion to the state in the absence of legal heirs
@@ -19762,6 +20706,7 @@ excise	to remove by erasing or crossing out or as if by drawing a line; also a t
 exciseman	someone who collects taxes for the government
 excisemen	>exciseman
 excision	the omission that is made when an editorial change shortens a written passage
+excitability	excessive sensitivity of an organ or body part
 excitable	easily excited
 excitant	a drug that temporarily quickens some vital process; also able to excite or stimulate
 excitation	the state of being emotionally aroused and worked up
@@ -19780,7 +20725,10 @@ exclude	to prevent from being included or considered or accepted
 exclusion	the state of being excluded
 exclusive	not divided or shared with others; also a news report that is reported first by one news organization
 exclusively	without any others being included or involved
+exclusiveness	tendency to associate with only a select group
 exclusory	exclusive
+excommunicate	to exclude from a church or a religious community
+excommunication	the state of being excommunicated
 excoriate	to express strong disapproval of
 excoriation	an abraded area where the skin is torn or worn off
 excrement	an outgrowth
@@ -19790,6 +20738,8 @@ excreting	the bodily process of discharging waste matter
 excretion	the bodily process of discharging waste matter
 excretive	able to excrete
 excretory	of or relating to the process of excretion
+excruciating	extremely painful
+excruciatingly	in a very painful manner
 exculpate	to pronounce not guilty of criminal charges
 exculpated	freed from any question of guilt
 excurrent	projecting beyond the edge or point
@@ -19827,7 +20777,9 @@ exegetist	one who interprets the Scriptures
 exeme	to release, exempt
 exemplar	something to be imitated
 exemplary	worthy of imitation
+exemplification	showing by example
 exemplify	to be characteristic of
+exemplifying	clarifying by use of examples
 exempt	freed from or not subject to an obligation or liability to which others or other things are subject
 exemption	immunity from an obligation or duty
 exequatur	an official recognition of a consul or commercial agent given by the government of the country …
@@ -19854,12 +20806,17 @@ exhaustible	capable of being used up
 exhausting	having a debilitating effect
 exhaustion	extreme fatigue
 exhaustive	performed comprehensively and completely; not superficial or partial
+exhaustively	in an exhaustive manner
 exhedra	another form of EXEDRA: a raised platform with steps, in the open air
 exhibit	to show an attribute, property, knowledge, or skill
 exhibition	the act of exhibiting
+exhibitionism	extravagant and conspicuous behavior intended to attract attention to yourself
+exhibitionist	someone who deliberately behaves in such a way as to attract attention
 exhibitor	someone who organizes an exhibit for others to see
 exhilarate	to fill with sublime emotion
 exhilarated	made joyful
+exhilarating	making lively and cheerful
+exhilaration	the feeling of lively and cheerful joy
 exhort	to spur on or encourage especially by cheers and shouts
 exhortation	a communication intended to urge or persuade the recipients to take some action
 exhumated	disinterred
@@ -19881,6 +20838,8 @@ exist	to have an existence, be extant
 existence	the state or fact of existing
 existent	having existence or being or actuality
 existential	derived from experience or the experience of existence
+existentialism	a 20th-century philosophical movement chiefly in Europe
+existentialist	a philosopher who emphasizes freedom of choice and personal responsibility but who regards human …
 existing	presently existing
 exit	an opening that permits escape or release; also to move out of or depart from
 exo	excellent, in Australia
@@ -19908,6 +20867,7 @@ exorable	capable of being moved by entreaty
 exoration	entreaty
 exorbitance	excessive excess
 exorbitant	greatly exceeding bounds of reason or moderation
+exorbitantly	to an exorbitant degree
 exorcise	to expel through adjuration or prayers
 exorciser	someone who practices exorcism
 exorcism	freeing from evil spirits
@@ -19933,11 +20893,14 @@ expanded	increased in extent or size or bulk or scope
 expanse	a wide scope
 expansile	capable of expansion
 expansion	the act of increasing in size or volume or quantity or scope
+expansionist	of or involving or guided by expansionism
 expansive	able or tending to expand or characterized by expansion
 expansively	in an impressively expansive manner
+expansiveness	a quality characterized by magnificence of scale or the tendency to expand
 expat	a person who is voluntarily absent from home or country
 expatiate	to add details, as to an account or idea; clarify the meaning of and discourse in a learned way
 expatriate	a person who is voluntarily absent from home or country; also to expel from a country
+expatriation	the act of expelling a person from their native land
 expect	to regard something as probable or likely
 expectancy	an expectation
 expectant	marked by eager anticipation
@@ -19946,13 +20909,16 @@ expectation	belief about the future
 expected	considered likely or probable to happen or arrive
 expectorant	a medicine promoting expectoration
 expectorate	to clear out the chest and lungs
+expectoration	the process of coughing up and spitting out
 expedience	the quality of being suited to the end in view
 expediency	the quality of being suited to the end in view
 expedient	serving to promote your interest; also a means to an end; not necessarily a principled or ethical one
 expediently	in an expedient manner
 expedite	to speed up the progress of; facilitate
 expedition	a military campaign designed to achieve a specific objective in a foreign country
+expeditionary	designed for military operations abroad
 expeditious	marked by speed and efficiency
+expeditiously	with efficiency; in an efficient manner
 expel	to force to leave or move out
 expelling	any of several bodily processes by which substances go out of the body
 expend	to use up, consume fully
@@ -19966,6 +20932,10 @@ expensively	in an expensive manner
 experience	the accumulation of knowledge or skill that results from direct participation in events or activities
 experienced	having experience; having knowledge or skill from observation or participation
 experiment	the act of conducting a controlled test or investigation; also to conduct a test or investigation
+experimental	relating to or based on experiment
+experimentally	in an experimental fashion
+experimentation	the testing of an idea
+experimenter	a research worker who conducts experiments
 expert	a person with special knowledge or ability who performs skillfully; also having or showing knowledge and skill and aptitude
 expertise	skillfulness by virtue of possessing special knowledge
 expertly	in an expert manner
@@ -19992,9 +20962,12 @@ explicate	to make plain and comprehensible
 explication	the act of making clear or removing obscurity from the meaning of a word or symbol or expression etc
 explicit	precisely and clearly expressed or readily observable; leaving nothing to implication
 explicitly	in an explicit manner
+explicitness	clarity as a consequence of being explicit
 explode	to cause to burst with a violent release of energy
 exploded	showing the parts of something separated but in positions that show their correct relation to one another
 exploit	to use or manipulate to one's advantage; also a notable achievement
+exploitation	the act of making some area of land or water more profitable or productive or useful
+exploitative	tending to exploit or make use of
 exploited	developed or used to greatest advantage
 exploiter	a person who uses something or someone selfishly or unethically
 exploration	to travel for the purpose of discovery
@@ -20007,6 +20980,8 @@ explosively	suddenly and rapidly
 expo	a collection of things for public display
 exponent	a person who pleads for a cause or propounds an idea
 exponential	a function in which an independent variable appears as an exponent; also of or involving exponents
+exponentially	in an exponential manner
+exponentiation	the process of raising a quantity to some assigned power
 exponible	able to be, or requiring to be, explained
 export	to sell or transfer abroad; also commodities sold to a foreign country
 exportation	commodities sold to a foreign country
@@ -20020,6 +20995,7 @@ exposition	a systematic interpretation or explanation of a specific topic
 expositor	a person who explains
 expository	serving to expound or set forth
 expostulate	to reason with for the purpose of dissuasion
+expostulation	the act of expressing earnest opposition or protest
 exposture	exposure
 exposure	vulnerability to the elements; to the action of heat or cold or wind or rain
 expound	to add details, as to an account or idea; clarify the meaning of and discourse in a learned way
@@ -20029,10 +21005,16 @@ express	to give expression to
 expressed	communicated in words
 expressible	capable of being expressed
 expression	the feelings expressed on a person's face
+expressionism	an art movement early in the 20th century
+expressionist	an artist who is an adherent of expressionism; also of or relating to expressionism
+expressionless	deliberately impassive in manner
 expressive	characterized by expression
+expressively	with expression; in an expressive manner
+expressiveness	the quality of being expressive
 expressly	with specific intentions; for the express purpose
 expressway	a broad highway designed for high-speed traffic
 expropriate	to deprive of possessions
+expropriation	taking out of an owner's hands
 expugn	to overcome
 expulse	to expel forcibly, eject
 expulsion	the act of forcing out someone or something
@@ -20055,6 +21037,7 @@ exsiccate	to lose water or moisture
 exstrophy	the eversion or turning out of any organ, or of its inner surface
 exsuccous	destitute of sap
 extant	still in existence; not extinct or destroyed or lost
+extemporaneous	with little or no preparation or forethought
 extempore	with little or no preparation or forethought; also without prior preparation
 extemporize	to manage in a makeshift way; do with whatever is at hand
 extend	to extend in scope or range or area
@@ -20068,6 +21051,7 @@ extensional	defining a word by listing the class of entities to which the word c
 extensity	sensation from which perception of extension is derived
 extensive	large in spatial extent or range or scope or quantity
 extensively	in a widespread way
+extensiveness	large or extensive in breadth or importance or comprehensiveness
 extensor	a skeletal muscle whose contraction extends or stretches a body part
 extent	the point or degree to which something extends
 extenuate	to lessen or to try to lessen the seriousness or extent of
@@ -20075,6 +21059,9 @@ extenuating	partially excusing or justifying
 extenuation	a partial excuse to mitigate censure
 exterior	situated in or suitable for the outdoors or outside of a building; also the region that is outside of something
 exterminate	to kill en masse; kill on a large scale; kill many
+exterminated	destroyed completely
+extermination	complete annihilation
+exterminator	someone who exterminates
 extermine	to exterminate
 extern	a nonresident doctor or medical student; connected with a hospital but not living there
 external	happening or arising or located outside or beyond some limits or especially surface
@@ -20085,6 +21072,10 @@ extinct	no longer in existence; lost or especially having died out leaving no li
 extinction	no longer active; extinguished
 extine	the outer coat of the pollen-grain or of a spore
 extinguish	to put an end to; kill
+extinguishable	capable of being extinguished or killed
+extinguished	of a conditioned response; caused to die out because of the absence or withdrawal of reinforcement
+extinguisher	a manually operated device for extinguishing small fires
+extinguishing	the act of extinguishing; causing to stop burning
 extirp	to extirpate
 extirpate	to destroy completely, as if down to the roots
 extirpation	surgical removal of a body part or tissue
@@ -20094,17 +21085,28 @@ extolment	an expression of approval and commendation
 extorsive	serving or tending to extort
 extort	to obtain through intimidation
 extortion	an exorbitant charge
+extortionate	greatly exceeding bounds of reason or moderation
+extortionist	a criminal who extorts money from someone by threatening to expose embarrassing information about them
 extra	more than is needed, desired, or required; also a minor actor in crowd scenes
 extract	to remove, usually with some force or effort; also used in an abstract sense
 extraction	the process of obtaining something from a mixture or compound by chemical or physical or mechanical means
 extractor	an instrument for extracting tight-fitting components
+extracurricular	outside the regular academic curriculum
 extradite	to hand over to the authorities of another country
 extradition	the surrender of an accused or convicted person by one state or country to another
 extrados	the exterior curve of an arch
+extramarital	characterized by adultery
 extraneous	not pertinent to the matter under consideration
+extraordinarily	extremely
+extraordinary	beyond what is ordinary or usual; highly unusual or exceptional or remarkable
 extrapolate	to draw from specific cases for more general cases
+extrapolation	calculation of the value of a function outside the range of known values
+extrasensory	seemingly outside normal sensory channels
 extraught	extracted; descended
+extravagance	the quality of exceeding the appropriate limits of decorum or probability or truth
 extravagant	unrestrained, especially with regard to feelings
+extravagantly	in an abundant manner
+extravaganza	any lavishly staged or spectacular entertainment
 extravert	a person concerned more with practical realities than with inner thoughts and feelings
 extreat	extraction
 extreme	of the greatest possible degree or extent or intensity; also the furthest or highest degree of something
@@ -20118,6 +21120,7 @@ extrication	the act of releasing from a snarled or tangled condition
 extrinsic	not forming an essential part of a thing or arising or originating from the outside
 extrorsal	extrorse
 extrorse	turned outward
+extroversion	an extroverted disposition; concern with what is outside the self
 extrovert	a person concerned more with practical realities than with inner thoughts and feelings
 extroverted	not introspective; examining what is outside yourself
 extrude	to form or shape by forcing through an opening
@@ -20227,6 +21230,7 @@ faceted	having facets
 facetiae	witty or humorous writings or saying; witticisms; merry conceits
 facetious	cleverly amusing in tone
 facetiously	not seriously
+facetiousness	playful humor
 facia	a sheet or band of fibrous connective tissue separating or binding together muscles and organs etc
 facial	cranial nerve that supplies facial muscles; also of or concerning the face
 facially	with respect to the face
@@ -20234,6 +21238,7 @@ faciend	the multiplicand
 facies	general aspect of anything; the face, features
 facile	superficially impressive, but lacking depth and attention to the true complexities of a subject
 facilitate	to make easier
+facilitation	the condition of being made easy
 facility	a building or place that provides a particular service or is used for a particular industry
 facing	a lining applied to the edge of a garment for ornamentation or strengthening
 facsimile	an exact copy or reproduction; also to send something via a facsimile machine
@@ -20249,6 +21254,7 @@ factorage	the fees or commission of a factor
 factorial	the product of all the integers up to and including a given integer; also of or relating to factorials
 factoring	the resolution of an expression into factors such that when multiplied together they give the original …
 factorise	to resolve into factors
+factorization	the resolution of an expression into factors such that when multiplied together they give the original …
 factorize	to resolve into factors
 factory	a plant consisting of one or more buildings with facilities for manufacturing
 factotum	a servant employed to do a variety of jobs
@@ -20295,6 +21301,7 @@ faineant	disinclined to work or exertion
 fainly	gladly
 fainness	eagerness
 faint	deficient in magnitude; barely perceptible; lacking clarity or brightness or loudness etc
+fainthearted	lacking conviction or boldness or courage
 faintish	slightly faint
 faintly	to a faint degree or weakly perceived
 faintness	a feeling of faintness and of being ready to swoon
@@ -20316,8 +21323,10 @@ fairytale	a story about fairies; told to amuse children
 faith	a strong belief in a supernatural power or powers that control human destiny
 faithful	steadfast in affection or allegiance; also any loyal and steadfast following
 faithfully	in a faithful manner
+faithfulness	the quality of being faithful
 faithless	having the character of, or characteristic of, a traitor
 faithlessly	in a disloyal and faithless manner
+faithlessness	unfaithfulness by virtue of being unreliable or treacherous
 faitor	an impostor; an evil-doer, a scoundrel., Often FAI'TOUR
 faitour	a doer or actor; particularly, an evil doer; a scoundrel
 fake	fraudulent; having a misleading appearance; also something that is a counterfeit; not what it seems to be
@@ -20373,6 +21382,7 @@ falseness	the state of being false or untrue
 falsetto	a male singing voice with artificially high tones in an upper register; also artificially high; above the normal voice range
 falsie	padding that is worn inside a brassiere
 falsifiable	capable of being tested by experiment or observation
+falsification	any evidence that helps to establish the falsity of something
 falsifier	someone who falsifies
 falsify	to make false by mutilation or addition; as of a message or story
 falsifying	the act of determining that something is false
@@ -20390,7 +21400,10 @@ fameless	without renown
 familial	relating to or having the characteristics of a family
 familiar	well known or easily recognized
 familiarity	personal knowledge or information about someone or something
+familiarization	the experience of becoming familiar with something
 familiarize	to make familiar or conversant with
+familiarized	having achieved a comfortable relation with your environment
+familiarizing	serving to make familiar
 familiarly	in an intimately familiar manner
 familism	the family feeling
 family	a social unit living together
@@ -20443,6 +21456,7 @@ fantasm	a ghostly appearing figure
 fantasque	fantastic
 fantast	someone who predicts the future
 fantastic	ludicrously odd
+fantastically	exceedingly; extremely
 fantasy	imagination unrestricted by reality
 fantigue	state of worry or excitment; fidget; ill humor
 fantod	state of worry or excitement; fidget; fuss; also, indisposition; pet; sulks
@@ -20500,6 +21514,7 @@ farrowing	the production of a litter of pigs
 farse	an explanation of the Latin epistle in the vernacular
 farseeing	capable of seeing to a great distance
 farsighted	able to see distant objects clearly
+farsightedness	a reduced ability to focus on near objects caused by loss of elasticity of the crystalline lens …
 fart	to break wind
 farther	to or at a greater extent or degree or a more advanced stage; also more distant in especially space or time
 farthest	to the greatest distance in space or time; also most remote in space or time or order
@@ -20541,6 +21556,8 @@ faster	more quickly
 fastest	most quickly
 fasti	those days among the ancient Romans on which it was lawful to transact legal or public business, opp
 fastidious	giving careful attention to detail; hard to please; excessively concerned with cleanliness
+fastidiously	in a fastidious and painstaking manner
+fastidiousness	the trait of being meticulous about matters of taste or style
 fastigium	the apex of a building; the pediment of a portico
 fasting	abstaining from food
 fastish	somewhat fast
@@ -20607,6 +21624,7 @@ faugh	an exclamation of contempt or disgust
 faulchion	another form of FALCHION: a short broad slightly convex medieval sword with a sharp point
 fauld	a piece of armor plate below the breastplate
 fault	a wrong action attributable to bad judgment or ignorance or inattention
+faultfinding	persistent petty and unjustified criticism; also tending to make moral judgments or judgments based on personal opinions
 faultful	full of faults or crimes
 faultily	in an inaccurate manner
 faultiness	the state of being defective
@@ -20664,6 +21682,7 @@ fearfully	in fear
 fearfulness	an emotion experienced in anticipation of some specific pain or danger
 fearless	oblivious of dangers or perils or calmly resolute in facing them
 fearlessly	without fear
+fearlessness	feeling no fear
 fearsome	causing fear or dread or terror
 feasibility	the quality of being doable
 feasible	capable of being done with means at hand and circumstances as they are
@@ -20674,8 +21693,10 @@ feasting	eating an elaborate meal
 feat	a notable achievement
 feateous	dexterous, neat
 feather	the light horny waterproof structure forming the external covering of birds
+featherbedding	the practice of requiring an employer to hire more workers than are required
 feathered	adorned with feathers or plumes
 feathering	turning an oar parallel to the water between pulls
+featherweight	an amateur boxer who weighs no more than 126 pounds
 feathery	resembling or suggesting a feather or feathers
 featly	neatly, dexterously
 feature	a prominent attribute or aspect of something; also to have as a feature
@@ -20838,6 +21859,7 @@ ferly	fearful; sudden; singular
 ferm	a farm; abode, lodging
 fermata	a musical notation that indicates it is to be prolonged by an unspecified amount
 ferment	a state of agitation or turbulent change or development; also to be in an agitated or excited state
+fermentation	a state of agitation or turbulent change or development
 fermenting	a process in which an agent causes an organic substance to break down into simpler substances
 fermi	a metric unit of length equal to one quadrillionth of a meter
 fermion	any particle that obeys Fermi-Dirac statistics and is subject to the Pauli exclusion principle
@@ -20851,6 +21873,7 @@ fernticle	a freckle
 ferny	abounding in or covered with ferns
 ferocious	marked by extreme and violent energy
 ferociously	in a physically fierce manner
+ferociousness	the trait of extreme cruelty
 ferocity	the property of being wild or turbulent
 ferrate	a salt formed by the union of ferric acid with a base
 ferreous	pertaining to, or made of, iron
@@ -20872,6 +21895,7 @@ fertile	capable of reproducing
 fertilely	in a fertile or fruitful manner
 fertilise	to make fertile or productive
 fertility	the ratio of live births in an area to the population of that area
+fertilization	creation by the physical union of male and female gametes
 fertilize	to provide with fertilizers or add nutrients to
 fertilizer	any substance such as manure or a mixture of nitrates used to make soil more fertile
 ferula	a staff of command
@@ -21002,6 +22026,7 @@ fico	a motion of contempt by placing the thumb between two fingers
 fictile	of or relating to the craft of pottery
 fiction	a literary work based on the imagination and not necessarily on fact
 fictional	related to or involving literary fiction
+fictionalize	to make into fiction
 fictitious	formed or conceived by the imagination
 fictive	adopted in order to deceive
 fictor	one who makes images of clay, and so on
@@ -21061,6 +22086,7 @@ figural	consisting of or forming human or animal figures
 figurant	one who dances at the opera, not singly, but in groups or figures
 figurante	a ballet dancer, one of those dancers who dance in troops, and form a background for the solo dancers
 figurative	not literal; using figures of speech
+figuratively	in a figurative sense
 figure	a diagram or picture illustrating textual material; also to judge to be probable
 figured	adorned with patterns
 figurehead	a person used as a cover for some questionable activity
@@ -21185,6 +22211,7 @@ fingered	having or resembling a finger or fingers; often used in combination
 fingering	the placement of the fingers for playing different notes on a musical instrument
 fingernail	the nail at the end of a finger
 fingerprint	a print made by an impression of the ridges in the skin of a finger; also to take an impression of a person's fingerprints
+fingerprinting	the procedure of taking inked impressions of a person's fingerprints for the purpose of identification
 fingertip	the end of a finger
 finial	an ornament at the top of a spire or gable; usually a foliated fleur-de-lis
 finical	exacting especially about details
@@ -21380,6 +22407,7 @@ fizzy	hissing and bubbling
 fjord	a long narrow inlet of the sea between steep cliffs; common in Norway
 flab	loose or flaccid body fat
 flabbergast	to overcome with amazement
+flabbergasted	as if struck dumb with astonishment and surprise
 flabbily	in a flabby manner
 flabbiness	a flabby softness
 flabby	out of condition; not strong or robust; incapable of exertion or endurance
@@ -21394,6 +22422,7 @@ flag	emblem usually consisting of a rectangular piece of cloth of distinctive de
 flagella	>flagellum
 flagellate	a usually nonphotosynthetic free-living protozoan with whiplike appendages
 flagellated	having or resembling a lash or whip
+flagellation	beating as a source of erotic or religious stimulation
 flagellum	a whip used to inflict punishment
 flageolet	a French bean variety with light-colored seeds; usually dried
 flagging	flagstones collectively; also weak from exhaustion
@@ -21422,14 +22451,17 @@ flambe	to pour liquor over and ignite
 flambeau	a flaming torch
 flamboyance	extravagant elaborateness
 flamboyant	showy tropical tree or shrub native to Madagascar; also marked by ostentation but often tasteless
+flamboyantly	in a fancy colorful manner
 flame	the process of combustion of inflammable materials producing heat and light and smoke
 flameless	destitute of flame
 flamelet	a small flame
 flamen	a priest who served a particular deity in ancient Rome
 flamenco	guitar music composed for dancing the flamenco
+flamethrower	a weapon that squirts ignited fuel for several yards
 flaming	the process of combustion of inflammable materials producing heat and light and smoke
 flamingly	in a flaming manner
 flamingo	large pink to scarlet web-footed wading bird with down-bent bill; inhabits brackish lakes
+flammability	the quality of being easily ignited and burning rapidly
 flammable	easily ignited
 flammule	the flames in pictures of Japanese deities
 flamy	pertaining to, or like, flame
@@ -21488,6 +22520,7 @@ flattened	having been flattened
 flatter	to praise somewhat dishonestly
 flatterer	a person who uses flattery
 flattering	showing or representing to advantage
+flatteringly	with flattery
 flattery	excessive or insincere praise
 flattish	somewhat flat
 flattop	a closely cropped haircut; usually for men or boys
@@ -21590,6 +22623,7 @@ flexuose	flexuous
 flexuous	having turns or windings
 flexure	the state of being flexed
 fley	to cause to fly; to frighten
+flibbertigibbet	a female fool
 flichter	to flutter, quiver
 flick	a light sharp contact; also to flash intermittently
 flicker	to move back and forth very rapidly; also a momentary flash of light
@@ -21625,6 +22659,7 @@ flipper	a shoe for swimming; the paddle-like front is an aid in swimming
 flirt	to talk or behave amorously, without serious intentions; also a seductive woman who uses her sex appeal to exploit men
 flirtation	playing at courtship; coquerty
 flirtatious	like a coquette
+flirtatiously	in a flirtatious manner
 flirtish	betokening a flirt
 flisk	to skip or caper about; to fret at the yoke
 flit	to move along rapidly and lightly; skim or dart; also a sudden quick movement
@@ -21658,6 +22693,7 @@ flooded	covered with water
 floodgate	something that restrains a flood or outpouring
 flooding	a technique used in behavior therapy
 floodlight	light that is a source of artificial illumination having a broad beam; used in photography
+floodlighted	illuminated by means of floodlights
 floodlit	illuminated by means of floodlights
 floodmark	the mark or line to which the tide rises
 floodtide	the rising or inflowing tide
@@ -21762,12 +22798,15 @@ flunkey	a male servant
 flunky	a male servant
 fluor	a soft mineral that is fluorescent in ultraviolet light; chief source of fluorine
 fluoresce	to exhibit or undergo fluorescence
+fluorescence	light emitted during absorption of radiation of some other wavelength
 fluorescent	emitting light during exposure to radiation from an external source; also a lighting fixture that uses a fluorescent lamp
 fluoric	pertaining to, obtained from, or containing, fluorine
 fluoridate	to subject to fluoridation; treat with fluoride
+fluoridation	the addition of a fluoride to the water supply
 fluoride	a salt of hydrofluoric acid
 fluorine	a nonmetallic univalent element belonging to the halogens
 fluorite	a soft mineral that is fluorescent in ultraviolet light; chief source of fluorine
+fluorocarbon	a halocarbon in which some hydrogen atoms have been replaced by fluorine
 fluoroscope	an X-ray machine that combines an X-ray source and a fluorescent screen to enable direct observation
 fluorosis	a pathological condition resulting from an excessive intake of fluorine
 fluorspar	a soft mineral that is fluorescent in ultraviolet light; chief source of fluorine
@@ -21949,6 +22988,7 @@ foody	eatable; fruitful
 fool	a person who lacks good judgment; also to make a fool or dupe of
 foolery	foolish or senseless behavior
 foolfish	the orange filefish
+foolhardiness	the trait of giving little thought to danger
 foolhardy	marked by defiant disregard for danger or consequences
 fooling	characterized by a feeling of irresponsibility
 foolish	devoid of good sense or judgment
@@ -22030,6 +23070,7 @@ forbearing	showing patient and unruffled self-control and restraint under advers
 forbid	to command against
 forbidden	excluded from use or mention
 forbidding	an official prohibition or edict against something; also harshly uninviting or formidable in manner or appearance
+forbiddingly	in an unpleasant or menacing manner
 forbore	>forbear
 forborne	>forbear
 forby	near, past; besides
@@ -22037,6 +23078,7 @@ force	to cause to do through pressure or necessity, by physical, moral or intell
 forced	produced by or subjected to forcing
 forceful	characterized by or full of force or strength
 forcefully	with full force
+forcefulness	physical energy or intensity
 forceless	lacking force; feeble
 forcemeat	mixture of ground raw chicken and mushrooms with pistachios and truffles and onions and parsley and lots …
 forceps	an extractor consisting of a pair of pincers used in medical treatment
@@ -22080,6 +23122,7 @@ forego	to be earlier in time; go back further
 foregoing	especially of writing or speech; going before
 foregone	>forego
 foreground	the part of a scene that is near the viewer; also to move into the foreground to make more visible or prominent
+foregrounding	the execution of a program that preempts the use of the processing system
 foregut	the anterior part of the alimentary canal, from the mouth to the intestine, o
 forehand	a return made with the palm of the hand facing the direction of the stroke
 forehead	the part of the face above the eyes
@@ -22088,6 +23131,7 @@ foreigner	a person who comes from a foreign country; someone who does not owe al
 forejudge	to judge before hearing the facts and proof
 foreking	a preceding king
 foreknow	to realize beforehand
+foreknowledge	knowledge of an event before it occurs
 forel	a kind of parchment for covering books
 forelady	a woman who is foreperson of a jury
 foreland	a natural elevation
@@ -22110,6 +23154,7 @@ forenoon	the time period between dawn and noon
 forensic	of, relating to, or used in public debate or argument
 forensics	scientific tests or techniques used in the investigation of crimes
 foreordain	to foreordain by divine will or decree
+foreordained	established or prearranged unalterably
 forepart	the side that is forward or prominent
 forepast	former
 forepaw	front paw; analogous to the human hand
@@ -22130,6 +23175,7 @@ foresee	to realize beforehand
 foreseeable	capable of being anticipated
 foreseen	>foresee
 foreshadow	to indicate, as with a sign or an omen
+foreshadowing	the act of providing vague advance indications; representing beforehand
 foreshank	a cut of meat from the upper part of a front leg
 foreshew	another form of FORESHOW: to foretell by divine inspiration
 foreship	the forepart of a ship
@@ -22148,6 +23194,7 @@ forespent	already spent; gone by; past
 forest	the trees and other plants in a large densely wooded area; also to establish a forest on previously unforested land
 forestage	the part of a modern theater stage between the curtain and the orchestra
 forestall	to keep from happening or arising; make impossible
+forestalling	the act of preventing something by anticipating and disposing of it effectively
 forestay	an adjustable stay from the foremast to the deck or bowsprit; controls the bending of the mast
 forested	covered with forest
 forester	someone trained in forestry
@@ -22197,6 +23244,7 @@ forgery	a copy that is represented as the original
 forget	to dismiss from the mind; stop remembering
 forgetful	deficient in retentiveness or range
 forgetfully	in a forgetful manner
+forgetfulness	tendency to forget
 forgetive	that may forge or produce
 forgettable	easily forgotten
 forging	shaping metal by heating and hammering
@@ -22231,12 +23279,14 @@ forlorn	marked by or showing hopelessness
 forlornly	in a forlorn manner
 form	a shape; also a paper with blanks to fill in
 formal	being in accord with established forms and conventions and requirements
+formaldehyde	a colorless poisonous gas; made by the oxidation of methanol
 formalin	a 10% solution of formaldehyde in water; used as a disinfectant or to preserve biological specimens
 formalise	to make formal or official
 formalism	the doctrine that formal structure rather than content is what should be represented
 formalist	one having exaggerated regard to rules or established usages
 formalities	a requirement of etiquette or custom
 formality	a requirement of etiquette or custom
+formalization	the act of making formal
 formalize	to make formal or official
 formalized	concerned with or characterized by rigorous adherence to recognized forms
 formally	with official authorization
@@ -22303,10 +23353,13 @@ forthcome	to come forth
 forthcoming	at ease in talking to others
 forthink	to be sorry for
 forthright	characterized by directness in manner or speech; without subtlety or evasion
+forthrightly	directly and without evasion; not roundabout
+forthrightness	the quality of being honest and straightforward in attitude and speech
 forthwith	without delay or hesitation; with no time intervening
 forthy	therefore
 forties	the time of life between 40 and 50
 fortieth	position 40 in a countable series of things; also the ordinal number of forty in counting order
+fortification	defensive structure consisting of walls or mounds built around a stronghold to strengthen it
 fortified	secured with bastions or fortifications
 fortify	to make strong or stronger
 fortilage	a fort
@@ -22317,6 +23370,7 @@ fortnight	a period of fourteen consecutive days
 fortnightly	occurring every two weeks; also every two weeks
 fortress	a fortified defensive structure
 fortuitous	having no cause or apparent cause
+fortuitously	by good fortune
 fortuity	anything that happens suddenly or by chance without an apparent cause
 fortunate	having unexpected good fortune
 fortunately	by good fortune
@@ -22343,6 +23397,7 @@ fossick	to be troublesome; to undermine another's diggings, or work over waste-h
 fossicker	a mining gleaner who works over old diggings, and scratches about in the beds of creeks
 fossil	someone whose style is out of fashion; also characteristic of a fossil
 fossilise	to convert to a fossil
+fossilization	the process of fossilizing a plant or animal that existed in some earlier age
 fossilize	to convert to a fossil
 fossilized	set in a rigidly conventional pattern of behavior, habits, or beliefs
 fossor	a grave-digger
@@ -22379,6 +23434,7 @@ foundress	a woman founder
 foundry	factory where metal castings are produced
 fount	a specific size and style of type within a type family
 fountain	a structure from which an artificially produced jet of water arises
+fountainhead	an abundant source
 fountful	full of springs
 four	being one more than three; also the cardinal number that is the sum of three and one
 fourfold	four times as great or many; also by a factor of four
@@ -22429,6 +23485,7 @@ fractal	a geometric pattern that is repeated at every scale and so cannot be rep
 fracted	having a part displaced, as if broken
 fraction	a component of a mixture that has been separated by a fractional process
 fractional	constituting or comprising a part or fraction of a possible whole or entirety
+fractionally	by fractions or separate portions
 fractious	stubbornly resistant to authority or control
 fractiously	in a peevish manner
 fractural	pertaining to, or consequent on, a fracture
@@ -22438,6 +23495,7 @@ fragile	easily broken or damaged or destroyed
 fragility	quality of being easily damaged or destroyed
 fragment	a piece broken off or cut off of something else; also to break or cause to break into pieces
 fragmentary	consisting of small disconnected parts
+fragmentation	separating something into fine particles
 fragmented	having been divided; having the unity destroyed
 fragor	a crash
 fragrance	a distinctive odor that is pleasant
@@ -22468,6 +23526,7 @@ frangible	capable of being broken
 franion	a paramour; a boon-companion
 frank	characterized by directness in manner or speech; without subtlety or evasion
 frankfurter	a smooth-textured sausage of minced beef or pork usually smoked; often served on a bread roll
+frankincense	an aromatic gum resin obtained from various Arabian or East African trees
 franklin	a landowner who was free but not of noble birth
 frankly	it is sincerely the case that
 frankness	the quality of being honest and straightforward in attitude and speech
@@ -22485,6 +23544,7 @@ frate	a friar
 fraternal	of or relating to a fraternity or society of usually men
 fraternally	in a brotherly manner
 fraternity	a social club for male undergraduates
+fraternization	associating with others in a brotherly or friendly way; especially with an enemy
 fraternize	to be on friendly terms with someone, as if with a brother, especially with an enemy
 fratery	a frater house
 fratricide	a person who murders their brother or sister
@@ -22495,6 +23555,7 @@ fraudful	deceptive
 fraudsmen	>fraudsman
 fraudulence	a fraudulent or duplicitous representation
 fraudulent	intended to deceive
+fraudulently	in a dishonest and fraudulent manner
 fraught	marked by distress
 fraulein	in Germany, a young lady; an unmarried woman
 fray	a noisy fight; also to wear away by rubbing
@@ -22532,13 +23593,16 @@ freemason	one of a secret society of so-called speculative masons, united in lod
 freemen	>freeman
 freeness	the state or quality of being free; freedom; liberty; openness; liberality; gratuitousness
 freesia	any of several plants of the genus Freesia valued for their one-sided clusters of usually fragrant …
+freestanding	standing apart; not attached to or supported by anything
 freestone	fruit whose flesh does not adhere to the pit
 freestyle	a race in which each contestant has a free choice of the style to use
 freethinker	a person who rejects religion
+freethinking	the doctrine that reason is the right basis for regulating conduct
 freety	superstitious
 freeware	software that is provided without charge
 freeway	a broad highway designed for high-speed traffic
 freewheel	a clutch that allows wheels to turn freely; also to live unhurriedly, irresponsibly, or freely
+freewheeling	free of restraints or rules
 freewill	done of your own accord
 freewomen	>freewoman
 freezable	capable of being frozen
@@ -22555,6 +23619,7 @@ french	belonging to France or its people
 frenchify	to make French or Frenchlike; to infect with the manner of the French
 frenemy	a person who’s half friend, half enemy
 frenetic	excessively agitated; distraught with fear or other violent emotion
+frenetically	in a very agitated manner; as if possessed by an evil spirit
 frenum	a ligament restraining the motion of a part
 frenzical	partaking of frenzy
 frenzied	affected with or marked by frenzy or mania uncontrolled by reason
@@ -22605,6 +23670,7 @@ fried	cooked by frying in fat
 friedcake	small cake in the form of a ring or twist or ball or strip fried in deep fat
 friend	a person you know well and regard with affection and trust
 friendless	excluded from a society
+friendliness	a feeling of liking for another person; enjoyment in their company
 friendly	characteristic of or befitting a friend; also troops belonging to or allied with your own military forces
 friendship	the state of being friends
 frier	flesh of a medium-sized young chicken suitable for frying
@@ -22616,6 +23682,7 @@ fright	an emotion experienced in anticipation of some specific pain or danger; a
 frighten	to cause fear in
 frightened	made afraid
 frightening	causing fear or dread or terror; also the act of inspiring with fear
+frighteningly	in an alarming manner
 frightful	provoking horror
 frightfully	used as intensifiers
 frigid	extremely cold
@@ -22694,6 +23761,9 @@ frontage	the extent of land abutting on a street or water
 frontal	belonging to the front part; also an adornment worn on the forehead
 frontally	in, at, or toward the front
 frontier	a wilderness at the edge of a settled area of a country
+frontiersman	a man who lives on the frontier
+frontiersmen	>frontiersman
+frontispiece	an ornamental facade
 frontless	void of shame or modesty
 frontlet	an adornment worn on the forehead
 frontmen	>frontman
@@ -22751,11 +23821,13 @@ fruiterer	a person who sells fruit
 fruitery	a place for storing fruit; fruitage
 fruitful	productive or conducive to producing in abundance
 fruitfully	in a productive way
+fruitfulness	the quality of something that causes or assists healthy growth
 fruiting	capable of bearing fruit
 fruition	the condition of bearing fruit
 fruitive	eujoying; possessing
 fruitless	unproductive of success
 fruitlessly	in an unproductive manner
+fruitlessness	a lack of creative imagination
 fruitlet	a diminutive fruit, especially one that is part of a multiple fruit
 fruitwood	wood of various fruit trees used especially in cabinetwork
 fruity	tasting or smelling richly of or as of fruit
@@ -22886,12 +23958,18 @@ fumy	producing fumes
 fun	activities that are enjoyable or amusing
 function	a mathematical relation such that each element of a given set is associated with an element of another …
 functional	designed for or capable of a particular function or use
+functionality	capable of serving a purpose well
+functionally	with respect to function
 functionary	a worker who holds or is invested with an office
 functioning	performing or able to perform its regular function; also process or manner of functioning or operating
 fund	a reserve of money set aside for some purpose; also to convert into long-term debt that bears fixed interest and is represented by bonds
 fundable	capable of being converted into a fund or into bonds
 fundament	the fundamental assumptions from which something is begun or developed or calculated or explained
 fundamental	serving as an essential component
+fundamentalism	a form of Protestantism that takes the interpretation of every word in the sacred texts as literal truth
+fundamentalist	of or relating to or characteristic of Protestant fundamentalism or its adherents
+fundamentally	in essence; at bottom or by one's very nature
+fundamentals	principles from which other truths can be derived
 funded	furnished with funds
 funding	financial resources provided to make some project possible
 fundless	destitute of supplies or money
@@ -23183,6 +24261,7 @@ galvanism	electricity produced by chemical action
 galvanist	GAL'VAN
 galvanize	to stimulate to action
 galvanizing	affected by emotion as if by electricity; thrilling
+galvanometer	meter for detecting or comparing or measuring small electric currents
 gam	a herd of whales
 gamash	a kind of leggings or gaiters
 gamashes	high boots or buskins; in Scotland, short spatterdashes or riding trousers, worn over the other clothing
@@ -23210,6 +24289,7 @@ gamelan	a traditional Indonesian ensemble typically including many tuned percuss
 gameless	destitute of game
 gamely	in a plucky manner
 gameness	disability of walking due to crippling of the legs or feet
+gamesmanship	the use of dubious methods to win a game
 gamesmen	>gamesman
 gamesome	playful
 gamester	one viciously addicted to gambling; a gambler
@@ -23344,6 +24424,7 @@ garrotter	someone who kills by strangling
 garrulity	the quality of being wordy and talkative
 garrulous	full of trivial conversation
 garrulously	in a chatty loquacious manner
+garrulousness	the quality of being wordy and talkative
 garter	a band worn around the leg to hold up a stocking; also to fasten with or as if with a garter
 garth	an enclosure or yard; a garden; a weir in a river for catching fish
 garuda	a Hindu demigod, with the body and legs of a man, the head and wings of a bird, emblem of strength …
@@ -23389,6 +24470,7 @@ gastric	relating to or involving the stomach
 gastrin	polypeptide hormone secreted by the mucous lining of the stomach
 gastritis	inflammation of the lining of the stomach; nausea and loss of appetite and discomfort after eating
 gastronomic	of or relating to gastronomy
+gastronomical	of or relating to gastronomy
 gastronomy	a particular style of cookery
 gastropod	a class of mollusks typically having a one-piece coiled shell and flattened muscular foot with a head …
 gasworks	the workplace where coal gas is manufactured
@@ -23560,6 +24642,7 @@ genappe	a smooth worsted yarn used with silk in fringes, braid, and so on
 gendarme	a French policeman
 gender	a grammatical category in inflected languages governing the agreement between nouns and pronouns …
 gene	a segment of DNA that is involved in producing a polypeptide chain
+genealogical	of or relating to genealogy
 genealogist	an expert in genealogy
 genealogy	successive generations of kin
 genera	>genus
@@ -23567,7 +24650,9 @@ generable	that may be generated or produced
 general	applying to all or most members of a category or group; also a general officer of the highest rank
 generalcy	the office and authority of a general
 generalia	generalities; general terms
+generalissimo	the officer who holds the supreme command
 generality	an idea or conclusion having general application
+generalization	reasoning from detailed facts to general principles
 generalize	to draw from specific cases for more general cases
 generalized	not biologically differentiated or adapted to a specific function or environment
 generally	usually; as a rule
@@ -23641,11 +24726,13 @@ gentlewomen	>gentlewoman
 gently	in a gradual manner
 gentoo	a Hindu
 gentrice	gentle birth, courtesy
+gentrification	the restoration of run-down urban areas by the middle class
 gentrify	to renovate so as to make it conform to middle-class aspirations
 gentry	the most powerful members of a society
 genty	neat, pretty, graceful
 genu	hinge joint in the human leg connecting the tibia and fibula with the femur and protected in front …
 genuflect	to bend the knees and bow in church or before a religious superior or image
+genuflection	the act of bending the knees in worship or reverence
 genuine	not fake or counterfeit
 genuinely	in accordance with truth or fact or reality
 genuineness	the state of being genuine
@@ -23666,12 +24753,15 @@ geognosy	the study of the materials of the earth's substance, now frequently cal
 geogony	the doctrine of the production or formation of the earth, also GEOG'ENY
 geographer	an expert on geography
 geographic	of or relating to the science of geography
+geographical	of or relating to the science of geography
+geographically	with respect to geography
 geography	study of the earth's surface
 geolatry	earth-worship
 geologer	a geologist
 geologian	GEOL'OGIST
 geologic	of or relating to or based on geology
 geological	of or relating to or based on geology
+geologically	with respect to geology
 geologist	a specialist in geology
 geologize	to study geology or make geological investigations in the field; to discourse as a geologist
 geology	a science that deals with the history of the earth as recorded in rocks
@@ -23681,6 +24771,7 @@ geomantic	pertaining to geomancy
 geometer	a mathematician specializing in geometry
 geometric	characterized by simple geometric forms in design and decoration
 geometrical	of or relating to or determined by geometry
+geometrically	with respect to geometry
 geometrid	slender-bodied broad-winged moth whose larvae are called measuring worms
 geometry	the pure mathematics of points and lines and curves and surfaces
 geophagia	eating earth, clay, chalk
@@ -23689,6 +24780,7 @@ geophysical	of or concerned with geophysics
 geophysics	geology that uses physical principles to study properties of the earth
 geophyte	a perennial plant that propagates by underground bulbs or tubers or corms
 geophytic	of or relating to geophytes
+geopolitical	of or relating to geopolitics
 geopolitics	the study of the effects of economic geography on the powers of the state
 geoponic	pertaining to tilling the earth or to agriculture
 geoponics	the science of agriculture
@@ -23697,6 +24789,7 @@ georgic	relating to agriculture or rustic affairs
 georgical	relating to agriculture and rural affairs
 geosphere	the solid part of the earth consisting of the crust and outer mantle
 geostatic	capable of sustaining the pressure of earth from all sides
+geostationary	of or having a geosynchronous orbit such that the position in such an orbit is fixed with respect …
 geothermal	of or relating to the heat in the interior of the earth
 geotropic	relating to, or showing, geotropism
 ger	a round felt tent used in Mongolia
@@ -23729,6 +24822,7 @@ germinant	sprouting; sending forth germs or buds
 germinate	to produce buds, branches, or germinate
 germination	the process whereby seeds or spores sprout and begin to grow
 germy	full of germs or pathological microorganisms
+gerontologist	a specialist in gerontology
 gerontology	the branch of medical science that deals with diseases and problems specific to old people
 gerrymander	an act of gerrymandering; also to divide unfairly and to one's advantage; of voting districts
 gerund	a noun formed from a verb
@@ -23747,6 +24841,8 @@ gestatory	pertaining to gestation
 geste	to tell stories or gests
 gestic	pertaining to motion, esp
 gesticulate	to show, express or direct through movement
+gesticulating	making gestures while speaking
+gesticulation	a deliberate and vigorous gesture or motion
 gestural	used of the language of the deaf
 gesture	motion of hands or body to emphasize or help to express a thought or feeling
 get	to come to have; to fetch
@@ -23964,6 +25060,7 @@ glade	a tract of land with few or no trees in the middle of a wooded area
 gladful	full of gladness; joyful; glad
 gladiate	sword-shaped
 gladiator	a professional combatant or a captive who entertained the public by engaging in mortal combat
+gladiatorial	of or relating to or resembling gladiators or their combat
 gladiola	any of numerous plants of the genus Gladiolus native chiefly to tropical and South Africa having …
 gladiole	the plant sword-lily
 gladioli	>gladiolus
@@ -24094,6 +25191,7 @@ gloating	malicious satisfaction
 glob	a compact mass
 global	involving the entire earth; not limited or provincial in scope
 globalise	to make world-wide in scope or application
+globalization	growth to a global or worldwide scale
 globalize	to make world-wide in scope or application
 globally	with respect to the whole earth
 globate	like a globe; circular
@@ -24113,6 +25211,7 @@ globulite	the name given by Vogelsang to minute crystallites of spherical, drop-
 globulous	like a globe; spherical
 globy	resembling, or pertaining to, a globe; round; orbicular
 glochid	a barbed spine or bristle
+glockenspiel	a percussion instrument consisting of a set of graduated metal bars mounted on a frame and played …
 glogg	Scandinavian punch made of claret and aquavit with spices and raisins and orange peel and sugar
 glom	to take by theft
 glomerate	to gather into a ball; to collect into a spherical mass
@@ -24126,6 +25225,7 @@ glooming	depressingly dark
 gloomy	depressingly dark
 glop	any gummy shapeless matter; usually unpleasant
 gloria	a doxology, sung or said at the end of the Psalms in the service of the Roman Catholic and other churches
+glorification	a state of high honor
 glorified	accorded sacrosanct or authoritative standing
 glorify	to praise, glorify, or honor
 gloriole	an indication of radiant light drawn around the head of a saint
@@ -24197,6 +25297,7 @@ glutinous	having the sticky properties of an adhesive
 glutted	exceeding demand
 glutton	a person who is devoted to eating and drinking to excess
 gluttonous	given to excess in consumption of especially food or drink
+gluttonously	in a gluttonous manner
 gluttony	habitual eating to excess
 glyceric	pertaining to, or derived from, glycerin
 glyceride	an ester of glycerol and fatty acids that occurs naturally as fats and fatty oils
@@ -24271,6 +25372,7 @@ gob	a lump; also a great deal
 gobang	a Japanese game, played on a checkerboard, in which the object of the game is to be the first in placing …
 gobbet	a lump or chunk of raw meat
 gobble	to eat hastily without proper chewing; also the characteristic sound made by a turkey cock
+gobbledygook	incomprehensible or pompous jargon of specialists
 gobbler	a hasty eater who swallows large mouthfuls
 gobioid	like, or pertaining to, the goby, or the genus Gobius
 goblet	a drinking glass with a base and stem
@@ -24326,6 +25428,7 @@ goitrogen	any substance that induces the formation of a goiter
 goitrous	pertaining to goitre
 gold	a yellow precious metal
 goldbrick	a soldier who performs his duties without proper care or effort; also to deprive of by deceit
+goldbricking	the evasion of work or duty
 goldcrest	European kinglet with a black-bordered yellow crown patch
 golden	having the deep slightly brownish color of gold
 goldeneye	a variety of green lacewing
@@ -24504,7 +25607,9 @@ governed	the body of people who are citizens of a particular government
 governess	a woman entrusted with the care and supervision of a child
 governing	responsible for making and enforcing rules and laws; also the act of governing; exercising authority
 government	the organization that is the governing authority of a political unit
+governmental	relating to or dealing with the affairs or structure of government or politics or the state
 governor	the head of a state government
+governorship	the office of governor
 gowan	the wild daisy
 gowany	having, abounding in, or decked with, daisies
 gowd	scottish for gold
@@ -24527,13 +25632,16 @@ grabby	immoderately desirous of acquiring e.g. wealth
 grace	a state of sanctification by God; the state of one who is under such divine influence
 graceful	characterized by beauty of movement, style, form, or execution
 gracefully	in a graceful manner
+gracefulness	beautiful carriage
 graceless	lacking graciousness
 gracelessly	without grace; rigidly
+gracelessness	an unpleasant lack of grace in carriage or form or movement or expression
 gracile	slender and graceful
 gracility	elegance and beauty of movement or expression
 gracioso	a clown in Spanish comedy, a favourite
 gracious	characterized by charm, good taste, and generosity of spirit
 graciously	in a gracious or graceful manner
+graciousness	excellence of manners or social conduct
 grackle	glossy black Asiatic starling often taught to mimic speech
 grad	one-hundredth of a right angle
 gradable	capable of being graded
@@ -24585,6 +25693,7 @@ grammar	the branch of linguistics that deals with syntax and morphology
 grammarian	a linguist who specializes in the study of grammar and syntax
 grammatic	of or pertaining to grammar
 grammatical	of or pertaining to grammar
+grammatically	in a grammatical manner
 gramme	a metric unit of weight equal to one thousandth of a kilogram
 gramophone	an antique record player; the sound of the vibrating needle is amplified acoustically
 gramps	the father of your father or mother
@@ -24596,10 +25705,14 @@ grandad	the father of your father or mother
 grandam	an old dame or woman; a grandmother
 grandaunt	an aunt of your father or mother
 grandchild	a child of your son or daughter
+grandchildren	>grandchild
 granddad	the father of your father or mother
+granddaughter	a female grandchild
 grandee	a nobleman of highest rank in Spain or Portugal
 grandeur	the quality of being magnificent or splendid or grand
 grandfather	the father of your father or mother
+grandiloquence	high-flown style; excessive use of verbal ornamentation
+grandiloquent	lofty in style
 grandiose	impressive because of unnecessary largeness or grandeur; used to show disapproval
 grandly	in a grand manner
 grandma	the mother of your father or mother
@@ -24654,6 +25767,7 @@ graphics	photographs or other visual representations in a printed publication
 graphite	used as a lubricant and as a moderator in nuclear reactors
 graphitic	pertaining to, containing, derived from, or resembling, graphite
 graphium	a stylus
+graphologist	a specialist in inferring character from handwriting
 graphology	the study of handwriting
 grapnel	a tool consisting of several hooks for grasping and holding; often thrown with a rope
 grappa	Italian brandy made from residue of grapes after pressing
@@ -24676,8 +25790,10 @@ grassy	abounding in grass
 grate	a frame of iron bars to hold a fire; also to furnish with a grate
 grateful	feeling or showing gratitude
 gratefully	with appreciation; in a grateful manner
+gratefulness	warm friendly feelings of gratitude
 grater	utensil with sharp perforations for shredding foods
 graticule	a network of fine lines, dots, cross hairs
+gratification	state of being gratified or satisfied
 gratified	having received what was desired
 gratify	to make happy or satisfied
 gratifying	pleasing to the mind or feeling
@@ -24688,6 +25804,7 @@ gratingly	in a harsh and grating manner
 gratis	costing nothing; also without payment
 gratitude	a feeling of thankfulness and appreciation
 gratuitous	without cause
+gratuitously	in an uncalled-for manner
 gratuity	a relatively small amount of money given for services rendered
 gratulant	congratulatory
 gratulate	to congratulate
@@ -24710,6 +25827,7 @@ graving	an act of graving or cutting out on hard substances; that which is grave
 gravitas	formality in bearing and appearance
 gravitate	to move toward
 gravitation	the force of attraction between all masses in the universe
+gravitational	of or relating to or caused by gravitation
 graviton	a gauge boson that mediates the gravitational interactions between particles
 gravity	the force of attraction between all masses in the universe
 gravure	a printing process that uses an etched or engraved plate
@@ -24792,6 +25910,8 @@ greffier	a registrar, a prothonotary
 gregarian	gregarious; belonging to the herd or common sort; common
 gregarine	vermiform protozoans parasitic in insects and other invertebrates
 gregarious	tending to form a group with others of the same species
+gregariously	in a gregarious manner
+gregariousness	the quality of being gregarious--having a dislike of being alone
 grege	to make heavy; to increase
 grego	a short jacket or cloak, made of very thick, coarse cloth
 greisen	a granitic rock composed of quartz and mica
@@ -24954,6 +26074,7 @@ grouchily	in an ill-natured manner
 grouchy	annoyed and irritable
 ground	the solid part of the earth's surface
 groundage	the tax paid by a ship for the space occupied while in port
+groundbreaking	the ceremonial breaking of the ground to formally begin a construction project
 grounder	a hit that travels along the ground
 groundhog	reddish brown North American marmot
 grounding	education or instruction in the fundamentals of a field of knowledge
@@ -25063,6 +26184,7 @@ guarded	prudent
 guardedly	in a conservative manner
 guardhouse	a military facility that serves as the headquarters for military police and in which military prisoners …
 guardian	a person who cares for persons or property
+guardianship	attention and management implying responsibility for safety
 guardless	without a guard; defenceless
 guardrail	a railing placed alongside a stairway or road for safety
 guardroom	a cell in which soldiers who are prisoners are confined
@@ -25074,6 +26196,7 @@ guava	small tropical shrubby tree bearing small yellowish fruit
 guayule	much-branched subshrub with silvery leaves and small white flowers of Texas and northern Mexico
 gub	to beat badly, in Scots
 gubbins	something unspecified whose name is either forgotten or not known
+gubernatorial	relating to a governor
 guck	any thick, viscous matter
 guddle	to catch fish with the hands by groping under the stones or banks of a stream
 gudemen	>gudeman
@@ -25282,6 +26405,8 @@ gynaeceum	the part of a large house, among the ancients, exclusively appropriate
 gynaecium	the part of a large house, among the ancients, exclusively appropriated to women
 gynarchy	a political system governed by a woman
 gynecic	GYN'CIC, pertaining to women's diseases
+gynecological	of or relating to or practicing gynecology
+gynecologist	a specialist in gynecology
 gynecology	the branch of medicine that deals with the diseases and hygiene of women
 gynocracy	female government; gynecocracy
 gynoecium	a female gametoecium
@@ -25318,11 +26443,13 @@ haaf	a deep-sea fishing-ground off the coast of Shetland
 haar	a fog; esp., a fog or mist with a chill wind
 habanera	music composed in duple time for dancing the habanera
 haberdasher	a merchant who sells men's clothing
+haberdashery	a store where men's clothes are sold
 haberdine	dried salt cod
 habergeon	a light sleeveless coat of chain mail worn under the hauberk
 habilable	capable of being clothed
 habile	able, capable
 habit	an established custom
+habitability	suitability for living in or on
 habitable	fit for habitation
 habitan	another form of HABITANT: a person who inhabits a particular place
 habitant	a person who inhabits a particular place
@@ -25431,6 +26558,7 @@ haircloth	cloth woven from horsehair or camelhair; used for upholstery or stiffe
 haircut	the style in which hair has been cut
 hairdo	the arrangement of the hair
 hairdresser	someone who cuts or beautifies hair
+hairdressing	a toiletry for the hair
 haired	having or covered with hair
 hairgrip	a flat wire hairpin whose prongs press tightly together; used to hold bobbed hair in place
 hairiness	the quality of having hair
@@ -25440,6 +26568,8 @@ hairline	a very thin line
 hairnet	a small net that some women wear over their hair to keep it in place
 hairpiece	a covering or bunch of human or artificial hair used for disguise or adornment
 hairpin	a double pronged pin used to hold women's hair in place
+hairsbreadth	a very small distance or space
+hairsplitting	making too fine distinctions of little importance; also developed in excessively fine detail
 hairspring	a fine spiral spring that regulates the movement of the balance wheel in a timepiece
 hairst	a Scotch form of harvest
 hairstyle	the arrangement of the hair
@@ -25500,6 +26630,11 @@ hallow	to render holy by means of religious rites
 hallowed	worthy of religious veneration
 hallstand	a piece of furniture where coats and hats and umbrellas can be hung; usually has a mirror
 hallucinate	to perceive what is not there; have illusions
+hallucinating	experiencing delirium
+hallucination	illusory perception; a common symptom of severe mental disorder
+hallucinatory	characterized by or characteristic of hallucination
+hallucinogen	a psychoactive drug that induces hallucinations or altered sensory experiences
+hallucinogenic	capable of producing hallucinations
 hallux	the first largest innermost toe
 hallway	an interior passage or corridor onto which rooms open
 halm	stems of beans and peas and potatoes and grasses collectively as used for thatching and bedding
@@ -25591,6 +26726,7 @@ handily	in a convenient manner
 handiness	skillfulness with the hands
 handiwork	a work produced by hand labor
 handjar	a Persian dagger
+handkerchief	a square piece of cloth used for wiping the eyes or nose or as a costume accessory
 handle	to be in charge of, act on, or dispose of; also the appendage to an object that is designed to be held in order to use or move it
 handlebar	the shaped bar used to steer a bicycle
 handled	having a usually specified type of handle
@@ -25615,6 +26751,7 @@ handsewn	sewn by hand rather than machine
 handshake	grasping and shaking a person's hand
 handsome	pleasing in appearance especially by reason of conformity to ideals of form and proportion
 handsomely	in an attractively handsome manner
+handsomeness	the quality of having regular well-defined features
 handspike	a metal bar used as a lever
 handspring	an acrobatic feat in which a person goes from a standing position to a handstand and back again
 handstamp	a stamp for imprinting a mark or design by hand; also to stamp with a rubber stamp, usually an indication of official approval on a document
@@ -25673,6 +26810,7 @@ haply	by accident
 happed	wrapped; covered; cloaked
 happen	to come to pass
 happening	an event that happens
+happenstance	an event that might have been arranged although it was really accidental
 happily	in a joyous manner
 happiness	state of well-being characterized by emotions ranging from contentment to intense joy
 happy	enjoying or showing or marked by joy or pleasure
@@ -25708,6 +26846,7 @@ hardhead	clash or collision of heads in contest
 hardheaded	unreasonably rigid in the face of argument or entreaty or attack
 hardheads	a weedy perennial with tough wiry stems and purple flowers; native to Europe but widely naturalized
 hardhearted	lacking in feeling or pity or warmth
+hardheartedness	an absence of concern for the welfare of others
 hardihead	hardihood
 hardihood	the trait of being willing to undertake things that involve risk or danger
 hardily	another form of HARDLY: only a very short time before
@@ -25755,11 +26894,15 @@ harmless	not causing or capable of causing harm
 harmlessly	in a harmless manner
 harmonic	of or relating to harmony as distinct from melody and rhythm; also a tone that is a component of a complex sound
 harmonica	a small rectangular free-reed instrument having a row of free reeds set back in air holes and played …
+harmonically	with respect to harmony
 harmonics	the study of musical sound
 harmonious	musically pleasing
+harmoniously	in a harmonious manner
+harmoniousness	the property of sounding harmonious
 harmonise	to go together
 harmonist	one skilled in harmony; a musical composer
 harmonium	a free-reeded instrument with a piano keyboard in which air is forced through the reeds by bellows
+harmonization	a piece of harmonized music
 harmonize	to go together
 harmonized	involving or characterized by harmony
 harmony	compatibility in opinion and action
@@ -25969,6 +27112,7 @@ headman	an executioner who beheads the condemned person
 headmark	a characteristic peculiar to a certain class
 headmaster	presiding officer of a school
 headmen	>headman
+headmistress	a woman headmaster
 headmost	most advanced, or forward
 headnote	a note placed at the head of a chapter or page, esp
 headphone	electro-acoustic transducer for converting electric signals into sounds
@@ -26013,6 +27157,7 @@ healsome	wholesome
 health	a healthy state of wellbeing free from disease
 healthful	conducive to good health of body or mind
 healthfully	in health; wholesomely
+healthfulness	the quality of promoting good health
 healthier	improved in health or physical condition
 healthily	in a levelheaded manner
 healthiness	the state of being vigorous and free from bodily or mental disease
@@ -26032,6 +27177,7 @@ heart	the part of the body that pumps blood
 heartache	intense sorrow caused by loss of a loved one
 heartbeat	the rhythmic contraction and expansion of the arteries with each beat of the heart
 heartbreak	intense sorrow caused by loss of a loved one
+heartbreaking	causing or marked by grief or anguish
 heartbroken	full of sorrow
 heartburn	a painful burning sensation in the chest caused by gastroesophageal reflux
 hearten	to give encouragement to
@@ -26046,15 +27192,19 @@ heartland	the central region of a country or continent
 heartleaf	wild ginger having persistent heart-shaped pungent leaves; West Virginia to Alabama
 heartless	lacking in feeling or pity or warmth
 heartlessly	in a heartless manner
+heartlessness	an absence of concern for the welfare of others
 heartlet	a little heart
 heartling	little heart, used in a minced oath
 heartpea	another form of HEARTSEED: herbaceous vine of tropical America and Africa
+heartrending	causing or marked by grief or anguish
 hearts	a form of whist in which players avoid winning tricks containing hearts or the queen of spades
 heartseed	herbaceous vine of tropical America and Africa
 heartsick	full of sorrow
 heartsome	exhilarating; merry
 heartsore	caused by pain at the heart
+heartstrings	your deepest feelings of love and compassion
 heartthrob	an object of infatuation
+heartwarming	causing gladness and pleasure
 heartwood	the older inactive central wood of a tree or woody plant
 hearty	showing warm and heartfelt friendliness
 heast	command, same as Hest
@@ -26136,6 +27286,7 @@ heedful	taking heed; giving close and thoughtful attention
 heedfully	in a careful deliberate manner
 heedless	marked by or paying little heed or attention
 heedlessly	without care or concern
+heedlessness	a lack of attentiveness
 heedy	heedful, careful
 heehaw	to bray, like an ass
 heel	the bottom of a shoe or boot; also to tilt to one side
@@ -26232,6 +27383,7 @@ helpfulness	the property of providing useful assistance
 helping	an individual quantity of food or drink taken as part of a meal
 helpless	lacking in or deprived of strength or power
 helplessly	in a helpless manner
+helplessness	powerlessness revealed by an inability to act
 helpmate	a helpful partner
 helpmeet	a helpful partner
 helve	the handle of a weapon or tool
@@ -26243,6 +27395,7 @@ hematin	a complex red organic pigment containing iron and other atoms to which o
 hematinic	a medicine that increases the hemoglobin content of the blood; used to treat iron-deficiency anemia
 hematite	the principal form of iron ore; consists of ferric oxide in crystalline form; occurs in a red earthy form
 hematoid	resembling blood
+hematologist	a doctor who specializes in diseases of the blood and blood-forming organs
 hematology	the branch of medicine that deals with diseases of the blood and blood-forming organs
 hematoma	a localized swelling filled with blood
 hematosis	sanguification; the conversion of chyle into blood
@@ -26260,6 +27413,7 @@ hemipter	one of the Hemiptera
 hemisect	to divide along the mesial plane
 hemisphere	half of the terrestrial globe
 hemispheric	of or relating to the cerebral hemispheres
+hemispherical	of or relating to or being a hemisphere
 hemistich	one of the two parts of a line of poetry as divided by the cesura
 hemitrope	a form in which one part of a crystal is in reverse position with reference to the other part …
 hemitropy	twin composition in crystals
@@ -26279,11 +27433,13 @@ hemp	a plant fiber
 hempen	having or resembling fibers especially fibers used in making cordage such as those of jute
 hempy	like hemp; roguish; romping
 hemstitch	a stitch in which parallel threads are drawn and exposed threads are caught together in groups
+hemstitching	a stitch in which parallel threads are drawn and exposed threads are caught together in groups
 hen	a female chicken
 henbane	poisonous fetid Old World herb having sticky hairy leaves and yellow-brown flowers
 henbit	Eurasian plant having toothed leaves and small two-lipped white or purplish-red flowers
 hence	from that fact or reason or as a result
 henceforth	from this time forth; from now on
+henceforward	from this time forth; from now on
 hench	strong and muscular, in British slang
 henchman	someone who assists in a plot
 henchmen	>henchman
@@ -26390,7 +27546,10 @@ herl	another form of HARL: the skin of flax; any filamentous substance
 herling	the young of the sea-trout
 herm	a statue consisting of a squared stone pillar with a carved head on top
 herma	another form of HERMES: the herald and messenger of the gods of Greek mythology, patron of herdsmen …
+hermaphrodite	of animal or plant; having both male female reproductive organs
+hermaphroditic	of or relating to monoclinous plants
 hermetic	completely sealed; completely airtight
+hermetically	in an airtight manner
 hermit	one retired from society for religious reasons
 hermitage	the abode of a hermit
 hermitess	a female hermit
@@ -26432,6 +27591,7 @@ hesitantly	with hesitation; in a hesitant manner
 hesitate	to pause or hold back in uncertainty or unwillingness
 hesitater	one who hesitates
 hesitating	lacking decisiveness of character; unable to act or decide quickly or firmly
+hesitatingly	with hesitation; in a hesitant manner
 hesitation	indecision in speech or action
 hesitator	one who hesitates
 hesp	a measure of two hanks of linen thread
@@ -26446,6 +27606,8 @@ hetaira	a female paramour; a mistress, concubine, or harlot
 hetairism	a supposed primitive state of society, in which all the women of a tribe were held in common
 heterodox	characterized by departure from accepted beliefs or standards
 heterodoxy	any opinions or doctrines at variance with the official or orthodox position
+heterogeneity	the quality of being diverse and not comparable in kind
+heterogeneous	consisting of elements that are not of the same kind or nature
 heteronym	two words are heteronyms if they are spelled the same way but differ in pronunciation
 heteropod	one of the Heteropoda
 heterosis	the tendency of a crossbred organism to have qualities superior to those of either parent
@@ -26517,8 +27679,11 @@ hielaman	the native Australian narrow shield of bark or wood
 hiemal	characteristic of or relating to winter
 hiems	winter
 hierarch	a person who holds a high position in a hierarchy
+hierarchical	classified according to various criteria into successive levels or layers
+hierarchically	in a hierarchical manner
 hierarchy	a series of ordered groupings of people or things within a system
 hieratic	a cursive form of Egyptian hieroglyphics; used especially by the priests
+hieroglyphic	writing that resembles hieroglyphics; also resembling hieroglyphic writing
 hierogram	a hieroglyphic symbol
 hierology	the science of sacred matters, esp
 hieron	a consecrateo place; esp., a temple
@@ -26541,6 +27706,7 @@ highland	elevated land; also used of high or hilly country
 highlife	excessive spending
 highlight	to move into the foreground to make more visible or prominent; also the most interesting or memorable part
 highlighter	a cosmetic used to highlight the eyes or cheekbones
+highlighting	an area of lightness in a picture
 highly	to a high degree or extent; favorably or with much respect
 highmen	>highman
 highmost	highest
@@ -26616,6 +27782,7 @@ hippo	massive thick-skinned herbivorous animal living in or around rivers of tro
 hippocras	an aromatic medicated wine, formerly much used as a cordial
 hippodame	the sea-horse
 hippology	the study of horses
+hippopotamus	massive thick-skinned herbivorous animal living in or around rivers of tropical Africa
 hippuric	denoting an acid first obtained from the urine of horses
 hippurite	a fossil bivalve mollusc peculiar to the cretaceous strata
 hippus	clonic spasm of the iris
@@ -26657,6 +27824,7 @@ histone	a simple protein containing mainly basic amino acids
 historian	a person who is an authority on history and who studies it and writes about it
 historic	belonging to the past; of what is important or famous in the past
 historical	of or relating to the study of history
+historically	throughout history
 historied	having an illustrious past
 historify	to record in history
 history	the aggregate of past events
@@ -26836,6 +28004,7 @@ homegirl	a fellow female member of a youth gang
 homegrown	grown or originating in a particular place
 homeland	the country where you were born
 homeless	someone unfortunate without housing; also without nationality or citizenship
+homelessness	the state or condition of having no home
 homelike	having a feeling of home; cozy and comfortable
 homelily	plainly; inelegantly
 homeliness	having a drab or dowdy quality; lacking stylishness or elegance
@@ -26853,6 +28022,7 @@ homer	a base hit on which the batter scores a run; also to hit a home run
 homeric	pertaining to Homer, the great poet of Greece (c
 homeroom	a classroom in which all students in a particular grade meet at certain times under the supervision …
 homesick	longing to return home
+homesickness	a longing to return home
 homespun	a rough loosely woven fabric originally made with yarn that was spun at home
 homestall	the place of a mansion-house; the enclosures immediately connected with it; original station
 homestead	the home and adjacent grounds occupied by a family; also to settle land given by the government and occupy it as a homestead
@@ -26999,6 +28169,7 @@ hopefully	with hope; in a hopeful manner
 hopefulness	full of hope
 hopeless	without hope because there seems to be no possibility of comfort or success
 hopelessly	in a hopeless manner
+hopelessness	the despair you feel when you have abandoned hope of comfort or success
 hoper	a person who hopes
 hopingly	in a hopeful manner
 hoplite	a heavy-armed Greek foot-soldier
@@ -27018,6 +28189,7 @@ hordock	an unidentified plant mentioned by Shakespeare, perhaps equivalent to bu
 horehound	any of various aromatic herbs of the genus Marrubium
 horizon	the line at which the sky and Earth appear to meet
 horizontal	parallel to or in the plane of the horizon or a base line; also something that is oriented horizontally
+horizontally	in a horizontal direction
 hormonal	of or relating to or caused by hormones
 hormone	the secretion of an endocrine gland that is transmitted by the blood to the tissue on which it has …
 horn	a hard point on an animal’s head; also what a car honks
@@ -27072,6 +28244,7 @@ horsehair	hair taken from the mane or tail of a horse
 horsehide	leather from the hide of a horse
 horseless	being without a horse; specif., not requiring a horse
 horseman	a man skilled in equitation
+horsemanship	skill in handling and riding horses
 horsemeat	the flesh of horses as food
 horsemen	>horseman
 horsemint	an annual horsemint of central and western United States and northern Mexico
@@ -27094,6 +28267,9 @@ horsy	pertaining to, or suggestive of, a horse, or of horse racing
 hortation	the act of exhorting, inciting, or giving advice; exhortation
 hortative	giving strong encouragement
 hortatory	giving strong encouragement
+horticultural	of or relating to the cultivation of plants
+horticulture	the cultivation of plants
+horticulturist	an expert in the science of cultivating plants
 hosanna	a cry of praise or adoration
 hose	a long tube for water; also stockings
 hoseman	one who directs the stream of water from the hose of a fire-engine
@@ -27108,6 +28284,7 @@ hospitably	in a hospitable manner
 hospitage	hospitality
 hospital	a health facility where patients receive treatment
 hospitality	kindness in welcoming guests or strangers
+hospitalization	a period of time when you are confined to a hospital
 hospitalize	to admit into a hospital
 hospitium	an inn; a lodging; a hospice
 hospodar	formerly the title of the princes of Moldavia and Wallachia
@@ -27168,16 +28345,20 @@ house	a building people live in
 houseboat	a barge that is designed and equipped for use as a dwelling
 housebound	confined usually by illness
 housebreak	to train to live cleanly in a house
+housebreaking	trespassing for an unlawful purpose; illegal entrance into premises with criminal intent
 housebroken	trained to urinate and defecate outside or in a special place
 housecarl	a member of a king or noble's bodyguard, in Danish and early English history
 houseclean	to clean and tidy up the house
+housecleaning	the act of reforming by the removal of unwanted personnel or practices or conditions
 housecoat	a loose dressing gown for women
 housefly	common fly that frequents human habitations and spreads many diseases
 houseful	as many as a house will accommodate
 household	a social unit living together
 householder	someone who owns a home
+househusband	a husband who keeps house while his wife earns the family income
 housekeep	to maintain a household; take care of all business related to a household
 housekeeper	a servant who is employed to perform domestic task in a household
+housekeeping	the work of cleaning and running a house
 housel	the Eucharist; the act of taking the same
 houseleek	a plant with red star-like flowers and succulent leaves that grows on the roofs of houses
 houseless	without a house or home; having no shelter
@@ -27191,6 +28372,7 @@ housemother	a woman employed as a chaperon in a residence for young people
 houseplant	any of a variety of plants grown indoors for decorative purposes
 houseroom	space for accommodation in a house
 housetop	the roof of a house
+housewarming	a party of people assembled to celebrate moving into a new home
 housewife	a wife who manages a household while her husband earns the family income
 housewives	>housewife
 housework	the work of cleaning and running a house
@@ -27278,8 +28460,11 @@ humanise	to make more humane
 humanism	the doctrine that people's duty is to promote human welfare
 humanist	a classical scholar or student of the liberal arts; also of or pertaining to Renaissance humanism
 humanistic	of or pertaining to a philosophy asserting human dignity and man's capacity for fulfillment through …
+humanitarian	marked by humanistic values and devotion to human welfare; also someone devoted to the promotion of human welfare and to social reforms
+humanitarianism	the doctrine that people's duty is to promote human welfare
 humanities	studies intended to provide general knowledge and intellectual skills
 humanity	the quality of being humane
+humanization	the act of making more human
 humanize	to make more humane
 humankind	all of the living human inhabitants of the earth
 humanlike	suggesting human characteristics for animals or inanimate things
@@ -27357,6 +28542,7 @@ hunched	having the back and shoulders rounded; not erect
 hundred	being ten more than ninety; also ten 10s
 hundredfold	by a factor of one hundred
 hundredth	position 100 in a countable series of things; also the ordinal number of one hundred in counting order
+hundredweight	a unit of weight equal to 100 kilograms
 hung	>hang
 hunger	a physiological need for food; the consequence of food deprivation; also to feel the need to eat
 hungerful	hungry
@@ -27457,6 +28643,7 @@ hydrate	any compound that contains water of crystallization; also to supply wate
 hydrated	containing combined water
 hydration	the process of combining with water; usually reversible
 hydraulic	moved or operated or effected by liquid
+hydraulically	in a hydraulic manner
 hydraulics	study of the mechanics of fluids
 hydrazine	a colorless fuming corrosive liquid; a powerful reducing agent; used chiefly in rocket fuels
 hydremia	blood disorder in which there is excess fluid volume compared with the cell volume of the blood
@@ -27468,6 +28655,7 @@ hydrilla	submersed plant with whorled lanceolate leaves and solitary axillary fl
 hydriodic	produced by the combination of hydrogen and iodine
 hydrocarbon	an organic compound containing only carbon and hydrogen
 hydrocele	disorder in which serous fluid accumulates in a body sac
+hydroelectric	of or relating to or used in the production of electricity by waterpower
 hydrofoil	a device consisting of a flat or curved piece so that its surface reacts to the water it is passing …
 hydrogel	a colloidal gel in which water is the dispersion medium
 hydrogen	a nonmetallic univalent element that is normally a colorless and odorless highly flammable diatomic gas
@@ -27493,6 +28681,7 @@ hydrosoma	the entire organism of any hydrozoon
 hydrosome	all the zooids of a hydroid colony collectively, including the nutritive and reproductive zooids
 hydrosphere	the watery layer of the earth's surface; includes water vapor
 hydrostat	an electrical contrivance for detecting a leakage or overflow of water
+hydrotherapy	the internal and external use of water in the treatment of disease
 hydrous	containing combined water
 hydroxide	a compound of an oxide with water
 hydroxy	being or containing a hydroxyl group
@@ -27509,6 +28698,7 @@ hygge	a feeling of coziness, from Danish
 hygieist	a hygienist
 hygiene	a condition promoting sanitary practices
 hygienic	tending to promote or preserve health
+hygienically	in a hygienic manner
 hygienics	the science concerned with the prevention of illness and maintenance of health
 hygienist	a medical specialist in hygiene
 hygrodeik	a wet and dry bulb hygrometer
@@ -27538,9 +28728,12 @@ hyp	hypochondria
 hypallage	reversal of the syntactic relation of two words
 hype	blatant or sensational promotion; also to publicize in an exaggerated and often misleading manner
 hyperactive	more active than normal
+hyperactivity	a condition characterized by excessive restlessness and movement
 hyperbola	an open curve formed by a plane that cuts the base of a right circular cone
 hyperbole	extravagant exaggeration
 hyperbolic	enlarged beyond truth or reasonableness
+hypercritical	inclined to judge too severely
+hypercritically	in a hypercritical manner
 hyperemia	increased blood in an organ or other body part
 hyperemic	relating to or caused by hyperemia
 hyperfine	extremely fine or thin, as in a spectral line split into two or more components
@@ -27554,7 +28747,9 @@ hyperope	a person with hyperopia; a farsighted person
 hyperopia	abnormal condition in which vision for distant objects is better than for near objects
 hyperopic	abnormal ability to focus of distant objects
 hyperpnea	energetic respiration that occurs normally after exercise or abnormally with fever or various disorders
+hypersensitive	having an allergy or peculiar or excessive susceptibility
 hyperspace	an imagined space having more than three dimensions
+hypertension	a common disorder in which blood pressure remains abnormally high
 hypertext	machine-readable text that is not sequential but is organized so that related items of information …
 hypethral	partly or entirely open to the sky
 hypha	any of the threadlike filaments forming the mycelium of a fungus
@@ -27568,6 +28763,7 @@ hypnology	the sum of knowledge about sleep
 hypnoses	>hypnosis
 hypnosis	a state that resembles sleep but that is induced by suggestion
 hypnotic	a drug that induces sleep; also of or relating to hypnosis
+hypnotically	by means of hypnotism
 hypnotise	to induce hypnosis in
 hypnotism	the act of inducing hypnosis
 hypnotist	a person who induces hypnosis
@@ -27579,9 +28775,13 @@ hypo	a compound used as a fixing agent in photographic developing
 hypoblast	the inner germ layer that develops into the lining of the digestive and respiratory systems
 hypobole	the mention in argument of things apparently damaging to one's side
 hypocaust	among the ancients, a vaulted chamber from which the heat of stoves was distributed to baths or rooms …
+hypochondria	chronic and abnormal anxiety about imaginary symptoms and ailments
+hypochondriac	a patient with imaginary symptoms and ailments; also suffering from hypochondria
 hypocist	an inspissated juice from a parasitic plant of the cytinus family
 hypocrisy	an expression of agreement that is not supported by real conviction
 hypocrite	a person who professes beliefs and opinions that he or she does not hold in order to conceal …
+hypocritical	professing feelings or virtues one does not have
+hypocritically	in a hypocritical manner
 hypoderm	another form of HYPOBLAST
 hypoderma	the layer of colourless cells immediately beneath the epidermis of a leaf
 hypodermic	a piston syringe that is fitted with a hypodermic needle for giving injections
@@ -27590,6 +28790,8 @@ hypogean	hypogeous
 hypogene	formed or crystallized at depths the earth's surface
 hypogeous	growing under ground; remaining under ground; ripening its fruit under ground
 hypogeum	the part of a building below the ground, any underground chamber
+hypoglycemia	abnormally low blood sugar usually resulting from excessive insulin or a poor diet
+hypoglycemic	of or relating to hypoglycemia
 hyponasty	increased growth along the lower surface of an organ or part of a plant, causing the part to bend …
 hyponym	a word that is more specific than a given word
 hyponymy	the semantic relation of being subordinate or belonging to a lower rank or class
@@ -27598,12 +28800,15 @@ hypostome	the lower lip of trilobites, crustaceans, etc
 hypostyle	having the roof supported by pillars
 hypotaxis	dependent construction, opp
 hypotenuse	the side of a right triangle opposite the right angle
+hypothalamus	a basal part of the diencephalon governing autonomic nervous system
 hypothec	in Scotch law, a lien or security over goods in respect of a debt due by the owner of the goods., ADJ
 hypotheca	an obligation by which property of a debtor was made over to his creditor in security of his debt
 hypothermia	subnormal body temperature
 hypotheses	>hypothesis
 hypothesis	a proposal intended to explain certain facts or observations
 hypothesize	to believe especially on uncertain or tentative grounds
+hypothetical	based primarily on surmise rather than adequate evidence; also a hypothetical possibility, circumstance, statement, proposal, situation, etc
+hypothetically	by hypothesis
 hypotonia	the state of being hypotonic
 hypotonic	lacking normal tone or tension
 hypoxia	oxygen deficiency causing a very strong drive to correct the deficiency
@@ -27615,6 +28820,7 @@ hysteresis	the lagging of an effect behind its cause
 hysteria	state of violent mental agitation
 hysteric	a person suffering from hysteria; also characterized by or arising from psychoneurotic hysteria
 hysterical	characterized by or arising from psychoneurotic hysteria
+hysterically	in a hysterical manner
 hysterics	an attack of hysteria
 hysteroid	-AL, like hysteria
 hythe	another form of HITHE: a small haven
@@ -27664,6 +28870,7 @@ iconic	relating to or having the characteristics on an icon
 iconical	pertaining to, or consisting of, images, pictures, or representations of any kind
 iconize	to form an image or likeness of
 iconoclast	a destroyer of images used in religious worship
+iconoclastic	characterized by attack on established beliefs or institutions
 iconology	the branch of art history that studies visual images and their symbolic meaning
 ictal	of or relating to a seizure or convulsion
 icteric	affected by jaundice which causes yellowing of skin etc
@@ -27684,6 +28891,7 @@ idealism	the philosophical theory that ideas are the only reality
 idealist	someone guided more by ideals than by practical considerations
 idealistic	of or relating to the philosophical doctrine of the reality of ideas
 ideality	the quality of being ideal
+idealization	a portrayal of something as ideal
 idealize	to consider or render as ideal
 idealized	exalted to an ideal perfection or excellence
 ideally	in an ideal manner
@@ -27693,6 +28901,8 @@ ideation	the process of forming and relating ideas
 identic	identical
 identical	exactly alike; incapable of being perceived as different
 identically	with complete identity; in an identical manner
+identifiable	capable of being identified
+identification	the act of designating or identifying something
 identified	having the identity known or established
 identifier	a symbol that establishes the identity of the one bearing it
 identify	to recognize as being; establish the identity of someone or something
@@ -27701,6 +28911,7 @@ ideogram	a graphic character that indicates the meaning of a thing without indic
 ideograph	a graphic character that indicates the meaning of a thing without indicating the sounds used to say it
 ideologic	concerned with or suggestive of ideas
 ideological	of or pertaining to or characteristic of an orientation that characterizes the thinking of a group …
+ideologically	with respect to ideology
 ideologist	an advocate of some ideology
 ideologue	an advocate of some ideology
 ideology	an orientation that characterizes the thinking of a group or nation
@@ -27711,7 +28922,10 @@ idiograph	a private mark or trademark
 idiolect	the language or speech of one individual at a particular period in life
 idiom	a manner of speaking that is natural to native speakers of a language
 idiomatic	of or relating to or conforming to idiom
+idiomatically	in an idiomatic manner
 idiopathy	any disease arising from internal dysfunctions of unknown cause
+idiosyncrasy	a behavioral attribute that is distinctive and peculiar to an individual
+idiosyncratic	peculiar to the individual
 idiot	a person of subnormal intelligence
 idiotcy	state of being an idiot; imbecility; folly
 idiotic	insanely irresponsible
@@ -27767,6 +28981,7 @@ ignitor	a substance used to ignite or kindle a fire
 ignoble	completely lacking nobility in character or quality or purpose
 ignobly	in a currish manner; meanspiritedly
 ignominious	deserving or bringing disgrace or shame
+ignominiously	in a dishonorable manner or to a dishonorable degree
 ignominy	a state of dishonor
 ignomy	ignominy
 ignoramus	an ignorant person
@@ -27799,8 +29014,12 @@ illative	relating to or having the nature of illation or inference
 illegal	prohibited by law or by official or accepted rules
 illegality	unlawfulness by virtue of violating some legal statute
 illegally	in an illegal manner
+illegibility	the quality of writing that cannot be deciphered
 illegible	not legible
 illegibly	in an illegible manner
+illegitimacy	the status of being born to parents who were not married
+illegitimate	contrary to or forbidden by law; also the illegitimate offspring of unmarried parents
+illegitimately	in a manner disapproved or not allowed by custom
 illiberal	narrow-minded about cherished opinions
 illicit	contrary to or forbidden by law
 illicitly	in a manner disapproved or not allowed by custom
@@ -27816,11 +29035,15 @@ illude	to play upon by artifice; to deceive
 illume	to make lighter or brighter
 illuminate	to make lighter or brighter
 illuminated	provided with artificial light
+illuminating	tending to increase knowledge or dissipate ignorance
+illumination	a condition of spiritual awareness; divine illumination
 illumine	to make lighter or brighter
 illusion	an erroneous mental representation
 illusive	based on or having the nature of an illusion
 illusory	based on or having the nature of an illusion
 illustrate	to clarify by giving an example of
+illustration	artwork that helps make something clear or attractive
+illustrative	clarifying by use of examples
 illustrator	one who illustrates
 illustrious	widely known and esteemed
 ilmenite	a weakly magnetic black mineral found in metamorphic and plutonic rocks
@@ -27833,6 +29056,7 @@ imaginal	characterized by imagination; imaginative; also, given to the use or rh
 imaginary	not based on fact; existing only in the imagination; also a number of the form a+bi where a and b are real numbers and i is the square root of -1
 imagination	the formation of a mental image of something that is not perceived as real and is not present …
 imaginative	marked by independence and creativity in thought or action
+imaginatively	with imagination
 imagine	to form a mental image of something that is not present or that is not the case
 imaging	the ability to form mental images of things or events
 imagism	a movement by American and English poets early in the 20th century in reaction to Victorian …
@@ -27883,6 +29107,7 @@ imitative	marked by or given to imitation
 imitator	someone who assumes the appearance of another
 imma	I’m going to, in slang
 immaculate	completely neat and clean
+immaculately	in an immaculate manner
 immanacle	to put in manacles, to fetter or confine
 immane	very great; huge; vast; also, monstrous in character; inhuman; atrocious; fierce
 immanence	the state of being within or not going beyond a given domain
@@ -27895,6 +29120,8 @@ immaterial	of no importance or relevance especially to a law case
 immature	characteristic of a lack of maturity
 immaturely	in an immature manner
 immaturity	not having reached maturity
+immeasurable	impossible to measure
+immeasurably	to an immeasurable degree; beyond measurement
 immediacy	lack of an intervening or mediating agency
 immediate	of the present time and place
 immediately	without delay or hesitation; with no time intervening
@@ -27922,8 +29149,11 @@ immixed	unmixed
 immixture	freedom from mixture; purity
 immobile	not capable of movement or of being moved
 immobility	remaining in place
+immobilization	fixation of a body part in order to promote proper healing
 immobilize	to hold as reserve or withdraw from circulation; of capital
+immobilizing	the act of limiting movement or making incapable of movement
 immoderate	beyond reasonable limits
+immoderately	without moderation; in an immoderate manner
 immodest	having or showing an exaggerated opinion of your importance, ability, etc
 immodestly	without modesty; in an immodest manner
 immodesty	the trait of being vain and conceited
@@ -27945,11 +29175,13 @@ immune	a person who is immune to a particular infection; also relating to the co
 immunise	to law: grant immunity from prosecution
 immunised	having been rendered unsusceptible to a disease
 immunity	the state of not being susceptible
+immunization	the act of making immune
 immunize	to law: grant immunity from prosecution
 immunized	having been rendered unsusceptible to a disease
 immunogen	any substance or organism that provokes an immune response when introduced into the body
 immunology	the branch of medical science that studies the body's immune system
 immure	to lock up or confine, in or as in a jail
+immutability	the quality of being incapable of mutation
 immutable	not subject or susceptible to change or variation in form or quality or nature
 immutably	in an unalterable and unchangeable manner
 imp	a small, naughty demon or child
@@ -27973,6 +29205,7 @@ impark	to enclose in a park
 imparl	to hold a consultation
 impart	to transmit
 impartial	showing lack of favoritism
+impartiality	an inclination to weigh both views or opinions equally
 impartially	in an impartial manner
 imparting	the transmission of information
 impassable	incapable of being passed
@@ -27996,10 +29229,12 @@ impawn	to pawn or deposit as security
 impeach	to challenge the honesty or veracity of
 impeachment	a formal document charging a public official with misconduct in office
 impearl	to adorn with or as with pearls; to make like pearls
+impeccability	the quality of being without an error or fault
 impeccable	without fault or error
 impeccably	flawlessly
 impeccant	free from sin
 impecunious	not having enough money to pay for necessities
+impecuniousness	a state of lacking money
 impedance	a material's opposition to the flow of electric current; measured in ohms
 impede	to be a hindrance or obstacle to
 impeded	made difficult or slow
@@ -28014,26 +29249,45 @@ impelling	markedly effective as if by emotional pressure
 impend	to be imminent or about to happen
 impendent	close in time; about to occur
 impending	close in time; about to occur
+impenetrability	the quality of being impenetrable
+impenetrable	not admitting of penetration or passage into or through
+impenetrably	in an impenetrable manner or state; imperviously
 impenitence	the trait of refusing to repent
 impenitent	not penitent or remorseful
 impennate	wingless; having very short wings useless for flight
 imperative	requiring attention or action; also a mood that expresses an intention to influence the listener's behavior
+imperatively	in an imperative and commanding manner
 imperator	a commander; a ruler; an emperor
+imperceptible	impossible or difficult to perceive by the mind or senses
+imperceptibly	in an imperceptible manner or to an imperceptible degree
 imperfect	not perfect; defective or inadequate; also a tense of verbs used in describing action that is on-going
+imperfection	the state or an instance of being imperfect
 imperfectly	in an imperfect or faulty way
 imperial	relating to or associated with an empire; also a small tufted beard worn by Emperor Napoleon III
 imperialism	a policy of extending your rule over foreign countries
 imperialist	a believer in imperialism; also of or relating to imperialism
+imperialistic	of or relating to imperialism
 imperially	in an imperial manner
 imperil	to pose a threat to; present a danger to
 imperious	having or showing arrogant superiority to and disdain of those one views as unworthy
 imperiously	in an imperious manner
+imperiousness	the trait of being imperious and overbearing
+imperishable	not perishable
 imperium	the domain ruled by an emperor or empress; the region over which imperial dominion is exercised
+impermanence	the property of not existing for indefinitely long durations
 impermanent	not permanent; not lasting
 impermeable	preventing especially liquids to pass or diffuse through
+impermissible	not permitted
 impersonal	not relating to or responsive to individual persons
+impersonally	without warmth
 impersonate	to assume or act the character of
+impersonation	a representation of a person that is exaggerated for comic effect
+impersonator	someone who assumes the appearance of another
+impertinence	an impudent statement
 impertinent	characterized by a lightly pert and exuberant quality
+impertinently	in an impudent or impertinent manner
+imperturbable	not easily perturbed or excited or upset; marked by extreme calm and composure
+imperturbably	in an imperturbable manner; calmly
 impetigo	a very contagious infection of the skin; common in children
 impetrate	to obtain by entreaty or petition
 impetuosity	rash impulsiveness
@@ -28051,11 +29305,14 @@ impiously	in an impious manner
 impish	naughtily or annoyingly playful
 impishly	in an appealing but bold manner
 impishness	the trait of behaving like an imp
+implacability	the quality or state of being implacable
 implacable	incapable of being placated
 implacably	in an implacable manner
 implant	to fix or set securely or deeply; also a prosthesis placed permanently in tissue
+implantation	the organic process whereby a fertilized egg becomes implanted in the lining of the uterus of placental …
 implanted	deeply rooted; firmly fixed or held
 implate	to put a plate or covering upon; to sheathe
+implausibility	the quality of provoking disbelief
 implausible	having a quality that provokes disbelief
 implausibly	not easy to believe
 impleach	im-plech'
@@ -28063,6 +29320,7 @@ implead	to prosecute a suit at law
 impleader	one who prosecutes or sues another
 impledge	to pledge
 implement	to apply in a manner consistent with its purpose or design; also instrumentation used to effect an end
+implementation	the act of accomplishing some aim or executing some order
 implemented	forced or compelled or put in force
 impletion	a filling; the state of being full
 implex	not simple; complicated
@@ -28087,7 +29345,9 @@ impocket	to put in the pocket
 impolicy	the quality of being impolitic; inexpedience; unsuitableness to the end proposed; bads policy
 impolite	not polite
 impolitely	in an impolite manner
+impoliteness	a discourteous manner that ignores accepted social usage
 impolitic	not politic
+imponderable	a factor whose effects cannot be accurately assessed; also difficult or impossible to evaluate with precision
 impone	to place or put on, to stake, as a wager
 imponent	competent to impose an obligation
 imporous	destitute of pores; very close or compact in texture; solid
@@ -28108,6 +29368,7 @@ imposed	set forth authoritatively as obligatory
 imposing	impressive in appearance
 imposingly	in an impressive manner
 imposition	the act of imposing something
+impossibility	incapability of existing or occurring
 impossible	not capable of occurring or being accomplished or dealt with; also something that cannot be done
 impossibly	to a degree impossible of achievement
 impost	money collected under a tariff
@@ -28121,24 +29382,37 @@ impotently	in a helpless manner
 impound	to take temporary possession of as a security, by legal authority
 impounding	placing private property in the custody of an officer of the law
 impoverish	to make poor
+impoverished	poor enough to need help from others
+impoverishment	the state of having little or no money and few or no material possessions
 impower	another form of EMPOWER: to give or delegate power or authority to
+impracticable	not capable of being carried out or put into practice
+impracticably	to an impracticable degree
 impractical	not practical; not workable or not given to practical matters
+impracticality	concerned with theoretical possibilities rather than actual use
 imprecate	to wish harm upon; invoke evil upon
 imprecation	the act of calling down a curse that invokes evil
 imprecise	not precise
 imprecisely	in an imprecise manner
 imprecision	the quality of lacking precision
 impregn	to impregnate
+impregnability	having the strength to withstand attack
 impregnable	immune to attack; incapable of being tampered with
 impregnably	in an impregnable manner
 impregnate	to fill, as with a certain quality
+impregnation	material with which something is impregnated
 impresa	a device on a shield or seal, or used as a bookplate or the like
 impresario	a sponsor who books and stages public entertainments
 imprese	a device worn by a noble or his retainers
 impress	to have an emotional or cognitive impact upon
 impressed	deeply or markedly affected or influenced
 impression	a vague idea in which some confidence is placed
+impressionable	easily impressed or influenced
+impressionism	a modern movement in art and literature
+impressionist	a painter who follows the theories of Impressionism; also relating to or characteristic of Impressionism
+impressionistic	of or relating to or based on an impression rather than on facts or reasoning
 impressive	making a strong or vivid impression
+impressively	in an impressive manner
+impressiveness	splendid or imposing in size or appearance
 imprest	earnest-money; money advanced
 imprimatur	formal and explicit approval
 imprimis	in the first place
@@ -28146,6 +29420,8 @@ imprint	to establish or impress firmly in the mind; also a distinctive influence
 imprinting	a learning process in early life whereby species specific patterns of behavior are established
 imprison	to lock up or confine, in or as in a jail
 imprisoned	being in captivity
+imprisonment	putting someone in prison or in jail as lawful punishment
+improbability	the quality of being improbable
 improbable	not likely to be true or to occur or to have occurred
 improbably	not easy to believe
 improbity	want of probity
@@ -28158,8 +29434,11 @@ improve	to make better
 improved	made more desirable or valuable or profitable; especially made ready for use or marketing
 improvement	a change for the better; progress in development
 improver	someone devoted to the promotion of human welfare and to social reforms
+improvidence	a lack of prudence and care by someone in the management of resources
 improvident	not provident; not providing for the future
+improvidently	in an improvident manner
 improving	getting higher or more vigorous
+improvisation	a creation spoken or written or composed extemporaneously
 improvise	to perform without preparation
 improvised	done or made using whatever is available
 imprudence	a lack of caution in practical affairs
@@ -28173,6 +29452,7 @@ impulse	an instinctive motive
 impulsion	a force that moves something along
 impulsive	proceeding from natural feeling or impulse without external stimulus
 impulsively	in an impulsive or impetuous way; without taking cautions
+impulsiveness	the trait of acting suddenly on impulse without reflection
 impunity	exemption from punishment or loss
 impure	combined with extraneous elements
 impurely	in an impure manner
@@ -28184,15 +29464,21 @@ imputation	a statement attributing something dishonest
 impute	to attribute or credit to
 in	inside; not out
 inability	lack of ability to do something
+inaccessibility	the quality of not being available when needed
+inaccessible	capable of being reached only with great difficulty or not at all
 inaccuracy	the quality of being inaccurate and having errors
 inaccurate	not accurate
+inaccurately	in an inaccurate manner
 inaction	the state of being inactive
 inactive	not participating in a chemical reaction; chemically inert
 inactivity	the state of being inactive
 inadequacy	lack of an adequate quantity or number
 inadequate	lacking the requisite qualities or resources to meet a task
 inadequately	in an inadequate manner or to an inadequate degree
+inadmissible	not deserving to be admitted
+inadvertence	an unintentional omission resulting from failure to notice something
 inadvertent	happening by chance or unexpectedly or unintentionally
+inadvertently	without knowledge or intention
 inadvisable	not prudent or wise; not recommended
 inaidable	that cannot be aided
 inalienable	incapable of being repudiated or transferred to another
@@ -28203,12 +29489,17 @@ inanely	vacuously or complacently and unconsciously foolish
 inanimate	belonging to the class of nouns denoting nonliving things
 inanition	weakness characterized by a lack of vitality or energy
 inanity	total lack of meaning or ideas
+inapplicable	not capable of being applied
+inappropriate	not suitable for a particular occasion etc
+inappropriately	in an inappropriate manner
 inapt	not elegant or graceful in expression
 inaptness	inappropriateness
 inarable	not arable
 inarch	to graft by uniting, as a scion, to a stock
 inarching	a method of grafting by uniting, without separating from the original stem
 inarm	to encircle
+inarticulate	without or deprived of the use of speech or words
+inarticulately	without eloquence; in an inarticulate manner
 inasmuch	in-az-much'
 inattention	lack of attention
 inattentive	showing a lack of attention or care
@@ -28216,7 +29507,9 @@ inaudible	impossible to hear; imperceptible by the ear
 inaudibly	in an inaudible manner
 inaugural	an address delivered at an inaugural ceremony; also occurring at or characteristic of a formal investiture or induction
 inaugurate	to commence officially
+inauguration	the act of starting a new operation or practice
 inaurate	having a golden lustre; covered with gold
+inauspicious	not auspicious; boding ill
 inbeing	inherent existence
 inboard	located within the hull or nearest the midline of a vessel or aircraft
 inborn	present at birth but not necessarily hereditary; acquired during fetal development
@@ -28233,12 +29526,20 @@ inburst	an irruption:, opp
 inby	toward the interior, as of a house from the door, or a mine from the shaft
 inbye	toward the interior, as of a house from the door, or a mine from the shaft
 incage	in-kaj'
+incalculable	not able to be computed or enumerated
+incandescence	the phenomenon of light emission by a body as its temperature is raised
+incandescent	emitting light as a result of being heated
 incantation	a ritual recitation of words or sounds believed to have a magical effect
 incanting	enchanting
+incapability	lack of potential for development
 incapable	lacking capacity or ability
 incapably	in an incapable manner
+incapacitate	to make unable to perform a certain action
+incapacitated	lacking in or deprived of strength or power
+incapacitating	that cripples or disables or incapacitates
 incapacity	lack of intellectual power
 incarcerate	to lock up or confine, in or as in a jail
+incarceration	the state of being imprisoned
 incarnate	to make concrete and real; also possessing or existing in bodily form
 incarnation	a new personification of a familiar idea
 incase	to enclose in, or as if in, a case
@@ -28270,7 +29571,9 @@ inchworm	small hairless caterpillar having legs on only its front and rear segme
 incidence	the relative frequency of occurrence of something
 incident	a single distinct event; also falling or striking of light rays on something
 incidental	minor or casual or subordinate in significance or nature or occurring as a chance concomitant …
+incidentally	introducing a different topic
 incinerate	to become reduced to ashes
+incineration	the act of burning something completely; reducing it to ashes
 incinerator	a furnace for incinerating
 incipient	only partly in existence; imperfectly formed
 incise	to make an incision into by carving or cutting
@@ -28278,6 +29581,7 @@ incised	sharply and deeply indented
 incision	a depression scratched or carved into a surface
 incisive	having or demonstrating ability to recognize or draw fine distinctions
 incisively	in an incisive manner
+incisiveness	keenness and forcefulness of thought or expression or intellect
 incisor	a tooth for cutting or gnawing; located in the front of the mouth in both jaws
 incisory	having the quality of cutting; incisor; incisive
 incisure	a notch or small hollow
@@ -28310,37 +29614,81 @@ incognita	a woman who is unknown or in disguise
 incognito	with your identity concealed; also without revealing one's identity
 incoherence	lack of cohesion or clarity or organization
 incoherent	without logical or meaningful connection
+incoherently	in an incoherent manner
 income	the financial gain accruing over a given period of time
 incoming	arriving at a place or position; also the act of entering
+incommensurate	not corresponding in size or degree or extent
 incommode	to cause inconvenience or discomfort to
+incommunicado	without the means or right to communicate
 incompact	not compact; not having the parts firmly united; not solid; incoherent; loose; discrete
+incomparable	such that comparison is impossible; unsuitable for comparison or lacking features that can be compared
+incomparably	in an incomparable manner or to an incomparable degree
+incompatibility	the relation between propositions that cannot both be true at the same time
+incompatible	not compatible
+incompatibly	without compatibility
+incompetence	lack of physical or intellectual ability or qualifications
 incompetent	someone who is not competent to take effective action; also legally not qualified or sufficient
+incompetently	in an incompetent manner
 incomplete	not complete or total; not completed
+incompletely	not to a full degree or extent
+incompleteness	the state of being crude and incomplete and imperfect
+inconceivable	totally unlikely
+inconceivably	to an inconceivable degree
+inconclusive	not conclusive; not putting an end to doubt or question
+inconclusively	not conclusively
 incondite	not well put together, irregular, unfinished
 incongruity	the quality of disagreeing; being unsuitable and inappropriate
 incongruous	lacking in harmony or compatibility or appropriateness
+incongruously	in an incongruous manner
+inconsequential	lacking worth or importance
+inconsiderable	too small or unimportant to merit attention
+inconsiderate	lacking regard for the rights or feelings of others
+inconsiderately	without consideration; in an inconsiderate manner
+inconsistency	the relation between propositions that cannot both be true at the same time
+inconsistent	displaying a lack of consistency
+inconsistently	without showing consistency
+inconsolable	sad beyond comforting; incapable of being consoled
+inconspicuous	not prominent or readily noticeable
+inconspicuously	in a manner intended to avoid attracting attention
 inconstancy	unfaithfulness by virtue of being unreliable or treacherous
 inconstant	likely to change frequently often without apparent or cogent reason; variable
+incontinence	involuntary urination or defecation
 incontinent	not having control over urination and defecation
+inconvenience	an inconvenient discomfort; also to cause inconvenience or discomfort to
+inconvenient	not suited to your comfort, purpose or needs
+inconveniently	in an inconvenient manner
 incony	fine, delicate, pretty
 incorporate	to make into a whole or make part of a whole; also formed or united into a whole
+incorporated	formed or united into a whole
+incorporation	consolidating two or more things; union in one body
 incorporeal	without material form or substance
 incorpse	to incorporate
 incorrect	not correct; not in conformity with fact or truth
+incorrigibility	the state or quality of being incorrigible
+incorrigible	impervious to correction by punishment
+incorrigibly	in an incorrigible manner
 incorrupt	free of corruption or immorality
+incorruptible	incapable of being morally corrupted
 increase	to become bigger or greater in amount; also a quantity that is added
 increased	made greater in size or amount or degree
 increasing	becoming greater or larger
+increasingly	advancing in amount or intensity
 increate	uncreated
+incredibility	the quality of being incredible
 incredible	beyond belief or understanding
 incredibly	not easy to believe
 incredulity	doubt about the truth of something
 incredulous	not disposed or willing to believe; unbelieving
+incredulously	in an incredulous manner
 incremate	to burn
 increment	a process of becoming larger or longer or more numerous or more important
 incremental	increasing gradually by regular degrees or additions
 incriminate	to suggest that someone is guilty
+incriminating	charging or suggestive of guilt or blame
+incrimination	an accusation that you are responsible for some lapse or misdeed
+incriminatory	charging or suggestive of guilt or blame
 incrust	to decorate or cover lavishly
+incrustation	the formation of a crust
 incubate	to grow under conditions that promote development
 incubation	maintaining something at the most favorable temperature for its development
 incubator	apparatus consisting of a box designed to maintain a constant temperature by the use of a thermostat
@@ -28373,21 +29721,31 @@ indagate	to search out
 indagator	a searcher; an explorer; an investigator
 indart	to dart or strike in
 indebted	owing gratitude or recognition to another for help or favors etc
+indebtedness	an obligation to pay money to another party
 indecency	the quality of being indecent
 indecent	not in keeping with accepted standards of what is right or proper in polite society
 indecently	in an indecent manner
+indecipherable	not easily deciphered
 indecision	doubt concerning two or more possible alternatives or courses of action
 indecisive	characterized by lack of decision and firmness
+indecisively	lacking firmness or resoluteness
+indecisiveness	doubt concerning two or more possible alternatives or courses of action
 indecorous	lacking propriety and good taste in manners and conduct
 indecorum	a lack of decorum
 indeed	in truth
+indefatigable	showing sustained enthusiastic action with unflagging vitality
+indefatigably	with indefatigable energy
+indefensible	incapable of being defended or justified
+indefensibly	in an indefensible manner
 indefinable	not capable of being precisely or readily described; not easily put into words
 indefinably	in an indefinable manner
 indefinite	vague or not clearly defined or stated
+indefinitely	to an indefinite extent; for an indefinite time
 indelible	cannot be removed or erased
 indelibly	in an indelible manner
 indelicacy	an impolite act or expression
 indelicate	in violation of good taste even verging on the indecent
+indemnification	a sum of money paid in compensation for loss or injury
 indemnify	to secure against future loss, damage, or liability; give security for
 indemnity	protection against future loss
 indene	a colorless liquid hydrocarbon extracted from petroleum or coal tar and used in making synthetic resins
@@ -28396,7 +29754,15 @@ indentation	a concave cut into a surface or edge
 indention	the space left between the margin and the start of an indented line
 indenture	a concave cut into a surface or edge; also to bind by or as if by indentures, as of an apprentice or servant
 indentured	bound by contract
+independence	freedom from control or influence of another or others
 independent	free from external control and constraint; also a neutral or uncommitted person
+independently	on your own; without outside help
+indescribable	defying expression or description
+indescribably	to an inexpressible degree
+indestructible	not easily destroyed
+indeterminable	not capable of being definitely decided or ascertained
+indeterminacy	the quality of being vague and poorly defined
+indeterminate	not precisely determined or established; not fixed or known in advance
 indevout	not devout
 indew	to indue
 index	a numerical scale used to compare variables with one another or with some reference number
@@ -28421,7 +29787,9 @@ indictment	a formal document written for a prosecuting attorney charging a perso
 indictor	one who indicts
 indie	a pop group not affiliated with a major record company; also not affiliated with a major recording company
 indies	a name designating the East Indies, also the West Indies
+indifference	unbiased impartial unconcern
 indifferent	marked by a lack of interest
+indifferently	with indifference; in an indifferent manner
 indigen	an indigenous person who was born in a particular place
 indigence	a state of extreme poverty or destitution
 indigency	indigence
@@ -28429,6 +29797,7 @@ indigene	an indigenous person who was born in a particular place
 indigenous	originating where it is found
 indigent	poor enough to need help from others
 indigest	not digested, shapeless
+indigestible	digested with difficulty
 indigestion	a disorder of digestive function characterized by discomfort or heartburn or nausea
 indign	not worthy; disgraceful
 indignant	angered at something unjust or wrong
@@ -28443,18 +29812,39 @@ indigotin	a blue dye obtained from plants or made synthetically
 indinavir	a protease inhibitor used for treating HIV
 indirect	having intervening factors or persons or influences
 indirubin	a substance isomeric with, and resembling, indigo blue
+indiscernible	difficult or impossible to perceive or discern
 indiscreet	lacking discretion; injudicious
+indiscreetly	without discretion or wisdom or self-restraint
+indiscretion	the trait of being injudicious
+indiscriminate	failing to make or recognize distinctions
+indispensable	not to be dispensed with; essential
+indispensably	in an indispensable manner
 indispose	to make unwilling
 indisposed	somewhat ill or prone to illness
+indisposition	a slight illness
+indisputable	not open to question; obviously true
+indissoluble	incapable of being dissolved
 indistinct	not clearly defined or easy to perceive or understand
+indistinctly	in a dim indistinct manner
+indistinctness	the quality of being indistinct and without sharp outlines
 indite	to produce a literary work
 inditer	one who indites
 indium	a rare soft silvery metallic element; occurs in small quantities in sphalerite
 individual	a human being; also being or characteristic of a single thing or person
+individualism	the quality of being individual
+individualist	a person who pursues independent thought or action; also marked by or expressing individuality
+individualistic	marked by or expressing individuality
+individuality	the quality of being individual
+individualize	to make or mark or treat as individual
+individualized	made for or directed or adjusted to a particular individual
+individually	apart from others
+indivisibility	INDIVIS'IBLENESS
 indivisible	impossible of undergoing division
 indivisibly	in an indivisible manner
 indocible	incapable of being taught, or not easily instructed; dull in intellect; intractable; unteachable
 indocile	incapable of being controlled
+indoctrinate	to teach doctrines to; teach uncritically
+indoctrination	teaching someone to accept doctrines uncritically
 indolence	inactivity resulting from a dislike of work
 indolency	indolence
 indolent	disinclined to work or exertion
@@ -28504,7 +29894,14 @@ indusial	of or relating to or being an indusium
 indusiate	furnished with an indusium
 indusium	a membrane enclosing and protecting the developing spores especially that covering the sori of a fern
 industrial	of or relating to or resulting from industry
+industrialism	an economic system built on large industries rather than on agriculture or craftsmanship
+industrialist	someone who manages or has significant financial interest in an industrial enterprise
+industrialize	to organize into an industry
+industrialized	made industrial; converted to industrialism
+industrially	by industrial means
 industrious	characterized by hard work and perseverance
+industriously	in an industrious manner
+industriousness	persevering determination to perform a task
 industry	the people or companies engaged in a particular kind of commercial enterprise
 induviae	persistent portions of a calyx or corolla; also, leaves which do not disarticulate from the stem
 induviate	covered with induvi, as the upper part of the trunk of a palm tree
@@ -28523,12 +29920,18 @@ inedited	not edited; unpublished
 ineffable	defying expression or description
 ineffably	to an inexpressible degree
 ineffective	not producing an intended effect
+ineffectively	in an ineffective manner
+ineffectiveness	lacking the power to be effective
 ineffectual	not producing an intended effect
+ineffectually	in an ineffectual manner
+inefficiency	unskillfulness resulting from a lack of efficiency
 inefficient	not producing desired results; wasteful
+inefficiently	in an inefficient manner
 inelastic	not elastic
 inelegance	the quality of lacking refinement and good taste
 inelegant	lacking in refinement or grace or good taste
 inelegantly	without elegance
+ineligibility	the quality or state of being ineligible
 ineligible	not eligible
 ineluctable	impossible to avoid or evade
 ineluctably	by necessity
@@ -28555,18 +29958,30 @@ inescapably	by necessity
 inessential	anything that is not essential; also not basic or fundamental
 inestimable	beyond calculation or measure
 inestimably	in a manner, or to a degree, above estimation
+inevitability	the quality of being unavoidable
 inevitable	incapable of being avoided or prevented; also an unavoidable event
 inevitably	in such a manner as could not be otherwise
 inexact	not exact
 inexactly	in an imprecise manner
 inexcusable	without excuse or justification
 inexcusably	in an unpardonable manner or to an unpardonable degree
+inexhaustible	that cannot be entirely consumed or used up
+inexhaustibly	with indefatigable energy
 inexorable	not to be placated or appeased or moved by entreaty
 inexorably	in an inexorable manner
 inexpedient	not suitable or advisable
 inexpensive	relatively low in price or charging low prices
+inexpensively	in a cheap manner
+inexperience	lack of experience and the knowledge and understanding derived from experience
+inexperienced	lacking practical experience or training
 inexpert	lacking professional skill or expertise
+inexplicable	incapable of being explained or accounted for
+inexplicably	in a manner differing from the usual or expected
+inexpressible	defying expression
+inextricable	not permitting extrication; incapable of being disentangled or untied
+inextricably	in an inextricable manner
 infall	an inroad
+infallibility	the quality of never making an error
 infallible	incapable of failure or error
 infallibly	in an infallible manner; certainly; unfailingly; unerringly
 infame	to defame; to make infamous
@@ -28597,8 +30012,11 @@ infect	to communicate a disease to
 infected	containing or resulting from disease-causing organisms
 infection	the pathological state resulting from the invasion of the body by pathogenic microorganisms
 infectious	caused by infection or capable of causing infection
+infectiously	in a contagious manner
+infectiousness	the quality of being infectious
 infective	able to cause disease
 infecund	unfruitful; not producing young; barren; infertile
+infelicitous	not appropriate in application; defective
 infelicity	inappropriate and unpleasing manner or style
 infelt	felt deeply, heart-felt
 infeoff	another form of ENFEOFF: to put in possession of land in exchange for a pledge of service, in feudal …
@@ -28621,9 +30039,12 @@ infield	the area of a baseball field that is enclosed by 3 bases and home plate
 infielder	a person who plays a position in the infield
 infighting	boxing at close quarters when blows from the shoulder cannot be given
 infiltrate	to cause to enter by penetrating the interstices
+infiltration	a process in which individuals penetrate an area
 infiltrator	someone who takes up a position surreptitiously for the purpose of espionage
 infinite	having no limits or boundaries in time or space or extent or magnitude; also the unlimited expanse in which everything is located
 infinitely	without bounds
+infinitesimal	a variable that has zero as its limit; also infinitely or immeasurably small
+infinitesimally	by infinitesimals; in infinitely small quantities; in an infinitesimal degree
 infinitive	the uninflected form of the verb
 infinitude	an infinite quantity
 infinity	time without end
@@ -28636,28 +30057,35 @@ inflame	to cause inflammation in
 inflamed	resulting from inflammation; hot and swollen and reddened
 inflaming	arousal to violent emotion
 inflammable	easily ignited
+inflammation	a response of body tissues to injury or irritation
+inflammatory	characterized or caused by inflammation
 inflatable	designed to be filled with air or gas
 inflate	to exaggerate or make bigger
 inflated	enlarged beyond truth or reasonableness
 inflater	an air pump operated by hand to inflate something
 inflation	a general and progressive increase in prices
+inflationary	associated with or tending to cause increases in inflation
 inflator	an air pump operated by hand to inflate something
 inflatus	a breathing into; inspiration
 inflect	to change the form of a word in accordance as required by the grammatical rules of the language
 inflected	altered in tone or pitch
 inflection	a change in the form of a word to indicate a change in its grammatical function
+inflectional	characterized by inflections indicating grammatical distinctions
 inflexed	bent inward; bent; turned
+inflexibility	a lack of physical flexibility
 inflexible	incapable of change
 inflexibly	in an inflexible manner
 inflexion	a change in the form of a word to indicate a change in its grammatical function
 inflexure	a bend or fold
 inflict	to impose something unpleasant
 infliction	the act of imposing something
+inflorescence	the time and process of budding and unfolding of blossoms
 inflow	the process of flowing in
 inflowing	flowing inward
 influence	a power to affect persons or events especially power based on prestige etc
 influent	flowing inward
 influential	having or exercising influence or power
+influentially	exerting influence
 influenza	an acute febrile highly contagious viral disease
 influx	the process of flowing in
 influxion	infusion
@@ -28671,20 +30099,24 @@ informality	a manner that does not take forms and ceremonies seriously
 informally	without formality
 informant	a person who supplies information
 information	a message received and understood
+informational	relating to or having the nature of information
 informative	tending to increase knowledge or dissipate ignorance
 informed	having much knowledge or education
 informer	one who reveals confidential information in return for money
 informing	to furnish incriminating evidence to an officer of the law
 infortune	misfortune
+infotainment	a film or TV program presenting the facts about a person or event
 infra	at a later place
 infract	to act in disregard of laws, rules, contracts, or promises
 infraction	a crime less serious than a felony
 infractor	one who infracts
 infrared	having or employing wavelengths longer than light but shorter than radio waves
+infrastructure	the basic structure or features of a system or organization
 infrequency	noteworthy scarcity
 infrequent	not frequent; not occurring regularly or at short intervals
 infrequently	not many times
 infringe	to go against, as of rules and laws
+infringement	an act that disregards an agreement or a right
 infrugal	not frugal; wasteful
 infula	a white-and-red fillet or band of woollen stuff, worn upon the forehead
 infuriate	to make furious
@@ -28707,6 +30139,7 @@ ingenue	an actress who specializes in playing the role of an artless innocent yo
 ingenuity	the power of creative imagination
 ingenuous	characterized by an inability to mask your feelings; not devious
 ingenuously	in an ingenuous manner
+ingenuousness	the quality of innocent naivete
 ingest	to serve oneself to, or consume regularly
 ingesta	solid and liquid nourishment taken into the body through the mouth
 ingestion	the process of taking food into the body through the mouth
@@ -28724,6 +30157,8 @@ ingraining	teaching or impressing upon the mind by frequent instruction or repet
 ingrate	a person who shows no gratitude
 ingrately	ungratefully
 ingratiate	to gain favor with somebody by deliberate efforts
+ingratiating	capable of winning favor
+ingratiatingly	in a flattering and ingratiating manner
 ingratitude	a lack of gratitude
 ingredient	a component of a mixture or compound
 ingress	the disappearance of a celestial body prior to an eclipse
@@ -28766,6 +30201,7 @@ inhibition	the conscious exclusion of unacceptable thoughts or desires
 inhibitor	a substance that retards or stops an activity
 inholder	an inhabitant
 inhoop	to confine, as in a hoop or enclosure
+inhospitable	unfavorable to life or growth
 inhuman	without compunction or human feeling
 inhumane	lacking and reflecting lack of pity or compassion
 inhumanely	in an inhumane manner
@@ -28784,6 +30220,7 @@ iniquitous	characterized by iniquity; wicked because it is believed to be a sin
 iniquity	morally objectionable behavior
 inisle	to form into an island; to surround
 initial	occurring at the beginning; also the first letter of a word
+initialization	the format of sectors on the surface of a hard disk drive so that the operating system can access them …
 initialize	to assign an initial value to a computer program
 initially	at the beginning
 initiate	to bring into being
@@ -28869,6 +30306,7 @@ inopinate	not expected or looked for
 inopportune	not opportune
 inorb	to form as an orb
 inordinate	beyond normal limits
+inordinately	extremely
 inorganic	relating or belonging to the class of compounds not having a carbon basis
 inosine	a nucleoside that is formed by the deamination of adenosine
 inosite	a white crystalline substance with a sweet taste, found in certain animal tissues and fluids …
@@ -28889,6 +30327,8 @@ inquiringly	in an inquiring manner
 inquiry	a search for knowledge
 inquisition	a severe interrogation
 inquisitive	showing curiosity
+inquisitively	with curiosity
+inquisitiveness	a state of active curiosity
 inquisitor	a questioner who is excessively harsh
 inro	a small closed receptacle or set of receptacles of hard material, as lacquered wood, iron, bronze
 inroad	an encroachment or intrusion
@@ -28919,16 +30359,22 @@ insecticide	a chemical used to kill insects
 insectile	having the nature of an insect
 insection	an incision
 insectivore	small insect-eating mainly nocturnal terrestrial or fossorial mammals
+insectivorous	feeding on insects
 insecure	not firm or firmly fixed; likely to fail or give way
 insecurely	in a tentative and self-conscious manner
 insecurity	the state of being subject to danger or injury
 inseminate	to place seeds in or on
+insemination	the act of sowing
 insensate	devoid of feeling and consciousness and animation
+insensibility	a lack of sensibility
 insensible	incapable of physical sensation
 insensibly	in a numb manner; without feeling
 insensitive	not responsive to physical stimuli
+insensitively	in an insensitive manner
+insensitivity	the inability to respond to affective changes in your interpersonal environment
 insentience	lacking consciousness or ability to perceive sensations
 insentient	devoid of feeling and consciousness and animation
+inseparability	the quality or state of being inseparable; inseparableness
 inseparable	not capable of being separated
 inseparably	without possibility of separation
 insert	to put or introduce into something
@@ -28944,9 +30390,13 @@ inside	within a building; also the region that is inside of something
 insider	an officer of a corporation or others who have access to private information about the corporation's …
 insidious	beguiling but harmful
 insidiously	in a harmfully insidious manner
+insidiousness	subtle and cumulative harmfulness
 insight	clear or deep perception of a situation
 insightful	exhibiting insight or clear and deep perception
 insignia	a badge worn to show official position
+insignificance	the quality of having little or no significance
+insignificant	signifying nothing
+insignificantly	in an insignificant manner
 insincere	lacking sincerity
 insincerely	without sincerity
 insincerity	the quality of not being open or truthful; deceitful or hypocritical
@@ -28970,6 +30420,7 @@ insole	the inner sole of a shoe or boot where the foot rests
 insolence	the trait of being rude and impertinent; inclined to take liberties
 insolent	marked by casual disrespect
 insolently	in an insolent manner
+insolubility	the property that makes it impossible to solve
 insoluble	incapable of being dissolved
 insolvable	not easily solved
 insolvency	the lack of financial resources
@@ -28987,6 +30438,7 @@ inspection	a formal or official examination
 inspector	a high ranking police officer
 insphere	to place in, or as in, an orb a sphere
 inspiration	arousal of the mind to special unusual activity or creativity
+inspirational	imparting a divine influence on the mind and soul
 inspire	to heighten or intensify
 inspired	being of such surpassing excellence as to suggest inspiration by the gods
 inspirer	a leader who stimulates and excites people to action
@@ -28996,11 +30448,14 @@ inspo	inspiration, in slang
 instable	not stable; inconstant
 instal	to set up for use
 install	to set up for use
+installation	the act of installing something
 installing	the act of installing something
 installment	a payment of part of a debt; usually paid at regular intervals
 instance	an occurrence of something; also to clarify by giving an example of
 instancy	the quickness of action or occurrence
 instant	a very short time; also occurring with no delay
+instantaneous	occurring with no delay
+instantaneously	without any delay
 instantly	without delay or hesitation; with no time intervening
 instar	an insect or other arthropod between molts
 instate	to put in possession; to install
@@ -29014,15 +30469,30 @@ instill	to impart gradually
 instilling	teaching or impressing upon the mind by frequent instruction or repetition
 instinct	inborn pattern of behavior often responsive to specific stimuli; also deeply filled or permeated
 instinctive	unthinking; prompted by instinct
+instinctively	as a matter of instinct
 institute	to set up or lay the groundwork for; also an association organized to promote art or science or education
 institution	an organization founded and united for a specific purpose
+institutional	relating to or constituting or involving an institution
 instroke	the stroke of an engine piston moving away from the crankshaft
 instruct	to impart skills or knowledge to
 instruction	a message describing how something is to be done
+instructional	of or relating to or used in instruction
+instructions	a manual usually accompanying a technical device and explaining how to install or operate it
 instructive	serving to instruct or enlighten or inform
+instructively	in an informative manner
 instructor	a person whose occupation is teaching
 instrument	a device that requires skill for proper use
+instrumental	relating to or designed for or performed on musical instruments
+instrumentalist	someone who plays a musical instrument
+instrumentality	a subsidiary organ of government created for a special purpose
+instrumentation	an artifact that is instrumental in accomplishing some end
+insubstantial	lacking material form or substance; unreal
 insucken	in Scots law, pertaining to a district astricted to a certain mill
+insufferable	unbearably arrogant or conceited
+insufferably	to an insufferable degree
+insufficiency	a lack of competence
+insufficient	of a quantity not able to fulfill a need or requirement
+insufficiently	to an insufficient degree
 insulant	insulating material that reduces or prevents the transmission of heat or sound or electricity
 insular	relating to or characteristic of or situated on an island
 insularity	the state of being isolated or detached
@@ -29036,6 +30506,7 @@ insulsity	stupidity
 insult	to treat, mention, or speak to rudely; also a rude expression intended to offend or hurt
 insulting	expressing extreme contempt
 insuperable	impossible to surmount
+insupportable	incapable of being justified or explained
 insurable	capable of being insured or eligible to be insured
 insurance	written contract or certificate of insurance
 insurant	the person insured
@@ -29045,6 +30516,7 @@ insurer	a financial institution that sells insurance
 insurgence	an organized rebellion aimed at overthrowing a constituted government through the use of subversion …
 insurgency	an organized rebellion aimed at overthrowing a constituted government through the use of subversion …
 insurgent	a person who takes part in an armed rebellion against the constituted authority
+insurmountable	not capable of being surmounted or overcome
 inswathe	another form of ENSWATHE: to wrap in a swathe
 inswept	narrowed at the forward end
 int	short for an interception
@@ -29063,7 +30535,18 @@ integrator	a measuring instrument for measuring the area of an irregular plane f
 integrity	an undivided or unbroken completeness or totality with nothing wanting
 integument	an outer protective covering such as the skin of an animal or a cuticle or seed coat or rind or shell
 intellect	knowledge and intellectual ability
+intellectual	a person who uses the mind creatively; also of or associated with or requiring the use of the mind
+intellectualism	the doctrine which derives all knowledge from pure reason; the culture of the intellect
+intellectualize	to treat in an intellectual manner; to discuss intellectually; to reduce to intellectual form
+intellectually	in an intellectual manner
+intelligence	the ability to comprehend; to understand and profit from experience
 intelligent	having the capacity for thought and reason especially to a high degree
+intelligently	in an intelligent manner
+intelligentsia	an educated and intellectual elite
+intelligibility	the quality of language that is comprehensible
+intelligible	capable of being apprehended or understood
+intelligibly	in an intelligible manner
+intemperance	the quality of being intemperate
 intemperate	not mild; subject to extremes
 intenable	not tenable
 intend	to have in mind as a purpose
@@ -29073,9 +30556,11 @@ intenible	incapable of holding or containing
 intensate	to intensify
 intense	possessing or displaying a distinctive feature to a heightened degree
 intensely	to a high degree; extremely; in high concentration or density
+intensification	action that makes something stronger or more extreme
 intensified	made more intense
 intensifier	a modifier that has little meaning except to intensify the meaning it modifies
 intensify	to increase in extent or intensity
+intensifying	increasing in strength or intensity
 intension	what you must know in order to determine the reference of an expression
 intensity	the amount of energy transmitted
 intensive	characterized by a high degree or intensity; often used as a combining form
@@ -29083,6 +30568,7 @@ intensively	in an intensive manner
 intent	giving or marked by complete attention to; also an anticipated outcome that is intended or that guides your planned actions
 intention	an anticipated outcome that is intended or that guides your planned actions
 intentional	characterized by conscious design or purpose
+intentionally	with intention; in an intentional manner
 intentive	attentive
 intently	with strained or eager attention
 intentness	the quality of being intent and concentrated
@@ -29092,32 +30578,48 @@ interaction	a mutual or reciprocal action; interacting
 interactive	used especially of drugs or muscles that work together so the total effect is greater than the sum …
 interbred	bred of closely related parents
 interbreed	to breed animals or plants using parents of different races and varieties
+interbreeding	the act of mixing different species or varieties of animals or plants and thus to produce hybrids
 intercede	to act between parties with a view to reconciling differences
 intercept	to seize on its way; also the point at which a line intersects a coordinate axis
+interception	the act of intercepting; preventing something from proceeding or arriving
 interceptor	a fast maneuverable fighter plane designed to intercept enemy aircraft
+intercession	a prayer to God on behalf of another person
 intercessor	a negotiator who acts as a link between parties
 interchange	a junction of highways on different levels that permits traffic to move from one to another without …
+interchangeable	such that the arguments or roles can be interchanged
+interchangeably	in an interchangeable manner
+intercollegiate	used of competition between colleges or universities
 intercom	a communication system linking different rooms within a building or ship etc
+interconnect	to be interwoven or interconnected
+interconnected	reciprocally connected
+interconnection	a state of being connected reciprocally
 intercourse	communication between individuals
 intercrop	to cultivate by planting simultaneous crops in alternate rows
 interdash	to intersperse
 interdeal	intercourse, traffic
+interdependence	a reciprocal relation between interdependent entities
+interdependent	mutually dependent
 interdict	an ecclesiastical censure by the Roman Catholic Church withdrawing certain sacraments and Christian …
+interdiction	authoritative prohibition
 interess	to interest or affect
 interesse	interest
 interest	a sense of concern with and curiosity about someone or something
 interested	having or showing interest; especially curiosity or fascination or concern
 interesting	arousing or holding the attention
+interestingly	in an interesting manner
 interface	a surface forming a common boundary between two things
 interfaith	involving persons of different religious faiths
 interfere	to come between so as to be hindrance or obstacle
+interference	a policy of intervening in the affairs of other countries
 interferon	an antiviral protein produced by cells that have been invaded by a virus
 interflow	to flow in
 interfold	to fold one into the other
 interfuse	to pour or spread between or among; to diffuse; to scatter
+intergalactic	between or among galaxies
 interim	serving during an intermediate interval of time; also the time between one event, process, or period and another
 interior	the region that is inside of something; also situated within or suitable for inside a building
 interject	to insert between other elements
+interjection	an abrupt emphatic exclamation expressing emotion
 interjoin	to join mutually, to intermarry
 interknit	to unite closely
 interlace	to spin, wind, or twist together
@@ -29130,21 +30632,34 @@ interleave	to provide with blank leaves
 interleukin	any of several lymphokines that promote macrophages and killer T cells and B cells and other components …
 interline	to write in alternate lines; to write between lines
 interlink	to be interwoven or interconnected
+interlinking	linked or locked closely together as by dovetailing
 interlock	to coordinate in such a way that all parts work together effectively; also a device that prevents an automotive engine from starting
+interlocking	linked or locked closely together as by dovetailing; also contact by fitting together
+interlocutory	consisting of dialogue
 interlope	to encroach on the rights of others, as in trading without a proper license
 interloper	someone who intrudes on the privacy or property of another without permission
 interlude	an intervening period or episode; also to perform an interlude
+intermarriage	marriage to a person belonging to a tribe or group other than your own as required by custom or law
 intermarry	to marry within the same ethnic, social, or family group
+intermediary	a negotiator who acts as a link between parties
+intermediate	lying between two extremes in time or space or state; also a substance formed during a chemical process before the desired product is obtained
 interment	the ritual placing of a corpse in a grave
 intermezzo	a short movement coming between the major sections of a symphony
+interminable	tiresomely long; seemingly without end
+interminably	all the time; seemingly without stopping
 intermingle	to combine into one
+intermission	the act of suspending activity temporarily
 intermit	to cease an action temporarily
+intermittent	stopping and starting at irregular intervals
+intermittently	in an intermittent manner
 intermix	to combine into one
 intermure	to wall in; to inclose
 intern	an advanced student or graduate in medicine gaining supervised practical experience
 internal	happening or arising or located within some limits or especially surface
 internalize	to incorporate within oneself; make subjective or personal
 internally	on or from the inside
+international	concerning or belonging to all or at least two or more nations
+internationally	throughout the world
 interne	an advanced student or graduate in medicine gaining supervised practical experience
 internecine	within a group or organization
 internee	a person who is interned
@@ -29154,24 +30669,43 @@ internment	confinement during wartime
 internode	a segment of a stem between two nodes
 internship	the position of a medical intern
 interpage	to insert on intermediate pages
+interpersonal	occurring among or involving several people
+interplanetary	between or among planets
 interplay	reciprocal action and reaction
 interpolate	to estimate the value of
+interpolation	a message that is introduced or inserted
 interpone	to interpose; to insert or place between
 interpose	to be or come between
+interposition	the action of interjecting or interposing an action or remark that interrupts
 interpret	to make sense of; assign a meaning to
+interpretation	a mental representation of the meaning or significance of something
+interpretative	that provides interpretation
 interpreted	understood in a certain way; made sense of
 interpreter	someone who mediates between speakers of different languages
+interpreting	an explanation of something that is not immediately obvious
+interpretive	that provides interpretation
 interracial	between races
 interred	placed in a grave
 interrelate	to be in a relationship with
+interrelated	reciprocally connected
+interrelation	mutual or reciprocal relation or relatedness
 interrex	one who rules during an interregnum; a regent
 interrogate	to transmit for setting off an appropriate response, as in telecommunication
+interrogation	a sentence of inquiry that asks for a reply
+interrogative	a sentence of inquiry that asks for a reply; also relating to verbs in the so-called interrogative mood
+interrogator	a questioner who is excessively harsh
+interrogatory	formal systematic questioning; also relating to the use of or having the nature of an interrogation
 interrupt	to make a break in
 interrupted	discontinued temporarily
+interruption	an act of delaying or interrupting the continuity
+interscholastic	used of competition or cooperation between secondary schools
 intersect	to meet at a point
+intersecting	crossed or intersected in the form of an X
+intersection	a point where lines intersect
 intersert	to put in between other things; to insert
 intersperse	to place at intervals in or among
 interstate	involving and relating to the mutual relations of states especially of the United States
+interstellar	between or among stars
 interstice	a small structural space between tissues or parts of an organ
 intertie	in roofing, and so on, a short timber binding together upright posts
 intertwine	to spin, wind, or twist together
@@ -29180,6 +30714,7 @@ interval	a definite length of time marked off by two instants
 intervale	a level tract along a river
 intervene	to get involved, so as to alter or hinder an action, or through force or threat of force
 intervening	occurring or falling between events or points in time
+intervention	the act of intervening
 interview	to conduct an interview in television, newspaper, and radio reporting; also the questioning of a person; often conducted by journalists
 interviewee	a person who is interviewed
 interviewer	a person who conducts an interview
@@ -29204,6 +30739,8 @@ intimation	an indirect suggestion
 intime	inward; internal; intimate
 intimidate	to make timid or fearful
 intimidated	made timid or fearful as by threats
+intimidating	discouraging through fear
+intimidation	the act of intimidating a weaker person to make them do something
 intine	a transparent, extensible membrane of extreme tenuity
 intitle	another form of ENTITLE: to give the right to
 intitule	to entitle; to give a title to
@@ -29223,12 +30760,20 @@ intortion	a twisting, winding, or bending
 intoxicant	a liquor or brew containing alcohol as the active agent; also causing intoxication
 intoxicate	to fill with high spirits; fill with optimism
 intoxicated	stupefied or excited by a chemical substance
+intoxicating	causing intoxication
+intoxication	the physiological state produced by a poison or other toxic substance
+intractability	the trait of being hard to influence or control
 intractable	not tractable; difficult to manage or mold
 intrados	the interior curve of an arch
 intramural	carried on within the bounds of an institution or community
 intranet	a restricted computer network; a private network created using World Wide Web software
+intransigence	the trait of being intransigent; stubbornly refusing to compromise
+intransigent	impervious to pleas, persuasion, requests, reason
+intransitive	a verb that does not take an object; also designating a verb that does not require or cannot take a direct object
+intransitively	in an intransitive manner
 intrant	entering; penetrating
 intravenous	within or by means of a vein
+intravenously	in an intravenous manner
 intreat	another form of ENTREAT: to ask for or request earnestly
 intrench	to fix firmly or securely
 intrepid	invulnerable to fear or intimidation
@@ -29240,14 +30785,21 @@ intrigant	one who intrigues, or pursues an object by secret artifices
 intrigue	a crafty and involved plot to achieve your ends; also to cause to be interested or curious
 intriguer	a person who devises plots or intrigues
 intriguing	disturbingly provocative
+intriguingly	by means of, or in the manner of, intrigue
 intrinsic	belonging to a thing by its very nature
+intrinsically	with respect to its inherent nature
 intro	formally making a person known to another or to the public
 introduce	to cause to come to know personally
+introduction	the act of beginning something new
+introductory	serving to open or begin
 introit	a composition of vocal music that is appropriate for opening church services
 introject	parental figures that you introjected as a child; also to incorporate into one's personality unconsciously
 intromit	to allow to enter; grant entry to
 intron	sequence of a eukaryotic gene's DNA that is not translated into a protein
 introrse	turned or facing inward
+introspection	the contemplation of your own thoughts and desires and conduct
+introspective	given to examining own sensory and perceptual experiences
+introversion	the condition of being folded inward or sheathed
 introvert	a person who tends to shrink from social contacts and to become preoccupied with their own thoughts
 introverted	given to examining own sensory and perceptual experiences
 intrude	to enter uninvited
@@ -29289,6 +30841,8 @@ invading	involving invasion or aggressive attack
 invalid	someone who is incapacitated by a chronic illness or injury; also to force to retire, remove from active duty, as of firemen
 invalidate	to declare invalid
 invalidated	deprived of legal force
+invalidating	establishing as invalid or untrue
+invalidation	a formal termination
 invalidity	illogicality as a consequence of having a conclusion that does not follow from the premisses
 invaluable	having incalculable monetary, intellectual, or spiritual worth
 invariable	not liable to or capable of change; also a quantity that does not vary
@@ -29304,19 +30858,26 @@ inveigle	to influence or urge by gentle urging, caressing, or flattering
 invent	to come up with after a mental effort
 invention	the creation of something in the mind
 inventive	marked by independence and creativity in thought or action
+inventiveness	the power of creative imagination
 inventor	someone who is the first to think of or make something
 inventory	a detailed list of all the items in stock
+inventorying	making an itemized list of merchandise or supplies on hand
 inverness	a kind of full sleeveless cape, fitting closely about the neck
 inverse	reversed in order or nature or effect; also something inverted in sequence or character or effect
 inversely	in an inverse or contrary manner
 inversion	the layer of air near the earth is cooler than an overlying layer
 invert	to make an inversion
 invertase	an enzyme that catalyzes the hydrolysis of sucrose into glucose and fructose
+invertebrate	any animal lacking a backbone or notochord; the term is not used as a scientific classification
 inverted	being in such a position that top and bottom are reversed
 inverter	an electrical converter that converts direct current into alternating current
 invertin	an unorganized ferment which causes cane sugar to take up a molecule of water and be converted …
 invest	to make an investment
 investigate	to investigate scientifically
+investigating	the work of inquiring into something thoroughly and systematically
+investigation	an inquiry into unfamiliar or questionable activities
+investigative	designed to find information or ascertain facts
+investigator	a scientist who devotes himself to doing research
 investing	the act of investing; laying out money or capital in an enterprise with the expectation of profit
 investiture	the ceremony of installing a new monarch
 investment	the act of investing; laying out money or capital in an enterprise with the expectation of profit
@@ -29327,16 +30888,22 @@ invidious	containing or implying a slight or showing prejudice
 invidiously	in a manner arousing resentment
 invigorate	to heighten or intensify
 invigorated	with restored energy
+invigorating	imparting strength and vitality
+invigoration	quality of being active or spirited or alive and vigorous
+invincibility	the property being difficult or impossible to defeat
 invincible	incapable of being overcome or subdued
 invincibly	in an invincible manner
+inviolability	the quality of being inviolable
 inviolable	incapable of being transgressed or dishonored
 inviolacy	the state or quality of being inviolate
 inviolate	having the hymen unbroken
 invious	impassable
 invirile	deficient in manhood; unmanly; effeminate
+invisibility	the quality of not being perceivable by the eye
 invisible	impossible or nearly impossible to see; imperceptible by the eye
 invisibly	without being seen
 invitation	a request to participate or be present or take part in something
+invitational	pertaining to or characteristic of an invitation
 invite	to increase the likelihood of
 invitee	a visitor to whom hospitality is extended
 inviting	attractive and tempting
@@ -29347,12 +30914,15 @@ invoice	an itemized statement of money owed for goods shipped or services render
 invoke	to summon into action or bring into existence, often as if by magic
 involucel	a secondary involucre
 involucre	a highly conspicuous bract or bract pair or ring of bracts at the base of an inflorescence
+involuntarily	against your will
 involuntary	not subject to the control of the will
 involute	especially of petals or leaves in bud; having margins rolled inward
 involuted	rolled inward from the edges
 involve	to connect closely and often incriminatingly
 involved	connected by participation or association or use
 involvement	the act of sharing in the activities of a group
+invulnerability	having the strength to withstand attack
+invulnerable	immune to attack; impregnable
 inwall	to inclose or fortify as with a wall
 inward	relating to or existing in the mind or thoughts; also toward the center or interior
 inwardly	with respect to private feelings
@@ -29400,6 +30970,7 @@ ipecac	a medicinal drug used to evoke vomiting
 ipomoea	and Gray.] A genus of twining plants with showy monopetalous flowers, including the morning-glory …
 iracund	irascible; choleric
 irade	a written decree of the Sultan of Turkey
+irascibility	a feeling of resentful anger
 irascible	quickly aroused to anger
 irate	feeling or showing extreme anger
 irately	in an irate manner
@@ -29452,20 +31023,45 @@ irradiant	irradiating or shedding beams of light
 irradiate	to give spiritual insight to; in religion
 irradiation	the condition of being exposed to radiation
 irrational	not consistent with or using reason; also a real number that cannot be expressed as a rational number
+irrationality	the state of being irrational; lacking powers of understanding
+irrationally	in an irrational manner
 irreality	the state of being insubstantial or imaginary; not existing objectively or in fact
+irreconcilable	impossible to reconcile
+irrecoverable	incapable of being recovered or regained
+irredeemable	insusceptible of reform
 irredenta	a region that is related ethnically or historically to one country but is controlled politically …
 irrefutable	impossible to deny or disprove
+irregardless	regardless; a combination of irrespective and regardless sometimes used humorously
 irregular	contrary to rule or accepted order or general practice; also a member of an irregular armed force that fights a stronger force by sabotage and harassment
+irregularity	behavior that breaches the rule or etiquette or custom or morality
 irregularly	at an uneven rate
 irrelevance	the lack of a relation of something to the matter at hand
 irrelevancy	the lack of a relation of something to the matter at hand
 irrelevant	having no bearing on or connection with the subject at issue
+irrelevantly	in an irrelevant manner
 irreligious	hostile or indifferent to religion
+irremediable	impossible to remedy or correct or redress
+irremediably	in a manner, or to a degree, that precludes remedy, cure, or correction
 irreparable	impossible to repair, rectify, or amend
 irreparably	in an irreparable manner or to an irreparable degree
+irreplaceable	impossible to replace
+irrepressible	impossible to repress or control
+irreproachable	free of guilt; not subject to blame
+irresistible	impossible to resist; overpowering
+irresistibly	incapable of being resisted
 irresolute	uncertain how to act or proceed
+irresolutely	lacking determination or decisiveness
+irresolution	doubt concerning two or more possible alternatives or courses of action
+irrespective	in spite of everything; without regard to drawbacks
+irresponsible	showing lack of care for consequences
+irresponsibly	in an irresponsible manner
+irretrievable	impossible to recover or recoup or overcome
+irretrievably	in an irretrievable manner
 irreverence	an irreverent mental attitude
 irreverent	showing lack of due respect or veneration
+irreverently	without respect
+irreversible	incapable of being reversed
+irreversibly	in an irreversible manner
 irrevocable	incapable of being retracted or revoked
 irrevocably	in an irrevocable manner
 irridenta	a region that is related ethnically or historically to one country but is controlled politically …
@@ -29475,6 +31071,7 @@ irrigation	supplying dry land with water by means of ditches etc
 irrigator	one who, or that which, irrigates; an appliance for washing a wound, and so on
 irriguous	watered; wet
 irrision	act of laughing at another
+irritability	an irritable petulant feeling
 irritable	easily irritated or annoyed
 irritably	in a petulant manner
 irritancy	the state of being irritant; a becoming null and void
@@ -29482,6 +31079,7 @@ irritant	something that causes irritation and annoyance
 irritate	to cause annoyance in; disturb, especially by minor irritations
 irritated	aroused to impatience or anger
 irritating	causing irritation or annoyance
+irritatingly	in an irritating manner
 irritation	the psychological state of being irritated or annoyed
 irrupt	to enter uninvited
 irrupted	broken through with violence
@@ -29549,6 +31147,8 @@ isolate	to place or set apart
 isolated	not close together in time
 isolating	relating to or being a language in which each word typically expresses a distinct idea and part …
 isolation	a state of separation between persons or groups
+isolationism	a policy of nonparticipation in international economic and political relations
+isolationist	of or relating to isolationism; also an advocate of isolationism in international affairs
 isolator	one who, or that which, isolates
 isologous	having similar proportions, similar relations, or similar differences of composition
 isomer	a compound that exists in forms having different arrangements of atoms but the same molecular weight
@@ -30073,6 +31673,7 @@ journal	a daily written record of experiences and observations
 journalese	the style in which newspapers are written
 journalism	newspapers and magazines collectively
 journalist	a writer for newspapers and magazines
+journalistic	of or relating to or having the characteristics of journalism
 journey	the act of traveling from one place to another; also to undertake a journey or trip
 journeyer	a traveler going on a trip
 journeying	the act of traveling from one place to another
@@ -30128,6 +31729,7 @@ judicially	as ordered by a court
 judiciary	persons who administer justice
 judicious	marked by the exercise of good judgment or common sense in practical matters
 judiciously	in a judicious manner
+judiciousness	good judgment
 judo	a sport adapted from jujitsu and similar to wrestling; developed in Japan
 judy	punch's wife in the puppet-show; a native Chinese strumpet
 jug	a container with a handle, for pouring
@@ -30203,6 +31805,9 @@ juratory	pertaining to an oath
 jurel	a yellow carangoid fish of the Atlantic and Gulf coasts, most abundant southward, where it is valued …
 juridic	of or relating to the law or jurisprudence
 juridical	of or relating to the law or jurisprudence
+jurisdiction	the right and power to interpret and apply the law
+jurisdictional	restricted to the geographic area under a particular jurisdiction
+jurisprudence	the branch of philosophy concerned with the law and the principles that lead courts to make …
 jurist	a legal scholar versed in civil law or the law of nations
 juristic	of or relating to law or to legal rights and obligations
 juror	someone who serves on a jury
@@ -30219,6 +31824,7 @@ justice	the quality of being just or fair
 justiciar	formerly a high judicial officer
 justifiable	capable of being justified
 justifiably	with good reason
+justification	something that shows an action to be reasonable or necessary
 justified	having words so spaced that lines have straight even margins
 justifier	a person who argues to defend or justify some policy or institution
 justify	to show to be right by providing justification or proof
@@ -30234,6 +31840,7 @@ juvenal	a youth
 juvenile	of or relating to or characteristic of or appropriate for children or young people
 juxtapose	to place side by side
 juxtaposed	placed side by side often for comparison
+juxtaposition	the act of positioning close together
 jymold	another form of GIMMAL: a gimbal
 ka	the spirit, in ancient Egyptian belief
 kaama	the hartbeest
@@ -30272,6 +31879,8 @@ kaki	small deciduous Asiatic tree bearing large red or orange edible astringent 
 kalamdan	a Persian writing-case, with compartments for ink, reed-pens, knife, and so on
 kalamkari	a method of colouring and decorating by several dyeings or printings, also a chintz so treated
 kale	informal terms for money
+kaleidoscope	a complex pattern of constantly changing colors and shapes
+kaleidoscopic	continually shifting or rapidly changing
 kalendar	another form of CALENDAR
 kalends	another form of CALENDS: among the Romans, the first day of each month
 kali	bushy plant of Old World salt marshes and sea beaches having prickly leaves
@@ -30582,6 +32191,7 @@ kinchin	a child in thieves' slang
 kincob	a rich silk-stuff made in India
 kind	gentle and caring; also a sort or type
 kinda	to some extent
+kindergarten	a preschool for children age 4 to 6 to prepare them for primary school
 kindhearted	having or proceeding from an innately kind disposition
 kindle	to catch fire
 kindled	set afire
@@ -30686,6 +32296,7 @@ klavern	a local unit of the Ku Klux Klan
 klaxon	a kind of loud horn formerly used on motor vehicles
 klepht	a Greek or Albanian brigand
 kleptomania	an irresistible impulse to steal in the absence of any economic motive
+kleptomaniac	someone with an irrational urge to steal in the absence of an economic motive
 klick	a metric unit of length equal to 1000 meters
 klipdas	the rock badger
 klondike	a form of solitaire that begins with seven piles of cards with the top cards facing up
@@ -30784,6 +32395,7 @@ knower	a person who knows or apprehends
 knowing	evidencing the possession of inside information; also a clear and certain mental apprehension
 knowingly	with full knowledge and deliberation
 knowledge	the psychological result of perception and learning and reasoning
+knowledgeable	highly educated; having extensive information or understanding
 known	>know
 knub	a knob, a small lump; the waste or refuse of silk-cocoons
 knubs	waste silk formed in winding off the threads from a cocoon
@@ -30948,6 +32560,7 @@ labrose	having thick lips
 labrum	a lip or edge, as of a basin
 laburnum	a small tree with large pendulous racemes of beautiful yellow flowers, a native of the Alps
 labyrinth	complex system of paths or tunnels in which it is easy to get lost
+labyrinthine	relating to or affecting or originating in the inner ear
 lac	resinlike substance secreted by certain lac insects; used in e.g. varnishes and sealing wax
 laccolite	a mass of igneous rock intruded between sedimentary beds and resulting in a mammiform bulging …
 laccolith	a mass of igneous rock intruded between sedimentary beds and resulting in a mammiform bulging …
@@ -30974,6 +32587,8 @@ lacing	a small amount of liquor added to a food or beverage
 lacinia	a long incision in a leaf, and so on, also a narrow lobe resulting from such
 laciniate	having edges irregularly and finely slashed
 lack	the state of needing something that is absent or unavailable; also to be without
+lackadaisical	lacking spirit or liveliness
+lackadaisically	in an idle and lackadaisical manner
 lackaday	alack the day; alas
 lackey	a male servant
 lacking	inadequate in amount or degree
@@ -31216,6 +32831,7 @@ languidly	in a languid and lethargic manner
 languish	to lose vigor, health, or flesh, as through grief
 languor	a relaxed comfortable feeling
 languorous	lacking spirit or liveliness
+languorously	in a languorous manner
 langur	slender long-tailed monkey of Asia
 laniard	a cord with an attached hook that is used to fire certain types of cannon
 laniary	of or relating to a pointed conical tooth
@@ -31406,6 +33022,7 @@ laughably	so as to arouse or deserve laughter
 laugher	a person who is laughing or who laughs easily
 laughing	showing or feeling mirth or pleasure or happiness
 laughingly	with laughter; while laughing
+laughingstock	a victim of ridicule or pranks
 laughsome	exciting laughter; also, addicted to laughter; merry
 laughter	the sound of laughing
 launce	very small silvery eellike schooling fishes that burrow into sandy beaches
@@ -31650,6 +33267,7 @@ legalism	strict conformity to the letter of the law rather than its spirit
 legalist	one who practices or advocates strict conformity to law; in theology, one who holds to the law of works
 legalistic	sticking too closely to the exact words of the law
 legality	lawfulness by virtue of conformity to a legal statute
+legalization	the act of making lawful
 legalize	to make legal
 legally	by law; conforming to the law
 legatary	a legatee
@@ -31689,6 +33307,7 @@ legit	honest or allowed; short for legitimate
 legitim	the legal provision which a child is entitled to out of the movable or personal estate of the deceased …
 legitimacy	lawfulness by virtue of being authorized or in accordance with law
 legitimate	of marriages and offspring; recognized as lawful
+legitimately	in a manner acceptable to common custom
 legitimize	to make legal
 legless	not having legs
 leglike	resembling or functioning like a leg
@@ -31807,6 +33426,7 @@ letdown	a feeling of dissatisfaction that results when your expectations are not
 lethal	of an instrument of certain death
 lethality	the quality of being deadly
 lethargic	deficient in alertness or activity
+lethargically	without energy; in a lethargic manner
 lethargy	a state of comatose torpor
 lethe	one of the rivers of hell causing forgetfulness of the past to all who drank of it; oblivion
 letter	a written message addressed to a person or organization; also to win an athletic letter
@@ -31877,6 +33497,8 @@ lex	law, in Latin
 lexeme	a minimal unit in the lexicon of a language
 lexical	of or relating to words
 lexically	by means of words
+lexicographer	a compiler or writer of a dictionary; a student of the lexical component of language
+lexicography	the act of writing dictionaries
 lexicon	a language user's knowledge of words
 lexis	all of the words in a language; all word forms having meaning or grammatical function
 ley	a field covered with grass or herbage and suitable for grazing by livestock
@@ -31911,6 +33533,7 @@ libelous	harmful and often untrue; tending to discredit or malign
 liberal	a person who favors a political philosophy of progress and reform and the protection of civil liberties
 liberalism	a political orientation that favors social progress by reform and by changing laws rather than …
 liberality	an inclination to favor progress and individual freedom
+liberalization	the act of making less strict
 liberalize	to make liberal or more liberal, of laws and rules
 liberally	freely in a nonliteral manner
 liberate	to give equal rights to; of women and minorities
@@ -31942,6 +33565,8 @@ licenser	an official who can issue a license or give authoritative permission
 licensure	act of licensing
 licentiate	holds a license from a university
 licentious	indulging in excessive freedom; given to the indulgence of the animal passions; dissolute
+licentiously	in a licentious and promiscuous manner
+licentiousness	dissolute indulgence in sensual pleasure
 lichee	Chinese tree cultivated especially in Philippines and India for its edible fruit
 lichen	any of several eruptive skin diseases characterized by hard thick lesions grouped together …
 lichenin	a substance isomeric with starch, extracted from several species of moss and lichen, esp
@@ -32031,6 +33656,7 @@ lighter	a substance used to ignite or kindle a fire; also to transport in a flat
 lightfoot	-ED, nimble, active
 lightful	full of light; bright
 lightheaded	weak and likely to lose consciousness
+lighthearted	carefree and happy and lighthearted
 lighthouse	a tower with a light that gives warning of shoals to passing ships
 lighting	having abundant light or illumination
 lightless	giving no light
@@ -32324,6 +33950,7 @@ listful	attentive
 listing	a database containing an ordered array of items
 listless	lacking zest or vivacity
 listlessly	in a listless manner
+listlessness	a feeling of lack of interest or energy
 lit	provided with artificial light; also the humanistic study of a body of literature
 litany	any long and tedious address or recital
 litas	the basic unit of money in Lithuania
@@ -32357,6 +33984,8 @@ lithium	a soft silver-white univalent element of the alkali metal group; the lig
 litho	a combining form from Gr
 lithocyst	a sac containing small, calcareous concretions. They are found in many Medus, and other invertebrates
 lithograph	a print produced by lithography; also to make by lithography
+lithographer	a printmaker who uses lithography
+lithographic	of or produced by or involved in lithography
 lithography	a method of planographic printing from a metal or stone surface
 lithoid	resembling a stone
 lithoidal	like a stone; having a stony structure
@@ -32371,6 +34000,7 @@ litigate	to engage in legal proceedings
 litigation	a legal proceeding in a court; a judicial contest to determine and enforce legal rights
 litigator	a party to a lawsuit; someone involved in litigation
 litigious	of or relating to litigation
+litigiousness	a quarrelsome disposition to engage in or carry on lawsuits
 litmus	a coloring material that turns red in acid solutions and blue in alkaline solutions
 litoral	the region of the shore of a lake or sea or ocean
 litotes	understatement for rhetorical effect
@@ -32455,6 +34085,7 @@ loathing	hate coupled with disgust
 loathly	loathsome
 loathness	unwillingness; reluctance
 loathsome	causing or able to cause nausea
+loathsomeness	the quality of being disgusting to the senses or emotions
 loathy	loathsome
 loaves	>loaf
 lob	to propel in a high arc; also an easy return of a tennis ball in a high arc
@@ -32491,6 +34122,7 @@ localise	to identify the location or place of
 localised	confined or restricted to a particular location
 localism	a phrase or pronunciation that is peculiar to a particular locality
 locality	a surrounding or nearby region
+localization	a determination of the place where something is
 localize	to identify the location or place of
 localized	confined or restricted to a particular location
 locally	by a particular locality
@@ -32654,9 +34286,13 @@ longing	prolonged unfulfilled desire or need
 longingly	in a yearning manner
 longish	somewhat long
 longitude	the angular distance between a point on any meridian and the prime meridian at Greenwich
+longitudinal	of or relating to lines of longitude
+longitudinally	across time
 longly	longingly
 longness	the property of being of long spatial extent
 longshore	existing or employed along the shore
+longshoreman	a laborer who loads and unloads vessels in a port
+longshoremen	>longshoreman
 longsome	long and tedious
 longspur	any one of several species of fringilline birds of the genus Calcarius, and allied genera
 longtime	having existed or persisted or continued in a particular role or state for a long time
@@ -32705,6 +34341,7 @@ lopper	a long-handled pruning saw with a curved blade at the end and sometimes a
 loppy	somewhat lop; inclined to lop
 lopsided	having one side lower or smaller or lighter than the other
 lopsidedly	in a crooked lopsided manner
+lopsidedness	an oblique or slanting asymmetry
 loquacious	full of trivial conversation
 loquacity	the quality of being wordy and talkative
 loquat	evergreen tree of warm regions having fuzzy yellow olive-sized fruit with a large free stone
@@ -32909,6 +34546,8 @@ luggie	a small vessel with ears
 luging	riding a light one-man toboggan
 lugsail	a sail with four corners that is hoisted from a yard that is oblique to the mast
 lugubrious	excessively mournful
+lugubriously	in a sorrowful lugubrious manner
+lugubriousness	the quality of excessive mournfulness and uncheerfulness
 lugworm	marine worms having a row of tufted gills along each side of the back; often used for fishing bait
 luke	moderately warm; not hot; tepid
 lukewarm	moderately warm
@@ -32932,6 +34571,7 @@ luminant	emitting light
 luminary	a celebrity who is an inspiration to others
 lumine	to illumine
 luminesce	to be or become luminescent; exhibit luminescence
+luminescence	light not due to incandescence; occurs at low temperatures
 luminescent	emitting light not caused by heat
 luminism	an artistic movement in the United States that was derived from the Hudson River school
 luminosity	the quality of being luminous; emitting or reflecting light
@@ -33005,6 +34645,7 @@ lurker	someone waiting in concealment
 lurry	confusion
 luscious	extremely pleasing to the sense of taste
 lusciously	so as to produce a delightful taste
+lusciousness	extreme appetizingness
 lush	produced or growing in extreme abundance; also a person who drinks alcohol to excess habitually
 lushness	the property of being lush and abundant and a pleasure to the senses
 lusk	lazy; slothful
@@ -33053,6 +34694,7 @@ luxuriantly	in an abundant and luxuriant manner
 luxuriate	to become extravagant; indulge luxuriously
 luxurious	displaying luxury and furnishing gratification to the senses
 luxuriously	in an indulgently luxurious manner
+luxuriousness	wealth as evidenced by sumptuous living
 luxurist	one given to luxury
 luxury	something that is an indulgence rather than a necessity
 luz	a bone once thought never to decay
@@ -33187,6 +34829,7 @@ maddish	somewhat mad
 made	>make
 madefy	to make wet or moist
 madeira	a rich wine of the sherry class produced in Madeira
+mademoiselle	small silvery drumfish often mistaken for white perch
 madge	a leaden hammer
 madhouse	pejorative terms for an insane asylum
 madid	wet, dank
@@ -33235,6 +34878,7 @@ magician	someone who performs magic tricks to amuse an audience
 magilp	a medium for oil-paints; linseed oil mixed with mastic varnish or turpentine
 magister	master
 magisterial	of or relating to a magistrate
+magisterially	in an overbearingly domineering manner; as a dictator
 magistery	a term in alchemy for various preparations, esp
 magistral	magisterial; specially prescribed or made up, as a medicine; effectual
 magistrate	a lay judge or civil authority who administers the law
@@ -33242,6 +34886,7 @@ maglev	high-speed rail technology
 magma	molten rock in the earth's crust
 magnanimity	liberality in bestowing gifts; extremely liberal and generous of spirit
 magnanimous	noble and generous in spirit
+magnanimously	in a magnanimous manner
 magnate	a very wealthy or powerful businessman
 magnes	the magnet
 magnesia	a white solid mineral that occurs naturally as periclase; a source of magnesium
@@ -33251,18 +34896,24 @@ magnesite	a white mineral consisting of magnesium carbonate; a source of magnesi
 magnesium	a light silver-white ductile bivalent metallic element; in pure form it burns with brilliant white flame
 magnet	a device that attracts iron and produces a magnetic field
 magnetic	of or relating to or caused by magnetism
+magnetically	by the use of magnetism
 magnetics	the branch of science that studies magnetism
 magnetise	to attract strongly, as if with a magnet
 magnetism	attraction for iron; associated with electric currents as well as magnets
 magnetist	one versed in magnetism
 magnetite	an oxide of iron that is strongly attracted by magnets
+magnetization	the extent or degree to which something is magnetized
 magnetize	to make magnetic
 magnetized	having the properties of a magnet; i.e. of attracting iron or steel
 magneto	a small dynamo with a secondary winding that produces a high voltage enabling a spark to jump …
 magneton	a unit of magnetic moment of a molecular or atomic or subatomic particle
+magnetosphere	the magnetic field of a planet
 magnetron	a diode vacuum tube in which the flow of electrons from a central cathode to a cylindrical anode …
 magnific	-AL, great; splendid; noble
+magnification	the act of expanding something in apparent size
+magnificence	splendid or imposing in size or appearance
 magnificent	characterized by grandeur
+magnificently	extremely well
 magnifico	a person of distinguished rank or appearance
 magnified	enlarged to an abnormal degree
 magnifier	a scientific instrument that magnifies an image
@@ -33333,7 +34984,10 @@ mainsheet	a line that regulates the angle at which a sail is set in relation to 
 mainspring	the most important spring in a mechanical device; as it uncoils it drives the mechanism
 mainstay	a prominent supporter
 mainstream	the prevailing current of thought
+mainstreamed	placed in regular school classes
 maintain	to cause to continue in a certain state, position, or activity; e.g., 'keep clean'
+maintainability	how easy something is to keep working
+maintainable	capable of being maintained
 maintained	kept in good condition
 maintainer	someone who upholds or maintains
 maintenance	activity involved in maintaining something in good working order
@@ -33345,6 +34999,7 @@ maistry	mastery; superiority; art
 maize	tall annual cereal grass bearing kernels on large ears: widely cultivated in America in many varieties
 majagua	shrubby tree widely distributed along tropical shores
 majestic	majestic in manner or bearing; superior to mundane matters
+majestically	in a majestic manner
 majesty	impressiveness in scale or proportion
 majolica	highly decorated earthenware with a glaze of tin oxide
 major	of greater importance or stature or rank
@@ -33376,6 +35031,7 @@ malachite	a green or blue mineral used as an ore of copper and for making orname
 malacia	a state of abnormal softening of tissue
 malacoid	soft-bodied
 maladjusted	poorly adjusted to demands and stresses of daily living
+maladjustment	the condition of being unable to adapt properly to your environment with resulting emotional instability
 maladroit	not adroit
 malady	any unwholesome or desperate condition
 malaise	physical discomfort
@@ -33408,9 +35064,12 @@ maleness	the properties characteristic of the male sex
 malengine	evil device, deceit
 malevolence	wishing evil to others
 malevolent	wishing or appearing to wish evil to others; arising from intense ill will or hatred
+malevolently	in a malevolent manner
 malfeasance	wrongful conduct by a public official
+malformation	an affliction in which some part of the body is misshapen or malformed
 malformed	so badly formed or out of shape as to be ugly
 malfunction	a failure to function normally; also to fail to function or function improperly
+malfunctioning	not performing or able to perform its regular function
 malgrado	in spite of
 malic	obtained from the juice of several fruits, esp
 malice	feeling a need to see others suffer
@@ -33433,6 +35092,7 @@ malison	a curse:, opp
 malkin	a term used in contempt for a dirty woman; a mop; a hare
 mall	a large indoor shopping center
 mallard	wild dabbling duck from which domestic ducks are descended; widely distributed
+malleability	the property of being physically malleable
 malleable	easily influenced
 malleate	to hammer; to form into a plate or leaf by hammering
 mallecho	villainy, probably a corruption of Spanish malhecho, mischief
@@ -33445,6 +35105,8 @@ mallow	any of various plants of the family Malvaceae
 malm	calcareous loam, earth specially good for brick
 malmag	the tarsius, or spectral lemur
 malmsey	sweet Madeira wine
+malnourished	not being provided with adequate nourishment
+malnutrition	a state of poor nutrition
 malodorous	having an unpleasant smell
 malonate	at salt of malonic acid
 malpighia	a genus of tropical American shrubs with opposite leaves and small white or reddish flowers
@@ -33460,6 +35122,7 @@ maltmen	>maltman
 maltose	a white crystalline sugar formed during the digestion of starches
 maltreat	to treat badly
 maltreated	subjected to cruel treatment
+maltreatment	cruel or inhumane treatment
 maltster	a maker of malt
 maltworm	a tippler
 malty	consisting, or like, malt
@@ -33500,6 +35163,7 @@ mamzer	a person born of relations between whom marriage was forbidden by the Mos
 man	a grown male person
 manacle	shackle that consists of a metal loop that can be locked around the wrist; usually used in pairs
 manage	to be successful; achieve a goal
+manageability	capable of being managed or controlled
 manageable	capable of being managed or controlled
 management	the act of managing something
 manager	someone who controls resources and expenditures
@@ -33538,6 +35202,8 @@ maneh	a Hebrew weight of uncertain value
 maneless	without a mane
 manet	he remains, a stage direction
 maneuver	a military training exercise; also to direct the course; determine the direction of travelling
+maneuverability	the quality of being maneuverable
+maneuverable	capable of maneuvering or changing position
 manful	possessing qualities befitting a man
 manfully	in a manful manner; with qualities thought to befit a man
 manga	graphic novel that originated in Japan
@@ -33574,6 +35240,7 @@ manicotti	large pasta tubes stuffed with chopped meat or mild cheese and baked i
 manicure	professional care for the hands and fingernails; also to trim carefully and neatly
 manicurist	a beautician who cleans and trims and polishes the fingernails
 manifest	to provide evidence for; stand as proof of; show by one's behavior, attitude, or external attributes
+manifestation	a clear appearance
 manifestly	unmistakably
 manifesto	a public declaration of intentions
 manifold	a pipe that has several lateral outlets to or from other pipes; also many and varied; having many features or forms
@@ -33588,6 +35255,8 @@ manioc	a starch made by leaching and drying the root of the cassava plant; the s
 manioca	a starch made by leaching and drying the root of the cassava plant; the source of tapioca
 maniple	a handful
 manipulate	to influence or control shrewdly or deviously
+manipulation	exerting shrewd or devious influence especially for one's own advantage
+manipulative	skillful in influencing or controlling others to your own advantage
 manipulator	an agent that operates some apparatus or machine
 manito	a spirit or other object of reverence among some of the American Indians
 manitou	a name given by tribes of American Indians to a great spirit, whether good or evil
@@ -33626,6 +35295,7 @@ mansard	a hip roof having two slopes on each side; also having two slopes on all
 manse	a large and imposing house
 manservant	a man servant
 mansion	one of 12 equal areas into which the zodiac is divided
+manslaughter	homicide without malice aforethought
 manslayer	a criminal who commits homicide
 mansuete	tame; gentle; kind
 mansworn	perjured
@@ -33652,6 +35322,8 @@ manually	by hand
 manuary	manual
 manubrium	the upper part of the breastbone
 manufacture	to put together out of artificial or natural components or parts; also the organized action of making of goods and services for sale
+manufactured	produced in a large-scale industrial operation
+manufacturer	a business engaged in manufacturing some product
 manul	small wildcat of the mountains of Siberia and Tibet and Mongolia
 manurance	cultivation
 manure	any animal or plant material used to fertilize land especially animal excreta usually with litter …
@@ -33751,6 +35423,7 @@ marked	strongly marked; easily noticeable
 markedly	in a clearly noticeable manner
 marker	some conspicuous object used to distinguish or mark something
 market	the world of commercial activity where goods and services are bought and sold
+marketability	MAR'KETABLENESS
 marketable	being in demand by especially employers
 marketer	someone who promotes or exchanges goods or services for money
 marketing	the exchange of goods for an agreed sum of money
@@ -33762,6 +35435,7 @@ markka	formerly the basic unit of money in Finland
 markman	one of the community owning a mark
 markmen	>markman
 marksman	someone skilled in shooting
+marksmanship	skill in shooting
 marksmen	>marksman
 markup	the amount added to the cost to determine the asking price
 marl	a loose and crumbling earthy deposit consisting mainly of calcite or dolomite
@@ -33794,6 +35468,7 @@ marred	blemished by injury or rough wear
 marrer	one who mars or injures
 marri	very large red gum tree
 marriage	the state of being a married couple voluntarily joined for life
+marriageable	of girls or women who are eligible to marry
 married	joined in matrimony; also a person who is married
 marron	a large chestnut
 marrow	the fatty network of connective tissue that fills the cavities of bones
@@ -33949,6 +35624,8 @@ mater	an informal use of the Latin word for mother; sometimes used by British sc
 material	the tangible substance that goes into the makeup of a physical object
 materialism	a desire for wealth and material possessions with little interest in ethical or spiritual matters
 materialist	someone with great regard for material possessions
+materialistic	marked by materialism
+materialization	the process of coming into being; becoming reality
 materialize	to come into being; become reality
 materially	with respect to material aspects
 materiel	equipment and supplies of a military force
@@ -33959,6 +35636,9 @@ mates	a pair of people who live together
 matey	having the relationship of friends or pals
 matfelon	the knapweed
 math	a science dealing with the logic of quantity and shape and arrangement
+mathematical	of or pertaining to or of the nature of mathematics
+mathematically	with respect to mathematics
+mathematician	a person skilled in mathematics
 mathematics	a science dealing with the logic of quantity and shape and arrangement
 mathesis	mental discipline
 maths	a science dealing with the logic of quantity and shape and arrangement
@@ -33977,6 +35657,7 @@ matrice	another form of MATRIX: a rectangular array of quantities or expressions
 matrices	>matrix
 matricide	a person who murders their mother
 matriculate	to enroll as a student; also someone who has been admitted to a college or university
+matriculation	admission to a group
 matrimonial	of or relating to the state of marriage
 matrimony	the state of being a married couple voluntarily joined for life
 matrix	a rectangular array of quantities or expressions set out by rows and columns
@@ -34053,6 +35734,7 @@ maxima	>maximum
 maximal	the greatest or most complete or best possible
 maximally	to a maximal degree
 maximise	to make the most of
+maximization	the mathematical process of finding the maximum value of a function
 maximize	to make as big or large as possible
 maximizing	making as great as possible
 maximum	the greatest or most complete or best possible; also the largest possible quantity
@@ -34114,6 +35796,7 @@ meandrous	winding
 meanie	a person of mean disposition
 meaning	the message that is intended or expressed or signified; also rich in significance or implication
 meaningful	having a meaning or purpose
+meaningfully	in a meaningful manner; so as to be meaningful
 meaningless	having no meaning or direction or purpose
 meanly	in a nasty ill-tempered manner
 meanness	the quality of being deliberately mean
@@ -34150,11 +35833,13 @@ meazel	a leper
 mecca	a place that attracts many visitors
 mechanic	a craftsman skilled in operating machine tools; also resembling the action of a machine
 mechanical	using mechanisms or tools or devices
+mechanically	in a mechanical manner; by a mechanism
 mechanics	the branch of physics concerned with the motion of bodies in a frame of reference
 mechanise	to equip with armed and armored motor vehicles
 mechanism	the atomic process that occurs during a chemical reaction
 mechanist	a philosopher who subscribes to the doctrine of mechanism
 mechanistic	explained in terms of physical forces
+mechanization	the condition of having a highly technical implementation
 mechanize	to equip with armed and armored motor vehicles
 mechanized	equipped with machinery
 meclizine	an antihistamine used to treat or prevent motion sickness
@@ -34210,6 +35895,7 @@ mediocrity	ordinariness as a consequence of being average and not outstanding
 meditate	to reflect deeply on a subject
 meditation	continuous and profound contemplation or musing on a subject or series of subjects of a deep or abstruse …
 meditative	deeply or seriously thoughtful
+meditatively	in a meditative manner
 medium	a means or instrumentality for storing or communicating information; also around the middle of a scale of evaluation
 medius	the middle finger of the hand
 medivac	the evacuation of persons to a place where they can receive medical care
@@ -34232,6 +35918,7 @@ meerkat	a mongoose-like viverrine of South Africa having a face like a lemur and
 meet	to come together with
 meeter	a person who is present and participates in a meeting
 meeting	a formally arranged gathering
+meetinghouse	a building for religious assembly
 meetly	fitly; suitably; properly
 meetness	fitness; suitableness; propriety
 meetup	a gathering, often set up online
@@ -34249,6 +35936,7 @@ megahertz	one million periods per second
 megahit	an unusually successful hit with widespread popularity and huge sales
 megalith	memorial consisting of a very large stone forming part of a prehistoric structure
 megalomania	a psychological state characterized by delusions of grandeur
+megalomaniac	a pathological egotist
 megalopolis	a very large urban complex
 megalops	a larva, in a stage following the zoea, in the development of most crabs
 megaphone	a cone-shaped acoustic device held to the mouth to intensify and direct the human voice
@@ -34326,10 +36014,12 @@ melodic	containing or constituting or characterized by pleasing melody
 melodically	with respect to melody
 melodious	having a musical sound; especially a pleasing tune
 melodiously	in a melodious manner
+melodiousness	the property of having a melody
 melodise	to supply a melody for
 melodist	a composer or singer of melodies
 melodize	to supply a melody for
 melodrama	an extravagant comedy in which action is more salient than characterization
+melodramatic	having the excitement and emotional appeal of melodrama
 melodrame	melodrama
 melody	a succession of notes forming a distinctive sequence
 meloid	beetle that produces a secretion that blisters the skin
@@ -34366,6 +36056,7 @@ memorialize	to address in a memorial
 memorise	to commit to memory; learn by heart
 memoriser	a person who learns by rote
 memoriter	from memory; by heart
+memorization	learning so as to be able to remember verbatim
 memorize	to commit to memory; learn by heart
 memorizer	a person who learns by rote
 memory	something that is remembered
@@ -34416,6 +36107,7 @@ mensh	a decent responsible person with admirable characteristics
 menstrua	the menses
 menstrual	of or relating to menstruation or the menses
 menstruate	to undergo menstruation
+menstruation	the monthly discharge of blood from the uterus of nonpregnant women from puberty to menopause
 menstruum	a solvent
 mensural	of or relating to measure
 menswear	clothes for men
@@ -34448,6 +36140,7 @@ mercerize	to treat to strengthen and improve the luster
 mercerized	of cotton thread that has been treated with sodium hydroxide to shrink it and increase its luster …
 mercery	the trade of a mercer; the goods of a mercer
 merchandise	commodities offered for sale; also to engage in the trade of
+merchandising	the exchange of goods for an agreed sum of money
 merchant	a businessperson engaged in retail trade
 merchantman	a cargo ship
 merchantmen	>merchantman
@@ -34468,6 +36161,7 @@ merely	and nothing more
 meresman	an officer who ascertains meres or boundaries
 meresmen	>meresman
 merestone	an old term for a landmark that consisted of a pile of stones surmounted by an upright slab
+meretricious	tastelessly showy
 merganser	large crested fish-eating diving duck having a slender hooked bill with serrated edges
 merge	to become one
 merged	formed or united into a whole
@@ -34484,6 +36178,7 @@ merited	properly deserved
 meritless	without merit; of little or no value or use
 meritocracy	a form of social system in which power goes to those with superior intellects
 meritorious	deserving reward or praise
+meritoriously	in a meritorious manner
 merk	an old Scotch silver coin; a mark or marc
 merkin	originally, a wig; afterwards, a mop for cleaning cannon
 merl	common black European thrush
@@ -34597,6 +36292,8 @@ metallise	to form into metal; to give to a substance its metallic properties
 metallist	a worker in metals; one who is skilled in metals; an advocate of the use of metal as currency
 metallize	to coat with metal
 metalloid	of or being a nonmetallic element that has some of the properties of metal
+metallurgical	of or relating to metallurgy
+metallurgist	an engineer trained in the extraction and refining and alloying and fabrication of metals
 metallurgy	the science and technology of metals
 metalware	household articles made of metal
 metalwork	the metal parts of something
@@ -34605,8 +36302,14 @@ metameral	METAMER'IC
 metamere	one of a series of similar body segments into which some animals are divided longitudinally
 metameric	having the body divided into successive metameres or segments, as in earthworms or lobsters
 metamorphic	of or relating to metamorphosis
+metamorphism	change in the structure of rock by natural agencies such as pressure or heat or introduction of new …
+metamorphose	to change completely the nature or appearance of
+metamorphosis	the marked and rapid transformation of a larva into an adult that occurs in some animals
 metaphase	the second stage of meiosis
 metaphor	a figure of speech in which an expression is used to refer to something that it does not literally …
+metaphorical	expressing one thing in terms normally denoting another
+metaphorically	in a metaphorical manner
+metaphysical	pertaining to or of the nature of metaphysics
 metaphysics	the philosophical study of being and knowing
 metaplasm	a grammatical change in a word by adding or dropping a letter
 metastasis	the spreading of a disease to another part of the body
@@ -34624,6 +36327,8 @@ meteoric	of or pertaining to atmospheric phenomena, especially weather and weath
 meteorism	flatulent distention of the abdomen; tympanites
 meteorite	stony or metallic object that is the remains of a meteoroid that has reached the earth's surface
 meteoroid	any of the small solid extraterrestrial bodies that hits the earth's atmosphere
+meteorological	of or pertaining to atmospheric phenomena, especially weather and weather conditions
+meteorologist	a specialist who studies processes in the earth's atmosphere that cause weather conditions
 meteorology	predicting what the weather will be
 meteorous	having the nature of a meteor
 meter	the basic unit of length adopted under the Systeme International d'Unites
@@ -34642,10 +36347,12 @@ methinks	methought (me-thawt'
 method	a way of doing something, especially a systematic way; implies an orderly logical arrangement
 methodic	-AL, arranged with method; disposed in a just and natural manner; formal
 methodical	characterized by method and orderliness
+methodically	in a methodical manner
 methodise	to reduce to method; to dispose in due order
 methodism	the principles and practice of the Methodists
 methodist	one who observes method
 methodize	to reduce to method; to dispose in due order; to arrange in a convenient manner
+methodological	relating to the methodology of some discipline
 methodology	the branch of philosophy that analyzes the principles and procedures of inquiry in a particular …
 methyl	the univalent radical CH3- derived from methane
 methylate	an alcoholate of methyl alcohol in which the hydroxyl hydrogen is replaced by a metal, after the analogy …
@@ -34656,6 +36363,8 @@ methystic	intoxicating
 metic	an alien who paid a fee to reside in an ancient Greek city
 metical	the basic unit of money in Mozambique; equal to 100 centavos
 meticulous	marked by precise accordance with details
+meticulously	in a meticulous manner
+meticulousness	strict attention to minute details
 metier	an asset of special worth or utility
 metif	another form of METIS: a Greek personification of prudence
 metis	a Greek personification of prudence
@@ -34686,6 +36395,7 @@ metro	an electric railway operating below the surface of the ground
 metrology	the scientific study of measurement
 metronome	clicking pendulum indicates the exact tempo of a piece of music
 metropolis	a large and densely populated urban area; may include several independent administrative districts
+metropolitan	relating to or characteristic of a metropolis; also in the Eastern Orthodox Church this title is given to a position between bishop and patriarch
 mettle	the courage to carry on
 mettlesome	having a proud and unbroken spirit
 meu	a mountain plant whose roots smell sweet
@@ -34732,6 +36442,8 @@ microbar	the absolute unit of pressure equal to one dyne per square centimeter
 microbe	a minute life form; the term is not in technical use
 microbial	of or involving or caused by or being microbes
 microbic	of or involving or caused by or being microbes
+microbiologist	a specialist in microbiology
+microbiology	the branch of biology that studies microorganisms and their effects on humans
 microchip	electronic equipment consisting of a small crystal of a silicon semiconductor fabricated to carry out …
 microcode	coded instructions that are stored permanently in read-only memory
 microcopy	to photocopy printed or other graphic matter so that it is reduced in size
@@ -34739,6 +36451,7 @@ microcosm	a miniature model of something
 microcyte	an abnormally small red blood cell
 microdont	having short or small teeth
 microdot	photograph reduced to the size of a dot
+microeconomics	the branch of economics that studies the economy of consumers or households or individual firms
 microfiche	small sheet of microfilm on which many pages of material have been photographed
 microfilm	film on which materials are photographed at greatly reduced size; useful for storage
 microform	a microscopic form of life; an animal or vegetable organism microscopic size
@@ -34751,14 +36464,18 @@ micrology	the branch of science which treats of microscopic objects
 micromere	one of the smaller cells, or blastomeres, resulting from the complete segmentation of a telolecithal ovum
 micrometer	a metric unit of length equal to one millionth of a meter
 micron	a metric unit of length equal to one millionth of a meter
+microorganism	any organism of microscopic size
 microphone	device for converting sound waves into electrical energy
+microprocessor	integrated circuit semiconductor chip that performs the bulk of the processing and controls the parts …
 micropsia	an affection of the eye in which objects appear in less than actual size
 micropyle	minute opening in the wall of an ovule through which the pollen tube enters
 microscope	magnifier of the image of small objects
 microscopic	of or relating to or used in microscopy
+microscopically	by using a microscope; so as to be visible only with a microscope; as seen with a microscope
 microscopy	research with the use of microscopes
 microsecond	one millionth of a second; one thousandth of a millisecond
 microsome	a tiny granule in the cytoplasm that is where protein synthesis takes place under the direction of mRNA
+microsurgery	surgery using operating microscopes and miniaturized precision instruments to perform intricate …
 microtome	scientific instrument that cuts thin slices of something for microscopic examination
 microtomy	the art of using the microtome; investigation carried on with the microtome
 microvolt	a unit of potential equal to one millionth of a volt
@@ -34775,6 +36492,7 @@ middle	an area that is approximately central within some larger region; also bei
 middlebrow	someone who is neither a highbrow nor a lowbrow
 middleman	someone who buys large quantities of goods and resells to merchants rather than to the ultimate customers
 middlemen	>middleman
+middleweight	an amateur boxer who weighs no more than 165 pounds
 middling	any commodity of intermediate quality or size; also lacking exceptional quality or ability
 middy	blouse with a sailor collar
 midfield	the middle part of a playing field
@@ -34856,6 +36574,8 @@ militar	military
 militarily	with respect to the military
 militarism	a political orientation of a people or a government to maintain a strong military force and to be …
 militarist	a person who advocates war or warlike policies
+militaristic	imbued with militarism
+militarization	act of assembling and putting into readiness for war or other emergency: "mobilization of the troops"
 militarize	to lend a military character to, as by building up a military force
 militarized	issued military arms
 military	of or relating to the study of the principles of warfare
@@ -34969,6 +36689,7 @@ mindfully	in a careful deliberate manner
 mindfulness	the trait of staying aware of your responsibilities
 mindless	lacking the thinking capacity characteristic of a conscious being
 mindlessly	without intellectual involvement
+mindlessness	total lack of meaning or ideas
 mindset	a habitual or characteristic mental attitude that determines how you will interpret and respond …
 mine	belonging to me; also a deep hole for digging out coal or ore
 mined	extracted from a source of supply as of minerals from the earth
@@ -34976,6 +36697,7 @@ minefield	a region in which explosives mines have been placed
 minelayer	ship equipped for laying marine mines
 miner	laborer who works in a mine
 mineral	solid homogeneous inorganic substances occurring in nature having a definite chemical composition
+mineralogist	a scientist trained in mineralogy
 mineralogy	the branch of geology that studies minerals
 mineshaft	excavation consisting of a vertical or sloping passageway for finding or mining ore or for ventilating …
 minestrone	soup made with a variety of vegetables
@@ -34991,6 +36713,7 @@ mini	a very short skirt; also used of women's clothing; very short with hemline 
 miniate	to paint with red lead or vermilion
 miniature	being on a very small scale; also a copy that reproduces a person or thing in greatly reduced size
 miniaturist	someone who paints tiny pictures in great detail
+miniaturization	act of making on a greatly reduced scale
 miniaturize	to design or construct on a smaller scale
 minibar	sideboard with compartments for holding bottles
 minibike	small motorcycle with a low frame and small wheels and elevated handlebars
@@ -35007,6 +36730,7 @@ minimalist	a conservative who advocates only minor reforms in government or poli
 minimally	to a minimal degree
 miniment	another form of MUNIMENT: that which fortifies; that which defends; a stronghold
 minimise	to represent as less significant or important
+minimization	the act of reducing something to the least possible amount or degree or position
 minimize	to make small or insignificant
 minimized	reduced to the smallest possible size or amount or degree
 minimum	the least possible; also the smallest possible quantity
@@ -35019,6 +36743,7 @@ miniskirt	a very short skirt
 minister	a person authorized to conduct religious worship; also to attend to the wants and needs of others
 ministerial	of or relating to a minister of religion or the minister's office
 ministrant	someone who serves as a minister; also giving practical help to
+ministration	assistance in time of difficulty
 ministry	religious ministers collectively
 minium	a reddish oxide of lead used as a pigment in paints and in glass and ceramics
 minivan	a small box-shaped passenger van; usually has removable seats; used as a family car
@@ -35065,6 +36790,7 @@ mirabilis	a genus of plants
 mirable	wonderful
 miracle	any amazing or wonderful occurrence
 miraculous	being or having the character of a miracle
+miraculously	in a miraculous manner
 mirador	a belvedere or gallery
 mirage	an optical illusion in which atmospheric refraction by a layer of hot air distorts or inverts …
 mirbane	nitro-benzol
@@ -35087,18 +36813,26 @@ miry	soft and watery
 mirza	a Persian title, equivalent to 'Prince' when following the surname, a common title of respect, like …
 mis	>mi
 misadjust	to adjust wrongly of unsuitably; to throw of adjustment
+misadventure	an instance of misfortune
 misadvice	bad advice
 misadvise	to give bad advice to
 misaimed	not rightly aimed
 misalign	to align imperfectly or badly
+misalignment	the spatial property of things that are not properly aligned
 misallege	to allege wrongly
 misalliance	an unsuitable alliance
 misallied	wrongly allied or associated
 misally	to make a bad alliance; ally inappropriately
 misalter	to alter wrongly; esp., to alter for the worse
 misanthrope	someone who dislikes people in general
+misanthropic	believing the worst of human nature and motives
 misanthropy	hatred of mankind
+misapplication	wrong use or application
 misapply	to apply to a wrong thing or person; apply badly or incorrectly
+misapprehend	to interpret in the wrong way
+misapprehension	an understanding of something that is not correct
+misappropriate	to appropriate fraudulently to one's own use
+misappropriated	taken for your own use in violation of a trust
 misarray	want of proper order
 misassay	to assay, or attempt, improperly or unsuccessfully
 misassign	to assign wrongly
@@ -35112,16 +36846,22 @@ misbeseem	to suit ill
 misbestow	to bestow improperly, or on the wrong person
 misbirth	an abortion
 misborn	born to evil or misfortune
+miscalculate	to judge incorrectly
+miscalculation	a mistake in calculating
 miscall	to assign in incorrect name to
 miscarriage	failure of a plan
 miscarry	to be unsuccessful
 miscast	to cast an actor, singer, or dancer in an unsuitable role
+miscegenation	reproduction by parents of different races
+miscellaneous	consisting of a haphazard assortment of different kinds
 miscellany	a collection containing a variety of sorts of things
 mischance	an unpredictable outcome that is unfortunate
 mischancy	unlucky
 mischarge	to charge wrongly; to make an error in an account
 mischief	reckless or malicious behavior that causes discomfort or annoyance in others
 mischievous	naughtily or annoyingly playful
+mischievously	in a disobedient or naughty way
+mischievousness	an attribute of mischievous children
 mischoose	to choose wrongly
 miscible	capable of being mixed
 miscite	to cite erroneously
@@ -35129,7 +36869,9 @@ misclaim	a mistaken claim
 miscolor	to give a wrong color to; figuratively, to set forth erroneously or unfairly
 miscolour	to misrepresent
 misconceive	to interpret in the wrong way
+misconception	an incorrect conception
 misconduct	bad or dishonest management by persons supposed to act on another's behalf
+misconstruction	a kind of misinterpretation resulting from putting a wrong construction on words or actions
 misconstrue	to interpret in the wrong way
 miscopy	to copy wrongly or imperfectly
 miscount	an inaccurate count; also to count wrongly
@@ -35203,7 +36945,9 @@ mishmee	the bitter tonic root of a Chinese species of gold-thread
 misidentify	to identify incorrectly
 misinfer	to infer wrongly
 misinform	to give false or misleading information to
+misinformation	information that is incorrect
 misintend	to misdirect
+misinterpret	to interpret falsely
 misjoin	to join improperly or unfitly
 misjudge	to judge incorrectly
 misjudgment	a wrong or unjust judgment
@@ -35230,6 +36974,7 @@ mislodge	to lodge amiss
 misluck	to meet with bad luck, to fail
 mismake	to make or form amiss; to spoil in making
 mismanage	to manage badly or incompetently
+mismanagement	management that is careless or inefficient
 mismark	to mark wrongly
 mismarry	to marry an unsuitable partner
 mismatch	a bad or unsuitable match; also to match badly; match two objects or people that do not go together
@@ -35244,6 +36989,7 @@ misoclere	hating the clergy
 misogamy	hatred of marriage
 misogynic	having deep-seated distrust of women
 misogynist	a misanthrope who dislikes women in particular
+misogynistic	hating women in particular
 misogyny	hatred of women
 misology	hatred of reasoning
 misoneism	hatred of change or innovation
@@ -35260,6 +37006,7 @@ mispraise	to praise falsely
 misprint	a mistake in printed matter resulting from mechanical failures of some kind
 misprise	to slight, undervalue
 misprize	to mistake
+mispronounce	to pronounce a word incorrectly
 misproud	unduly proud
 misquotation	an incorrect quotation
 misquote	to quote incorrectly; also an incorrect quotation
@@ -35272,6 +37019,8 @@ misregard	misconstruction
 misrelate	to relate incorrectly
 misrender	to render wrongly; to translate or recite wrongly
 misreport	to give an incorrect report or account of
+misrepresent	to represent falsely
+misrepresented	having an intended meaning altered or misrepresented
 misrule	government that is inefficient or dishonest
 miss	to fail to hit or catch; also a title for a girl or unmarried woman
 missa	the service or sacrifice of the Mass
@@ -35301,6 +37050,7 @@ misspelling	a spelling that is incorrect
 misspend	to spend time badly or unwisely
 misspent	>misspend
 misstate	to state something incorrectly
+misstatement	a statement that contains a mistake
 misstep	an unintentional but embarrassing blunder
 missuit	to be unbecoming to
 missus	informal term of address for someone's wife
@@ -35333,6 +37083,7 @@ mistrain	to train amiss
 mistral	a strong north wind that blows in France during the winter
 mistreat	to treat badly
 mistreated	subjected to cruel treatment
+mistreatment	the practice of treating badly
 mistress	a woman schoolteacher
 mistrial	a trial that is invalid or inconclusive
 mistrust	to regard as untrustworthy; regard with suspicion; have no faith or confidence in
@@ -35342,6 +37093,8 @@ mistune	to tune wrongly or falsely; to put out of tune
 mistutor	to instruct amiss
 misty	filled or abounding with fog or mist
 mistype	to hit the wrong keys
+misunderstand	to interpret in the wrong way
+misunderstood	wrongly understood
 misusage	ill-usage; abuse
 misuse	to apply to a wrong thing or person; apply badly or incorrectly; also improper or excessive use
 misused	used incorrectly or carelessly or for an improper purpose
@@ -35417,6 +37170,7 @@ mobcap	large high frilly cap with a full crown; formerly worn indoors by women
 mobile	migratory; also sculpture suspended in midair whose delicately balanced parts can be set in motion by air currents
 mobilise	to call to arms; of military personnel
 mobility	the quality of moving freely
+mobilization	act of assembling and putting into readiness for war or other emergency: "mobilization of the troops"
 mobilize	to make ready for action or use
 moble	to muffle or cover the head, as in a mob or hood
 mobo	a computer’s motherboard
@@ -35469,6 +37223,7 @@ modernism	genre of art and literature that makes a self-conscious break with pre
 modernist	an artist who makes a deliberate break with previous styles
 modernistic	relating to a recently developed fashion or style
 modernity	the quality of being current or of the present
+modernization	making modern in appearance or behavior
 modernize	to make repairs, renovations, revisions or adjustments to
 modernized	brought up to date
 modernly	in modern times
@@ -35477,6 +37232,7 @@ modestly	with modesty; in a modest manner
 modesty	freedom from vanity or conceit
 modicum	a small or moderate or token amount
 modifiable	capable of being modified in form or character or strength
+modification	the act of making something different
 modified	changed in form or character
 modifier	a content word that qualifies the meaning of a noun or verb
 modify	to make less severe or harsh or extreme
@@ -35564,6 +37320,7 @@ moll	the girlfriend of a gangster
 molla	a Mohammedan title of respect for a learned or religious person; a judge of Moslem law
 mollah	a Mohammedan title of respect for a learned or religious person; a judge of Moslem law
 mollie	popular aquarium fish
+mollification	a state of being appeased or ameliorated or tempered
 mollify	to cause to be more favorably inclined; gain the good will of
 mollities	unnatural softness of any organ or part
 mollusc	invertebrate having a soft unsegmented body usually enclosed in a shell
@@ -35593,6 +37350,7 @@ momentarily	for an instant or moment
 momentary	lasting for a markedly brief time
 momently	for an instant or moment
 momentous	of very great significance
+momentousness	utmost importance
 momentum	an impelling force or strength
 momism	excessive protection
 momma	informal terms for a mother
@@ -35687,12 +37445,14 @@ monobasic	having one base, of an acid combining with a univalent basic radical t
 monocarp	a plant that bears fruit once and dies
 monoceros	a one-horned animal; the unicorn; perhaps the sword-fish
 monochord	a musical instrument of one chord or string
+monochromatic	of or relating to monochromatism
 monochrome	painting done in a range of tones of a single color; also having or appearing to have only one color
 monocle	lens for correcting defective vision in one eye; held in place by facial muscles
 monocled	wearing, or having the face adorned with, eyeglasses or an eyeglass
 monocline	a geological formation in which all strata are inclined in the same direction
 monocot	a monocotyledonous flowering plant; the stem grows by deposits on its inside
 monocotyl	any monocotyledonous plant
+monocotyledon	a monocotyledonous flowering plant; the stem grows by deposits on its inside
 monocracy	a form of government in which the ruler is an absolute dictator
 monocrat	one who governs alone
 monocular	with one eye only; fitted only for one eye at a time
@@ -35725,6 +37485,7 @@ monomaniac	a person suffering from monomania
 monomer	a simple compound whose molecules can join together to form polymers
 monometer	a rhythmic series, consisting of a single meter
 monomial	an algebraic expression of one term only; a series of factors of single terms, also MON'OME
+mononucleosis	an acute disease characterized by fever and swollen lymph nodes and an abnormal increase of mononuclear …
 mononym	a name consisting of a single term
 monophonic	designating sound transmission or recording or reproduction over a single channel
 monophony	music consisting of a single vocal part
@@ -35733,6 +37494,8 @@ monoploid	of a cell or organism having a single set of chromosomes
 monopode	one of a fabulous tribe or race of Ethiopians having but one leg and foot
 monopody	a measure of but a single foot
 monopolist	someone who monopolizes the means of producing or selling something
+monopolistic	having exclusive control over a commercial activity by possession or legal grant
+monopolization	domination to the exclusion of others
 monopolize	to have and control fully and exclusively
 monopoly	a market in which there are many buyers but only one seller
 monopsony	a market in which goods or services are offered by several sellers but there is only one buyer
@@ -35745,12 +37508,17 @@ monosomy	chromosomal abnormality consisting of the absence of one chromosome fro
 monostich	a poem complete in one verse
 monostyle	consisting of a single shaft
 monosy	an abnormal condition in which organs usually entire or united are found disunited
+monosyllabic	having or characterized by or consisting of one syllable
+monosyllable	a word or utterance of one syllable
 monotheism	belief in a single God
 monotheist	a believer in one god
+monotheistic	believing that there is only one god
 monotint	drawing or painting in a single tint
 monotone	of a sequence or function; also an unchanging intonation
 monotonic	of a sequence or function
+monotonically	always going the same way, never turning back
 monotonous	tediously repetitious or lacking in variety
+monotonously	in a monotonous manner
 monotony	the quality of wearisome constancy, routine, and lack of variety
 monotreme	the most primitive mammals comprising the only extant members of the subclass Prototheria
 monotype	a taxonomic group with a single member
@@ -35782,6 +37550,7 @@ montre	a flue-stop the pipes of which show from without, usually the open diapas
 monture	a mounting, setting, frame
 monument	a structure erected to commemorate persons or events
 monumental	relating or belonging to or serving as a monument
+monumentally	by way of memorial
 moo	to make a low noise, characteristic of bovines; also the sound made by a cow or bull
 mooch	someone who mooches or cadges; also to ask for and get free; be a parasite
 moocher	someone who mooches or cadges
@@ -35928,6 +37697,7 @@ morphia	an alkaloid narcotic drug extracted from opium; a powerful, habit-formin
 morphic	relating to form, morphological
 morphine	an alkaloid narcotic drug extracted from opium; a powerful, habit-forming narcotic used to relieve pain
 morpho	any one of numerous species of large, handsome, tropical American butterflies, of the genus Morpho
+morphological	relating to or concerned with the formation of admissible words in a language
 morphology	the branch of biology that deals with the structure of animals and plants
 morphosis	morphogenesis
 morphotic	connected with, or becoming an integral part of, a living unit or of the morphological framework
@@ -35957,6 +37727,7 @@ mortgager	the person who gives a mortgage in return for money to be repaid
 mortgagor	the person who gives a mortgage in return for money to be repaid
 mortice	a square hole made to receive a tenon and so to form a joint; also to cut a hole for a tenon in
 mortician	one whose business is the management of funerals
+mortification	strong feelings of embarrassment
 mortified	suffering from tissue death
 mortify	to practice self-denial of one's body and appetites
 mortifying	causing to feel shame or chagrin or vexation
@@ -36002,6 +37773,7 @@ motherese	an adult's imitation of the speech of a young child
 motherhood	the kinship relation between an offspring and the mother
 motherland	the country where you were born
 motherless	having no living or known mother
+motherliness	the quality of having or showing the tenderness and warmth and affection of or befitting a mother
 motherly	befitting a mother; warm and nurturing; also in a maternal manner; as a mother
 mothery	consisting of, containing, or resembling, mother
 mothproof	to protect from moths; also resistant to damage by moths
@@ -36018,6 +37790,7 @@ motivate	to give an incentive for action
 motivated	provided with a motive or given incentive for action
 motivating	impelling to action; also the act of motivating; providing incentive
 motivation	the psychological feature that arouses an organism to action toward a desired goal
+motivational	of or relating to motivation
 motivator	a positive motivational influence
 motive	the psychological feature that arouses an organism to action toward a desired goal
 motivity	the power or ability to move
@@ -36031,6 +37804,8 @@ motorbus	a vehicle carrying many passengers; used for public transport
 motorcade	a procession of people traveling in motor cars
 motorcar	a motor vehicle with four wheels; usually propelled by an internal combustion engine
 motorcycle	a motor vehicle with two wheels and a strong frame; also to ride a motorcycle
+motorcycling	riding a motorcycle
+motorcyclist	a traveler who rides a motorcycle
 motored	equipped with a motor or motors
 motorial	of nerves and nerve impulses; conveying information away from the CNS
 motoring	the act of driving an automobile
@@ -36079,7 +37854,9 @@ mount	to attach to a support
 mountable	that may be mounted or ascended
 mountain	a land mass that projects well above its surroundings; higher than a hill
 mountaineer	someone who climbs mountains; also to climb mountains for pleasure as a sport
+mountaineering	the activity of climbing a mountain
 mountainous	having hills and crags
+mountainside	the side or slope of a mountain
 mountant	rising on high
 mountebank	a flamboyant deceiver; one who attracts customers with tricks or jokes
 mounted	assembled for use; especially by being attached to a support
@@ -36089,6 +37866,7 @@ mourn	to feel sadness
 mourner	a person who is feeling grief
 mournful	expressing sorrow
 mournfully	in a mournful manner
+mournfulness	a state of gloomy sorrow
 mourning	state of sorrow over the death or departure of a loved one; also sorrowful through loss or deprivation
 mouse	a small, furry animal with a long tail; also what moves a computer’s pointer
 mousekin	a young mouse
@@ -36246,6 +38024,7 @@ muller	a reflective thinker characterized by quiet contemplation
 mullet	highly valued lean flesh of marine or freshwater mullet
 mulley	a mulley or polled animal
 mulligan	Irish version of burgoo
+mulligatawny	a soup of eastern India that is flavored with curry; prepared with a meat or chicken base
 mullion	an upright division between the lights of windows, between panels, and so on
 mullioned	of windows; divided by vertical bars or piers usually of stone
 mullock	rubbish, esp
@@ -36255,22 +38034,39 @@ mulse	sweetened wine
 mulsh	loose material, strawy dung, and so on, laid down to protect the roots of plants, also MULCH
 multeity	manifoldness, very great numerousness
 multi	as in multiply, multeity
+multicolored	having sections or patches colored differently and usually brightly
+multicultural	of or relating to or including several cultures
+multifaceted	having many aspects or qualities
+multifarious	having many aspects or qualities
 multifid	having many fissions or divisions, cleft into many parts, lobes, or segments
 multifoil	having more than five foils or arcuate divisions
 multifold	many times doubled
 multiform	occurring in or having many forms or shapes or appearances
 multilane	having two or more lanes for traffic
+multilateral	having many parts or sides
+multilingual	using or knowing more than one language
 multimedia	transmission that combine media of communication
+multinational	involving or operating in several nations or nationalities
 multipara	a woman who has had two or more children:, opp
 multiped	an insect having many feet
 multiple	having or involving or consisting of more than one part or entity or individual
 multiplex	communicates two or more signals over a common channel; also many and varied; having many features or forms
 multiplexer	a device that can interleave two or more activities
+multiplicand	the number that is multiplied by the multiplier
+multiplication	the act of producing offspring or multiplying by such production
+multiplicative	tending or having the power to multiply or increase in number or quantity or degree
+multiplicity	the property of being multiple
 multiplied	greatly increased as by multiplication
 multiplier	the number by which a multiplicand is multiplied
 multiply	to combine by multiplication
+multiprocessing	simultaneous processing by two or more processing units
+multipurpose	having multiple uses
 multiracial	made up of or involving or acting on behalf of various races
+multitasking	doing several things at once
 multitude	a large indefinite number
+multitudinous	too numerous to be counted
+multivariate	pertaining to any procedure involving two or more variables
+multivitamin	a pill or tablet containing several vitamins
 multum	an adulterant compound in brewing of quassia and liquorice
 multure	a grinding of grain, or the grain ground; the toll paid to a miller for grinding, generally in kind
 mum	silent, as in keep mum; also mother, in Britain
@@ -36282,6 +38078,7 @@ mumm	to mask; to make diversion with a mask on
 mummer	an actor who communicates entirely by gesture and facial expression
 mummery	meaningless ceremonies and flattery
 mummichog	silver-and-black killifish of saltwater marshes along the Atlantic coast of the United States
+mummification	a condition resembling that of a mummy
 mummiform	having some resemblance to a mummy
 mummify	to preserve while making lifeless
 mummock	an old ragged coat
@@ -36304,6 +38101,7 @@ mung	seed of the mung bean plant; used for food
 mungo	the waste produced in a woollen-mill from hard spun or felted cloth, or from tearing up old clothes
 mungoose	another form of MONGOOSE: agile grizzled Old World viverrine; preys on snakes and rodents
 municipal	relating or belonging to or characteristic of a municipality
+municipality	an urban district having corporate status and powers of self-government
 municipally	by municipality
 munificence	liberality in bestowing gifts; extremely liberal and generous of spirit
 munificent	very generous
@@ -36398,6 +38196,8 @@ musical	characterized by or capable of producing music; also a play or film whos
 musicale	a social musical party
 musically	in a musical manner
 musician	someone who plays a musical instrument
+musicianship	artistry in performing music
+musicologist	a student of musicology
 musicology	the scholarly and scientific study of music
 musimon	the moufflon
 musing	a calm, lengthy, intent consideration; also deeply or seriously thoughtful
@@ -36564,12 +38364,15 @@ myrtle	widely cultivated as a groundcover for its dark green shiny leaves and us
 myself	me, and no one else
 mystagogy	the practice of a mystagogue; the sacraments
 mysterious	of an obscure nature
+mysteriously	in a cryptic manner
+mysteriousness	the state or quality of being mysterious
 mystery	something that baffles understanding and cannot be explained
 mystic	having an import not apparent to the senses nor obvious to the intelligence
 mystical	relating to or characteristic of mysticism
 mystically	in a mystical manner
 mysticete	any right whale, or whalebone whale
 mysticism	a religion based on mystical communion with an ultimate reality
+mystification	confusion resulting from failure to understand
 mystified	totally perplexed and mixed up
 mystifier	a particularly baffling problem that is said to have a correct solution
 mystify	to be a mystery or bewildering to
@@ -36582,6 +38385,7 @@ mythicise	to interpret as a myth or in terms of mythology
 mythicist	an adherent of the mythical theory
 mythicize	to interpret as a myth or in terms of mythology
 mythist	a maker of myths
+mythological	based on or told of in traditional stories; lacking factual basis or historical validity
 mythologist	an expert on mythology
 mythology	myths collectively; the body of stories associated with a culture or institution or person
 mythus	another form of MYTH: a traditional story accepted as history
@@ -36665,6 +38469,7 @@ nanogram	one billionth gram
 nanometer	a metric unit of length equal to one billionth of a meter
 nanometre	a metric unit of length equal to one billionth of a meter
 nanosecond	one billionth of a second; one thousandth of a microsecond
+nanotechnology	the branch of engineering that deals with things smaller than 100 nanometers
 nanotube	a fullerene molecule having a cylindrical or toroidal shape
 naos	a term used by modern archologists instead of cella
 nap	a period of time spent sleeping; also to take a siesta
@@ -36693,6 +38498,7 @@ narceine	an alkaloid found in small quantities in opium
 narcism	an exceptional interest in and admiration for yourself
 narcissism	an exceptional interest in and admiration for yourself
 narcissist	someone in love with themselves
+narcissistic	characteristic of those having an inflated idea of their own importance
 narcissus	bulbous plant having erect linear leaves and showy yellow or white flowers either solitary or in clusters
 narcist	someone in love with themselves
 narcosis	unconsciousness induced by narcotics or anesthesia
@@ -36759,7 +38565,9 @@ nation	a politically organized body of people under a single government
 national	of or relating to or belonging to a nation or country
 nationalism	love of country and willingness to sacrifice for it
 nationalist	one who loves and defends his or her country; also devotion to the interests or culture of a particular nation including promoting the interests of one …
+nationalistic	fanatically patriotic
 nationality	people having common origins or traditions and often comprising a nation
+nationalization	the action of forming or becoming a nation
 nationalize	to put under state control or ownership
 nationally	with regard to a nation taken as a whole
 nationwide	occurring or extending throughout a country or nation; also extending throughout an entire nation
@@ -36780,6 +38588,8 @@ natty	marked by up-to-dateness in dress and manners
 natural	in accordance with nature; relating to or concerning nature
 naturalism	the doctrine that the world can be understood in scientific terms without recourse to spiritual …
 naturalist	an advocate of the doctrine that the world can be understood in scientific terms
+naturalistic	representing what is real; not abstract or ideal
+naturalization	the quality of being brought into conformity with nature
 naturalize	to make into a citizen
 naturalized	introduced from another region and persisting without cultivation
 naturally	as might be expected
@@ -36817,9 +38627,11 @@ navelwort	a European perennial succulent herb, having round, peltate leaves with
 navew	the wild turnip
 navicula	an incense-boat
 navicular	the largest wrist bone on the thumb side; also shaped like a boat
+navigability	the quality of being suitable for the passage of a ship or aircraft
 navigable	able to be sailed on or through safely
 navigate	to travel on water propelled by wind or by other means
 navigation	the guidance of ships or airplanes from place to place
+navigational	of or relating to navigation
 navigator	the ship's officer in charge of navigation
 navvy	a laborer who is obliged to do menial work
 navy	an organization of military vessels belonging to a country and available for sea warfare
@@ -36845,6 +38657,7 @@ nearly	slightly short of or not quite accomplished; all but
 nearness	the spatial property resulting from a relatively small distance
 nearside	the side of a vehicle nearest the kerb
 nearsighted	unable to see distant objects clearly
+nearsightedness	eyesight abnormality resulting from the eye's faulty refractive ability; distant objects appear blurred
 neat	clean or organized
 neaten	to put in order
 neath	beneath, in poems
@@ -36949,6 +38762,7 @@ neglect	to leave undone or leave out
 neglected	disregarded
 neglecter	a person who is neglectful and gives little attention or respect to people or responsibilities
 neglectful	not showing due care or attention
+neglectfully	in a neglectful manner
 neglige	a loose dressing gown for women
 negligee	a loose dressing gown for women
 negligence	failure to act with the prudence that a reasonable person would exercise under the same circumstances
@@ -36964,7 +38778,9 @@ negus	wine and hot water with sugar and lemon juice and nutmeg
 neif	the fist
 neigh	the characteristic sounds made by a horse; also to make a characteristic sound, of a horse
 neighbor	a person who lives near another; also to live or be located as a neighbor
+neighborhood	a surrounding or nearby region
 neighboring	having a common boundary or edge; abutting; touching
+neighborliness	a disposition to be friendly and helpful to neighbors
 neighborly	exhibiting the qualities expected in a friendly neighbor
 neighbour	a person who lives near another; also to live or be located as a neighbor
 neist	another form of NEXT: immediately following in time or order
@@ -36985,7 +38801,11 @@ nemoral	pertaining to a wood or grove
 nempt	nemt , named, called
 nenuphar	the great white water-lily
 neoclassic	characteristic of a revival of an earlier classical style
+neoclassical	characteristic of a revival of an earlier classical style
+neoclassicism	revival of a classical style but from a new perspective or with a new motivation
+neocolonialism	control by a powerful country of its former colonies by economic pressures
 neocon	a conservative who subscribes to neoconservatism
+neoconservative	a conservative who subscribes to neoconservatism
 neocortex	the cortical part of the neencephalon
 neodymium	a yellow trivalent metallic element of the rare earth group
 neolith	a stone tool from the Neolithic Age
@@ -37096,6 +38916,7 @@ neurine	a poisonous organic base formed in the decomposition of protagon with bo
 neurism	nerve force
 neuritis	inflammation of a nerve accompanied by pain and sometimes loss of function
 neuroglia	sustentacular tissue that surrounds and supports neurons in the central nervous system
+neurological	of or relating to or used in or practicing neurology
 neurologist	a medical specialist in the nervous system and the disorders affecting it
 neurology	the branch of medical science that deals with the nervous system
 neuroma	any tumor derived from cells of the nervous system
@@ -37106,13 +38927,16 @@ neuropath	one who takes nervous conditions solely or mostly into account in his 
 neuropil	the complex network of unmyelinated axones, dendrites
 neuroses	>neurosis
 neurosis	a mental or personality disturbance not attributable to any known neurological or organic dysfunction
+neurosurgery	any surgery that involves the nervous system
 neurotic	characteristic of or affected by neurosis; also a person suffering from neurosis
+neurotically	in a neurotic manner
 neurotomy	the cutting or dissection of a nerve
 neurula	an embryo or certain invertebrates in the stage when the primitive band is first developed
 neuter	a gender that refers chiefly to inanimate objects; also to remove the ovaries of
 neutering	the sterilization of an animal
 neutral	having no personal preference
 neutrality	nonparticipation in a dispute or war
+neutralization	action intended to keep a country politically neutral or exclude it from a possible war
 neutralize	to make ineffective by counterbalancing the effect of
 neutralized	made neutral in some respect; deprived of distinctive characteristics
 neutrally	in a neutral manner; without taking part with either side; indifferently
@@ -37122,6 +38946,7 @@ neve	the upper part of a glacier where the snow turns to ice
 nevel	to beat with the fists
 never	not ever; at no time in the past or future
 nevermore	at no time hereafter
+nevertheless	despite anything to the contrary
 nevus	a blemish on the skin that is formed before birth
 new	not of long duration; having just come into being or been made or acquired or discovered
 newb	a beginner, in slang
@@ -37150,6 +38975,10 @@ newsletter	report or open letter giving informal or confidential news of interes
 newsman	a person who investigates and reports or edits news stories
 newsmen	>newsman
 newspaper	a business firm that publishes newspapers
+newspaperman	a journalist employed to provide news stories for newspapers or broadcast media
+newspapermen	>newspaperman
+newspaperwoman	a journalist employed to provide news stories for newspapers or broadcast media
+newspaperwomen	>newspaperwoman
 newspeak	deliberately ambiguous and contradictory language used to mislead and manipulate the public
 newsprint	cheap paper made from wood pulp and used for printing newspapers
 newsreel	a short film and commentary about current events
@@ -37227,6 +39056,7 @@ nighness	the state or quality of being nigh; nearness
 night	the time after sunset and before sunrise while it is dark outside
 nightbird	a person who likes to be active late at night
 nightcap	an alcoholic drink taken at bedtime; often alcoholic
+nightclothes	garments designed to be worn in bed
 nightclub	a spot that is open late at night and that provides entertainment as well as dancing and food and drink
 nighted	overtaken by night or darkness
 nightfall	the time of day immediately following sunset
@@ -37329,6 +39159,7 @@ nitrile	any of a class of organic compounds containing the cyano radical -CN
 nitrite	the radical -NO2 or any compound containing it
 nitrogen	a common nonmetallic element that is normally a colorless odorless tasteless inert diatomic gas
 nitrogenous	of or relating to or containing nitrogen
+nitroglycerin	a heavy yellow poisonous oily explosive liquid obtained by nitrating glycerol
 nitrosyl	the radical NO, called also the nitroso group
 nitrous	of or containing nitrogen
 nitry	nitrous
@@ -37431,6 +39262,7 @@ nombles	the entrails of a deer; the umbles
 nombril	the center point on a shield
 nome	another form of NOMARCH: the ruler of a NOME, or division of a province, as in modern Greece
 nomen	a name, esp
+nomenclature	a system of words used to name things in a particular discipline
 nomic	customary, applied to the common mode of spelling, opp
 nominal	relating to or constituting or bearing or giving a name; also a phrase that can function as the subject or object of a verb
 nominally	in name only
@@ -37449,11 +39281,14 @@ nomology	the science of the laws of the mind
 nomos	in modern Greece, a nome
 nomothete	a lawgiver
 non	not, from Latin or French
+nonabsorbent	not capable of absorbing or soaking up
 nonacid	destitute of acid properties; hence, basic; metallic; positive
 nonadult	not adult; immature
 nonage	any age prior to the legal age
 nonaged	not of legal age
+nonagenarian	someone whose age is in the nineties; also being from 90 to 99 years old
 nonagon	a nine-sided polygon
+nonalcoholic	characterized by the absence of alcohol
 nonaligned	not affiliated with any faction, party, or cause
 nonbeing	the state of not being
 nonbeliever	someone who refuses to believe
@@ -37461,10 +39296,21 @@ noncausal	not causative
 nonce	the present occasion
 nonchalance	the trait of remaining calm and seeming not to care; a casual lack of concern
 nonchalant	marked by blithe unconcern
+nonchalantly	in a composed and unconcerned manner
 noncom	a military officer appointed from enlisted personnel
+noncombatant	a member of the armed forces who does not participate in combat; also used of civilians in time of war
+noncommercial	not connected with or engaged in commercial enterprises
+noncommittal	refusing to bind oneself to a particular course of action or view or the like
+noncompetitive	not involving competition or competitiveness
+noncompliance	the failure to obey
 nonconcur	to dissent or refuse to concur
+nonconductor	a material such as glass or porcelain with negligible electrical or thermal conductivity
+nonconformist	not conforming to some norm or socially approved pattern of behavior or thought
+nonconformity	lack of harmony or correspondence
+noncontagious	not capable of being passed on
 noncyclic	not cyclic
 nondairy	containing no milk
+nondeductible	not allowable as a deduction
 nondescript	lacking distinct or individual characteristics; dull and uninteresting; also a person is not easily classified and not very interesting
 nondrinker	a person who refrains from drinking intoxicating beverages
 nondriver	a person who is not a driver
@@ -37474,22 +39320,29 @@ nonelect	not elect
 nonempty	having something in it
 nonentity	the state of not existing
 nones	the fifth of the seven canonical hours; about 3 p.m
+nonessential	anything that is not essential; also not of prime or central importance
 nonesuch	model of excellence or perfection of a kind; one having no equal
 nonet	a composition for nine voices or instruments
 nonetheless	despite anything to the contrary
 nonetto	a composition for nine instruments, rarely for nine voices
 nonevent	an anticipated event that turns out to be far less significant than was expected
 nonexempt	subject to taxation
+nonexistence	the state of not existing
 nonexistent	not having existence or being or actuality
 nonextant	no longer in existence; lost or especially having died out leaving no living representatives
 nonfat	without fat or fat solids
 nonfatal	not bringing death
 nonfiction	prose writing that is not fictional
 nonfinite	not having tense, person, or number
+nonflammable	impossible to ignite
 nonhuman	not human; not belonging to or produced by or appropriate to human beings
 nonillion	the number produced by raising a million to the ninth power
 nonimmune	likely to be affected with
+nonindustrial	not having highly developed manufacturing enterprises
+noninterference	a foreign policy of staying out of other countries' disputes
+nonintervention	a foreign policy of staying out of other countries' disputes
 nonionic	not converted into ions
+nonjudgmental	refraining from making judgments especially ones based on personal opinions or standards
 nonjuring	not swearing allegiance
 nonkosher	not conforming to dietary laws
 nonleaded	not containing tetraethyl lead
@@ -37497,6 +39350,7 @@ nonlegal	not regulated or sanctioned by law
 nonlethal	not capable of causing death
 nonlinear	designating or involving an equation whose terms are not of the first degree
 nonliving	not endowed with life
+nonmalignant	not malignant, as a disease
 nonmember	a person who is not a member
 nonmen	>nonman
 nonmetal	a chemical element lacking typical metallic properties; also not containing or resembling or characteristic of a metal
@@ -37506,6 +39360,7 @@ nonmotile	not capable of movement
 nonmoving	not in motion
 nonnative	not being or composed of aborigines
 nonny	a silly fellow; a ninny
+nonobjective	not representing or imitating external reality or the objects of nature
 nonpareil	model of excellence or perfection of a kind; one having no equal; also eminent beyond or above comparison
 nonpartisan	a person who is nonpartisan; also free from party affiliation or bias
 nonpayment	act of failing to meet a financial obligation
@@ -37514,15 +39369,24 @@ nonphysical	lacking substance or reality; incapable of being touched or seen
 nonplus	to be a mystery or bewildering to
 nonplused	filled with bewilderment
 nonplussed	filled with bewilderment
+nonpoisonous	not producing poison
 nonpolar	not ionic
+nonpolitical	not political
 nonporous	not porous; especially not having vessels that appear as pores
+nonprescription	purchasable without a doctor's prescription
+nonproductive	not directly productive
+nonprofessional	not professional; not engaged in a profession or engaging in as a profession or for gain
 nonprofit	an organization chartered for other than profit-making activities; also not commercially motivated
 nonpublic	not invested with or related to prominent position or status etc
 nonracial	not racial; having nothing to do with race or races
 nonrandom	not random
 nonreader	a student who is very slow in learning to read
+nonrenewable	that can not be renewed
 nonresident	not living in a particular place or owned by permanent residents; also someone who does not live in a particular place
+nonrestrictive	not limiting the reference of a modified word or phrase
+nonreturnable	that may not be returned
 nonrigid	designating an airship having a shape maintained only by internal gas pressure and without a supporting …
+nonsectarian	not restricted to one sect or school or party
 nonsense	a message that seems to convey no meaning; also having no intelligible meaning
 nonsensical	so unreasonable as to invite derision
 nonsexual	not having or involving sex
@@ -37536,7 +39400,9 @@ nonstop	a flight made without intermediate stops between source and destination
 nonsuch	model of excellence or perfection of a kind; one having no equal
 nonsuit	a legal term in England, which means that where a plaintiff in a jury trial finds he will lose his case …
 nontaxable	not subject to taxation
+nontechnical	not characteristic of or skilled in applied arts and sciences
 nontoxic	not producing or resulting from poison
+nontransferable	incapable of being transferred
 nontrivial	important enough to matter
 nonunion	not belonging to or not allowing affiliation with a trade union
 nonuple	having nine units or components
@@ -37574,6 +39440,7 @@ normal	conforming with or constituting a norm or standard or level or type or so
 normalcy	being within certain limits that define the range of normal functioning
 normalise	to become normal or return to its normal state
 normality	being within certain limits that define the range of normal functioning
+normalization	the imposition of standards or regulations
 normalize	to become normal or return to its normal state
 normally	under normal conditions
 norman	a bar inserted in a windlass, on which to fasten or veer a rope or cable
@@ -37583,14 +39450,21 @@ north	in a northern direction; also situated in or facing or moving toward or co
 northbound	moving toward the north
 northeast	the compass point midway between north and east; at 45 degrees; also situated in or oriented toward the northeast
 northeaster	a storm blowing from the northeast
+northeasterly	coming from the northeast
+northeastern	situated in or oriented toward the northeast
+northeastward	the compass point midway between north and east; at 45 degrees; also toward the northeast
 norther	a wind that blows from the north
 northerly	situated in or oriented toward the north; also a wind that blows from the north
 northern	in or characteristic of a region of the United States north of the Mason-Dixon line
+northernmost	situated farthest north
 northland	any region lying in or toward the north
 northmost	situated farthest north
 northward	in a northern direction; also the cardinal compass point that is at 0 or 360 degrees
 northwards	in a northern direction
 northwest	situated in or oriented toward the northwest; also to, toward, or in the northwest
+northwesterly	coming from the northwest
+northwestern	situated in or oriented toward the northwest
+northwestward	the compass point midway between north and west; at 315 degrees; also toward the northwest
 nos	>no
 nose	the part of the face you smell with
 nosebag	a canvas bag that is used to feed an animal; covers the muzzle and fastens at the top of the head
@@ -37607,6 +39481,7 @@ nosher	someone who eats lightly or eats snacks between meals
 nosology	the branch of medical science dealing with the classification of disease
 nostalgia	longing for something past
 nostalgic	unhappy about being away and longing for familiar things or persons
+nostalgically	in a nostalgic manner
 nostoc	found in moist places as rounded jellylike colonies
 nostology	the science of the phenomena of extreme old age or senility in which there is ever seen a return …
 nostril	either one of the two external openings to the nasal cavity in the nose
@@ -37644,6 +39519,7 @@ noticeable	capable or worthy of being noticed
 noticeably	in a noticeable manner
 noticed	being perceived or observed
 noticer	someone who takes notice
+notification	an accusation of crime made by a grand jury on its own initiative
 notify	to inform of something
 notion	a vague idea in which some confidence is placed
 notional	not based on fact; existing only in the imagination
@@ -37658,6 +39534,7 @@ notornis	flightless New Zealand birds similar to gallinules
 notour	well known, notorious
 notturno	a pensive lyrical piece of music
 notum	the dorsal aspect of the thorax in insects
+notwithstanding	despite anything to the contrary
 nougat	nuts or fruit pieces in a sugar paste
 nought	a mathematical element that when added to another number yields the same number
 noul	the top of the head
@@ -37774,6 +39651,7 @@ nuisance	a bothersome annoying person
 nuke	the warhead of a missile designed to deliver an atom bomb; also to strike at with firepower or bombs
 null	lacking any legal or binding force; also a quantity of no importance
 nullah	a ravine or gully in southern Asia
+nullification	the states'-rights doctrine that a state can refuse to recognize or to enforce a federal law passed …
 nullified	deprived of legal force
 nullifier	an advocate of nullification; someone who believes that a state can resist federal laws
 nullify	to declare invalid
@@ -37869,6 +39747,8 @@ nutrient	any substance that can be metabolized by an animal to give energy and b
 nutriment	a source of materials to nourish the body
 nutrition	the organic process of nourishing or being nourished
 nutritional	of or relating to or providing nutrition
+nutritionally	with regard to nutrition
+nutritionist	a specialist in the study of nutrition
 nutritious	of or providing nourishment
 nutritive	of or providing nourishment
 nuts	informal or slang terms for mentally irregular
@@ -37900,6 +39780,7 @@ nymphic	-AL, pertaining to nymphs
 nymphish	nymph-like
 nymphlike	resembling, or characteristic of, a nymph
 nymphly	nymph-like
+nymphomaniac	a woman affected with the foregoing
 nys	>ny
 nystagmus	involuntary movements of the eyeballs
 nystatin	an antifungal and antibiotic discovered in New York State; derived from soil fungi actinomycetes
@@ -37970,8 +39851,11 @@ obituary	a notice of someone's death; usually includes a short biography
 object	a tangible and visible entity; an entity that can cast a shadow; also to express or raise an objection or protest or criticism or express dissent
 objectify	to make external or objective, or give reality to
 objection	the act of expressing earnest opposition or protest
+objectionable	causing disapproval or protest
+objectionably	in an obnoxious manner
 objective	the goal intended to be attained; also undistorted by emotion or personal bias; based on observable phenomena
 objectively	with objectivity
+objectiveness	judgment based on observable phenomena and uninfluenced by emotions or personal prejudices
 objectivity	judgment based on observable phenomena and uninfluenced by emotions or personal prejudices
 objector	a person who dissents from some established policy
 objure	to swear
@@ -37999,8 +39883,10 @@ obliquid	oblique
 obliquity	the presentation during labor of the head of the fetus at an abnormal angle
 obliterate	to mark for deletion, rub off, or erase
 obliterated	reduced to nothingness
+obliteration	destruction by annihilating something
 oblivion	the state of being disregarded or forgotten
 oblivious	lacking conscious awareness of
+obliviousness	total forgetfulness
 oblong	a plane figure that deviates from a square or circle due to elongation; also having a somewhat elongated form with approximately parallel sides
 oblongly	in an oblong form
 obloquy	state of disgrace resulting from public abuse
@@ -38025,6 +39911,7 @@ obsecrate	to beseech; to supplicate; to implore
 obsequent	obedient; submissive; obsequious
 obsequious	attempting to win favor from influential people by flattery
 obsequiously	in an obsequious manner
+obsequiousness	abject or cringing submissiveness
 obsequy	a ceremony at which a dead person is buried or cremated
 observable	capable of being seen or noticed
 observably	in a noticeable manner
@@ -38032,6 +39919,7 @@ observance	the act of observing; taking a patient look
 observant	paying close attention especially to details
 observantly	in an observant manner
 observation	the act of making and recording a measurement
+observational	relying on observation or experiment
 observatory	a building designed and equipped to observe astronomical phenomena
 observe	to discover or determine the existence, presence, or fact of
 observed	discovered or determined by scientific observation
@@ -38046,19 +39934,24 @@ obsidian	acid or granitic glass formed by the rapid cooling of lava without crys
 obsign	to seal; to confirm, as by a seal or stamp
 obsignate	to seal, confirm
 obsolesce	to become obsolete, fall into disuse
+obsolescence	the process of becoming obsolete; falling into disuse or becoming out of date
 obsolescent	becoming obsolete
 obsolete	no longer in use
 obstacle	something immaterial that stands in the way and must be circumvented or surmounted
 obstetric	of or relating to or used in or practicing obstetrics
 obstetrical	of or relating to or used in or practicing obstetrics
+obstetrician	a physician specializing in obstetrics
 obstetrics	the branch of medicine dealing with childbirth and care of the mother
 obstinacy	the trait of being difficult to handle or overcome
 obstinate	to persist stubbornly; also tenaciously unwilling or marked by tenacious unwillingness to yield
 obstinately	in a stubborn unregenerate manner
+obstreperous	noisily and stubbornly defiant
 obstruct	to hinder or prevent the progress or accomplishment of
 obstructed	shut off to passage or view or hindered from action
 obstruction	any structure that makes progress difficult
+obstructionist	someone who systematically obstructs some action that others want to take
 obstructive	preventing movement
+obstructively	in an obstructive manner
 obstruent	a consonant that is produced with a partial or complete blockage of the airflow from the lungs through …
 obtain	to come into possession of
 obtainable	capable of being obtained
@@ -38071,6 +39964,7 @@ obtrude	to push to thrust outward
 obtrusion	a thrusting in or upon against the will of
 obtrusive	sticking out; protruding
 obtrusively	in an obtrusive manner
+obtrusiveness	an unwelcome conspicuousness
 obtund	to reduce the edge or violence of
 obtundent	dulling
 obturate	to block passage through
@@ -38100,6 +39994,7 @@ ocarina	egg-shaped terra cotta wind instrument with a mouthpiece and finger hole
 occamy	a silvery alloy
 occasion	an event that occurs at a critical time; also to give occasion to
 occasional	occurring from time to time
+occasionally	sporadically and infrequently
 occasions	something you have to do
 occident	the hemisphere that includes North America and South America
 occidental	denoting or characteristic of countries of Europe and the western hemisphere
@@ -38119,6 +40014,7 @@ occupancy	an act of being a tenant or occupant
 occupant	someone who lives at a particular place for a prolonged period or who was born there
 occupate	to hold; to possess
 occupation	the principal activity in your life that you do to earn money
+occupational	of or relating to the activity or business for which you are trained
 occupied	held or filled or in use
 occupier	someone who lives at a particular place for a prolonged period or who was born there
 occupy	to keep busy with
@@ -38130,6 +40026,8 @@ oceanaut	a skilled worker who can live in underwater installations and participa
 oceangoing	used on the high seas
 oceanic	relating to or occurring or living in or frequenting the open ocean
 oceanides	marine molluscs or sea-shells
+oceanographer	a scientist who studies physical and biological aspects of the seas
+oceanography	the branch of science dealing with physical and biological aspects of the oceans
 ocellar	ocellate, pertaining to ocelli
 ocellate	resembling an eye; marked with spots resembling eyes, as the feathers of a peacock
 ocellated	having ocelli
@@ -38166,6 +40064,7 @@ octet	the cardinal number that is the sum of seven and one
 octette	eight performers or singers who perform together
 octillion	the number that is represented as a one followed by 27 zeros
 octofid	cleft into eight segments
+octogenarian	someone whose age is in the eighties; also being from 80 to 89 years old
 octonary	the cardinal number that is the sum of seven and one
 octopod	a cephalopod with eight arms but lacking an internal shell
 octopus	tentacles of octopus prepared as food
@@ -38267,6 +40166,7 @@ offhand	with little or no preparation or forethought; also without previous thou
 offhanded	with little or no preparation or forethought; also without previous thought or preparation
 offhandedly	without previous thought or preparation
 office	place of business where professional or clerical duties are performed
+officeholder	someone who is appointed or elected to an office and who holds a position of trust
 officer	any person in the armed services who holds a position of authority or command
 official	a worker who holds or is invested with an office; also having official authority or sanction
 officialdom	people elected or appointed to administer a government
@@ -38277,6 +40177,7 @@ officiating	the act of umpiring
 officinal	belonging to, or used in, a shop; denoting an approved medicine kept prepared by apothecaries
 officious	too forward in offering services; overkind; intermeddling
 officiously	in an officious manner
+officiousness	aggressiveness as evidenced by intruding; by advancing yourself or your ideas without invitation
 offing	the near or foreseeable future
 offish	lacking cordiality; unfriendly
 offload	to transfer to a peripheral device, of computer data
@@ -38374,6 +40275,7 @@ olein	a naturally occurring glyceride of oleic acid that is found in fats and oi
 olent	smelling
 oleo	a spread made chiefly from vegetable oils and used as a substitute for butter
 oleograph	a print in oil-colours to imitate an oil-painting
+oleomargarine	a spread made chiefly from vegetable oils and used as a substitute for butter
 oleoresin	a naturally occurring mixture of a resin and an essential oil; obtained from certain plants
 olfaction	the faculty that enables us to distinguish scents
 olfactive	of or relating to olfaction
@@ -38430,6 +40332,7 @@ omniform	having every form or shape
 omnify	to make universal
 omnipotence	the state of being omnipotent; having unlimited power
 omnipotent	having unlimited power
+omnipresence	the state of being everywhere at once
 omnipresent	being present everywhere at once
 omnirange	a navigational system consisting of a network of radio beacons that provide aircraft with information …
 omniscience	the state of being omniscient; having infinite knowledge
@@ -38482,6 +40385,8 @@ onlooker	someone who looks on
 only	just; no more than
 ono	a Pacific fish that’s good to eat; the same as WAHOO
 onomastic	of or related to onomastics
+onomatopoeia	using words that imitate the sound they denote
+onomatopoeic	of or relating to or characterized by onomatopoeia
 onrush	a forceful forward rush or flow
 onset	the beginning or early stages
 onshore	coming from the sea toward the land; also on or toward the land
@@ -38569,6 +40474,7 @@ operatic	of or relating to or characteristic of opera
 operating	involved in a kind of operation
 operation	the state of being in effect or being operative
 operational	pertaining to a process or series of actions for achieving a result
+operationally	in respect to operation
 operations	financial transactions at a brokerage
 operative	being in force or having or exerting force; also a person secretly employed in espionage for a government
 operator	a symbol or function representing a mathematical operation
@@ -38584,6 +40490,8 @@ ophiology	the study of serpents
 ophite	one of a Gnostic sect who worshipped the serpent
 ophiura	a genus of sand-stars
 ophthalmic	of or relating to ophthalmology
+ophthalmologist	a medical doctor specializing in the diagnosis and treatment of diseases of the eye
+ophthalmology	the branch of medicine concerned with the eye and its diseases
 opiate	a narcotic drug that contains opium or an opium derivative
 opificer	an artificer; a workman
 opinable	capable of being thought
@@ -38604,6 +40512,7 @@ opponent	a contestant that you are matched against; also characterized by active
 opportune	suitable or at a time that is suitable or advantageous especially for a particular purpose
 opportunism	taking advantage of opportunities without regard for the consequences for others
 opportunist	a person who places expediency above principle; also taking immediate advantage, often unethically, of any circumstance of possible benefit
+opportunistic	taking immediate advantage, often unethically, of any circumstance of possible benefit
 opportunity	a possibility due to a favorable combination of circumstances
 opposable	capable of being placed opposite to something
 opposal	opposition
@@ -38617,6 +40526,7 @@ oppress	to come down on or keep down by unjust use of one's authority
 oppressed	burdened psychologically or mentally
 oppression	the act of subjugating by cruelty
 oppressive	weighing heavily on the senses or spirit
+oppressively	in a heavy and oppressive way
 oppressor	a person of authority who subjects others to undue pressures
 opprobrious	deserving or bringing disgrace or shame
 opprobrium	state of disgrace resulting from public abuse
@@ -38645,6 +40555,8 @@ optimise	to make optimal; get the most out of; use best
 optimism	the optimistic feeling that all is going to turn out well
 optimist	a person disposed to take a favorable view of things
 optimistic	expecting the best in this best of all possible worlds
+optimistically	with optimism; in an optimistic manner
+optimization	the act of rendering optimal
 optimize	to make optimal; get the most out of; use best
 optimum	most desirable possible under a restriction expressed or implied; also most favorable conditions or greatest degree or amount possible under given circumstances
 option	the right to buy or sell property at an agreed price
@@ -38711,6 +40623,8 @@ orchesis	the art of dancing or rhythmical movement of the body
 orchestra	a musical organization consisting of a group of instrumentalists including string players
 orchestral	relating to or composed for an orchestra
 orchestrate	to write an orchestra score for
+orchestrated	arranged for performance by an orchestra
+orchestration	an arrangement of a piece of music for performance by an orchestra or band
 orchid	any of numerous plants of the orchid family usually having flowers of unusual shapes and beautiful colors
 orchil	a purplish dye obtained from orchil lichens
 orchis	any of various deciduous terrestrial orchids having fleshy tubers and flowers in erect terminal racemes
@@ -38735,6 +40649,7 @@ ordinance	an authoritative rule
 ordinand	a person being ordained
 ordinant	ordaining, decreeing
 ordinarily	under normal conditions
+ordinariness	the quality of being commonplace and ordinary
 ordinary	not exceptional in any way especially in quality or ability or size or degree
 ordinate	the value of a coordinate on the vertical axis; also to appoint to a clerical posts
 ordination	the status of being ordained to a sacred office
@@ -38764,6 +40679,8 @@ organiser	someone who enlists workers to join a union
 organism	a living thing that has the ability to act or function independently
 organist	a person who plays an organ
 organity	organism
+organization	a group of people who work together
+organizational	of or relating to an organization
 organize	to create
 organized	formed into a structured or coherent whole, particularly on a large scale
 organizer	a person who brings order and organization to an enterprise
@@ -38812,12 +40729,14 @@ ormer	an abalone found near the Channel Islands
 ormolu	brass that looks like gold; used to decorate furniture
 ornament	something used to beautify; also to make more attractive by adding ornament, colour, etc
 ornamental	any plant grown for its beauty or ornamental value; also serving an esthetic rather than a useful purpose
+ornamentation	the state of being ornamented
 ornate	marked by elaborate rhetoric and elaborated with decorative details
 ornately	in an ornate manner
 ornateness	high-flown style; excessive use of verbal ornamentation
 ornery	having a difficult and contrary disposition
 ornithine	an amino acid that does not occur in proteins but is important in the formation of urea
 ornithoid	somewhat ornithic
+ornithologist	a zoologist who studies birds
 ornithology	the branch of zoology that studies birds
 orogeny	the process of mountain formation
 orography	the science of mountains
@@ -38848,10 +40767,14 @@ ort	a scrap of food left after a meal
 orthicon	a now obsolete picture pickup tube in a television camera
 orthodontia	the branch of dentistry dealing with the prevention or correction of irregularities of the teeth
 orthodontic	of or relating to or involving or practicing orthodontics
+orthodontics	the branch of dentistry dealing with the prevention or correction of irregularities of the teeth
+orthodontist	a dentist specializing in the prevention or correction of irregularities of the teeth
 orthodox	adhering to what is commonly accepted
 orthodoxy	the quality of being orthodox
 orthoepy	the way a word or a language is customarily spoken
 orthogonal	not pertinent to the matter under consideration
+orthogonality	the relation of opposition between things at right angles
+orthographic	of or relating to or expressed in orthography
 orthography	a method of representing the sounds of a language by written or printed symbols
 orthology	the right description of things
 orthopedic	of or relating to orthopedics
@@ -38872,6 +40795,7 @@ oscillate	to be undecided about something; waver between conflicting positions o
 oscillating	having periodic vibrations
 oscillation	the process of oscillating between states
 oscillator	generator that produces sonic oscillations or alternating current
+oscilloscope	electronic equipment that provides visual images of varying electrical quantities
 oscine	passerine bird having specialized vocal apparatus; also of or relating to the songbirds
 oscines	a sub-order of birds of the order Passeres
 oscitance	drowsiness and dullness manifested by yawning
@@ -38906,6 +40830,7 @@ osseter	a species of sturgeon
 ossicle	a small bone; especially one in the middle ear
 ossicular	pertaining to the ossicles in the middle ear
 ossific	capable of producing bone; having the power to change cartilage or other tissue into bone
+ossification	the developmental process of bone formation
 ossified	set in a rigidly conventional pattern of behavior, habits, or beliefs
 ossifrage	the sea or bald eagle, common in the United States; the bearded vulture, the largest of European birds
 ossify	to become bony
@@ -38918,6 +40843,8 @@ ostensive	manifestly demonstrative
 ostensory	a monstrance
 ostent	appearance; air; mien
 ostentation	a gaudy outward display
+ostentatious	intended to attract notice and impress others
+ostentatiously	with ostentation; in an ostentatious manner
 osteocyte	mature bone cell
 osteogen	the soft tissue, or substance, which, in developing bone, ultimately undergoes ossification
 osteogeny	the formation or growth of bone
@@ -38926,6 +40853,7 @@ osteology	the branch of anatomy that studies the bones of the vertebrate skeleto
 osteoma	a slow growing benign tumor of consisting of bone tissue; usually on the skull or mandible
 osteopath	a therapist who manipulates the skeleton and muscles
 osteopathy	therapy based on the assumption that restoring health is best accomplished by manipulating the skeleton …
+osteoporosis	abnormal loss of bony tissue resulting in fragile porous bones attributable to a lack of calcium
 osteotome	strong nippers or a chisel for dividing bone
 osteotomy	surgical sectioning of bone
 ostiary	the lowest of the minor Holy Orders in the unreformed Western Church but now suppressed by the Roman …
@@ -38949,6 +40877,7 @@ otary	a genus of seals with an external ear
 other	not the same one or ones already mentioned or implied
 otherness	the quality of being not alike; being distinct or different from that otherwise experienced or known
 otherwise	in other respects or ways; also other than as supposed or expected
+otherworldly	existing outside of or not in accordance with nature
 otic	of or relating to near the ear
 otiose	serving no useful purpose; having no excuse for being
 otiosity	ease, idleness
@@ -39098,6 +41027,7 @@ outlaid	>outlay
 outland	foreign; outlandish
 outlander	a person who comes from a foreign country; someone who does not owe allegiance to your country
 outlandish	conspicuously or grossly unconventional or unusual
+outlandishly	in an outlandish manner
 outlash	any sudden outburst
 outlast	to live longer than
 outlaugh	to surpass or outdo in laughing
@@ -39148,6 +41078,7 @@ output	final product; the things produced; also to create or manufacture a speci
 outrage	to strike with disgust or revulsion; also a feeling of righteous anger
 outraged	angered at something unjust or wrong
 outrageous	greatly exceeding bounds of reason or moderation
+outrageously	to an extravagant or immoderate degree
 outran	>outrun
 outrance	the utmost extremity; the bitter end., A OUTRANCE, to the bitter end of a combat, usually in Eng
 outrange	to have a greater range than
@@ -39205,17 +41136,20 @@ outspeed	to excel in speed
 outspent	thoroughly tired out
 outspoken	given to expressing yourself freely or insistently
 outspokenly	in an outspoken manner
+outspokenness	the trait of being blunt and outspoken
 outsport	to outdo in sporting
 outspread	fully extended in width
 outspring	the outcome, result, or issue
 outstand	to resist or withstand; to stand beyond the proper time
 outstanding	distinguished from others in excellence
+outstandingly	in an outstanding manner or to an outstanding degree
 outstare	to overcome or cause to waver or submit by staring
 outstart	to start out or up
 outstation	a station in a remote or sparsely populated location
 outstay	to stay too long
 outstep	to step beyond, overstep
 outstretch	to spread out, extend
+outstretched	fully extended especially in length
 outstride	to surpass in striding
 outstrike	to exceed in striking, so as to overpower
 outstrip	to be or do something to a greater degree
@@ -39280,13 +41214,17 @@ ovenbird	American warbler; builds a dome-shaped nest on the ground
 ovenware	heat-resistant dishware in which food can be cooked as well as served
 ovenwood	brushwood
 over	above; finished
+overabundance	the state of being more than full
+overabundant	excessively abundant
 overachieve	to perform better or achieve a greater degree of success than expected
+overachiever	a student who attains higher standards than the IQ indicated
 overact	to exaggerate one's acting
 overacting	poor acting by a ham actor
 overactive	more active than normal
 overage	a surplus or excess of money or merchandise that is actually on hand and that exceeds expectations
 overaged	too old to be useful
 overall	involving only main features; also work clothing consisting of denim trousers
+overambitious	excessively ambitious
 overanxious	anxious or nervous to an excessive degree
 overarch	to be central or dominant
 overarm	with hand brought forward and down from above shoulder level
@@ -39313,6 +41251,7 @@ overbuild	to build over; to build more than is needed
 overbuilt	having too many buildings
 overbulk	to oppress by bulk
 overburden	to burden with too much work or responsibility; also the surface soil that must be moved away to get at coal seams and mineral deposits
+overburdened	heavily burdened with work or cares
 overburn	to burn too much
 overbusy	too busy
 overbuy	to buy at too dear a rate; to buy more than is needed
@@ -39323,6 +41262,7 @@ overcarry	to carry too far, to go beyond
 overcast	the state of the sky when it is covered by clouds; also filled or abounding with clouds
 overcasting	a long whipstitch or overhand stitch overlying an edge to prevent raveling
 overcatch	to overtake
+overcautious	unnecessarily cautious
 overcharge	a price that is too high; also to rip off; ask an unreasonable price
 overcheck	a check-rein passing over a horse's head between the ears
 overcloud	to become covered with clouds
@@ -39332,6 +41272,8 @@ overcold	too cold
 overcolor	to color too highly
 overcome	to win a victory over
 overcomer	someone who overcomes and establishes ascendancy and control by force or persuasion
+overcompensate	to make up for shortcomings or a feeling of inferiority by exaggerating good qualities
+overconfident	marked by excessive confidence
 overcook	to cook too long
 overcount	to outnumber
 overcover	to cover completely
@@ -39359,8 +41301,11 @@ overeager	excessively eager
 overeat	to overeat or eat immodestly; make a pig of oneself
 overeaten	>overeat
 overeating	eating to excess
+overemphasize	to place special or excessive emphasis on
+overestimate	to make too high an estimate of; also an appraisal that is too high
 overexert	to exert excessively and go beyond one's strength
 overexpose	to expose to too much light
+overexposure	the act of exposing film to too much light or for too long a time
 overextend	to strain excessively
 overeye	to overlook or superintend; to observe or remark
 overfall	a rippling or race in the sea, where, by the peculiarities of bottom, the water is propelled …
@@ -39378,6 +41323,7 @@ overfold	a reflexed or inverted fold in strata
 overfond	excessively fond
 overfree	free to excess; too liberal; too familiar
 overfull	exceeding demand
+overgenerous	very generous
 overget	to reach, overtake; to get over
 overgild	to gild over; to varnish
 overgird	to gird too closely
@@ -39412,6 +41358,7 @@ overhigh	too high
 overhold	to overvalue
 overhung	covered over, adorned with hangings
 overindulge	to overeat or eat immodestly; make a pig of oneself
+overindulgence	excessive indulgence
 overissue	to issue in excess, as bank-notes or bills of exchange
 overjoy	to cause to feel extremely joyful or happy
 overjoyed	extremely joyful
@@ -39473,14 +41420,19 @@ overplay	to exaggerate one's acting
 overplus	extreme excess
 overply	to ply to excess
 overpoise	to outweigh
+overpopulate	to cause to have too great a population
+overpopulation	too much population
 overpost	to hasten over quickly
 overpower	to overcome by superior force
+overpowering	so strong as to be irresistible
 overpress	to overwhelm, to crush; to overcome by importunity
 overprice	to price excessively high
 overpriced	too costly for the value
 overprint	something added by overprinting; also to print onto an already imprinted paper
 overprize	to value too highly; to surpass in value
 overproduce	to produce in excess; produce more than needed or wanted
+overproduction	too much production or more than expected
+overprotective	overly protective
 overproud	excessively proud
 overrack	to torture beyond bearing
 overrake	to sweep over, as a vessel by a wave
@@ -39489,7 +41441,9 @@ overrank	too rank or luxurious
 overrate	to make too high an estimate of
 overrating	a calculation that results in an estimate that is too high
 overreach	to fail by aiming too high or trying too hard
+overreaching	revealing excessive self-confidence; reaching for the heights
 overreact	to show an exaggerated response to something
+overreaction	an excessive reaction; a reaction with inappropriate emotional behavior
 overread	to read over, to peruse
 overrich	exccessively rich
 overridden	>override
@@ -39510,6 +41464,7 @@ oversee	to watch and direct
 overseen	>oversee
 overseer	a person who directs and manages an organization
 oversell	to sell for a higher price than; to exceed in selling price
+oversensitive	unduly sensitive or thin-skinned
 overset	to set or turn over; to upset; to overthrow
 oversew	to sew with close stitches that pass over them both
 oversewn	sewn together with overhand stitches
@@ -39522,6 +41477,7 @@ overshoot	to shoot beyond or over; also an approach that fails and gives way to 
 overshot	having an upper part projecting beyond the lower
 overside	over the side of a boat
 oversight	an unintentional omission resulting from failure to notice something
+oversimplify	to simplify to an excessive degree
 oversize	larger than normal for its kind
 oversized	larger than normal for its kind
 overskip	to skip, leap, or pass over; to fail to see or find; to escape
@@ -39536,6 +41492,7 @@ oversold	>oversell
 oversoon	too soon
 oversoul	the divine principle forming the spiritual unity of all being
 oversow	to sow too much seed on; to sow over
+overspecialize	to become overly specialized
 overspend	to spend more than available of
 overspent	excessively fatigued
 overspill	the relocation of people from overcrowded cities
@@ -39546,6 +41503,7 @@ overstand	to stand too strictly on the conditions of
 overstare	to outstare
 overstate	to enlarge beyond bounds or the truth
 overstated	represented as greater than is true or reasonable
+overstatement	making to seem more important than it really is
 overstay	to stay too long
 overstep	to pass beyond
 overstock	to stock excessively
@@ -39599,6 +41557,8 @@ overweigh	to be heavier than; to outweigh
 overweight	usually describes a large person who is fat but has a large frame to carry it
 overwet	excessive wetness
 overwhelm	to overcome, as with emotions or perceptual stimuli
+overwhelming	so strong as to be irresistible
+overwhelmingly	incapable of being resisted
 overwind	to wind too far
 overwing	to outflank
 overwise	wise overmuch; affectedly wise
@@ -39691,6 +41651,7 @@ oxtail	the skinned tail of cattle; used especially for soups
 oxter	the armpit
 oxtongue	widespread European weed with spiny tongue-shaped leaves and yellow flowers; naturalized in United States
 oxy	containing oxygen
+oxyacetylene	a mixture of oxygen and acetylene; used to create high temperatures for cutting or welding metals
 oxyacid	any acid that contains oxygen
 oxygen	a nonmetallic bivalent element that is normally a colorless odorless tasteless nonflammable diatomic gas
 oxygenase	an oxidoreductase that catalyzes the incorporation of molecular oxygen
@@ -39753,6 +41714,7 @@ pachytene	the third stage of the prophase of meiosis
 pacific	disposed to peace or of a peaceful nature
 pacifical	pacific (obs
 pacifically	in a peaceable manner
+pacification	the act of appeasing someone or causing someone to be more favorably inclined
 pacifier	someone who tries to bring peace
 pacifism	the doctrine that all violence is unjustifiable
 pacifist	someone opposed to violence as a means of settling disputes; also opposed to war
@@ -39846,6 +41808,7 @@ painless	requiring little hard work or exertion
 painlessly	without pain
 pains	an effortful attempt to attain a goal
 painstaking	characterized by extreme care and great effort
+painstakingly	in a fastidious and painstaking manner
 paint	to make a painting
 paintable	lending itself to being painted
 paintball	a capsule filled with water-soluble dye used as a projectile in playing the game of paintball
@@ -39902,6 +41865,8 @@ palempore	a superior kind of dimity made in India
 paleness	unnatural lack of color in the skin
 paleolith	a stone tool from the Paleolithic age
 paleology	the study of antiquities
+paleontologist	a specialist in paleontology
+paleontology	the earth science that studies fossil organisms and related remains
 palestra	a public place in ancient Greece or Rome devoted to the training of wrestlers and other athletes
 palestral	-AL, pertaining to wrestling; athletic
 palet	another form of PALEA: a chaffy bract at the base of the florets in many Composit, also one of the inner …
@@ -40200,6 +42165,7 @@ paracusis	disordered hearing
 parade	a ceremonial procession including people marching; also to walk ostentatiously
 parader	walks with regular or stately step
 paradigm	systematic arrangement of all the inflected forms of a word
+paradigmatic	of or relating to a grammatical paradigm
 paradisal	relating to or befitting Paradise
 paradise	any place of complete bliss and delight and peace
 paradisic	-AL, pertaining to paradise
@@ -40207,6 +42173,7 @@ parados	earthworks behind a fortified place, protecting against a rear attack
 paradox	a statement that contradicts itself
 paradoxal	paradoxical
 paradoxical	seemingly contradictory but nonetheless possibly true
+paradoxically	in a paradoxical manner
 paradoxy	the quality of being paradoxical
 paraffin	from crude petroleum; used for candles and for preservative or waterproof coatings
 paraffine	a white waxy substance, resembling spermaceti, tasteless and odorless
@@ -40223,6 +42190,7 @@ paralegal	a person with specialized training who assists lawyers
 parallax	the apparent displacement of an object as seen from two different points that are not on a line …
 parallel	being everywhere equidistant and not intersecting; also something having the property of being analogous to something else
 parallelism	similarity by virtue of corresponding
+parallelogram	a quadrilateral whose opposite sides are both parallel and equal in length
 paralogy	false reasoning; paralogism
 paralyse	to make powerless and unable to function
 paralyses	>paralysis
@@ -40237,6 +42205,7 @@ paramedic	a person trained to assist medical professionals and to give emergency
 paramedical	a person trained to assist medical professionals and to give emergency medical treatment
 parament	ornamental hangings, furniture, etc., as of a state apartment; rich and elegant robes worn by men of rank
 parameter	a constant in the equation of a curve that can be varied to yield a family of similar curves
+paramilitary	a group of civilians organized in a military fashion; also of or relating to a group of civilians organized to function like or to assist a military unit
 paramo	a bare wind-swept elevated plain
 paramorph	a pseudomorph formed by a change in molecular structure without change of chemical composition
 paramount	having superior power and influence
@@ -40251,9 +42220,11 @@ paranormal	seemingly outside normal sensory channels
 paranymph	a friend of the bridegroom who escorted the bride on the way to her marriage; a bride's-man
 parapet	a low wall along the edge of a roof or balcony
 paraph	a flourish added after or under your signature
+paraphernalia	equipment consisting of miscellaneous articles needed for a particular operation or sport etc
 paraphrase	rewording for the purpose of clarification; also to express the same message in different words
 paraplegia	paralysis of the lower half of the body
 paraplegic	a person who has paraplegia; also suffering complete paralysis of the lower half of the body usually resulting from damage to the spinal …
+parapsychology	phenomena that appear to contradict physical laws and suggest the possibility of causation by mental …
 paraquat	a poisonous yellow solid used in solution as a herbicide
 paraquet	any of numerous small slender long-tailed parrots
 paraquito	another form of PARRAKEET: any of numerous small slender long-tailed parrots
@@ -40309,7 +42280,10 @@ parental	designating the generation of organisms from which hybrid offspring are
 parented	having a parent or parents or cared for by parent surrogates
 parentheses	>parenthesis
 parenthesis	either of two punctuation marks used to enclose textual material
+parenthesize	to make a parenthesis of; to include within parenthetical marks
 parenthetic	qualifying or explaining; placed or as if placed in parentheses
+parenthetical	an expression in parentheses; also qualifying or explaining; placed or as if placed in parentheses
+parenthetically	in a parenthetical manner
 parenthood	the state of being a parent
 parer	a manicurist who trims the fingernails
 parergon	a by-work, any work subsidiary to another
@@ -40352,12 +42326,15 @@ parlay	to stake winnings from one bet on a subsequent wager; also a series of wa
 parle	to talk
 parley	a negotiation between enemies; also to discuss, as between enemies
 parliament	a legislative assembly in certain countries
+parliamentarian	an expert in parliamentary rules and procedures
+parliamentary	relating to or having the nature of a parliament
 parlor	reception room in an inn or club where visitors can be received
 parlour	reception room in an inn or club where visitors can be received
 parlous	fraught with danger
 parm	parmesan cheese
 parmesan	pertaining to Parma
 parochial	relating to or supported by or located in a parish
+parochialism	a limitation of views or interests like that defined by a local parish
 parodic	having the character of parody
 parodical	having the character of parody
 parodist	mimics literary or musical style for comic effect
@@ -40394,6 +42371,7 @@ parry	to impede the movement of; also blocking a lunge or deflecting it with a c
 parse	to analyze syntactically by assigning a constituent structure to
 parsec	a unit of astronomical length based on the distance from Earth at which stellar parallax is 1 second …
 parser	a computer program that divides code up into functional components
+parsimonious	excessively unwilling to spend
 parsimony	extreme care in spending money; reluctance to spend money unnecessarily
 parsley	annual or perennial herb with aromatic leaves
 parsnep	an edible plant with a carrot-like root
@@ -40409,23 +42387,34 @@ partaker	someone who has or gives or receives a part or a share
 partan	a small edible sea-crab
 parted	having a margin incised almost to the base so as to create distinct divisions or lobes
 parterre	an ornamental flower garden; beds and paths are arranged to form a pattern
+parthenogenesis	human conception without fertilization by a man
 partial	being or affecting only a part; not total; also the derivative of a function of two or more variables with respect to a single variable while the other …
 partiality	a predisposition to like something
 partially	to some extent; in some degree; not wholly
 partible	capable of being parted or divided
 participant	someone who takes part in an activity
 participate	to share in something
+participating	taking part in an activity
+participation	the act of sharing in the activities of a group
+participator	one who partakes with another; a sharer
+participatory	affording the opportunity for individual participation
 participial	a non-finite form of the verb; in English it is used adjectivally and to form compound tenses
 participle	a non-finite form of the verb; in English it is used adjectivally and to form compound tenses
 particle	a tiny piece of anything
 particular	unique or specific to a person or thing or category; also a fact about some part
+particularity	the quality of being particular and pertaining to a specific case or instance
+particularize	to be specific about
+particularized	directed toward a specific object
+particularly	to a distinctly greater extent or degree than is common
 particulate	composed of distinct particles; also a small discrete mass of solid or liquid matter that remains individually dispersed in gas or liquid …
 partim	in part
 parting	the act of departing politely
 partisan	a fervent and even militant proponent of something; also devoted to a cause or party
+partisanship	an inclination to favor one group or view or opinion over alternatives
 partita	one of the variations contained in a partita
 partite	divided into parts; parted nearly to the base
 partition	a vertical structure that divides or separates; also to divide into parts, pieces, or sections
+partitioning	an analysis into mutually exclusive categories
 partitive	word that is used to indicate a part as distinct from a whole; also relating to or denoting a part of a whole or a quantity that is less than the whole
 partizan	an ardent and enthusiastic supporter of some person or activity; also devoted to a cause or party
 partlet	a ruff or band worn round the neck or shoulders by women
@@ -40488,6 +42477,7 @@ passingly	exceedingly
 passion	a strong feeling or emotion
 passional	influenced by passion
 passionate	having or expressing strong emotions
+passionately	with passion
 passionless	not passionate
 passive	lacking in energy or will; also the voice used to indicate that the grammatical subject of the verb is the recipient of the action …
 passively	in a passive manner
@@ -40508,6 +42498,7 @@ pasted	affixed or as if affixed with glue or paste
 pastel	any of various pale or light colors; also lacking in body or vigor
 paster	a workman who pastes
 pastern	the part between the fetlock and the hoof
+pasteurization	partial sterilization of foods at a temperature that destroys harmful microorganisms without major …
 pasteurize	to heat food in order to kill harmful microorganisms
 pasteurized	having been subjected to pasteurization in order to halt fermentation
 pasticcio	a medley; an olio
@@ -40561,16 +42552,20 @@ patercove	another form of PATRICO: a gipsy or beggars' hedge-priest
 paterero	PATERE'ROES (-roz
 paternal	belonging to or inherited from one's father
 paternalism	the attitude that subordinates should be controlled in a fatherly way for their own good
+paternalistic	benevolent but sometimes intrusive
 paternally	in a paternal manner
 paternity	the state of being a father
 path	a track for walking on
 pathetic	deserving or inciting pity
+pathetically	in a manner arousing sympathy and compassion
 pathic	pertaining to disease
 pathless	lacking pathways
 pathogen	any disease-producing agent
 pathogene	one of a class of virulent microorganisms or bacteria found in the tissues and fluids in infectious …
 pathogenic	able to cause disease
 pathogeny	mode of production or development of disease
+pathological	of or relating to the practice of pathology
+pathologically	with respect to pathology
 pathologist	a doctor who specializes in medical diagnosis
 pathology	the branch of medical science that studies the causes and nature and effects of diseases
 pathos	a quality that arouses emotions
@@ -40602,6 +42597,7 @@ patrimonial	inherited or inheritable by established rules of descent
 patrimony	a church endowment
 patriot	one who loves and defends his or her country
 patriotic	inspired by love for your country
+patriotically	in a patriotic manner
 patriotism	love of country and willingness to sacrifice for it
 patristic	of or relating to the writings of the early church fathers
 patrol	a detachment used for security or reconnaissance; also to maintain the security of by carrying out a patrol
@@ -40617,6 +42613,7 @@ patronise	to do one's shopping at; do business with; be a customer or client of
 patronize	to assume sponsorship of
 patronized	having patronage or clients
 patronizing	characteristic of those who treat others with condescension
+patronizingly	with condescension; in a patronizing manner
 patronne	a woman who is a patron or the wife of a patron
 patronymic	a family name derived from name of your father or a paternal ancestor (especially with an affix added …
 patroon	one who received a grant of land under the old Dutch governments of New York and New Jersey
@@ -40711,6 +42708,8 @@ peaceable	inclined or disposed to peace
 peaceably	in a peaceable manner
 peaceful	not disturbed by strife or turmoil or war
 peacefully	in a peaceful manner
+peacefulness	a state that is calm and tranquil
+peacekeeping	the activity of keeping the peace by military forces; also of or relating to the preservation of peace between hostile groups by international military forces
 peaceless	without peace
 peacemaker	someone who tries to bring peace
 peacenik	someone who prefers negotiations to armed conflict in the conduct of foreign relations
@@ -40800,6 +42799,7 @@ pedaler	a person who rides a pedal-driven vehicle
 pedaller	a person who rides a pedal-driven vehicle
 pedant	a person who pays more attention to formal rules and book learning than they merit
 pedantic	marked by a narrow focus on or display of learning especially its trivial aspects
+pedantically	in a pedantic manner
 pedantise	to play the pedant
 pedantism	the office, disposition, or act of a pedant; pedantry
 pedantize	to play the pedant; to use pedantic expressions
@@ -40817,6 +42817,7 @@ pedesis	the random motion of small particles suspended in a gas or liquid
 pedestal	a support or foundation
 pedestrian	a person who travels by foot; also lacking wit or imagination
 pediatric	of or relating to the medical care of children
+pediatrician	a specialist in the care of babies
 pediatrics	the branch of medicine concerned with the treatment of infants and children
 pedicab	a tricycle; used in the Orient for transporting passengers for hire
 pedicel	a small stalk bearing a single flower of an inflorescence; an ultimate division of a common peduncle
@@ -40972,6 +42973,7 @@ penitence	remorse for your past conduct
 penitency	state of being penitent; sorrow for sin
 penitent	a person who repents for wrongdoing; also feeling or expressing remorse for misdeeds
 penitential	showing or constituting penance
+penitentiary	a correctional institution for those convicted of major crimes; also used for punishment or reform of criminals or wrongdoers
 penitently	showing remorse
 penk	a minnow
 penknife	a small pocketknife; originally used to cut quill pens
@@ -41082,6 +43084,8 @@ per	for each
 peracute	very sharp or violent
 peraeopod	one of the thoracic legs of a crustacean
 perambulate	to make an official inspection on foot of
+perambulating	strolling or walking around
+perambulator	a small vehicle with four wheels in which a baby or child is pushed around
 percale	a fine closely woven cotton fabric
 percaline	a glossy cotton cloth
 percase	perchance, perhaps
@@ -41101,6 +43105,8 @@ perceptible	capable of being perceived by the mind or senses
 perceptibly	in a noticeable manner
 perception	the representation of what is perceived; basic component in the formation of a concept
 perceptive	of or relating to perception
+perceptively	in a perceptive manner
+perceptiveness	a feeling of understanding
 perceptual	of or relating to the act of perceiving
 perch	to sit, as on a branch; also support consisting of a branch or rod that serves as a resting place
 perchance	through chance
@@ -41115,6 +43121,7 @@ percolation	the slow passage of a liquid through a filtering medium
 percolator	a coffeepot in which boiling water ascends through a central tube and filters back down through a basket …
 percuss	to strike or tap firmly
 percussion	the act of playing a percussion instrument
+percussionist	a musician who plays percussion instruments
 percussor	a small hammer with a rubber head used in percussive examinations of the chest and in testing reflexes
 perdendo	dying away
 perdition	the abode of Satan and the forces of evil; where sinners suffer eternal punishment
@@ -41123,9 +43130,11 @@ perdue	lost to view; concealed; being on a forlorn hope or on a desperate enterp
 perdure	to last for a very long time
 pere	a peer
 peregal	fully equal
+peregrination	traveling or wandering around
 peregrine	a widely distributed falcon formerly used in falconry; also migratory
 pereion	the thorax in crustacea
 pereiopod	one of the true thoracic limbs of a crustacean
+peremptorily	in an imperative and commanding manner
 peremptory	not allowing contradiction or refusal
 perennate	to survive from season to season, of plants
 perennial	lasting three seasons or more; also a plant lasting for three seasons or more
@@ -41137,6 +43146,8 @@ perfected	perfectly formed
 perfecter	a skilled worker who perfects something
 perfectible	capable of becoming or being made perfect
 perfection	the state of being without a flaw or defect
+perfectionism	a disposition to feel that anything less than perfect is unacceptable
+perfectionist	a person who is displeased by anything that does not meet very high standards
 perfectly	completely and without qualification; used informally as intensifiers
 perfervid	characterized by intense emotion
 perfidious	tending to betray; especially having a treacherous character as attributed to the Carthaginians …
@@ -41155,6 +43166,7 @@ perfume	a distinctive odor that is pleasant; also to fill or impregnate with an 
 perfumed	filled or impregnated with perfume
 perfumer	a person who makes perfumes
 perfumery	perfumes in general
+perfunctorily	in a set manner without serious attention; as a formality
 perfunctory	hasty and without attention to detail; not thorough
 perfuse	to force a fluid through
 perfusion	pumping a liquid into an organ or tissue
@@ -41200,6 +43212,7 @@ period	an amount of time
 periodate	a salt of periodic acid
 periodic	happening or recurring at regular intervals
 periodical	a publication that appears at fixed intervals; also happening or recurring at regular intervals
+periodically	in a sporadic manner
 periodicity	the quality of recurring at regular intervals
 periodide	an iodide containing a higher proportion of iodine than any other iodide of the same substance or series
 periodontal	of or relating to or involving or practicing periodontics
@@ -41245,6 +43258,7 @@ permafrost	ground that is permanently frozen
 permanence	the property of being able to exist for an indefinite duration
 permanent	continuing or enduring without marked change in status or condition or place
 permanently	for a long time without essential change
+permeability	the property of something that can be pervaded by a liquid
 permeable	allowing fluids or gases to pass or diffuse through
 permeably	in a permeable manner
 permeance	permeation; specif
@@ -41257,6 +43271,8 @@ permissible	that may be permitted especially as according to rule
 permissibly	in a permissible manner
 permission	approval to do something
 permissive	not preventive
+permissively	in a permissive manner
+permissiveness	a disposition to allow freedom of choice and behavior
 permit	to consent to, give permission; also a legal document giving official permission to do something
 permittee	one to whom permission is granted
 permutation	an event in which one thing is substituted for another
@@ -41264,6 +43280,7 @@ permute	to change the order or arrangement of
 pern	a honey-buzzard
 pernancy	a taking or reception, as the receiving of rents or tithes in kind, the receiving of profits
 pernicious	exceedingly harmful
+perniciously	in a harmfully insidious manner
 pernio	inflammation of the hands and feet caused by exposure to cold and moisture
 perone	the fibula or small bone of the leg
 peroneal	of or relating to the fibula or the outer part of the leg below the knee
@@ -41272,11 +43289,14 @@ perorate	to conclude a speech with a formal recapitulation
 peroration	a flowery and highly rhetorical oration
 peroxide	a viscous liquid with strong oxidizing properties; a powerful bleaching agent
 perpend	to weigh in the mind, to consider carefully
+perpendicular	a straight line at right angles to another line; also intersecting at or forming right angles
 perpetrate	to perform an act, usually with a negative connotation
+perpetration	the act of committing a crime
 perpetrator	someone who perpetrates wrongdoing
 perpetual	continuing forever or indefinitely
 perpetually	everlastingly; for all time
 perpetuate	to cause to continue or prevail
+perpetuation	the act of prolonging something
 perpetuity	the property of being perpetual
 perplex	to be a mystery or bewildering to
 perplexed	full of difficulty or confusion or bewilderment
@@ -41294,6 +43314,7 @@ perse	dark blue, bluish-gray
 persecute	to cause to suffer
 persecution	the act of persecuting
 persecutor	someone who torments
+perseverance	persistent determination
 persevere	to be persistent, refuse to stop
 persevering	quietly and steadily persevering especially in detail or exactness
 persico	= Persicot
@@ -41304,6 +43325,7 @@ persimmon	any of several tropical trees of the genus Diospyros
 persist	to continue to exist
 persistence	the property of a continuous and connected period of time
 persistent	never-ceasing
+persistently	in a persistent manner
 persisting	relentless and indefatigable in pursuit or as if in pursuit
 persnickety	overly conceited or arrogant
 person	a human being
@@ -41314,30 +43336,39 @@ personage	another word for person; a person not meriting identification
 personal	concerning or affecting a particular person or his or her private life and personality
 personality	the complex of all the attributes--behavioral, temperamental, emotional and mental--that characterize …
 personalize	to make personal or more personal
+personalized	made for or directed or adjusted to a particular individual
 personally	as yourself
 personate	to pretend to be someone you are not; sometimes with fraudulent intentions
+personification	a person who represents an abstract quality
 personify	to invest with or as with a body; give body to
 personise	to personify
 personize	to personify
 personnel	group of people willing to obey orders
 perspective	a way of regarding situations or topics etc
+perspicacious	acutely insightful and wise
+perspicacity	intelligence manifested by being astute
 perspicuity	clarity as a consequence of being perspicuous
 perspicuous	transparently clear; easily understandable
+perspiration	salty fluid secreted by sweat glands
 perspire	to excrete perspiration through the pores in the skin
 persuade	to win approval or support for
 persuader	someone who tries to persuade or induce or lead on
 persuasion	the act of persuading; communication intended to induce belief or action
 persuasive	intended or having the power to induce action or belief
+persuasively	in a persuasive manner
+persuasiveness	the power to induce the taking of a course of action or the embracing of a point of view by means …
 persue	a track
 pert	characterized by a lightly pert and exuberant quality
 pertain	to be relevant to
 perthite	a kind of feldspar consisting of a laminated intertexture of albite and orthoclase
+pertinacious	stubbornly unyielding
 pertinacity	persistent determination
 pertinence	relevance by virtue of being applicable to the matter at hand
 pertinent	having precise or logical relevance to the matter at hand
 pertly	in an impudent or impertinent manner
 pertness	inappropriate playfulness
 perturb	to disturb in mind or make uneasy or cause to be worried or alarmed
+perturbation	an unhappy and worried mental state
 perturbed	thrown into a state of agitated confusion
 perturbing	causing distress or worry or anxiety
 pertusate	pierced at the apex
@@ -41371,6 +43402,7 @@ pessimal	of an organism's environment; least favorable for survival
 pessimism	the feeling that things will turn out badly
 pessimist	a person who expects the worst
 pessimistic	expecting the worst possible outcome
+pessimistically	with pessimism; in a pessimistic manner
 pessimum	of an organism's environment; least favorable for survival
 pest	a troublesome insect, animal or person
 pester	to annoy persistently
@@ -41407,6 +43439,8 @@ petcock	regulator consisting of a small cock or faucet or valve for letting out 
 petechia	a minute red or purple spot on the surface of the skin as the result of tiny hemorrhages of blood …
 petechiae	small crimson, purple, or livid spots, like flea-bites, due to extravasation of blood
 petechial	characterized by, or pertaining to, petechi; spotted
+petered	grew smaller and stopped, as in petered out
+petering	growing smaller and stopping, as in petering out
 peterman	a fisherman
 petermen	>peterman
 petersham	a heavy greatcoat, also the rough-napped cloth, generally dark blue, of which it is made
@@ -41422,9 +43456,11 @@ petitory	petitioning
 petrary	an engine for hurling stones
 petre	another form of SALTPETER: used especially as a fertilizer and explosive
 petrel	relatively small long-winged tube-nosed bird that flies far from land
+petrifaction	the process of turning some plant material into stone by infiltration with water carrying mineral …
 petrific	changing animal or vegetable substances into stone
 petrify	to cause to become stonelike or stiff or dazed and stunned from fright
 petrifying	paralyzing with terror
+petrochemical	any compound obtained from petroleum or natural gas
 petrogeny	the science of the origin of rocks
 petrol	a volatile flammable mixture of hydrocarbons derived from petroleum
 petrolatum	a semisolid mixture of hydrocarbons obtained from petroleum
@@ -41480,6 +43516,7 @@ phallism	the phallic worship
 phallus	the male sex organ
 phantasm	a ghostly appearing figure
 phantasma	a ghostly appearing figure
+phantasmagoria	a constantly changing medley of real or imagined images
 phantasy	something many people believe that is false
 phantom	a ghostly appearing figure; also something apparently sensed but having no physical reality
 pharaoh	a title of the kings of ancient Egypt
@@ -41487,7 +43524,11 @@ phare	a lighthouse
 pharisaic	excessively or hypocritically pious
 pharisee	a self-righteous or sanctimonious person
 pharma	a company that makes and sells pharmaceuticals
+pharmaceutical	of or relating to pharmacy or pharmacists; also drug or medicine that is prepared or dispensed in pharmacies and used in medical treatment
 pharmacist	a health professional trained in the art of preparing and dispensing drugs
+pharmacologist	someone trained in the science of drugs
+pharmacology	the science or study of drugs: their preparation and properties and uses and effects
+pharmacopoeia	a collection or stock of drugs
 pharmacy	the art and science of preparing and dispensing drugs and medicines
 pharos	a tower with a light that gives warning of shoals to passing ships
 pharyngal	pharyngeal
@@ -41507,12 +43548,14 @@ phenakism	deceit
 phene	benzene
 phenic	PHENYL'IC
 phenix	a bird fabled to exist single, to be consumed by fire by its own act, and to rise again from its ashes
+phenobarbital	a long-acting barbiturate used as a sedative
 phenol	any of a class of weakly acidic organic compounds; molecule contains one or more hydroxyl groups
 phenolate	a compound of phenol analogous to a salt
 phenolic	a thermosetting resin
 phenology	the branch of biology treating of animal or plant life and development as affected by climate
 phenomena	>phenomenon
 phenomenal	of or relating to a phenomenon
+phenomenally	to a phenomenal degree
 phenomenon	something remarkable that happens
 phenotype	what an organism looks like as a consequence of the interaction of its genotype and the environment
 phenyl	an organic radical found esp
@@ -41525,14 +43568,20 @@ phew	an exclamation of disgust
 phi	a letter of the Greek alphabet
 phial	a small bottle that contains a drug
 philander	to have amorous affairs; of men
+philanthropic	generous in assistance to the poor
+philanthropist	someone who makes charitable donations intended to increase human well-being
+philanthropy	voluntary promotion of human welfare
 philatelic	of or relating to philately or of interest to philatelists
 philatelist	a collector and student of postage stamps
 philately	the collection and study of postage stamps
+philharmonic	composing or characteristic of an orchestral group; also a large orchestra; can perform symphonies
 philibeg	the kilt, the dress or petticoat reaching nearly to the knees, worn by the Highlanders of Scotland
 philippic	a speech of violent denunciation
 philister	a Philistine
 philistine	a person who is uninterested in intellectual pursuits; also smug and ignorant and indifferent or hostile to artistic and cultural values
+philodendron	often grown as a houseplant
 philogyny	admiration for women
+philological	of or relating to or dealing with philology
 philologist	a humanist specializing in classical scholarship
 philology	the humanistic study of language and literature
 philomath	a lover of learning
@@ -41541,6 +43590,10 @@ philomela	the nightingale; philomel
 philopena	a game in which each of two persons eats a twin kernel of a nut
 philosopher	a specialist in philosophy
 philosophic	of or relating to philosophy or philosophers
+philosophical	of or relating to philosophy or philosophers
+philosophically	in a philosophic manner
+philosophize	to reason philosophically
+philosophizing	the exposition of a particular philosophy
 philosophy	a belief accepted as authoritative by some group or school
 philter	a drink credited with magical power; can make the one who takes it love the one who gave it
 philtre	a drink credited with magical power; can make the one who takes it love the one who gave it
@@ -41550,6 +43603,7 @@ phiz	the human face
 phlebitis	inflammation of a vein
 phlegm	apathy demonstrated by an absence of emotional reactions
 phlegmatic	showing little emotion
+phlegmatically	in a phlegmatic manner
 phlegmon	inflammation in the connective tissue
 phlegmy	characterized by phlegm
 phloem	tissue that conducts synthesized food substances to parts where needed; consists primarily of sieve tubes
@@ -41575,6 +43629,7 @@ phonemic	of or relating to phonemes of a particular language; also by phonemics
 phonemics	the study of the sound system of a given language and the analysis and classification of its phonemes
 phoner	the person initiating a telephone call
 phonetic	of or relating to speech sounds
+phonetically	by phonetics
 phonetician	a specialist in phonetics
 phonetics	the branch of acoustics concerned with speech processes including its production and perception …
 phonetise	to represent phonetically
@@ -41588,6 +43643,7 @@ phono	a South American butterfly having nearly transparent wings
 phonogram	any written symbol standing for a sound or syllable or morpheme or word
 phonograph	machine in which rotating records cause a stylus to vibrate and the vibrations are amplified …
 phonolite	clinkstone
+phonological	of or relating to phonology
 phonologist	a specialist in phonology
 phonology	the study of the sound system of a given language and the analysis and classification of its phonemes
 phonotype	a type or sign representing a sound
@@ -41604,6 +43660,8 @@ phosphide	a compound formed of phosphorus and some other element, as copper or i
 phosphine	a colorless gas with a strong fishy smell; used as a pesticide
 phosphite	a salt of phosphorous acid
 phosphor	a synthetic substance that is fluorescent or phosphorescent
+phosphorescence	a fluorescence that persists after the bombarding radiation has ceased
+phosphorescent	emitting light without appreciable heat as by slow oxidation of phosphorous
 phosphoric	containing or characteristic of phosphorus
 phosphorus	a multivalent nonmetallic element of the nitrogen family that occurs commonly in inorganic phosphate …
 phot	a unit of illumination equal to 1 lumen per square centimeter; 10,000 phots equal 1 lux
@@ -41614,20 +43672,28 @@ photo	a representation of a person or scene in the form of a print or transparen
 photocell	a transducer used to detect and measure light and other radiations
 photocopier	a copier that uses photographic methods of making copies
 photocopy	a photographic copy of written or printed or graphic work; also to reproduce by xerography
+photoelectric	of or pertaining to photoelectricity
 photogen	a light hydrocarbon oil resembling kerosene
 photogene	a photograph
 photogenic	looking attractive in photographs
 photogeny	the art of taking pictures by the action of light on a chemically prepared ground
 photogram	a photograph
 photograph	a representation of a person or scene in the form of a print or transparent slide or in digital format
+photographer	someone who takes photographs professionally
+photographic	relating to photography or obtained by using photography
 photography	the act of taking and printing photographs
+photojournalism	journalism that presents a story primarily through the use of pictures
+photojournalist	a journalist who presents a story primarily through the use of photographs
 photon	a quantum of electromagnetic radiation; an elementary particle that is its own antiparticle
 photoplay	a play for representation or exhibition by moving pictures
 photopsia	the condition of having the sensation of light without external cause
 photopsy	another form of PHOTOPSIA: the condition of having the sensation of light without external cause
+photosensitive	sensitive to visible light
 photostat	a photocopy made on a Photostat machine; also to make a copy by means of a Photostat device
+photosynthesis	synthesis of compounds with the aid of radiant energy
 phototaxy	the influence of light on the movements of low organisms
 phototype	a type or plate of the same nature as an engraved plate, produced from a photograph
+phototypesetter	a machine that sets type using photographs
 phototypy	the art or process of producing phototypes
 phrasal	of or relating to or functioning as a phrase
 phrase	an expression consisting of one or more words forming a grammatical constituent of a sentence
@@ -41680,7 +43746,11 @@ physicism	belief in the material or physical as opposed to the spiritual
 physicist	a scientist trained in physics
 physics	the science of matter and energy and their interactions
 physiognomy	the human face
+physiological	of or relating to the biological study of physiology
+physiologist	a biologist specializing in physiology
 physiology	the branch of the biological sciences dealing with the functioning of organisms
+physiotherapist	therapist who treats injury or dysfunction with exercises and other physical treatments of the disorder
+physiotherapy	therapy that uses physical agents: exercise and massage and other modalities
 physique	constitution of the human body
 phytogeny	the doctrine of the generation of plants
 phytoid	plant-like, esp
@@ -41807,6 +43877,7 @@ pig	a farm animal with a snout and a curly tail
 pigboat	a submersible warship usually armed with torpedoes
 pigeon	a gray city bird that coos
 pigeonhole	a specific category; also to place into a small compartment
+pigeonholing	a system for classifying things into groups
 pigeonry	a place for keeping pigeons
 pigfish	found around the Great Barrier Reef
 piggery	a farm where pigs are raised or kept
@@ -41822,6 +43893,7 @@ piglet	a young pig
 pigmean	like a pygmy; very small
 pigment	dry coloring material; also to acquire pigment; become colored or imbued
 pigmental	PIG'MENTARY
+pigmentation	the deposition of pigment in animals or plants or human beings
 pigmy	an unusually small individual
 pignerate	to pledge or pawn
 pignolia	edible seed of any of several nut pines especially some pinons of southwestern North America
@@ -42210,6 +44282,9 @@ plaid	a cloth having a crisscross design
 plaidmen	>plaidman
 plain	clearly revealed to the mind or the senses or judgment; also extensive tract of level open land
 plainant	one who complains; a plaintiff
+plainclothes	clothes worn by an officer when off duty or not in uniform
+plainclothesman	a detective who wears civilian clothes on duty
+plainclothesmen	>plainclothesman
 plainly	unmistakably
 plainness	the state of being unmixed with other material
 plainsman	an inhabitant of a plains region
@@ -42283,6 +44358,7 @@ plasmid	a small cellular inclusion consisting of a ring of DNA that is not in a 
 plasmin	an enzyme that dissolves the fibrin of blood clots
 plasmon	a flourlike food preparation made from skim milk
 plaster	a mixture of lime or gypsum with sand and water; hardens into a smooth solid
+plasterboard	wallboard with a gypsum plaster core bonded to layers of paper or fiberboard
 plastered	made smooth by applying a sticky or glossy substance
 plasterer	a worker skilled in applying plaster
 plastering	the application of plaster
@@ -42313,6 +44389,7 @@ platinoid	one of the metals with which platinum is always found associated
 platinous	containing or consisting of platinum
 platinum	a heavy precious metallic element; grey-white and resistant to corroding
 platitude	a trite or obvious remark
+platitudinous	dull and tiresome but with pretensions of significance or originality
 platonic	free from physical desire
 platonism	the philosophical opinions of Plato
 platoon	a military unit that is a subdivision of a company; usually has a headquarters and two or more squads
@@ -42323,6 +44400,7 @@ platypus	small densely furred aquatic monotreme of Australia and Tasmania having
 platysma	either of two broad muscles located on either side of the neck and innervated by the facial nerve
 plaudit	enthusiastic approval
 plaudits	enthusiastic approval
+plausibility	apparent validity
 plausible	apparently reasonable and credible, and therefore convincing
 plausibly	easy to believe on the basis of available evidence
 plausive	expressing or manifesting praise or approval
@@ -42369,6 +44447,7 @@ pleading	a statement in legal and logical form stating something on behalf of a 
 pleasance	a pleasant and secluded part of a garden; usually attached to a mansion
 pleasant	affording pleasure; being in harmony with your taste or likings
 pleasantly	in a cheerful manner
+pleasantness	the feeling caused by agreeable stimuli; one pole of a continuum of states of feeling
 pleasantry	an agreeable or amusing remark
 please	to give pleasure to or be pleasing to; also used in polite request
 pleased	experiencing or manifesting pleasure
@@ -42406,6 +44485,7 @@ plenarily	in a plenary manner
 plenarty	the state of a benefice when occupied
 plenary	full in all respects
 plenilune	the full moon
+plenipotentiary	a diplomat who is fully authorized to represent his or her government
 plenish	to furnish; to provide, as a house or farm, with necessary furniture, implements, stock, and so on
 plenist	one who believes all space to be filled with matter
 plenitude	a full supply
@@ -42582,6 +44662,7 @@ plyers	a gripping hand tool with two hinged arms and serrated jaws
 plywood	a laminate made of thin layers of wood
 pneuma	breath; spirit, soul
 pneumatic	of or relating to or using air
+pneumatically	in a pneumatic manner
 pneumonia	respiratory disease characterized by inflammation of the lung parenchyma with congestion caused …
 pneumonic	pertaining to or characterized by or affected by pneumonia
 po	a chamber pot
@@ -42671,6 +44752,7 @@ pointillism	a school of painters who used a technique of painting with tiny dots
 pointillist	a painter who uses the technique of pointillism; also of or relating to pointillism
 pointless	not having a point especially a sharp point
 pointlessly	in a pointless manner
+pointlessness	total lack of meaning or ideas
 pointmen	>pointman
 pointsman	a policeman stationed at an intersection to direct traffic
 pointsmen	>pointsman
@@ -42697,6 +44779,7 @@ polar	having a pair of equal and opposite charges
 polarise	to cause to vibrate in a definite pattern
 polariser	that which polarises or gives polarity to
 polarity	a relation between two opposite attributes or tendencies
+polarization	the phenomenon in which waves of light or other radiation are restricted in direction of vibration
 polarize	to cause to vibrate in a definite pattern
 polder	low-lying land that has been reclaimed and is protected by dikes
 pole	a long rod of wood or metal or plastic; also to propel with a pole
@@ -42722,7 +44805,9 @@ policemen	>policeman
 policewoman	a woman policeman
 policewomen	>policewoman
 policy	a plan of action adopted by an individual or social group
+policyholder	a person who holds an insurance policy; usually, the client in whose name an insurance policy is written
 polio	an acute viral disease marked by inflammation of nerve cells of the brain stem and spinal cord
+poliomyelitis	an acute viral disease marked by inflammation of nerve cells of the brain stem and spinal cord
 polish	to make shine; also the property of being smooth and shiny
 polished	perfected or made shiny and smooth
 polisher	a power tool used to buff surfaces
@@ -42790,6 +44875,7 @@ polybasic	capable of combining with more than two univalent bases
 polychete	chiefly marine annelids possessing both sexes and having paired appendages bearing bristles
 polyconic	pertaining to, or based upon, many cones
 polyester	any of numerous synthetic resins; they are light and strong and weather resistant
+polyethylene	a lightweight thermoplastic; used especially in packaging and insulation
 polygala	a genus of bitter herbs or shrubs having eight stamens and a two-celled ovary; milkwort
 polygamist	someone who is married to two or more people at the same time
 polygamous	having more than one mate at a time; used of relationships and individuals
@@ -42809,6 +44895,7 @@ polymath	a person of great and varied learning
 polymathy	knowledge of many arts and sciences
 polymer	a naturally occurring or synthetic compound consisting of large molecules made up of a linked series …
 polymeric	of or relating to or consisting of a polymer
+polymerization	a chemical process that combines several monomers to form a polymer or polymeric compound
 polymorph	an organism that can assume more than one adult form as in the castes of ants or termites
 polymorphic	relating to the crystallization of a compound in two or more different forms
 polymyxin	any of several toxic antibiotics obtained from a particular soil bacterium
@@ -42838,12 +44925,16 @@ polypus	a small vascular growth on the surface of a mucous membrane
 polysemy	the ambiguity of an individual word or phrase that can be used to express two or more different meanings
 polystyle	having many columns
 polystyrene	a polymer of styrene; a rigid transparent thermoplastic
+polysyllabic	having or characterized by words of more than three syllables
+polysyllable	a word of more than three syllables
 polytechnic	a technical school offering instruction in many industrial arts and applied sciences
 polytheism	belief in multiple Gods
 polytheist	one who believes in a plurality of gods
+polytheistic	worshipping or believing in more than one god
 polythene	a lightweight thermoplastic; used especially in packaging and insulation
 polytonal	using more than one key or tonality simultaneously
 polytype	a cast or fac-simile of an engraving, matter in type
+polyunsaturated	having many unsaturated bonds
 polyuria	renal disorder characterized by the production of large volumes of pale dilute urine
 polyzoa	marine or freshwater animals that form colonies of zooids
 polyzoan	sessile aquatic animal forming mossy colonies of small polyps each having a curved or circular ridge …
@@ -42966,6 +45057,7 @@ popsicle	ice cream or water ice on a small wooden stick
 populace	people in general considered as a whole
 popular	regarded with great favor, approval, or affection especially by the general public
 popularity	the quality of being widely admired or accepted or sought after
+popularization	an interpretation that easily understandable and acceptable
 popularize	to cater to popular taste to make popular and present to the general public
 popularly	among the people
 populate	to be an inhabitant of or reside in
@@ -43024,6 +45116,7 @@ portcullis	gate consisting of an iron or wooden grating that hangs in the entry 
 portend	to indicate, as with a sign or an omen
 portent	a sign of something about to happen
 portentous	of momentous or ominous significance
+portentously	in a portentous manner
 porter	a person employed to carry luggage and supplies; also to carry luggage or supplies
 porterage	the charge for carrying burdens by porters
 porterhouse	large steak from the thick end of the short loin containing a T-shaped bone and large piece of tenderloin
@@ -43081,6 +45174,8 @@ possess	to have as an attribute, knowledge, or skill
 possessed	influenced or controlled by a powerful force such as a strong emotion
 possession	the act of having and controlling property
 possessive	serving to express or indicate possession; also the case expressing ownership
+possessively	in a possessive manner
+possessiveness	excessive desire to possess or dominate
 possessor	a person who owns something
 posset	sweet spiced hot milk curdled with ale or beer
 possibility	a future prospect or potential
@@ -43099,17 +45194,20 @@ postcava	receives blood from lower limbs and abdominal organs and empties into t
 postcode	a code of letters and digits added to a postal address to aid in the sorting of mail
 postdate	to be later in time
 postdoc	a grant that funds postdoctoral study or research
+postdoctoral	a grant that funds postdoctoral study or research; also of or relating to study or research that is done after work for the doctoral degree has been completed
 posted	publicly displayed
 poster	someone who pastes up bills or placards on walls or billboards
 posterior	located at or near or behind a part or near the end of a structure; also the fleshy part of the human body that you sit on
 posterity	all of the offspring of a given progenitor
 postern	a small gate in the rear of a fort or castle
 postfix	an affix that is added at the end of the word
+postgraduate	a student who continues studies after graduation; also of or relating to studies beyond a bachelor's degree
 posthaste	haste in travelling like that of a post
 posthole	a hole dug in the ground to hold a fence post
 posthorse	a horse kept for posting
 posthouse	an inn for exchanging post horses and accommodating riders
 posthumous	occurring or coming into existence after a person's death
+posthumously	after death
 postiche	a covering or bunch of human or artificial hair used for disguise or adornment
 posticous	posterior
 postil	a note in the margin of the Bible, so called because written after the text or other words
@@ -43121,13 +45219,16 @@ postman	a man who delivers the mail
 postmark	a cancellation mark stamped on mail by postal officials; indicates the post office and date of mailing
 postmaster	the person in charge of a post office
 postmen	>postman
+postmistress	a woman postmaster
 postmodern	of or relating to postmodernism
 postmortem	discussion of an event after it has occurred; also occurring or done after death
 postnatal	occurring immediately after birth
+postoperative	happening or done after a surgical operation
 postoral	situated behind, or posterior to, the mouth
 postpaid	used especially of mail; paid in advance
 postpartum	occurring immediately after birth
 postpone	to hold back to a later time
+postponement	time during which some action is awaited
 postponer	someone who postpones work
 postpose	to place after another constituent in the sentence
 postrider	one who rides over a post road to carry the mails
@@ -43166,6 +45267,7 @@ potency	the power or right to give orders or make decisions
 potent	having great influence
 potentate	a ruler who is unconstrained by law
 potential	the inherent capacity for coming into being; also existing in possibility
+potentiality	the inherent capacity for coming into being
 potentially	with a possibility of becoming actual
 potentize	to render the latent power of available
 potently	in a manner having a powerful influence
@@ -43260,6 +45362,7 @@ powerfully	in a powerful manner
 powerhouse	a highly energetic and indefatigable person
 powerless	lacking power
 powerlessly	in a powerless manner
+powerlessness	the quality of lacking strength or power; being weak and feeble
 powsowdy	any mixture of heterogeneous kinds of food
 powter	a pigeon, the pouter
 powwow	a quick private conference; also to hold a powwow, talk, conference or meeting
@@ -43271,15 +45374,18 @@ poz	positive, in old slang
 pozzolana	volcanic ashes from Pozzuoli, in Italy
 praam	a flat-bottomed boat or lighter
 practic	skilful, hence treacherous, deceitful
+practicability	the quality of being usable
 practicable	usable for a specific purpose
 practicably	in a practicable manner; so as to be feasible
 practical	concerned with actual use or practice
+practicality	concerned with actual use rather than theoretical possibilities
 practically	almost; nearly
 practice	a customary way of operation or behavior; also to carry out or practice; as of jobs and professions
 practiced	having or showing knowledge and skill and aptitude
 practick	skilful, hence treacherous, deceitful
 practise	to engage in a rehearsal
 practised	skillful after much practice
+practitioner	someone who practices a learned profession
 practive	directly tending towards action
 prad	a horse in thieves' cant
 praecava	the superior vena cava
@@ -43289,12 +45395,14 @@ praedial	another form of PREDIAL: consisting of land or farms; connected with la
 praenomen	the first name of a citizen of ancient Rome
 praetor	an annually elected magistrate of the ancient Roman Republic
 pragmatic	concerned with practical matters; also an imperial decree that becomes part of the fundamental law of the land
+pragmatically	in a realistic manner
 pragmatics	the study of language use
 pragmatism	the doctrine that practical consequences are the criteria of knowledge and meaning and value
 pragmatist	an adherent of philosophical pragmatism
 prairie	a treeless grassy plain
 praise	to express approval of; also an expression of approval and commendation
 praiseful	full of or giving praise
+praiseworthy	worthy of high praise
 praising	full of or giving praise
 praline	cookie-sized candy made of brown sugar and butter and pecans
 pram	a small vehicle with four wheels in which a baby or child is pushed around
@@ -43334,15 +45442,18 @@ preadamic	prior to Adam
 preamble	a preliminary introduction to a statute or constitution; also to make a preliminary introduction, usually to a formal document
 prearm	to forearm
 prearrange	to arrange beforehand
+prearrangement	something arranged in advance
 prease	to press; to crowd
 preaxial	situated in front of any transverse axis in the body of an animal; anterior; cephalic; esp., in front
 prebend	the stipend assigned by a cathedral to a canon
 prebendal	relating to a prebend
 precarious	affording no ease or reassurance
+precariously	in a precarious manner
 precast	of structural members especially of concrete
 precative	expressing entreaty or supplication
 precatory	expressing entreaty or supplication
 precaution	a precautionary measure warding off impending danger or damage or injury etc
+precautionary	taken in advance to protect against possible danger or failure
 precava	receives blood from the head and arms and chest and empties into the right atrium of the heart
 precede	to be earlier in time; go back further
 precedence	status established in order of importance or urgency
@@ -43358,10 +45469,15 @@ precinct	a district of a city or town marked out for administrative purposes
 preciosity	the quality of being fastidious or excessively refined
 precious	characterized by feeling or showing fond affection for; also extremely
 preciously	extremely
+preciousness	the quality possessed by something with a great price or value
 precipice	a very steep cliff
 precipitant	an agent that causes a precipitate to form; also done with very great haste and without due deliberation
 precipitate	to bring about abruptly; also a precipitated solid substance in suspension or after settling or filtering
+precipitately	at breakneck speed
+precipitating	bringing on suddenly or abruptly
+precipitation	the quantity of water falling to earth at a specific place within a specified period of time
 precipitous	done with very great haste and without due deliberation
+precipitously	very suddenly and to a great degree
 precis	a sketchy summary of the main points of an argument or theory; also to make a summary
 precise	sharply exact or accurate or delimited
 precisely	indicating exactness or preciseness
@@ -43373,8 +45489,15 @@ preclude	to keep from happening or arising; make impossible
 preclusion	the act of preventing something by anticipating and disposing of it effectively
 precocial	covered with down and having eyes open; capable of leaving the nest within a few days
 precocious	characterized by or characteristic of exceptionally early development or maturity
+precociously	in a precocious manner
+precociousness	intelligence achieved far ahead of normal developmental schedules
 precocity	intelligence achieved far ahead of normal developmental schedules
+precognition	knowledge of an event before it occurs
 preconceive	to conceive beforehand
+preconceived	formed beforehand; especially without evidence or through prejudice
+preconception	an opinion formed beforehand without adequate evidence
+precondition	to put into the required condition beforehand; also an assumption on which rests the validity or effect of something else
+preconditioned	having already been put into a suitable condition
 preconise	to call upon or summon publicly; to confirm officially, of the pope
 preconize	to approve by preconization
 precook	to cook beforehand so that the actual preparation won't take long
@@ -43392,8 +45515,11 @@ predecessor	one who precedes you in time
 predefine	to define beforehand
 predella	the gradino, the step or ledge sometimes seen at the back of an altar, also the frieze along the bottom …
 predesign	to design beforehand
+predestination	previous determination as if by destiny or fate
 predestine	to decree or determine beforehand
 predestined	established or prearranged unalterably
+predetermine	to determine beforehand
+predetermined	set in advance
 predevote	foreordained
 predial	consisting of land or farms; connected with land; growing from land
 predicament	a situation from which extrication is difficult especially an unpleasant or trying one
@@ -43402,6 +45528,7 @@ predicate	what is predicated of the subject of a proposition; also to make the p
 predication	a declaration of something self-evident; something that can be assumed as the basis for argument
 predicative	of adjectives; relating to or occurring within the predicate of a sentence
 predict	to make a prediction about; tell in advance
+predictability	the quality of being predictable
 predictable	capable of being foretold
 predictably	in a predictable manner or to a predictable degree
 prediction	the act of predicting
@@ -43409,9 +45536,13 @@ predictive	of or relating to prediction; having value for making predictions
 predictor	someone who makes predictions of the future
 predigest	to digest beforehand
 predilect	to prefer
+predilection	a predisposition in favor of something
 predispose	to make susceptible
 predisposed	made susceptible
+predisposition	susceptibility to a pathogen
+predominance	the state of being predominant over others
 predominant	most frequent or common
+predominantly	much greater in number or influence
 predominate	to be larger in number, quantity, power, status or importance; also having superior power and influence
 predoom	to doom in anticipation or beforehand
 predy	cleared for action
@@ -43420,6 +45551,7 @@ preelect	to elect or choose beforehand
 preemie	an infant that is born prior to 37 weeks of gestation
 preeminence	high status importance owing to marked superiority
 preeminent	greatest in importance or degree or significance or achievement
+preeminently	to a preeminent degree; with superiority or distinction above others; in a preeminent manner
 preempt	to acquire for oneself before others can do so; also a high bid that is intended to prevent the opposing players from bidding
 preemption	the judicial principle asserting the supremacy of federal over state legislation on the same subject
 preemptive	designed or having the power to deter or prevent an anticipated situation or occurrence
@@ -43430,6 +45562,8 @@ prees	press; throng
 preexist	to exist beforehand or prior to a certain point in time
 preexisting	existing previously or before something
 prefab	a prefabricated structure; also manufactured in standard sizes to be shipped and assembled elsewhere
+prefabricate	to manufacture sections of
+prefabrication	the manufacture of sections of a building at the factory so they can be easily and rapidly assembled …
 preface	a short introductory essay preceding the text of a book; also to furnish with a preface or introduction
 prefaded	having been given a faded appearance by artificial means
 prefatory	serving as an introduction or preface
@@ -43439,6 +45573,8 @@ prefer	to like better; value more highly
 preferable	more desirable than another
 preferably	more readily or willingly
 preference	a strong liking
+preferential	manifesting partiality
+preferentially	in a preferential manner
 preferment	the act of preferring
 preferred	more desirable than another
 prefigure	to imagine or consider beforehand
@@ -43488,7 +45624,10 @@ premarital	relating to events before a marriage
 premature	born after a gestation period of less than the normal time
 prematurely	before the end of the normal period of gestation
 premeditate	to consider, ponder, or plan beforehand
+premeditated	characterized by deliberate purpose and some degree of planning
+premeditation	planning or plotting in advance of acting
 premen	>preman
+premenstrual	of or relating to or occurring during the period just before menstruation
 premie	an infant that is born prior to 37 weeks of gestation
 premier	the person who holds the position of head of the government in the United Kingdom
 premiere	the first public performance of a play or movie; also to be performed for the first time
@@ -43509,6 +45648,7 @@ prenatal	occurring or existing before birth
 prenotion	preconception
 prentice	works for an expert to learn a trade
 preobtain	to obtain beforehand
+preoccupation	an idea that preoccupies the mind and holds the attention
 preoccupied	deeply absorbed in thought
 preoccupy	to engage or engross the interest or attention of beforehand or occupy urgently or obsessively
 preocular	placed just in front of the eyes, as the antenn of certain insects
@@ -43524,12 +45664,21 @@ preparation	the activity of putting or setting in order in advance of some act o
 preparatory	preceding and preparing for something
 prepare	to make ready or suitable or equip in advance for a particular purpose or for some use, event, etc
 prepared	made ready or fit or suitable beforehand
+preparedness	the state of having been made ready or prepared for use or action
 prepay	to pay for something before receiving it
 prepayment	payment in advance
 prepense	premeditated; intentional, chiefly in the phrase 'malice prepense'=malice aforethought or intentional …
+preponderance	superiority in power or influence
+preponderant	having superior power and influence
+preponderate	to weigh more heavily
+preponderating	having superior power and influence
 prepose	to place before another constituent in the sentence
 preposition	a function word that combines with a noun or pronoun or noun phrase to form a prepositional phrase …
+prepositional	of or relating to or formed with a preposition
 prepossess	to possess beforehand
+prepossessing	creating a favorable impression
+preposterous	so unreasonable as to invite derision
+preposterously	so as to arouse or deserve laughter
 prepostor	another form of PREPOSITOR: a school-monitor
 prepotent	powerful in a very high degree; excelling others in influence or authority
 prepper	a person who gets ready for disasters
@@ -43556,15 +45705,21 @@ prescious	foreknowing; having foreknowledge
 prescribe	to issue commands or orders for
 prescribed	set down as a rule or guide
 prescript	prescribed guide for conduct or action
+prescription	directions prescribed beforehand; the action of prescribing authoritative rules or directions
+prescriptive	pertaining to giving directives or rules
 prescutum	the first of the four pieces composing the dorsal part, or tergum, of a thoracic segment of an insect
 preseason	a period prior to the beginning of the regular season which is devoted to training and preparation
 preselect	to select beforehand
 presence	the state of being present; current existence
 present	temporal sense; intermediate between past and future; now existing or happening or in consideration
 presentable	fit to be seen
+presentation	the activity of formally presenting something
 presentee	one who is presented to a benefice
 presenter	someone who presents a message of some sort
+presentiment	a feeling of evil to come
 presently	in the near future
+preservation	the activity of protecting something from loss or danger
+preservative	a chemical compound that is added to protect against decay or decomposition
 preserve	to keep or maintain in unaltered condition; cause to remain or last
 preserved	prevented from decaying or spoiling and prepared for future use
 preserver	a skilled worker who is employed to restore or refinish buildings or antique furniture
@@ -43577,6 +45732,7 @@ preshrunk	>preshrink
 preside	to act as president
 presidency	the tenure of a president
 president	an executive officer of a firm or corporation
+presidential	relating to a president or presidency
 presidial	pertaining to a garrison
 presidio	a fortress established in the southwestern United States by the Spanish in order to protect …
 presidium	a permanent executive committee in socialist countries that has all the powers of some larger …
@@ -43603,7 +45759,10 @@ presumably	by reasonable assumption
 presume	to take to be the case or to be true; accept without verification or proof
 presumption	an assumption that is taken for granted
 presumptive	having a reasonable basis for belief or acceptance
+presumptuous	excessively forward
+presumptuously	in a presumptuous manner
 presuppose	to take for granted or as a given; suppose beforehand
+presupposition	the act of presupposing; a supposition made prior to having knowledge
 preteen	a preadolescent boy or girl; also of or relating to or designed for children between the ages of 9 and 12
 pretence	a false or unsupportable quality
 pretend	to make believe with the intent to deceive; also the enactment of a pretense
@@ -43613,10 +45772,13 @@ pretending	the act of giving a false appearance
 pretense	the act of giving a false appearance
 pretension	a false or unsupportable quality
 pretentious	making claim to or creating an appearance of importance or distinction
+pretentiously	in a pretentious manner
+pretentiousness	lack of elegance as a consequence of being pompous and puffed up with vanity
 preterist	a theologian who believes that the Scripture prophecies of the Apocalypse have already been fulfilled
 preterit	a term formerly used to refer to the simple past tense
 preterite	a term formerly used to refer to the simple past tense
 pretermit	to disregard intentionally or let pass
+preternatural	surpassing the ordinary or normal
 pretext	something serving to conceal plans
 pretor	an annually elected magistrate of the ancient Roman Republic
 pretorial	of or relating to a Roman praetor
@@ -43634,10 +45796,13 @@ prevailing	most frequent or common
 prevalence	the quality of prevailing generally; being widespread
 prevalent	most frequent or common
 prevaricate	to be deliberately ambiguous or unclear in order to mislead or withhold information
+prevarication	a statement that deviates from or perverts the truth
+prevaricator	a person who has lied or who lies repeatedly
 preve	to prove
 prevene	to precede
 prevent	to keep from happening or arising; make impossible
 preventable	capable of being prevented
+preventative	remedy that prevents or slows the course of an illness or disease; also tending to prevent or hinder
 prevention	the act of preventing
 preventive	preventing or contributing to the prevention of disease; also remedy that prevents or slows the course of an illness or disease
 preview	to watch before it is released to the general public; also a screening for a select audience in advance of release for the general public
@@ -43713,6 +45878,7 @@ primitively	with reference to the origin or beginning
 primly	in a prissy manner
 primness	excessive or affected modesty
 primo	the principal part of a duet; also the best of its kind
+primogeniture	right of inheritance belongs exclusively to the eldest son
 primordial	having existed from the beginning; in an earliest or original stage or state
 primp	to dress or groom with elaborate care
 primping	careful or finicky grooming
@@ -43729,6 +45895,7 @@ princely	ostentatiously rich and superior in quality
 princess	a female member of a royal family other than the queen
 princesse	a term applied to a lady's long, close-fitting dress made with waist and skirt in one
 principal	most important element; also the original amount of a debt on which interest is calculated
+principality	territory ruled by a prince
 principally	for the most part
 principia	first principles; elements
 principle	a basic generalization that is accepted as true and that can be used as a basis for reasoning or conduct
@@ -43775,6 +45942,7 @@ privates	external sex organ
 privation	a state of extreme poverty
 privatise	to change from governmental to private control or ownership
 privative	causing privation; consisting in the absence of something
+privatization	changing something from state to private ownership or control
 privatize	to change from governmental to private control or ownership
 privet	any of various Old World shrubs having smooth entire leaves and terminal panicles of small white flowers …
 privilege	a special advantage or immunity or benefit not enjoyed by all; also to bestow a privilege upon
@@ -43785,17 +45953,20 @@ privy	a room or building equipped with one or more toilets; also hidden from gen
 prizable	-EABLE, valuable
 prize	something given for victory or superiority in a contest or competition or for winning a lottery
 prizefight	a boxing match between professional boxers for a cash prize; also to box for a prize or money
+prizefighter	a professional boxer
 prizeman	the winner of a prize
 prizemen	>prizeman
 pro	a person who does something for a living; also in favor of
 proa	a small and swift Malay sailing-vessel, with both ends equally sharp
 proactive	descriptive of any event or stimulus or process that has an effect on events or stimuli or processes …
+probabilistic	of or relating to the Roman Catholic philosophy of probabilism
 probability	a measure of how likely it is that some event will occur
 probable	likely but not certain to be or become true or real; also an applicant likely to be chosen
 probably	with considerable certainty; without much doubt
 probang	an instrument for pushing obstructions down the oesophagus of a choking animal
 probate	a judicial certificate saying that a will is genuine and conferring on the executors the power …
 probation	a trial period during which your character and abilities are tested to see whether you are suitable …
+probationary	under terms not final or fully worked out or agreed upon
 probationer	a nurse in training who is undergoing a trial period
 probative	tending to prove a particular proposition or to persuade you of the truth of an allegation
 probatory	tending to prove a particular proposition or to persuade you of the truth of an allegation
@@ -43805,6 +45976,8 @@ probiotic	a beneficial bacterium found in the intestinal tract of healthy mammal
 probity	complete and confirmed integrity; having strong moral principles
 problem	a state of difficulty that needs to be resolved
 problematic	open to doubt or debate
+problematical	open to doubt or debate
+problematically	in such a way as to pose a problem
 proboscis	the human nose
 procacity	petulance
 procaine	a white crystalline powder administered near nerves as a local anesthetic in dentistry and medicine
@@ -43819,15 +45992,20 @@ process	a particular course of action intended to achieve a result; also to subj
 processed	subjected to a special process or treatment
 processing	preparing or putting through a prescribed procedure
 procession	the origination of the Holy Spirit at Pentecost
+processional	religious music used in a procession; also intended for use in a procession
 processor	a business engaged in processing agricultural products and preparing them for market
 prochein	next, nearest., PROCHEIN AMI, AMY, next friend, one who undertakes to assist a minor in prosecuting …
 procinct	complete preparation
 proclaim	to declare formally; declare someone to be something; of titles
 proclaimed	declared publicly; made widely known
+proclamation	a formal public statement
 proclitic	dependent in accent upon the following word
 proclive	inclining to a thing; having a natural tendency; prone
 proclivity	a natural inclination
 proconsul	an official in a modern colony who has considerable administrative power
+procrastinate	to postpone doing what one should be doing
+procrastination	the act of procrastinating; putting off or delaying or defering an action to a later time
+procrastinator	someone who postpones work
 procreant	one who, or that which, procreates or generates
 procreate	to have offspring or produce more individuals of a given animal or plant
 procreation	the act of procreating; generation; production
@@ -43848,6 +46026,7 @@ prodding	a verbalization that encourages you to attempt something
 prodigal	a recklessly extravagant consumer; also recklessly wasteful
 prodigality	the trait of spending extravagantly
 prodigious	so great in size or force or extent as to elicit awe
+prodigiously	to a prodigious degree
 prodigy	an unusually gifted or intelligent person; someone whose talents excite wonder and admiration
 proditor	a traitor
 proditory	treacherous
@@ -43860,6 +46039,9 @@ producer	someone who manufactures something
 product	commodities offered for sale
 production	the act or process of producing something
 productive	producing or capable of producing
+productively	in a productive way
+productiveness	the quality of being productive or having the power to produce
+productivity	the quality of being productive or having the power to produce
 proem	an introduction; a prelude; a preface
 proembryo	a cellular structure produced from the spore of some plants, from which the embryo arises
 proemial	introductory; prefatory; preliminary
@@ -43875,14 +46057,21 @@ profess	to practice as a profession, teach, or claim to be knowledgeable about
 professed	professing to be qualified
 professing	an open avowal of some belief or opinion
 profession	the body of people in a learned occupation
+professional	engaged in a profession or engaging in as a profession or means of livelihood
+professionalism	the expertness characteristic of a professional person
+professionally	in a professional manner
 professor	someone who is a member of the faculty at a college or university
+professorial	relating to or characteristic of professors
+professorship	the position of professor
 proffer	to present for acceptance or rejection; also a proposal offered for acceptance or rejection
 proficiency	the quality of having great facility and competence
 proficient	having or showing knowledge and skill and aptitude
+proficiently	in a proficient manner
 profile	an analysis representing the extent to which something exhibits various characteristics
 profiling	recording a person's behavior and analyzing psychological characteristics in order to predict or assess …
 profilist	one who takes or makes profiles
 profit	the excess of revenues over outlays in a given period of time; also to derive a benefit from
+profitability	the quality of affording gain or benefit or profit
 profitable	yielding material gain or profit
 profitably	in a productive way
 profiteer	someone who makes excessive profit; also to make an unreasonable profit, as on the sale of difficult to obtain goods
@@ -43901,10 +46090,14 @@ prog	to thrust
 progenitor	an ancestor in the direct line
 progeny	the immediate descendants of a person
 progeria	a rare abnormality marked by premature aging in a child
+progesterone	a steroid hormone produced in the ovary; prepares and maintains the uterus for pregnancy
 progestin	any of a group of steroid hormones that have the effect of progesterone
 prognoses	>prognosis
 prognosis	a prediction about how something will develop
 prognostic	a sign of something about to happen; also of or relating to prediction; having value for making predictions
+prognosticate	to make a prediction about; tell in advance
+prognostication	a sign of something about to happen
+prognosticator	someone who makes predictions of the future
 program	a series of steps to be carried out or goals to be accomplished
 programme	an announcement of the events that will occur as part of a theatrical or sporting event
 programmer	a person who designs and writes and tests computer programs
@@ -43912,10 +46105,13 @@ programming	setting an order and time for planned events
 progress	gradual improvement or growth or development; also to develop in a positive way
 progression	a series with a definite pattern of advance
 progressive	favoring or promoting progress; also a tense of verbs used in describing action that is on-going
+progressively	advancing in amount or intensity
 prohibit	to command against
 prohibited	excluded from use or mention
 prohibition	a law forbidding the sale of alcoholic beverages
+prohibitionist	a reformer who opposes the use of intoxicating beverages
 prohibitive	tending to discourage
+prohibitively	to a prohibitive degree
 prohibitory	tending to discourage
 proin	another form of PRUNE: dried plum; also to cultivate, tend, and cut back the growth of
 project	any piece of work that is undertaken or attempted; also to communicate vividly
@@ -43923,6 +46119,7 @@ projected	extending out above or beyond a surface or boundary
 projectile	a weapon that is forcibly thrown or projected at a targets but is not self-propelled
 projecting	extending out above or beyond a surface or boundary
 projection	a prediction made by extrapolating from past observations
+projectionist	the person who operates the projector in a movie house
 projector	an optical device for projecting a beam of light
 projet	a plan proposed; a draft of a proposed measure; a project
 proke	to poke; to thrust
@@ -43941,6 +46138,7 @@ proletariat	a social class comprising those who do manual labor or work for wage
 proletary	a citizen of the lowest class, who served the state, not with property, but only by having children
 prolicide	infanticide
 proliferate	to grow rapidly
+proliferation	growth by the rapid multiplication of parts
 prolific	intellectually productive
 proline	an amino acid that is found in many proteins
 prolix	tediously prolonged or tending to speak or write at great length
@@ -43953,6 +46151,7 @@ prologise	to write or speak a prologue
 prologize	to write or speak a prologue
 prologue	an introduction to a play
 prolong	to lengthen in time; cause to be or last longer
+prolongation	the act of prolonging something
 prolonge	a rope fitted with a hook and used for towing a gun carriage
 prolonged	relatively long in duration; tediously protracted
 prolusion	a short introductory essay preceding the text of a book
@@ -43965,6 +46164,7 @@ prominent	having a quality that thrusts itself into attention
 prominently	in a prominent way
 promiscuity	promiscuousness; confusion
 promiscuous	not selective of a single class or person
+promiscuously	in an indiscriminate manner
 promise	to make a promise or commitment; also a verbal commitment by one person to another agreeing to do something in the future
 promisee	a person to whom a promise is made
 promiser	a person who makes a promise
@@ -43987,6 +46187,7 @@ promptness	the characteristic of doing things without delay
 prompture	suggestion; incitement; prompting
 promulgate	to state or announce
 promulgated	formally made public
+promulgation	a public statement containing information about an event that has happened or is going to happen
 promulge	to promulgate; to publish or teach
 promuscis	a proboscis, esp
 pronaos	the open porch in front of a temple
@@ -44004,8 +46205,11 @@ pronk	to jump straight up
 pronotum	the tergal portion of the prothorax in the Insecta
 pronoun	a function word that is used in place of a noun or noun phrase
 pronounce	to speak, pronounce, or utter in a certain way
+pronounceable	capable of being uttered or pronounced
 pronounced	strongly marked; easily noticeable
+pronouncement	an authoritative declaration
 pronto	in a punctual manner
+pronunciation	the manner in which someone utters a word
 proof	any factual evidence that helps to establish the truth of something; also to make or take a proof of, such as a photographic negative, an etching, or typeset
 proofed	treated so as to become resistant
 proofless	wanting proof or evidence
@@ -44014,6 +46218,8 @@ proofreader	someone who reads proof in order to find errors and mark corrections
 prootic	a bone developed in some vertebrata in front of the ear, also adj
 prop	a support placed beneath or against something to keep it from shaking or falling
 propaganda	information that is spread for the purpose of promoting some cause
+propagandist	a person who disseminates messages calculated to assist some cause or some government
+propagandize	to subject to propaganda
 propagate	to transmit from one generation to the next
 propagation	the spreading of something into new regions
 propale	to disclose
@@ -44040,12 +46246,16 @@ prophesy	to predict or reveal through, or as if through, divine inspiration
 prophet	an authoritative person who divines the future
 prophetess	a woman prophet
 prophetic	foretelling events as if by supernatural intervention
+prophetically	in a prophetic manner
+prophylactic	remedy that prevents or slows the course of an illness or disease; also capable of preventing conception or impregnation
 prophylaxis	the prevention of disease
 prophyll	a plant structure resembling a leaf
 propine	to pledge in drinking; to present, guarantee
 propinquity	the property of being close together
 propionic	pertaining to, derived from
 propitiate	to make peace with
+propitiation	the act of placating and overcoming distrust and animosity
+propitiatory	having power to atone for or offered by way of expiation or propitiation
 propitious	presenting favorable circumstances; likely to result in or show signs of success
 propjet	an airplane with an external propeller that is driven by a turbojet engine
 propman	member of the stage crew in charge of properties
@@ -44054,14 +46264,22 @@ propolis	a red, resinous, odorous substance like wax collected by bees and used 
 propone	to propose; to bring forward
 proponent	a person who pleads for a cause or propounds an idea
 proportion	the quotient obtained when the magnitude of a part is divided by the magnitude of the whole
+proportional	properly related in size or degree or other measurable characteristics; usually followed by 'to'
+proportionality	a ratio of two quantities that is constant
+proportionally	to a proportionate degree
+proportionate	being in due proportion
+proportionately	to a proportionate degree
 proposal	something proposed
 propose	to make a proposal, declare a plan for something
 proposer	someone who advances a suggestion or proposal
 proposition	a statement that affirms or denies something and is either true or false
+propositional	pertaining to, or of the nature of, a proposition; considered as a proposition
 propound	to put forward, as of an idea
 propretor	a magistrate who, having been pretor at home, was appointed to the government of a province
 proprietary	an unincorporated business owned by a single person who is responsible for its liabilities and entitled …
 proprietor	someone who owns a business
+proprietorship	an unincorporated business owned by a single person who is responsible for its liabilities and entitled …
+proprietress	a woman proprietor
 propriety	correct or appropriate behavior
 proprium	selfhood
 props	proper respect
@@ -44085,6 +46303,7 @@ proscenium	the part of a modern theater stage between the curtain and the orches
 proscribe	to command against
 proscribed	excluded from use or mention
 proscript	a proscription; a prohibition; an interdict
+proscription	a decree that prohibits something
 prose	ordinary writing as distinguished from verse
 prosect	to dissect beforehand
 prosector	one who makes dissections for anatomical illustration; usually, the assistant of a professional anatomist
@@ -44113,6 +46332,7 @@ prosper	to make steady progress; be at the high point in one's career or reach a
 prospering	very lively and profitable
 prosperity	an economic state of growth with rising profits and full employment
 prosperous	in fortunate circumstances financially; moderately rich
+prosperously	in the manner of prosperous people
 prostate	relating to the prostate gland
 prostatic	relating to the prostate gland
 prosthesis	corrective consisting of a replacement for a part of the body
@@ -44133,7 +46353,10 @@ protected	kept safe or defended from danger or injury or loss
 protecting	shielding against harm or discomfort
 protection	the activity of protecting someone or something
 protective	intended or adapted to afford protection of some kind
+protectively	in a protective manner
+protectiveness	a feeling of protective affection
 protector	a person who cares for persons or property
+protectorate	a state or territory partly controlled by a stronger state but autonomous in internal affairs
 protege	a person who receives support and protection from an influential patron who furthers the protege's career
 protegee	a woman protege
 proteid	a body containing protein
@@ -44144,6 +46367,7 @@ proteome	the full complement of proteins produced by a particular genome
 proteose	one of a class of soluble products formed in the digestion of proteids with gastric and pancreatic juice
 protest	to utter words of protest; also a formal and solemn declaration of objection
 protestant	protesting
+protestation	a formal and solemn declaration of objection
 protester	a person who dissents from some established policy
 proteus	a sea god in the service of Neptune who assumed different shapes at will
 prothesis	in the Greek Church the preliminary oblation of the eucharistic elements before the liturgy
@@ -44171,6 +46395,7 @@ protractor	drafting instrument used to draw or measure angles
 protrude	to extend out or project in space
 protruding	extending out above or beyond a surface or boundary
 protrusion	something that bulges out or is protuberant or projects from its surroundings
+protuberance	something that bulges out or is protuberant or projects from its surroundings
 protuberant	curving outward
 protyle	the hypothetical homogeneous cosmic material of the original universe, supposed to have been …
 proud	feeling self-respect or pleasure in something by which you measure your self-worth
@@ -44192,23 +46417,29 @@ provend	another form of PROVAND: provender; provision, also PROV'END
 provender	food for domestic livestock
 proverb	a condensed but memorable saying embodying some important fact of experience that is taken as true …
 proverbial	of or relating to or resembling or expressed in a proverb
+proverbially	in the manner of something that has become a byword
 provide	to give something useful or necessary to
 providence	the guardianship and control exercised by a deity
 provident	providing carefully for the future
+providential	peculiarly fortunate or appropriate; as if by divine intervention
+providentially	in a fortunately providential manner
 providently	in a provident manner
 provider	someone whose business is to supply a particular service or commodity
 province	the territory occupied by one of the constituent administrative districts of a nation
 provincial	of or associated with a province; also an official in charge of an ecclesiastical province acting under the superior general of a religious …
+provincialism	a lack of sophistication
 provine	to propagate a vine by layering, to form a plant for the next season at a distance from the original …
 provirus	cDNA copy of the RNA genome of a retrovirus
 provision	a stipulated condition; also to supply with provisions
 provisional	under terms not final or fully worked out or agreed upon
+provisionally	temporarily and conditionally
 provisions	a stock or supply of foods
 proviso	a stipulated condition
 provisor	one who provides; a purveyor
 provisory	subject to a proviso
 provocation	unfriendly behavior that causes anger or resentment
 provocative	serving or tending to provoke, excite, or stimulate; stimulating discussion or exciting controversy
+provocatively	in a provocative manner
 provoke	to call forth
 provoked	incited, especially deliberately, to anger
 provoker	someone who deliberately foments trouble
@@ -44287,16 +46518,29 @@ psych	to get someone, or yourself, worked up
 psyche	that which is responsible for one's thoughts, feelings, and conscious brain functions
 psychedelic	producing distorted sensory perceptions and feelings or altered states of awareness or sometimes states …
 psychiatric	relating to or used in or engaged in the practice of psychiatry
+psychiatrist	a physician who specializes in psychiatry
 psychiatry	the branch of medicine dealing with the diagnosis and treatment of mental disorders
 psychic	a person apparently sensitive to things beyond the natural range of perception
 psychical	affecting or influenced by the human mind
 psychically	from a psychic point of view
 psychism	the doctrine that there is a universal soul animating all living beings
 psycho	a person afflicted with psychosis
+psychoanalysis	a set of techniques for exploring underlying motives and a method of treating various mental disorders
+psychoanalyst	a licensed practitioner of psychoanalysis
+psychoanalyze	to subject to psychoanalytic treatment
+psychobabble	using language loaded with psychological terminology
 psychogenic	of or relating to the psychological cause of a disorder
+psychokinesis	the power to move something by thinking about it without the application of physical force
+psychological	mental or emotional as opposed to physical in nature
+psychologically	with regard to psychology
+psychologist	a scientist trained in psychology
 psychology	the science of mental life
 psychopath	someone with a sociopathic personality; a person with an antisocial personality disorder
+psychopathic	suffering from an undiagnosed mental disorder
 psychosis	any severe mental disorder in which contact with reality is lost or highly distorted
+psychosomatic	used of illness or symptoms resulting from neurosis
+psychotherapist	a therapist who deals with mental and emotional disorders
+psychotherapy	the branch of psychiatry concerned with psychological methods
 psychotic	characteristic of or suffering from psychosis; also a person afflicted with psychosis
 psylla	small active cicada-like insect with hind legs adapted for leaping; feeds on plant juices
 psyllid	small active cicada-like insect with hind legs adapted for leaping; feeds on plant juices
@@ -44401,6 +46645,7 @@ pugilism	fighting with the fists
 pugilist	someone who fights with his fists for sport
 pugilistic	of or relating to pugilism or pugilists
 pugnacious	tough and callous by virtue of experience
+pugnaciously	in a pugnacious manner
 pugnacity	a natural disposition to be hostile
 pugree	a light scarf worn round the hat to keep off the sun
 puh	a sound of disgust
@@ -44463,6 +46708,7 @@ pulsion	the act of driving forward; propulsion
 pulu	a silky fibre obtained from the Hawaiian tree-ferns, used for stuffing mattresses
 pulverine	ashes of barilla
 pulverise	to destroy completely
+pulverization	a solid substance in the form of tiny loose particles; a solid that has been pulverized
 pulverize	to make into a powder by breaking up or cause to become dust
 pulverized	consisting of fine particles
 pulverous	consisting of, or like, dust or powder
@@ -44480,6 +46726,7 @@ pummel	to strike, usually with the fist
 pummelo	southeastern Asian tree producing large fruits resembling grapefruits
 pump	a mechanical device that moves fluid or gas by pressure or suction; also to operate like a pump; move up and down, like a handle or a pedal
 pumped	tense with excitement and enthusiasm as from a rush of adrenaline
+pumpernickel	bread made of coarse rye flour
 pumpion	another form of PUMPKIN: a coarse vine widely cultivated for its large pulpy round orange fruit …
 pumpkin	a coarse vine widely cultivated for its large pulpy round orange fruit with firm orange skin …
 pumy	large and rounded
@@ -44496,6 +46743,7 @@ punctated	pointed; ending in a point or points
 punctator	one who marks with dots
 punctilio	a fine point of etiquette or petty formality
 punctilious	marked by precise accordance with details
+punctiliously	in a punctilious manner
 puncto	a nice point of form or ceremony
 punctual	acting or arriving or performed exactly at the time appointed
 punctuality	the quality or habit of adhering to an appointed time
@@ -44586,6 +46834,7 @@ purgatorial	serving to purge or rid of sin
 purgatory	a temporary condition of torment or suffering
 purge	to oust politically; also the act of clearing yourself from some stigma or charge
 purging	an act of removing by cleansing; ridding of sediment or other undesired elements
+purification	the act of cleaning by getting rid of impurities
 purifier	an apparatus for removing impurities
 purify	to remove impurities from, increase the concentration of, and separate through the process of distillation
 purifying	serving to purge or rid of sin
@@ -44595,6 +46844,7 @@ purist	someone who insists on great precision and correctness
 puritan	someone who adheres to strict religious principles; someone opposed to sensual pleasures
 puritanic	morally rigorous and strict
 puritanical	of or relating to Puritans or Puritanism
+puritanically	in a prudish manner
 puritanism	a puritan manner of life; strictness of life; simplicity and purity of worship
 purity	being undiluted or unmixed with extraneous material
 purl	to flow in a circular current, of liquids
@@ -44609,6 +46859,7 @@ purport	to have the often specious appearance of being, intending, or claiming; 
 purportedly	believed or reputed to be the case
 purpose	an anticipated outcome that is intended or that guides your planned actions
 purposeful	serving as or indicating the existence of a purpose or goal
+purposefully	in a purposeful manner
 purposeless	not evidencing any purpose or goal
 purposely	with intention; in an intentional manner
 purposive	having or showing or acting with a purpose or design
@@ -44652,6 +46903,8 @@ pushover	someone who is easily taken advantage of
 pushpin	a tack for attaching papers to a bulletin board or drawing board
 pushup	an arm exercise performed lying face to the floor and pushing the body up and down with the arms
 pushy	marked by aggressive ambition and energy and initiative
+pusillanimity	contemptible fearfulness
+pusillanimous	lacking in courage and manly strength and resolution; contemptibly fearful
 pusley	purslane
 puss	informal terms referring to a domestic cat
 pussley	weedy trailing mat-forming herb with bright yellow flowers cultivated for its edible mildly acid leaves …
@@ -44676,6 +46929,7 @@ putlog	a cross-piece in a scaffolding, the inner end resting in a hole left in t
 putoff	a pretext for delay or inaction
 putois	a brush of polecat's hair for pottery
 putout	an out resulting from a fielding play
+putrefaction	the process of decay caused by bacterial or fungal action
 putrescence	in a state of progressive putrefaction
 putrescent	becoming putrid
 putrid	of or relating to or attended by putrefaction
@@ -44785,6 +47039,7 @@ pyrosis	a painful burning sensation in the chest caused by gastroesophageal refl
 pyrosome	any compound ascidian of the genus Pyrosoma
 pyrostat	a thermostat that operates at very high temperatures
 pyrotechnic	a device with an explosive that burns at a low rate and with colored flames
+pyrotechnics	brilliance of display
 pyroxene	any of a group of crystalline silicate mineral common in igneous and metamorphic rocks
 pyroxenic	containing pyroxene; composed chiefly of pyroxene
 pyroxyle	-E, gun-cotton
@@ -44824,12 +47079,14 @@ quadric	a curve or surface whose equation is of the second degree
 quadriceps	a muscle of the thigh that extends the leg
 quadrifid	four-cleft
 quadriga	in Greek and Roman times a two-wheeled car drawn by four horses abreast
+quadrilateral	a four-sided polygon; also having four sides
 quadrille	music for dancing the quadrille
 quadriplegia	paralysis of both arms and both legs
 quadriplegic	a person who is paralyzed in both arms and both legs
 quadruped	an animal especially a mammal having four limbs specialized for walking
 quadruple	to increase fourfold; also a set of four similar things considered as a unit
 quadruplet	the cardinal number that is the sum of three and one
+quadruplicate	any four copies; any of four things that correspond to one another exactly
 quadrupling	increase by a factor of four
 quadruply	in a fourfold manner
 quaere	inquire; question; see
@@ -44854,11 +47111,13 @@ quaker	one who quakes and trembles with fear
 quakiness	the state of being quaky; liability to quake
 quakingly	in a quaking manner; fearfully
 quaky	shaky, or tremulous; quaking
+qualification	an attribute that must be met or complied with and that fits a person for something
 qualified	meeting the proper standards and requirements and training for an office or position or task
 qualifier	a contestant who meets certain requirements and so qualifies to take part in the next stage …
 qualify	to prove capable or fit; meet requirements
 qualifying	the grammatical relation that exists when a word qualifies the meaning of the phrase
 qualitative	involving distinctions based on qualities
+qualitatively	in a qualitative manner
 quality	an essential and distinguishing attribute of something or someone
 qualm	uneasiness about the fitness of an action
 qualmish	affected with qualm, or a disposition to vomit, or with slight sickness; uneasy
@@ -44901,6 +47160,7 @@ quarterdeck	the stern area of a ship's upper deck
 quarterfinal	one of the four competitions in an elimination tournament whose winners go on to play in the semifinals
 quartering	a coat of arms that occupies one quarter of an escutcheon
 quarterly	of or relating to or consisting of a quarter; also a periodical that is published every quarter
+quartermaster	an army officer who provides clothing and subsistence for troops
 quartern	one of four equal parts
 quarters	housing available for people to live in
 quartet	the cardinal number that is the sum of three and one
@@ -44979,6 +47239,7 @@ questionable	subject to question
 questionably	in a questionable and dubious manner
 questioner	someone who asks a question
 questioning	a request for information; also perplexed
+questionnaire	a form containing a set of questions; submitted to people to gain statistical information
 questor	an officer who had the management of the public treasure; a receiver of taxes, tribute, etc.
 questrist	a seeker, a pursuer
 quetch	to express complaints, discontent, displeasure, or unhappiness
@@ -45059,6 +47320,7 @@ quintain	a post with a turning and loaded top or cross-piece, to be tilted at
 quintal	a unit of weight equal to 100 kilograms
 quintan	recurring on every fifth day
 quintessence	the fifth and highest element after air and earth and fire and water
+quintessential	representing the perfect example of a class or quality
 quintet	a musical composition for five performers
 quintette	five performers or singers who perform together
 quintin	another form of QUINTAIN: a post with a turning and loaded top or cross-piece, to be tilted at
@@ -45179,6 +47441,7 @@ rack	framework for holding objects; also to go at a rack
 racker	an attendant who puts pool or billiard balls into a rack
 racket	a loud and disturbing noise; also to celebrate noisily, often indulging in drinking; engage in uproarious festivities
 racketeer	someone who commits crimes for profit; also to carry on illegal business activities involving crime
+racketeering	engaging in a racket
 rackett	an old wind instrument of the double bassoon kind, having ventages but not keys
 rackety	uncontrollably noisy
 racking	causing great physical or mental suffering
@@ -45226,10 +47489,15 @@ radicule	that end of the embryo which is opposite to the cotyledons
 radii	>radius
 radio	medium for communication
 radioactive	exhibiting or caused by radioactivity
+radioactivity	the spontaneous emission of a stream of particles or electromagnetic rays in nuclear decay
 radiogram	a message transmitted by wireless telegraphy
+radioisotope	a radioactive isotope of an element; produced either naturally or artificially
 radiologist	a medical specialist who uses radioactive substances and X-rays in the treatment of disease
 radiology	the branch of medical science dealing with the medical use of X-rays or other penetrating radiation
 radiomen	>radioman
+radiotelephone	telephony that uses transmission by radio rather than by wire
+radiotherapist	a medical specialist who uses radioactive substances and X-rays in the treatment of disease
+radiotherapy	the treatment of disease by exposure to a radioactive substance
 radish	pungent fleshy edible root
 radium	an intensely radioactive metallic element that occurs in minute amounts in uranium ores
 radius	the length of a line segment between the center and circumference of a circle or sphere
@@ -45353,6 +47621,7 @@ ramate	having branches
 ramble	to continue talking or writing in a desultory manner; also an aimless amble on a winding course
 rambler	a person who takes long walks in the country
 rambling	spreading out in different directions or distributed irregularly
+rambunctious	noisy and lacking in restraint or discipline
 rambutan	Malayan tree bearing spiny red fruit
 ramcat	a tom-cat
 rameal	pertaining to a branch
@@ -45362,6 +47631,7 @@ ramenta	loose foliaceous scales on plants, esp
 ramequin	a cheese dish made with egg and bread crumbs that is baked and served in individual fireproof dishes
 ramfeezle	to weary out
 ramie	tall perennial herb of tropical Asia with dark green leaves
+ramification	the act of branching out or dividing into branches
 ramiform	having the form of a branch
 ramify	to have or develop complicating consequences
 ramjet	a simple type of jet engine; must be launched at high speed
@@ -45454,6 +47724,7 @@ ranzelmen	>ranzelman
 rap	to strike sharply; also a reproach for some lapse or misdeed
 rapacious	living by preying on other animals especially by catching living prey
 rapaciously	in a rapacious manner
+rapaciousness	extreme gluttony
 rapacity	extreme gluttony
 rape	to force to have sex against their will; also Eurasian plant cultivated for its seed and as a forage crop
 raped	having been robbed and destroyed by force and violence
@@ -45471,6 +47742,7 @@ rappee	strong snuff made from dark coarse tobacco
 rappel	a descent of a vertical cliff or wall made by using a doubled rope that is fixed to a higher point …
 rapper	someone who performs rap music
 rapport	a relationship of mutual understanding or trust and agreement between people
+rapprochement	the reestablishing of cordial relations
 rapscallion	a deceitful and unreliable scoundrel
 rapt	feeling great rapture or delight
 raptor	any of numerous carnivorous birds that hunt and kill other animals
@@ -45537,6 +47809,7 @@ rather	on the contrary
 ratherish	to a slight degree, somewhat
 rathole	a hole made by rats
 rathripe	early ripe
+ratification	making something valid by formally ratifying or confirming it
 ratified	formally approved and invested with legal authority
 ratifier	someone who expresses strong approval
 ratify	to approve and express assent, responsibility, or obligation
@@ -45547,7 +47820,9 @@ rational	consistent with or based on or using reason; also an integer or a fract
 rationale	an explanation of the fundamental reasons
 rationalism	the doctrine that knowledge is acquired by reason without resort to experience
 rationalist	someone who emphasizes observable facts and excludes metaphysical speculation about origins or ultimate …
+rationalistic	of or relating to the philosophical doctrine of rationalism
 rationality	the state of having good sense and sound judgment
+rationalization	the cognitive process of making something seem consistent with or based on reason
 rationalize	to defend, explain, clear away, or make excuses for by reasoning
 rationally	in a rational manner
 rationed	distributed equitably in limited individual portions
@@ -45669,6 +47944,7 @@ readily	without much difficulty
 readiness	the state of having been made ready or prepared for use or action
 reading	the cognitive process of understanding a written linguistic message
 readjust	to adjust anew
+readjustment	the act of adjusting again
 readmit	to admit anew
 readopt	to adopt again
 readorn	to decorate again
@@ -45691,12 +47967,14 @@ realising	serving to make real or bring home to one as a reality; conversion of 
 realism	the attribute of accepting the facts of life and favoring practicality and literal truth
 realist	a philosopher who believes that universals are real and exist independently of anyone thinking of them
 realistic	aware or expressing awareness of things as they really are
+realistically	in a realistic manner
 reality	all of your experiences that determine how things appear to you
 realizable	capable of being realized
 realization	coming to understand something clearly and distinctly
 realize	to be fully aware or cognizant of
 realized	successfully completed or brought to an end
 reallocate	to allocate, distribute, or apportion anew
+reallocation	a share that has been allocated again
 reallot	to allot again
 really	in accordance with truth or fact or reality
 realm	a domain in which something is dominant
@@ -45716,9 +47994,12 @@ reap	to gather, as of natural products
 reaper	someone who helps to gather the harvest
 reapparel	to clothe again
 reappear	to appear again
+reappearance	the event of something appearing again
 reapply	to apply again
 reappoint	to appoint again
+reappointment	the act of reappointing, or the state of being reappointed
 reapportion	to allocate, distribute, or apportion anew
+reapportionment	a new apportionment
 reappraisal	a new appraisal or evaluation
 reappraise	to appraise anew
 rear	the back part; also to bring up children
@@ -45731,12 +48012,14 @@ rearmament	the act of arming again
 rearmost	located farthest to the rear
 rearmouse	the leather-winged bat
 rearrange	to put into a new order or arrangement
+rearrangement	changing an arrangement
 rearward	at or to or toward the back or rear; also direction toward the rear
 rearwards	at or to or toward the back or rear
 reascend	to rise, mount, or climb again
 reascent	a returning ascent or ascension; acclivity
 reason	a rational motive for a belief or action; also to decide by reasoning; draw or come to a conclusion
 reasonable	showing reason or sound judgment
+reasonableness	the state of having good sense and sound judgment
 reasonably	to certain extent or degree
 reasoned	logically valid
 reasoner	someone who reasons logically
@@ -45745,6 +48028,7 @@ reassail	to assail again
 reassemble	to assemble once again, after taking something apart
 reassert	to strengthen or make more firm
 reassess	to revise or renew one's assessment
+reassessment	a new appraisal or evaluation
 reassign	to transfer somebody to a different position or location of work
 reassume	to assume or take again
 reassurance	the act of reassuring; restoring someone's confidence
@@ -45772,6 +48056,8 @@ rebel	to take part in a rebellion; renounce a former allegiance; also a person w
 rebeldom	a region infested by rebels; rebels, considered collectively; also, conduct o Thackeray
 rebellion	refusal to accept some authority or code or convention
 rebellious	resisting control or authority
+rebelliously	in a rebellious manner
+rebelliousness	intentionally contemptuous behavior or attitude
 rebellow	to bellow in return; to echo back a loud noise
 rebind	to provide with a new binding
 rebirth	after death the soul begins a new cycle of existence in another human body
@@ -45804,12 +48090,16 @@ rebut	to overthrow by argument, evidence, or proof
 rebuttal	the speech act of refuting by offering a contrary contention or argument
 rebutter	a debater who refutes or disproves by offering contrary evidence or argument
 rec	short for recreation
+recalcitrance	the trait of being unmanageable
+recalcitrant	stubbornly resistant to authority or control
 recalesce	to show anew a state of glowing heat
 recall	to recall knowledge from memory; have a recollection
 recalment	revocation
 recant	to formally reject or disavow a formerly held belief, usually under pressure
 recantation	a disavowal or taking back of a previous assertion
 recap	a summary at the end that repeats the substance of a longer discussion; also to summarize briefly
+recapitulate	to summarize briefly
+recapitulation	emergence during embryonic development of various characters or structures that appeared during …
 recaption	reprisal; taking back goods, wife, or children from one who has no right to detain them
 recaptor	one who recaptures; one who takes a prize which had been previously taken
 recapture	to experience anew; also a legal seizure by the government of profits beyond a fixed amount
@@ -45828,6 +48118,7 @@ receivable	awaiting payment
 receive	to get something; come into possession of
 received	conforming to the established language usage of educated native speakers
 receiver	set that receives radio or tv signals
+receivership	the state of property that is in the hands of a receiver
 recency	a time immediately before the present
 recense	to review; to revise
 recension	a critical revisal of a text; a text established by critical revision; a review
@@ -45836,8 +48127,10 @@ recently	in the recent past
 recept	an idea taken into the mind from without
 receptacle	a container that is used to put or keep things in
 reception	the manner in which something is greeted
+receptionist	a secretary whose main duty is to answer the telephone and receive visitors
 receptive	open to arguments, ideas, or change
 receptively	in a receptive manner
+receptiveness	willingness or readiness to receive
 receptivity	willingness or readiness to receive
 receptor	a cellular structure that is postulated to exist in order to mediate between a chemical agent that acts …
 recess	to put into a recess; also a state of abeyance or suspended business
@@ -45847,6 +48140,7 @@ recessional	the withdrawal of the clergy and choir from the chancel to the vestr
 recessive	an allele that produces its characteristic phenotype only when its paired allele is identical
 rechange	to change again, or change back
 recharge	to load anew
+rechargeable	capable of being recharged
 recharter	a second charter; a renewal of a charter
 rechauffe	warmed leftovers
 recheat	a recall on the horn when the hounds have lost the scent, or at the end of the chase
@@ -45859,7 +48153,9 @@ recidivist	someone who is repeatedly arrested for criminal behavior
 recipe	directions for making something
 recipient	a person who receives something
 reciprocal	concerning each of two or more persons or things; especially given or done in return
+reciprocally	in exchange or in reciprocation
 reciprocate	to act, feel, or give mutually or in return
+reciprocation	the act of making or doing something in return
 reciprocity	a relation of mutual dependence or action or influence
 recision	the act of cutting off
 recital	the act of giving an account describing incidents or a course of events
@@ -45870,6 +48166,7 @@ reciter	someone who recites from memory
 reck	to care for; to regard
 reckless	marked by defiant disregard for danger or consequences
 recklessly	in a reckless manner
+recklessness	the trait of giving little thought to danger
 reckling	a reckless person; the weakest in a litter; a helpless babe
 reckon	to expect, believe, or suppose
 reckoner	an expert at calculation
@@ -45894,34 +48191,49 @@ recode	to put into a different code; rearrange mentally
 recoding	converting from one code to another
 recognise	to show approval or appreciation of
 recognition	the state or quality of being recognized or acknowledged
+recognizable	easily perceived; easy to become aware of
+recognizably	to a recognizable degree
+recognizance	a security entered into before a court with a condition to perform some act required by law
 recognize	to accept to be what is claimed or accept his power and authority
 recognized	generally approved or compelling recognition
 recoil	to draw back, as with fear or pain; also the backward jerk of a gun when it is fired
 recoin	to coin over again
 recoinage	the act of coining anew
 recollect	to recall knowledge from memory; have a recollection
+recollection	the ability to recall past occurrences
+recombination	a combining of charges or transfer of electrons in a gas that results in the neutralization of ions
 recombine	to undergo genetic recombination
 recomfort	to comfort or console again; to give new strength
 recommence	to cause to start anew
 recommend	to push for something
+recommendation	something that is recommended as advisable
 recommit	to commit once again, as of a crime
 recompact	to join anew
 recompense	payment or reward; also to make amends for; pay compensation for
+recompilation	a new compilation
 recompile	to compile anew
 recompose	to compose again or anew; to form anew; to soothe or quiet
+reconcilable	capable of being reconciled
 reconcile	to make compatible with
 reconciled	made compatible or consistent
+reconciliation	the reestablishing of cordial relations
 reconciling	tending to reconcile or accommodate; bringing into harmony
 recondite	difficult to penetrate; incomprehensible to one of ordinary understanding or knowledge
 recondition	to bring into an improved condition
 reconduct	to conduct back or anew
 reconfigure	to set up in a different way
 reconfirm	to confirm again
+reconnaissance	the act of reconnoitring
 reconnect	to join up again
 reconnoiter	to explore, often with the goal of finding something or somebody
+reconnoitering	exploring in order to gain information
 reconquer	to conquer anew
 reconsider	to consider again; give new consideration to; usually with a view to changing
+reconsideration	a consideration of a topic with a view to changing an earlier decision
+reconstitute	to construct or form anew or provide with a new structure
 reconstruct	to reassemble mentally
+reconstructed	adapted to social or economic change
+reconstruction	the activity of constructing something again
 reconvene	to meet again
 reconvert	to convert back
 reconvey	to transfer back to a former owner, as an estate
@@ -45951,10 +48263,13 @@ recreancy	the quality of a recreant; a yielding, mean, cowardly spirit
 recreant	an abject coward; also having deserted a cause or principle
 recreate	to give new life or energy to
 recreation	an activity that diverts or amuses or stimulates
+recreational	of or relating to recreation
 recrement	superfluous matter; dross
 recriminate	to return an accusation against someone or engage in mutual accusations; charge in return
+recrimination	mutual accusations
 recross	to cross again
 recrossed	having the ends crossed
+recrudescence	a return of something after a period of abatement
 recruit	to register formally as a participant or member; also a recently enlisted soldier
 recruital	renewed supply
 recruiter	someone who supplies members or employees
@@ -45982,6 +48297,8 @@ rectus	any of various straight muscles
 recule	re-kul'
 recumbent	lying down; in a position of comfort or rest
 recuperate	to regain or make up for
+recuperation	gradual healing after sickness or injury
+recuperative	promoting recuperation
 recur	to happen or occur again
 recure	to cure again; to recover, also n
 recurrence	happening again
@@ -46033,15 +48350,18 @@ redeemed	saved from the bondage of sin
 redeemer	someone who redeems or buys back
 redeeming	bringing about salvation or redemption from sin
 redefine	to give a new or different definition to
+redefinition	the act of giving a new definition
 redeless	without counsel or wisdom
 redeliver	to deliver back or again; to liberate a second time
 redemand	to demand back or again
 redemption	the act of delivering from sin or saving from evil
 redeploy	to deploy anew
+redeployment	the withdrawal and redistribution of forces in an attempt to use them more effectively
 redeposit	to deposit once again
 redescend	to descend again
 redesign	to design anew, make a new design for
 redevelop	to develop for a second time, in order to improve the contrast, colour, etc., of a negative or print
+redevelopment	the act of improving by renewing and restoring
 redeye	a night flight from which the passengers emerge with eyes red from lack of sleep
 redfin	a small North American dace. The male, in the breeding season, has bright red fins
 redfish	North Atlantic rockfish
@@ -46058,6 +48378,9 @@ rediscover	to discover again
 rediscovery	the act of discovering again
 redispose	to dispose anew
 redistill	to distill again
+redistribute	to distribute anew
+redistributed	having population and industries relocated from urban to outlying areas
+redistribution	distributing again
 redistrict	to divide again, as a state into districts
 redivide	to divide again or anew
 redivivus	alive again; restored
@@ -46233,6 +48556,7 @@ refocusing	focusing again
 refold	to fold again
 refoot	to supply with a new foot
 reforest	to forest anew
+reforestation	the restoration of a forest that had been reduced by fire or cutting
 reforge	to cast or model anew
 reform	a change for the better as a result of correcting abuses; also to make changes for improvement in order to remove abuse and injustices
 reformade	a reduced or dismissed soldier
@@ -46259,9 +48583,14 @@ refreshed	with restored energy
 refreshen	to become or make oneself fresh again
 refresher	a fee paid to counsel in a case that lasts more than one day
 refreshing	imparting vitality and energy
+refreshingly	in a manner that relieves fatigue and restores vitality
 refreshment	snacks and drinks served as a light meal
 refrigerant	any substance used to provide cooling; also causing cooling or freezing
 refrigerate	to preserve by chilling
+refrigerated	made or kept cold by refrigeration
+refrigerating	causing cooling or freezing
+refrigeration	the process of cooling or freezing for preservative purposes
+refrigerator	white goods in which food can be stored at low temperatures
 refringe	to infringe
 reft	and pa
 refuel	to provide with additional fuel, as of aircraft, ships, and cars
@@ -46272,6 +48601,7 @@ refulgence	the quality of being bright and sending out rays of light
 refulgent	radiating or as if radiating light
 refund	money returned to a payer; also to pay back
 refurbish	to make brighter and prettier
+refurbishment	the state of being restored to its former good condition
 refurnish	to furnish with new or different furniture
 refusable	capable of being refused
 refusal	the act of refusing
@@ -46302,6 +48632,9 @@ regelate	to freeze together
 regence	government
 regency	the period of time during which a regent governs
 regenerate	to reestablish on a new, usually improved, basis or make new or like new
+regenerating	that are generating anew
+regeneration	growth anew of lost tissue or destroyed parts or organs
+regenerative	pertaining to regeneration; renewal
 regent	members of a governing board; also acting or functioning as a regent or ruler
 regest	to throw back
 reggae	popular music originating in the West Indies
@@ -46314,6 +48647,7 @@ regime	the organization that is the governing authority of a political unit
 regimen	a systematic plan for therapy
 regiment	army unit smaller than a division; also to subject to rigid discipline, order, and systematization
 regimental	belonging to or concerning a regiment
+regimentation	the imposition of order or discipline
 regimented	strictly controlled
 regina	the striped water-snake
 region	the extended spatial location of something
@@ -46324,6 +48658,7 @@ register	to record in writing; enter into a book of names or events or transacti
 registered	officially recorded with or certified by a recognized breed association; especially in a stud book
 registrant	a person who is formally entered in a register
 registrar	a person employed to keep a record of the owners of stocks and bonds issued by the company
+registration	the act of enrolling
 registry	an official written record of names or events or transactions
 regive	to restore
 reglet	a flat, narrow moulding, used to separate panels, and so on; a fillet
@@ -46372,8 +48707,11 @@ regulize	to reduce to regulus; to separate, as a metal from extraneous matter
 regulus	an intermediate and impure product in the smelting of metallic ores; antimony; the golden-crested wren
 regur	a rich black loam of India
 regurgitate	to pour or rush back
+regurgitation	backflow of blood through a defective heart valve
 reh	a salty crust on the soil in India
 rehab	treatment to get well again
+rehabilitate	to help to readapt, as to a former state of health or good repute
+rehabilitation	the restoration of someone to a useful place in society
 rehandle	to remodel
 rehash	to present or use over, with no or few changes; also old material that is slightly reworked and used again
 rehear	to hear or try a court case anew
@@ -46398,6 +48736,7 @@ reimport	to bring back; to import again
 reimpose	to impose anew
 rein	a strap for guiding a horse
 reincarnate	to be born anew in another body after death; also having a new body
+reincarnation	embodiment in a new form
 reincite	to reanimate
 reincur	to incur again
 reindeer	Arctic deer with large antlers in both sexes; called 'reindeer' in Eurasia and 'caribou' in North America
@@ -46407,6 +48746,7 @@ reinfect	to infect again
 reinflame	to rekindle
 reinforce	to make stronger
 reinforced	given added strength or support
+reinforcement	a military operation to strengthen a military force or aid in the performance of its mission
 reinform	to inform anew
 reinfund	to flow in again
 reinfuse	to infuse again
@@ -46419,6 +48759,7 @@ reinspect	to inspect again
 reinspire	to inspire anew
 reinstall	to install again
 reinstate	to restore to the previous state or rank
+reinstatement	the condition of being reinstated
 reinsure	to provide additional insurance for
 reinsurer	one who gives reinsurance
 reinter	to bury again
@@ -46445,6 +48786,7 @@ rejoinder	a quick reply to a question or remark
 rejourn	to adjourn or postpone, to defer
 rejudge	to re-examine
 rejuvenate	to cause to erode, as by an uplift of the land
+rejuvenation	the phenomenon of vitality and freshness being restored
 rekindle	to kindle anew, as of a fire
 relabel	to put a new label on
 relace	to lace again
@@ -46457,8 +48799,10 @@ related	being connected either logically or causally or by shared characteristic
 relation	an abstraction belonging to or characteristic of two entities or parts together
 relational	having a relation or being related
 relations	mutual dealings or connections or communications among persons or groups
+relationship	a relation between people
 relative	estimated by comparison; not absolute or complete; also a person related by blood or marriage
 relatively	in a relative manner; by comparison to something else
+relativistic	relating or subject to the special or the general theory of relativity
 relativity	the theory that space and time are relative concepts rather than absolute concepts
 relator	one who relates; a relater
 relatum	a term in a proposition that is related to the referent of the proposition
@@ -46482,6 +48826,8 @@ relegating	authorizing subordinates to make certain decisions
 relegation	authorizing subordinates to make certain decisions
 relent	to give in, as to influence or pressure
 relentless	not to be placated or appeased or moved by entreaty
+relentlessly	in a relentless manner
+relentlessness	mercilessness characterized by an unwillingness to relent or let up
 relet	to let again, as a house
 relevance	the relation of something to the matter at hand
 relevancy	the relation of something to the matter at hand
@@ -46509,6 +48855,8 @@ religiously	by religion
 reline	to provide with a new lining
 relinquish	to part with a possession or right
 relinquished	that has been withdrawn or retreated from
+relinquishing	a verbal act of renouncing a claim or right or position etc
+relinquishment	a verbal act of renouncing a claim or right or position etc
 reliquary	a container where religious relics are stored or displayed
 relique	a relic
 reliquiae	remains of the dead; organic remains; relics
@@ -46572,6 +48920,7 @@ remind	to put in the mind of someone
 reminder	a message that helps you remember something
 remindful	serving to bring to mind
 reminisce	to recall the past
+reminiscence	a mental impression retained and recalled from the past
 reminiscent	serving to bring to mind
 remise	an expensive or high-class hackney
 remiss	failing in what duty requires
@@ -46593,12 +48942,15 @@ remodel	to do over, as of a house
 remodify	to mould anew
 remolade	a kind of salad-dressing
 remold	to cast again
+remonstrance	the act of expressing earnest opposition or protest
 remonstrate	to argue in protest or opposition
 remontant	blooming a second time
 remora	marine fishes with a flattened elongated body and a sucking disk on the head for attaching to large fish …
 remorse	a feeling of deep regret
 remorseful	feeling or expressing pain or sorrow for sins or offenses
+remorsefully	in a rueful manner
 remorseless	without mercy or pity
+remorselessly	without pity; in a merciless manner
 remote	located far away spatially
 remotely	in a remote manner
 remoteness	the property of being remote
@@ -46614,6 +48966,8 @@ remover	a solvent that removes a substance
 remuda	the herd of horses from which those to be used the next day are chosen
 remunerate	to make payment to; compensate
 remunerated	receiving or eligible for compensation
+remuneration	something that remunerates
+remunerative	for which money is paid
 remurmur	to murmur again; to repeat in low sounds
 ren	an old spelling of RUN
 renaissance	a new birth, or revival
@@ -46662,6 +49016,7 @@ renter	someone who pays rent to use land or a building or a car that is owned by
 rentier	someone whose income is from property rents or bond interest and other investments
 renting	the act of paying for the use of something
 renumber	to affix a new number
+renunciation	rejecting or disowning or disclaiming as invalid
 renverse	to reverse; to upset
 renvoy	to send back
 reo	a language, in Maori
@@ -46673,6 +49028,7 @@ reoppose	to oppose again
 reordain	to ordain again, when the first ordination is defective
 reorder	to assign a new order to; also a repeated order for the same merchandise
 reordering	a rearrangement in a different order
+reorganization	the imposition of a new organization; organizing differently
 reorganize	to organize anew
 reorganized	organized again
 reorient	to orient once again, after a disorientation
@@ -46698,6 +49054,7 @@ repassage	the process of passing a second coat of glue as a finish over unburnis
 repast	the food served and eaten at one time
 repasture	food; entertainment
 repatriate	a person who has returned to the country of origin or whose citizenship has been restored
+repatriation	the act of returning to the country of origin
 repay	to pay back
 repayable	subject to repayment
 repayment	the act of returning money received previously
@@ -46717,6 +49074,7 @@ repentance	remorse for your past conduct
 repentant	feeling or expressing remorse for misdeeds
 repeople	to people anew
 repercuss	to cause repercussions; have an unwanted effect
+repercussion	a remote or indirect consequence of some action
 repertoire	the entire range of skills or aptitudes or devices used in a particular field or occupation
 repertory	a storehouse where a stock of things is kept
 reperusal	a second or repeated perusal
@@ -46741,6 +49099,7 @@ replead	to plead again
 repleader	a second course allowed for the correction of mispleading
 repledge	to pledge again; to demand judicially
 replenish	to fill something that had previously been emptied
+replenishment	filling again by supplying what has been used up
 replete	to fill to satisfaction; also filled to satisfaction with food or drink
 repletion	the state of being satisfactorily full and unable to take on more
 replevin	an action for replevying
@@ -46769,13 +49128,18 @@ reposit	to put in a place for storage
 repositor	an instrument for restoring a displaced organ
 repository	a facility where things can be deposited for storage or safekeeping
 repossess	to claim back
+repossession	the action of regaining possession
 reposure	quiet repose
 repot	to put in a new, usually larger, pot
 repour	to pour again
 repousse	formed in relief, as a pattern on metal
 repp	a fabric with prominent rounded crosswise ribs
 reprehend	to express strong disapproval of
+reprehensible	bringing or deserving severe rebuke or censure
+reprehensibly	in a manner or to a degree deserving blame or censure
 represent	to take the place of or be parallel or equivalent to
+representation	a presentation to the mind in the form of an idea or image
+representative	a person who represents others
 represented	represented accurately or precisely
 repress	to put down by force or intimidation
 repressed	characterized by or showing the suppression of impulses or emotions
@@ -46796,10 +49160,14 @@ reprive	to deprive, take away
 reprize	to repeat an earlier theme of a composition
 reproach	a mild rebuke or criticism; also to express criticism towards
 reproachful	expressing reproof or reproach especially as a corrective
+reproachfully	in a reproving or reproachful manner
 reprobacy	state of being a reprobate
 reprobate	a person without moral scruples; also to reject as invalid
 reprocess	to use again after processing
 reproduce	to make a copy or equivalent of
+reproducible	capable of being reproduced
+reproduction	the process of generating offspring
+reproductive	producing new life or offspring
 reprogram	to set up a computer or machine again in a new way
 reproof	an act or expression of criticism and censure; also to take to task
 reproval	an act or expression of criticism and censure
@@ -46815,7 +49183,9 @@ reptilium	a place where reptiles are kept
 reptiloid	reptile form
 republic	a political system in which the supreme power lies in a body of citizens who can elect people …
 republican	relating to or belonging to the Republican Party; also an advocate of a republic
+republicanism	the political orientation of those who hold that a republic is the best form of government
 republish	to publish again
+republishing	the act of publishing again
 repudiate	to cast off
 repudiation	rejecting or disowning or disclaiming as invalid
 repugn	to make the subject of dispute, contention, or litigation
@@ -46824,6 +49194,7 @@ repugnant	hostile; adverse; contrary; distasteful; at variance
 repulse	to force or drive back; also an instance of driving away or warding off
 repulsion	the force by which bodies repel one another
 repulsive	possessing the ability to repel
+repulsiveness	the quality of being disgusting to the senses or emotions
 repurify	to purify again
 reputable	having a good reputation
 reputably	in a reputable manner
@@ -46954,6 +49325,7 @@ resole	to put a new sole on
 resoluble	that may be resolved, soluble
 resolute	firm in purpose or belief; characterized by firmness and determination
 resolutely	showing firm determination or purpose
+resoluteness	the trait of being resolute
 resolution	a formal expression by a meeting; agreed to by a vote
 resolve	to bring to an end; settle conclusively
 resolved	determined
@@ -46971,19 +49343,25 @@ resorcin	a colourless crystalline phenol
 resort	to have recourse to; also a hotel located in a resort area
 resound	to ring or echo with sound
 resounding	characterized by resonance
+resoundingly	in a resounding manner
 resource	available source of wealth; a new or reserve supply that can be drawn upon when needed
 resourceful	having inner resources; adroit or imaginative
+resourcefully	in a resourceful manner
+resourcefulness	the quality of being able to cope with a difficult situation
 resow	to sow again
 resown	to resound
 respawn	to come back to life in a computer game
 respeak	to speak again, echo
 respect	a detail or point; also to regard highly; think much of
+respectability	honorableness by virtue of being respectable and having a good reputation
 respectable	characterized by socially or conventionally acceptable morals
 respectably	to a tolerably worthy extent
 respected	receiving deferential regard
 respecter	a person who respects someone or something; usually used in the negative
 respectful	full of or exhibiting respect
+respectfully	in a respectful manner
 respective	considered individually
+respectively	in the order given
 respects	a formal expression of esteem
 respell	to spell again, or in new form
 respiration	the metabolic processes whereby certain organisms obtain energy from organic molecules
@@ -46992,21 +49370,26 @@ respiratory	pertaining to respiration
 respire	to breathe easily again, as after exertion or anxiety
 respite	a relief from harm or discomfort
 resplend	to be resplendent or radiant; to shine brightly
+resplendence	brilliant radiant beauty
 resplendent	having great beauty and splendor
+resplendently	in an impressively beautiful manner
 resplit	to split again
 respond	to show a response or a reaction to something
 respondent	the codefendant who is accused of adultery with the corespondent; also replying
 responder	someone who responds
 response	a result
+responsibility	the social force that binds you to the courses of action demanded by that force
 responsible	worthy of or requiring responsibility or trust; or held accountable
 responsibly	in a responsible manner
 responsive	containing or using responses; alternating
+responsiveness	responsive to stimulation
 ressaldar	in the Anglo-Indian army, a native commander of a ressala
 rest	to stop and take it easy; also what’s left over
 restart	to start an engine again, for example
 restate	to say, state, or perform again
 restatement	a revised statement
 restaurant	a building where people go to eat
+restaurateur	the proprietor of a restaurant
 rested	not tired; refreshed as by sleeping or relaxing
 restem	to force back against the current; to move back against, as a current
 rester	a person who rests
@@ -47022,6 +49405,7 @@ restively	in a restive manner
 restiveness	the anxious feeling you have when you have the jitters
 restless	worried and uneasy
 restlessly	in a restless manner
+restlessness	the quality of being ceaselessly moving or active
 restock	to stock again
 restoral	restoration
 restoration	the act of restoring something or someone to a satisfactory state
@@ -47036,6 +49420,7 @@ restricted	subject to restriction or subjected to restriction
 restricting	restricting the scope or freedom of action
 restriction	a principle that limits the extent of something
 restrictive	serving to restrict
+restrictively	in a restrictive manner
 restrike	to strike again, as a coin
 restringe	to contract; to astringe
 restrive	to strive anew
@@ -47062,6 +49447,9 @@ resurgent	rising again as to new life and vigor
 resurrect	to cause to become alive again
 resurvey	a new survey or study
 resuscitate	to cause to regain consciousness
+resuscitated	restored to life or consciousness
+resuscitation	the act of reviving a person and returning them to consciousness
+resuscitator	a breathing apparatus used for resuscitation by forcing oxygen into the lungs of a person who has …
 resuspend	to put back into suspension
 ret	to place in liquid so as to promote loosening of the fibers from the woody tissue
 retable	a shelf behind the altar for the display of lights, vases of flowers, and so on
@@ -47090,6 +49478,7 @@ retem	desert shrub of Syria and Arabia having small white flowers
 retene	a white crystalline hydrocarbon, polymeric with benzene
 retention	the act of retaining something
 retentive	good at remembering
+retentiveness	the power of retaining and recalling past experience
 retexture	a second or new texture
 rethink	to change one's mind; also thinking again about a choice previously made
 rethought	>rethink
@@ -47146,6 +49535,7 @@ retreat	to pull back or move away or backward; also withdrawal of troops to a mo
 retreated	people who have retreated
 retree	in paper-making, broken or imperfect paper
 retrench	to tighten one's belt; use resources carefully
+retrenchment	entrenchment consisting of an additional interior fortification to prolong the defense
 retrial	a new trial in which issues already litigated and to which the court has already rendered a verdict …
 retribute	to give back; to make repayment of
 retribution	a justly deserved penalty
@@ -47158,14 +49548,20 @@ retrim	to trim again
 retro	a fashion reminiscent of the past; also affecting things past
 retroact	to act backward, or in return or opposition, or on something past or preceding
 retroactive	descriptive of any event or stimulus or process that has an effect on the effects of events or stimuli …
+retroactively	after the fact
 retrocede	to go back; to relapse; to retire; to give back
 retrofit	a component or accessory added to something after it has been manufactured
 retroflex	to bend or turn backward; also bent or curved backward
 retrograde	to move backward in an orbit, of celestial bodies; also moving from east to west on the celestial sphere
 retrogress	to get worse or fall back to a previous condition
+retrogression	passing from a more complex to a simpler biological form
+retrogressive	going from better to worse
 retronym	a word introduced because an existing term has become inadequate
 retrorse	bent or curved backward or downward
 retrospect	contemplation of things past; also to look back upon; remember
+retrospection	reference to things past
+retrospective	an exhibition of a representative selection of an artist's life work; also concerned with or related to the past
+retrospectively	in a manner contemplative of past events
 retrousse	turned up at the end
 retrovert	to go back to a previous state
 retry	to hear or try a court case anew
@@ -47179,6 +49575,7 @@ returnee	a person who comes back
 returning	tending to return to an earlier state
 retuse	terminating in a round end, with a centre somewhat depressed
 retype	to type again
+reunification	the act of coming together again
 reunify	to unify again, as of a country
 reunion	a party of former associates who have come together again
 reunite	to have a reunion; unite again
@@ -47212,6 +49609,8 @@ revenuer	a government agent responsible for collecting revenue
 reverable	worthy of reverence
 reverb	to echo
 reverberate	to ring or echo with sound
+reverberating	characterized by resonance
+reverberation	the repetition of a sound resulting from reflection of the sound waves
 revere	to love unquestioningly and uncritically or to excess; venerate as an idol
 revered	profoundly honored
 reverence	to regard with feelings of respect and reverence; consider hallowed or exalted or be in awe of
@@ -47256,13 +49655,16 @@ revising	editing that involves writing something again
 revision	the act of revising or altering
 revisit	to visit again
 revisory	having the power or purpose to revise; revising
+revitalization	bringing again into activity and prominence
 revitalize	to restore strength
 revitalized	restored to new life and vigor
+revitalizing	tending to impart new life and vigor to
 revivable	capable of being revived
 revival	bringing again into activity and prominence
 revivalist	a preacher of the Christian gospel
 revive	to cause to regain consciousness
 revived	restored to consciousness or life or vigor
+revivification	bringing again into activity and prominence
 revivify	to give new life or energy to
 reviving	tending to impart new life and vigor to
 revivor	the revival of a suit which was abated by the death of a party or other cause
@@ -47275,6 +49677,9 @@ revolt	organized opposition to authority; a conflict in which one faction tries 
 revoltingly	in a disgusting manner or to a disgusting degree
 revolute	to revolve
 revolution	a drastic and far-reaching change in ways of thinking and behaving
+revolutionary	markedly new or introducing radical change; also a radical supporter of political or social revolution
+revolutionist	a radical supporter of political or social revolution
+revolutionize	to change radically
 revolve	to turn on or around an axis or a center
 revolved	turned in a circle around an axis
 revolver	a pistol with a revolving cylinder
@@ -47339,6 +49744,7 @@ rhesus	of southern Asia; used in medical research
 rhetor	a rhetorician
 rhetoric	using language effectively to please or persuade
 rhetorical	of or relating to rhetoric
+rhetorically	in a rhetorical manner
 rhetorician	a person who delivers a speech or oration
 rhetorise	to play the orator
 rhetorize	to play the orator
@@ -47373,6 +49779,7 @@ rho	a letter of the Greek alphabet
 rhodanate	a salt of rhodanic acid; a sulphocyanate
 rhodanic	producing a rose-red colour
 rhodium	a white hard metallic element that is one of the platinum group and is found in platinum ores
+rhododendron	any shrub of the genus Rhododendron
 rhodolite	a red or pink variety of garnet used as a gemstone
 rhodonite	a pink or red mineral consisting of crystalline manganese silicate; used as an ornamental stone
 rhodopsin	a red photopigment in the retinal rods of vertebrates; dissociates into retinene by light
@@ -47404,6 +49811,7 @@ rhyolite	very acid volcanic rock
 rhythm	the basic rhythmic unit in a piece of music
 rhythmic	recurring with measured regularity
 rhythmical	recurring with measured regularity
+rhythmically	in a rhythmic manner
 rhythmise	to subject to rhythm; to observe rhythm
 rhythmist	one who composes in rhythm
 rhythmus	rhythm
@@ -47485,6 +49893,8 @@ ridic	ridiculous, in slang
 ridicule	to subject to laughter or ridicule; also language or behavior intended to mock or humiliate
 ridiculer	a humorist who uses ridicule and irony and sarcasm
 ridiculous	inspiring scornful pity
+ridiculously	so as to arouse or deserve laughter
+ridiculousness	a message whose content is at variance with reason
 riding	the sport of sitting on the back of a horse while controlling its movements
 ridley	a marine turtle
 ridotto	a house of public entertainment; a dancing party
@@ -47514,8 +49924,10 @@ right	an abstract idea of that which is due to a person or governmental body by 
 righten	to set right
 righteous	characterized by or proceeding from accepted standards of morality or justice
 righteously	in a righteous manner
+righteousness	adhering to moral principles
 rightful	legally valid
 rightfully	by right
+rightfulness	anything in accord with principles of justice
 rightish	tending toward the political right
 rightism	the ideology of the political right; belief in or support of the tenets of the political right
 rightist	a member of a right wing political party; also believing in or supporting tenets of the political right
@@ -47831,6 +50243,7 @@ romance	a relationship between two lovers; also to make amorous advances towards
 romanise	to convert to the Roman Catholic religion; to Latinise; to represent by Roman letters or types
 romanize	to Latinize; to fill with Latin words or idioms
 romantic	belonging to or characteristic of Romanticism or the Romantic Movement in the arts
+romantically	in a romantic manner
 romanticism	impractical romantic ideals and attitudes
 romanticist	someone who indulges in excessive sentimentality; also belonging to or characteristic of Romanticism or the Romantic Movement in the arts
 romanticize	to interpret romantically
@@ -48347,6 +50760,7 @@ ruthful	feeling or expressing pain or sorrow for sins or offenses
 ruthfully	in a sorrowful manner
 ruthless	without mercy or pity
 ruthlessly	in a ruthless manner
+ruthlessness	mercilessness characterized by a lack of pity
 rutilant	shining; glittering
 rutile	a mineral consisting of titanium dioxide in crystalline form
 rutin	a glucoside resembling, but distinct from, quercitrin
@@ -48432,6 +50846,7 @@ sacredness	the quality of being sacred
 sacrifice	to endure the loss of; also the act of losing or surrendering something as a penalty for a mistake or fault or failure to perform etc
 sacrificial	used in or connected with a sacrifice
 sacrilege	blasphemous behavior; the act of depriving something of its sacred character
+sacrilegious	grossly irreverent toward what is held to be sacred
 sacring	consecration
 sacrist	a sacristan; a person in a cathedral who copies out music for the choir and takes care of the books
 sacristan	an officer of the church who is in charge of sacred objects
@@ -48549,6 +50964,7 @@ salaam	a deep bow; a Muslim form of salutation; also to greet with a salaam
 salable	capable of being sold; fit for sale
 salacious	characterized by lust
 salaciously	lustfully; lecherously
+salaciousness	lust, lecherousness
 salacity	lust, lecherousness
 salad	food mixtures either arranged on a plate or tossed and served with a moist dressing
 salade	a light medieval helmet with a slit for vision
@@ -48568,6 +50984,7 @@ salesclerk	a salesperson in a store
 salesgirl	a woman salesperson
 saleslady	a woman salesperson
 salesman	a man salesperson
+salesmanship	skill in selling; skill in persuading people to buy
 salesmen	>salesman
 salespeople	people whose job is selling things
 salesperson	a person employed to represent a business and to sell its merchandise
@@ -48718,8 +51135,11 @@ sanatorium	a hospital for recuperation or for the treatment of chronic diseases
 sanatory	healing; conducive to health
 sanbenito	a garment grotesquely decorated with flames, devils
 sancho	the nine of trumps in sancho pedro
+sanctification	a religious ceremony in which something is made holy
 sanctified	made or declared or believed to be holy; devoted to a deity or some religious ceremony or use
 sanctify	to render holy by means of religious rites
+sanctimonious	excessively or hypocritically pious
+sanctimoniously	in a sanctimonious manner
 sanction	to give sanction to; also formal and explicit approval
 sanctioned	conforming to orthodox or recognized rules
 sanctioning	implying sanction or serving to sanction
@@ -48867,6 +51287,7 @@ saran	any of various thermoplastic resins used to make things
 sarape	a long brightly colored shawl; worn mainly by Mexican men
 sarcasm	witty language used to convey insults or scorn
 sarcastic	expressing or expressive of ridicule that wounds
+sarcastically	in a sarcastic manner
 sarcenet	a fine soft silk fabric often used for linings
 sarcina	a genus of schizomycetous fungi, in which the cocci divide in three planes forming cubical clumps
 sarcocarp	the fleshy part of a drupaceous pericarp or a stone-fruit
@@ -48887,6 +51308,7 @@ sardine	small fatty fish usually canned
 sardius	a deep orange-red variety of chalcedony
 sardonian	sardonic
 sardonic	disdainfully or ironically humorous; scornful and mocking
+sardonically	in a sarcastic manner
 sardonyx	an onyx characterized by parallel layers of sard and a different colored mineral
 saree	a dress worn primarily by Hindu women
 sargasso	brown algae with rounded bladders forming dense floating masses in tropical Atlantic waters …
@@ -48903,6 +51325,7 @@ sarong	a loose skirt consisting of brightly colored fabric wrapped around the bo
 sarrasin	a portcullis
 sarrazin	buckwheat, Saracen wheat
 sarsa	sarsaparilla
+sarsaparilla	any of various prickly climbing plants of the tropical American genus Smilax having aromatic roots …
 sarsen	one of the large sandstone blocks scattered over the English chalk downs
 sarsenet	a fine soft silk fabric often used for linings
 sartor	a person whose occupation is making and altering garments
@@ -48954,6 +51377,9 @@ satirically	in a satirical manner
 satirise	to ridicule with satire
 satirist	a humorist who uses ridicule and irony and sarcasm
 satirize	to ridicule with satire
+satisfaction	the contentment one feels when one has fulfilled a desire, need, or expectation
+satisfactorily	in a satisfactory manner
+satisfactory	giving satisfaction
 satisfice	to decide on and pursue a course of action satisfying the minimum requirements to achieve a goal
 satisfied	filled with satisfaction
 satisfier	any agent capable of producing satisfaction
@@ -49149,7 +51575,9 @@ scampish	rascally
 scan	to examine minutely or intensely; also the act of scanning; systematic examination of a prescribed region
 scandal	disgraceful gossip about the private lives of other people
 scandalize	to strike with disgust or revulsion
+scandalmonger	a person who spreads malicious gossip
 scandalous	giving offense to moral sensibilities and injurious to reputation
+scandalously	in a scandalous manner
 scandent	used especially of plants; having a tendency to climb
 scandia	a chemical earth, the oxide of scandium
 scandium	a white trivalent metallic element; sometimes classified in the rare earth group
@@ -49216,6 +51644,8 @@ scathing	marked by harshly abusive criticism
 scathingly	in a scathing and unsparing manner
 scatt	a tax in the Shetland Islands
 scatter	to cause to separate and go in different directions
+scatterbrain	a flighty and disorganized person
+scatterbrained	lacking sense or discretion
 scattered	occurring or distributed over widely spaced and irregular intervals in time or space
 scattering	a small number dispersed haphazardly
 scattery	dispersed; sparse; few and far between
@@ -49266,6 +51696,7 @@ schelm	a rascal
 schema	an internal representation of the world
 schemata	>schema
 schematic	represented in simplified or symbolic form; also diagram of an electrical or mechanical system
+schematically	in a schematic manner
 scheme	an elaborate and systematic plan of action; also to form intrigues in an underhand manner
 schemer	a planner who draws up a personal scheme of action
 scheming	acting with a specific goal
@@ -49281,6 +51712,8 @@ schistose	like schist; slaty
 schistous	like schist; slaty
 schizoid	characterized by symptoms similar to but less severe than schizophrenia
 schizont	in certain Sporozoa, a cell formed by the growth of a sporozoite or merozoite which segment …
+schizophrenia	any of several psychotic disorders characterized by distortions of reality and disturbances of thought …
+schizophrenic	suffering from some form of schizophrenia; also someone who is afflicted with schizophrenia
 schizopod	one of the Schizopoda
 schlemiel	a dolt who is a habitual bungler
 schlep	an awkward and stupid person; also to pull along heavily, like a heavy load against a resistance
@@ -49316,6 +51749,7 @@ scholarch	the head of a school of philosophy
 scholarly	characteristic of scholars or scholarship
 scholarship	financial aid provided to a student on the basis of academic merit
 scholastic	of or relating to schools; also a person who pays more attention to formal rules and book learning than they merit
+scholastically	with respect to scholastic activities
 scholia	a marginal note written by a scholiast
 scholiast	a scholar who writes explanatory notes on an author
 scholion	one of the marginal notes of the old critics on the ancient classics
@@ -49325,15 +51759,19 @@ schoolbag	a bag for carrying school books and supplies
 schoolbook	a book prepared for use in schools or colleges
 schoolboy	a boy attending school
 schoolchild	a young person attending school
+schoolchildren	>schoolchild
 schoolery	something taught; precepts; schooling
 schoolgirl	a girl attending school
 schoolhouse	a building where young people receive education
 schooling	the act of teaching at school
 schoolman	a scholar who is skilled in academic disputation
 schoolmarm	a woman schoolteacher
+schoolmaster	presiding officer of a school
 schoolmate	an acquaintance that you go to school with
 schoolmen	>schoolman
+schoolmistress	a woman schoolteacher
 schoolroom	a room in a school where lessons take place
+schoolteacher	a teacher in a school below the college level
 schoolwork	a school task performed by a student to satisfy the teacher
 schooner	a large beer glass
 schorl	black tourmaline
@@ -49354,6 +51792,7 @@ scient	knowing
 scienter	deliberately or knowingly
 sciential	pertaining to, or producing, science
 scientific	of or relating to the practice of science
+scientifically	with respect to science; in a scientific way
 scientism	the view of scientists
 scientist	a person with advanced knowledge of one or more sciences
 scilicet	to wit, namely, videlicet
@@ -49363,6 +51802,8 @@ scimiter	a saber with a much curved blade having the edge on the convex side
 scincoid	one of a family of saurian reptiles, the typical genus of which is the SCIN'CUS or skink
 scintilla	a tiny or scarcely detectable amount
 scintillate	to give off
+scintillating	brilliantly clever
+scintillation	a flash of light that is produced in a phosphor when it absorbs a photon or ionizing particle
 sciolism	pretentious superficiality of knowledge
 sciolist	an amateur who engages in an activity without serious intentions and who pretends to have knowledge
 sciolous	knowing superficially or imperfectly
@@ -49515,6 +51956,7 @@ scraps	food that is discarded
 scrat	a devil
 scratch	to cause friction; also an abraded area where the skin is torn or worn off
 scratcher	a workman who uses a tool for scratching
+scratchiness	the roughness of a substance that causes abrasions
 scratching	a harsh noise made by scraping
 scratchy	causing abrasion
 scrattle	to scuttle
@@ -49540,6 +51982,7 @@ screen	a white or silvered surface where pictures can be projected for viewing
 screener	a guard at an airport who checks passengers or their luggage at a security checkpoint
 screening	the display of a motion picture
 screenplay	a script for a film including dialogue and descriptions of characters and sets
+screenwriter	someone who writes screenplays
 screeve	to write such
 screever	one who writes begging letters
 screeving	the writing of begging letters; drawing with coloured chalks on the pavement for coppers
@@ -49576,6 +52019,7 @@ scripted	written as for a film or play or broadcast
 scriptory	written
 scriptural	of or pertaining to or contained in or in accordance with the Bible
 scripture	any writing that is regarded as sacred by a religious group
+scriptwriter	someone who writes scripts for plays or movies or broadcast dramas
 scritch	a screech or shrill cry; a thrush
 scrive	to describe; to draw a line with a pointed tool
 scrivener	a professional writer; one whose occupation is to draw contracts or prepare writings
@@ -49613,6 +52057,7 @@ scrunt	a niggardly person
 scruple	a unit of apothecary weight equal to 20 grains; also to hesitate on moral grounds
 scruples	motivation deriving logically from ethical or moral principles that govern a person's thoughts …
 scrupulous	having scruples; arising from a sense of right and wrong; principled
+scrupulously	with extreme conscientiousness
 scrutable	discoverable by scrutiny, inquiry, or critical examination
 scrutator	a close examiner
 scrutinize	to look at critically or searchingly, or in minute detail
@@ -49662,6 +52107,7 @@ scurfy	having or producing or covered with scurf
 scurril	buffoon-like; jesting; foul-mouthed; low
 scurrile	buffoon-like; jesting; foul-mouthed; low
 scurrilous	insulting and unfair
+scurrilously	in a scurrilously manner
 scurry	to move about or proceed hurriedly; also rushing about hastily in an undignified way
 scurrying	moving with great haste
 scurvily	in a despicable, ignoble manner
@@ -49808,6 +52254,7 @@ secede	to withdraw from an organization or communion
 secern	to mark as different
 secernent	secreting; secretory
 secession	an Austrian school of art and architecture parallel to the French art nouveau in the 1890s
+secessionist	an advocate of secessionism
 seckel	small yellowish- to reddish-brown pear
 seclude	to keep away from others
 secluded	hidden from general view or use
@@ -49834,22 +52281,26 @@ secretin	a gastrointestinal hormone that stimulates the secretion of water and b
 secretion	the organic process of synthesizing and releasing some substance
 secretive	inclined to secrecy or reticence about divulging information
 secretively	in a secretive manner; with a preference for secrecy
+secretiveness	characterized by a lack of openness
 secretly	in secrecy; not openly
 secretor	any of various organs that synthesize substances needed by the body and release it through ducts …
 secretory	of or relating to or producing a secretion
 sect	a subdivision of a larger religious group
 sectarian	a member of a sect; also of or relating to or characteristic of a sect or sects
+sectarianism	a narrow-minded adherence to a particular sect or party or denomination
 sectary	a member of a sect
 sectator	a follower; a disciple; an adherent to a sect
 sectile	capable of being cut
 sectility	the state or quality of being sectile
 section	a self-contained part of a larger composition
 sectional	a piece of furniture made up of sections that can be arranged individually or together
+sectionalism	a partiality for some particular place
 sectioned	consisting of or divided into sections
 sector	a plane figure bounded by two radii and the included arc of a circle
 sectorial	relating to or resembling a sector
 secular	someone who is not a clergyman or a professional person; also of or relating to the doctrine that rejects religion and religious considerations
 secularism	a doctrine that rejects religion and religious considerations
+secularization	the activity of changing something so it is no longer under the control or influence of religion
 secularize	to make secular and draw away from a religious orientation
 secularly	in a secular or worldly manner
 secund	unilateral
@@ -49876,6 +52327,7 @@ sedilia	seats in the chancel of a church near the altar for the officiating cler
 sedilium	one of a row of seats in a Roman amphitheatre
 sediment	matter that has been deposited by some natural process; also to deposit as a sediment
 sedimentary	resembling or containing or formed by the accumulation of sediment
+sedimentation	the phenomenon of sediment or gravel accumulating
 sedition	an illegal action inciting resistance to lawful authority and tending to cause the disruption …
 seditious	arousing to action or rebellion
 seduce	to induce to have sex
@@ -49941,6 +52393,7 @@ seghol	a vowel-point in Hebrew with sound of e in pen, placed under a consonant,
 segholate	a dissyllabic noun form with tone-long vowel in the first and a short seghol in the second syllable
 segment	one of several parts or pieces that fit with others to constitute a whole object
 segmental	divided or organized into speech segments or isolable speech sounds
+segmentation	the repeated division of a fertilised ovum
 segmented	having the body divided into successive metameres or segments, as in earthworms or lobsters
 segno	a notation written at the beginning or end of a passage that is to be repeated
 sego	a showy plant of the United States
@@ -49948,6 +52401,7 @@ segreant	an epithet of the griffin; equivalent to rampant and salient
 segregate	to separate by race or religion; practice a policy of racial segregation
 segregated	separated or isolated from others or a main group
 segregation	the separation of paired alleles during meiosis so that members of each pair of alleles appear …
+segregationist	someone who believes the racial groups should be kept apart
 segue	the act of changing smoothly from one state or situation to another; also to proceed without interruption; in music or talk
 sei	a large whale, the third biggest
 seiche	a wave on the surface of a lake or landlocked bay; caused by atmospheric or seismic disturbances
@@ -49969,6 +52423,8 @@ seism	shaking and vibration at the surface of the earth resulting from undergrou
 seismal	subject to or caused by an earthquake or earth vibration
 seismic	subject to or caused by an earthquake or earth vibration
 seismograph	a measuring instrument for detecting and measuring the intensity and direction and duration of movements …
+seismographic	-AL, connected with the seismograph
+seismologist	a geophysicist who studies earthquakes and the mechanical characteristics of the Earth
 seismology	the branch of geology that studies earthquakes
 seity	something peculiar to one's self
 seizable	that may be seized
@@ -50013,6 +52469,7 @@ selfism	concentration of one's interests on one's self; self-love; selfishness
 selfist	a selfish person
 selfless	showing unselfish concern for the welfare of others
 selflessly	in an altruistic manner
+selflessness	the quality of unselfish concern for the welfare of others
 selfness	egotism; personality
 selfsame	being the exact same one; not any other
 selictar	the sword-bearer of a Turkish chief
@@ -50033,6 +52490,7 @@ selvedge	border consisting of an ornamental fringe at either end of an oriental 
 selvedged	having a selvage
 selves	>self
 semantic	of or relating to meaning or the study of meaning
+semantically	with regard to meaning
 semantics	the study of language meaning
 semantron	in the Greek Church, a long bar of wood struck with a mallet to summon worshippers
 semaphore	an apparatus for visual signaling with lights or mechanically moving arms
@@ -50053,13 +52511,18 @@ semi	one of the two competitions in the next to the last round of an elimination
 semiangle	the half of a given angle
 semiannual	occurring or payable twice each year
 semiarid	somewhat arid
+semiautomatic	a pistol that is a semiautomatic firearm capable of loading and firing continuously
 semibreve	a musical note having the longest time value
 semibull	a bull issued by a pope between the time of his election and that of his coronation
 semicircle	a plane figure with the shape of half a circle
+semicircular	curved into a half circle
 semicolon	a punctuation mark used to connect independent clauses; indicates a closer relation than does a period
 semicoma	a mild comatose state; a coma from which the person can be roused by appropriate stimuli
+semiconductor	a substance as germanium or silicon whose electrical conductivity is intermediate …
+semiconscious	partially conscious; not completely aware of sensations
 semidome	half a dome, esp
 semifinal	one of the two competitions in the next to the last round of an elimination tournament
+semifinalist	one of four competitors remaining in a tournament by elimination
 semifluid	half or imperfectly fluid
 semigloss	a paint that dries with a finish between glossy and flat
 semihard	somewhat hard
@@ -50080,7 +52543,9 @@ semiotic	of or relating to semiotics
 semiotics	a philosophical theory of the functions of signs and symbols
 semioval	having the form of an oval
 semiped	in prose, a half-foot
+semipermeable	selectively permeable
 semiplume	a feather of partly downy structure
+semiprecious	used of gemstones having less commercial value than precious stones
 semiprivate	confined to a small number of hospital patients
 semipro	an athlete who plays for pay on a part-time basis
 semirigid	having a form maintained by a rigid internal structure as well as by internal gas pressure
@@ -50091,6 +52556,7 @@ semitaur	a fabulous animal, half-bull, half-man
 semitist	a Hebrew scholar
 semitone	the musical interval between adjacent keys on a keyboard instrument
 semitrailer	a trailer having wheels only in the rear; the front is supported by the towing vehicle
+semitropical	of or relating to or characteristic of conditions in the subtropics
 semivocal	pertaining to a semivowel; imperfectly sounding
 semivowel	a vowellike sound that serves as a consonant
 semiweekly	a periodical that is published twice each week; also occurring twice a week
@@ -50140,11 +52606,15 @@ sensate	having physical sensation
 sensated	felt or apprehended through a sense, or the senses
 sensation	an unelaborated elementary awareness of stimulation
 sensational	causing intense interest, curiosity, or emotion
+sensationalism	the ethical doctrine that feeling is the only criterion for what is good
+sensationalist	someone who uses exaggerated or lurid material in order to gain public attention
+sensationally	in a sensational manner
 sense	a general conscious awareness; also to perceive by a physical sensation, e.g., coming from the skin or muscles
 sensed	detected by instinct or inference rather than by recognized perceptual cues
 senseful	full of sense or meaning, reasonable, judicious, perceptive
 senseless	not marked by the use of reason
 senselessly	in a meaningless and purposeless manner
+senselessness	total lack of meaning or ideas
 sensibility	mental responsiveness and awareness
 sensible	showing reason or sound judgment
 sensibly	with good sense or in a reasonable or intelligent manner
@@ -50155,7 +52625,9 @@ sensist	a sensationalist
 sensitise	to cause to sense; make sensitive
 sensitive	responsive to physical stimuli; also someone who serves as an intermediary between the living and the dead
 sensitively	in a sensitive manner
+sensitiveness	sensitivity to emotional feelings
 sensitivity	responsiveness to external stimuli; the faculty of sensation
+sensitization	the state of being sensitive
 sensitize	to make sensitive or aware
 sensitized	having an allergy or peculiar or excessive susceptibility
 sensitizing	rendering an organism sensitive to a serum by a series of injections; also making susceptible or sensitive to either physical or emotional stimuli
@@ -50168,6 +52640,7 @@ sensuality	desire for sensual pleasures
 sensually	in a sultry and sensual manner
 sensuous	taking delight in beauty
 sensuously	with aesthetic gratification or delight
+sensuousness	a sensuous feeling
 sent	>send
 sente	100 lisente equal 1 loti in Lesotho; one sente is worth one-hundredth of a loti
 sentence	a string of words satisfying the grammatical rules of a language; also to pronounce a sentence on in a court of law
@@ -50177,6 +52650,11 @@ sentiency	the faculty through which the external world is apprehended
 sentient	endowed with feeling and unstructured consciousness
 sentiment	tender, romantic, or nostalgic feeling or emotion
 sentimental	given to or marked by sentiment or sentimentality
+sentimentalism	the excessive expression of tender feelings, nostalgia, or sadness in any form
+sentimentalist	someone who indulges in excessive sentimentality
+sentimentality	falsely emotional in a maudlin way
+sentimentalize	to look at with sentimentality or turn into an object of sentiment
+sentimentally	in a sentimental manner
 sentinel	a person employed to keep watch for some anticipated event
 sentry	a person employed to keep watch for some anticipated event
 senvy	mustard-seed
@@ -50225,6 +52703,7 @@ septicity	tendency to promote putrefaction
 septiform	sevenfold, having seven parts; like a septum, septal
 septime	the seventh position assumed by a fencer after drawing his weapon from the scabbard
 septimole	a group of seven notes to be played in the time of four or six; sign
+septuagenarian	someone whose age is in the seventies
 septum	a dividing partition between two tissues or cavities
 septuor	a septet
 septuple	having seven units or components
@@ -50243,6 +52722,7 @@ sequential	in regular succession without gaps
 sequentially	in a consecutive manner
 sequester	to requisition forcibly, as of enemy property
 sequestered	providing privacy or seclusion
+sequestration	the act of segregating or sequestering
 sequin	adornment consisting of a small piece of shiny material used to decorate clothing
 sequined	covered with beads or jewels or sequins
 sequitur	something that follows logically
@@ -50266,6 +52746,7 @@ serein	a fine rain which falls from a cloudless sky
 serenade	a musical composition in several movements; has no fixed form; also to sing and play for somebody
 serenata	a piece of vocal music, especially one on an amoreus subject; a serenade
 serenate	a piece of vocal music, especially one on an amoreus subject; a serenade
+serendipitous	lucky in making unexpected and fortunate discoveries
 serendipity	good luck in making unexpected and fortunate discoveries
 serene	not agitated; without losing self-possession
 serenely	in a peacefully serene manner
@@ -50285,6 +52766,7 @@ serial	in regular succession without gaps; also a serialized set of programs
 serialise	to arrange serially
 serialism	20th century music that uses a definite order of notes as a thematic basis for a musical composition
 seriality	the quality or state of succession in a series; sequence
+serialization	publication in serial form
 serialize	to arrange serially
 serially	in a serial manner
 seriate	arranged in a series
@@ -50366,6 +52848,7 @@ serving	an individual quantity of food or drink taken as part of a meal
 servitor	someone who performs the duties of an attendant for someone else
 servitude	state of subjection to an owner or master or forced labor imposed as punishment
 servo	control system that converts a small mechanical motion into one requiring much greater power
+servomechanism	control system that converts a small mechanical motion into one requiring much greater power
 sesame	East Indian annual erect herb; source of sesame seed or benniseed and sesame oil
 sesamoid	any of several small round bones formed in a tendon where it passes over a joint
 seseli	a genus of umbelliferous plants, usually perennial
@@ -50503,6 +52986,7 @@ shading	graded markings that indicate light or shaded areas in a drawing or pain
 shadoof	a contrivance for raising water by means of a long rod pivoted near one end, the shorter arm weighted …
 shadow	shade within clear boundaries; also to follow, usually without the person's knowledge
 shadowbox	to go through boxing motions without an opponent
+shadowboxing	sparring with an imaginary opponent
 shadowed	filled with shade
 shadower	a spy employed to follow someone and report their movements
 shadowing	the act of following someone secretly
@@ -50564,6 +53048,7 @@ shamefaced	extremely modest or shy
 shamefast	modest; shamefaced
 shameful	deserving or bringing disgrace or shame
 shamefully	in a dishonorable manner or to a dishonorable degree
+shamefulness	unworthiness meriting public disgrace and dishonor
 shameless	feeling no shame
 shamelessly	without shame
 shamisen	a Japanese stringed instrument resembling a banjo with a long neck and three strings and a fretted …
@@ -50591,12 +53076,14 @@ shape	any spatial attributes; also to shape or influence; give direction to
 shaped	shaped to fit by or as if by altering the contours of a pliable mass
 shapeless	having no definite form or distinct shape
 shapelessly	in a shapeless manner
+shapelessness	an amorphous or indefinite shape
 shapeliness	the quality of having a well-rounded body
 shapely	having a well-proportioned and pleasing shape
 shaper	a person who makes things
 shaping	any process serving to define the shape of something; also forming or capable of forming or molding or fashioning
 shard	a broken piece of a brittle artifact
 share	assets belonging to or due to or contributed by an individual person or group
+sharecropper	small farmers and tenants
 shared	have in common; held or experienced in common
 shareholder	someone who holds shares of stock in a corporation
 sharemen	>shareman
@@ -50624,6 +53111,7 @@ shastra	a treatise for authoritative instruction among the Hindoos; a book of in
 shatter	to break into many pieces
 shattered	ruined or disrupted
 shattering	seemingly loud enough to break something; violently rattling or clattering
+shatterproof	resistant to shattering or splintering
 shattery	brittle
 shauchle	to walk with shuffling, loose gait
 shave	to remove body hair with a razor; also the act of removing hair with a razor
@@ -50676,6 +53164,7 @@ sheepfold	a pen for sheep
 sheephead	a fool, a stupid and timid person
 sheepish	like or suggestive of a sheep in docility or stupidity or meekness or timidity
 sheepishly	in a sheepish manner
+sheepishness	feeling embarrassed about yourself
 sheeple	people who follow others without thinking
 sheeplike	like or suggestive of a sheep in docility or stupidity or meekness or timidity
 sheepman	a man who raises sheep
@@ -50768,6 +53257,7 @@ shiftily	in a shifty manner
 shiftiness	the quality of being a slippery rascal
 shifting	continuously varying; also the act of moving from one place to another
 shiftless	lacking or characterized by lack of ambition or initiative; lazy
+shiftlessness	a failure to be active as a consequence of lack of initiative or ambition
 shifty	characterized by insincerity or deceit; evasive
 shigella	rod-shaped Gram-negative enterobacteria; some are pathogenic for warm-blooded animals
 shiitake	edible east Asian mushroom having a golden or dark brown to blackish cap and an inedible stipe
@@ -50807,6 +53297,7 @@ shiny	reflecting light
 ship	a large boat
 shipboard	casual or ephemeral as if taking place on board a ship
 shipbuilder	a carpenter who helps build and launch wooden vessels
+shipbuilding	the construction of ships
 shipful	as much or as many as a ship will hold
 shipless	destitute of ships
 shipload	the amount of cargo that can be held by a boat or ship or a freight car
@@ -50841,6 +53332,7 @@ shirt	a garment worn on the upper half of the body; also to put a shirt on
 shirting	any of various fabrics used to make men's shirts
 shirtless	without a shirt
 shirtsleeve	the sleeve of a shirt
+shirtsleeves	not wearing a jacket
 shirttail	a brief addendum at the end of a newspaper article
 shirtwaist	a blouse with buttons down the front
 shirty	ill-tempered or annoyed
@@ -50969,6 +53461,7 @@ shortlist	a list of applicants winnowed from a longer list who have been deemed 
 shortly	for a short time
 shortness	the property of being of short spatial extent
 shorts	trousers that end at or above the knee
+shortsighted	lacking foresight or scope
 shortstop	the person who plays the shortstop position
 shot	the act of firing a projectile
 shote	a young pig
@@ -51070,6 +53563,7 @@ shudder	to shake, as from cold; also an almost pleasurable sensation of fright
 shuddering	shaking convulsively or violently
 shuddery	provoking fear terror
 shuffle	to walk by dragging one's feet; also the act of mixing cards haphazardly
+shuffleboard	a game in which players use long sticks to shove wooden disks onto the scoring area marked on a smooth …
 shuffler	the card player who shuffles the cards
 shuffling	walking with a slow dragging motion without lifting your feet
 shufti	a quick look around
@@ -51160,6 +53654,7 @@ sideshow	a subordinate incident of little importance relative to the main event
 sideslip	an unexpected slide
 sidesman	an assistant to the churchwarden; collects offerings of money in the church
 sidesmen	>sidesman
+sidesplitting	very funny
 sidestep	to avoid or try to avoid fulfilling, answering, or performing; also a step to one side
 sideswipe	a glancing blow from or on the side of something; also to strike from the side
 sidetrack	a short stretch of railroad track used to store rolling stock or enable trains on the same line to pass
@@ -51230,7 +53725,10 @@ signed	having a handwritten signature
 signer	someone who can use sign language to communicate
 signet	a seal
 signieur	another form of SEIGNIOR: a man of rank in the ancient regime
+significance	the quality of being significant
 significant	important in effect or meaning
+significantly	in a statistically significant way
+signification	the message that is intended or expressed or signified
 signified	the meaning of a word or expression
 signifier	the phonological or orthographic sound or appearance of a word that can be used to describe or identify …
 signify	to denote or connote
@@ -51263,6 +53761,7 @@ silesia	a sturdy twill-weave cotton fabric; used for pockets and linings
 silex	a pure form of finely ground silica
 silhouette	an outline of a solid object; also to project on a background, such as a screen, like a silhouette
 silhouetted	>silhouette
+silhouetting	>silhouette
 silica	a white or colorless vitreous insoluble solid
 silicate	a salt or ester derived from silicic acid
 siliceous	relating to or containing or resembling silica
@@ -51357,6 +53856,7 @@ simpleness	a lack of penetration or subtlety
 simpleton	a person lacking intelligence or common sense
 simplex	allowing communication in only one direction at a time
 simplicity	the quality of being simple or uncompounded
+simplification	an explanation that omits superfluous details and reduces complexity
 simplify	to make simpler or easier or reduce in complexity or extent
 simplism	a simplification that goes too far
 simplist	one skilled in simples
@@ -51369,6 +53869,8 @@ simulate	to reproduce someone's behavior or looks
 simulated	not genuine or real; being an imitation of the genuine article
 simulator	a machine that simulates an environment for the purpose of training or research
 simulcast	a broadcast that is carried simultaneously by radio and television
+simultaneous	occurring or operating at the same time
+simultaneously	at the same instant
 simurg	a monstrous bird of Persian fable
 sin	a wrong that goes against religious law
 sinapism	a plaster containing powdered black mustard; applied to the skin as a counterirritant or rubefacient
@@ -51540,6 +54042,8 @@ skank	any substance considered disgustingly foul or unpleasant; also to dance th
 skart	the shag
 skate	sports equipment that is worn on the feet to enable the wearer to glide along and to be propelled …
 skateboard	a board with wheels that is ridden in a standing or crouching position and propelled by foot
+skateboarder	someone who skates on a skateboard
+skateboarding	the sport of skating on a skateboard
 skater	someone who skates
 skating	the sport of gliding on skates
 skatol	a constituent of human fces formed in the small intestines as a product of the putrefaction …
@@ -51764,6 +54268,7 @@ slatternly	characteristic of or befitting a slut or slattern; used especially of
 slaty	of the color of slate or granite
 slaughter	the killing of animals; also to kill usually for food consumption
 slaughterer	a person who slaughters or dresses meat for market
+slaughterhouse	a building where animals are butchered
 slave	a person who is owned by someone
 slaver	to let saliva drivel from the mouth
 slaverer	a driveler; an idiot
@@ -51787,6 +54292,7 @@ sled	a vehicle mounted on runners and pulled by horses or dogs; for transportati
 sledder	someone who rides a sled
 sledding	the sport of riding on a sled or sleigh
 sledge	a vehicle mounted on runners and pulled by horses or dogs; for transportation over snow
+sledgehammer	a heavy long-handled hammer used to drive stakes or wedges; also to beat with a sledgehammer
 slee	to slay
 sleek	to make slick or smooth; also well-groomed and neatly tailored; especially too well-groomed
 sleeken	to make smooth or sleek
@@ -51800,9 +54306,11 @@ sleepily	in a sleepy manner
 sleepiness	a very sleepy state
 sleeping	the state of being asleep; also lying with head on paws as if sleeping
 sleepless	experiencing or accompanied by sleeplessness
+sleeplessness	a temporary state in which you are unable to sleep
 sleepover	an occasion of spending a night away from home or having a guest spend the night in your home
 sleepwalk	to walk in one's sleep
 sleepwalker	someone who walks about in their sleep
+sleepwalking	walking by a person who is asleep
 sleepwear	garments designed to be worn in bed
 sleepy	ready to fall asleep
 sleepyhead	a sleepy person
@@ -51874,6 +54382,7 @@ slipover	a sweater that is put on by pulling it over the head
 slippage	a decrease of transmitted power in a mechanical system caused by slipping
 slipper	low footwear that can be slipped on and off easily; usually worn indoors
 slippered	shod with slippers
+slipperiness	a slippery smoothness
 slippery	causing or tending to cause things to slip or slide
 slipping	moving as on a slippery surface
 slippy	causing or tending to cause things to slip or slide
@@ -51920,6 +54429,7 @@ sloshed	very drunk
 slot	a narrow opening, as for a coin
 sloth	a disinclination to work or exert yourself
 slothful	disinclined to work or exertion
+slothfulness	a disinclination to work or exert yourself
 slouch	an incompetent person; usually used in negative constructions; also to assume a drooping posture or carriage
 sloucher	a person who slouches; someone with a drooping carriage
 slouchily	in a slouchy manner
@@ -51928,6 +54438,7 @@ slough	necrotic tissue; a mortified or gangrenous part or mass; also to cast off
 sloughing	the process whereby something is shed
 sloughy	soft and watery
 sloven	a coarse obnoxious person
+slovenliness	a lack of order and tidiness; not cared for
 slovenly	negligent of neatness especially in dress and person; habitually dirty and unkempt
 slovenry	slovenliness
 slow	not moving quickly; taking a comparatively long time; also to lose velocity; move more slowly
@@ -51956,6 +54467,7 @@ sluggard	an idle slothful person
 slugger	a ballplayer who is batting
 sluggish	moving slowly
 sluggishly	in a sluggish manner
+sluggishness	a state of comatose torpor
 slughorn	a word used to denote a kind of horn, but really a corruption of slogan
 sluice	conduit that carries a rapid flow of water controlled by a sluicegate; also to pour as if from a sluice
 sluiceway	conduit that carries a rapid flow of water controlled by a sluicegate
@@ -52233,6 +54745,7 @@ snivelly	snotty, whining
 snob	a person regarded as arrogant and annoying
 snobbery	the trait of condescending to those of lower social status
 snobbish	befitting or characteristic of those who incline to social exclusiveness and who rebuff the advances …
+snobbishness	the trait of condescending to those of lower social status
 snobbism	the trait of condescending to those of lower social status
 snobby	befitting or characteristic of those who incline to social exclusiveness and who rebuff the advances …
 snobling	a little snob
@@ -52275,6 +54788,7 @@ snowberry	deciduous shrub of western North America having spikes of pink flowers
 snowbird	medium-sized Eurasian thrush seen chiefly in winter
 snowblink	a peculiar reflection arising from fields of snow, like ice-blink
 snowboard	a board that resembles a broad ski or a small surfboard; also to glide down a snow-covered slope while standing on a board
+snowboarding	the act of sliding down a snow-covered slope while standing on a snowboard
 snowboot	a boot made to protect the feet while walking in snow
 snowbound	confined or shut in by heavy snow
 snowcap	a covering of snow
@@ -52365,6 +54879,7 @@ socialist	a political advocate of socialism; also advocating or following the so
 socialistic	advocating or following the socialist principles
 socialite	a socially prominent person
 sociality	the tendency to associate with others and to form social groups
+socialization	the action of establishing on a socialist basis
 socialize	to take part in social activities; interact with others
 socialized	under group or government control
 socializing	the act of meeting for social purposes
@@ -52373,6 +54888,8 @@ sociate	associated
 sociative	expressing association
 societal	relating to human society and its members
 society	an extended social group having a distinctive cultural and economic organization
+socioeconomic	involving social as well as economic factors
+sociological	of or relating to or determined by sociology
 sociologist	a social scientist who studies the institutions and development of human society
 sociology	the study and classification of human societies
 sociopath	someone with a sociopathic personality; a person with an antisocial personality disorder
@@ -52498,8 +55015,10 @@ solfege	singing using solfa syllables to denote the notes of the scale of C majo
 solfeggio	singing using solfa syllables to denote the notes of the scale of C major
 solferino	a pink dye that was discovered in 1859, the year a battle was fought at Solferino
 solicit	to make a solicitation or entreaty for something; request urgently or persistently
+solicitation	an entreaty addressed to someone of superior status
 solicitor	a petitioner who solicits contributions or trade or votes
 solicitous	full of anxiety and concern
+solicitously	in a concerned and solicitous manner
 solicitude	a feeling of excessive concern
 solid	matter that is solid at room temperature and pressure; also characterized by good substantial quality
 solidago	a genus of composite plants, the goldenrods
@@ -52507,6 +55026,7 @@ solidare	sol'id
 solidarity	a union of interests or purposes or sympathies among members of a group
 solidary	marked by solidarity, jointly responsible
 solidate	to make solid or firm
+solidification	the process of becoming hard or solid by cooling or drying or crystallization
 solidified	changed into a solid mass
 solidify	to make solid or more solid; cause to solidify
 solidifying	the process of becoming hard or solid by cooling or drying or crystallization
@@ -52571,6 +55091,7 @@ somehow	in some unspecified way or manner; or by some unspecified means
 someone	a person, but not saying who
 someplace	in or at or to some place
 somersault	an acrobatic feat in which the feet roll over the head and return; also to do a somersault
+somersaulting	an acrobatic feat in which the feet roll over the head and return
 somerset	an acrobatic feat in which the feet roll over the head and return
 something	a thing, but not saying what
 sometime	at some indefinite or unstated time; also belonging to some prior time
@@ -52584,6 +55105,8 @@ somewhile	sometimes, at times
 somital	SOMIT'IC
 somite	one of a series of similar body segments into which some animals are divided longitudinally
 sommelier	a waiter who manages wine service in a hotel or restaurant
+somnambulism	walking by a person who is asleep
+somnambulist	someone who walks about in their sleep
 somnial	pertaining to dreams
 somnific	sleep inducing
 somnolence	a very sleepy state
@@ -52653,6 +55176,9 @@ soph	a second-year undergraduate
 sophism	a deliberately invalid argument displaying ingenuity in reasoning in the hope of deceiving someone
 sophist	someone whose reasoning is subtle and often specious
 sophistic	of or pertaining to sophists
+sophisticate	a worldly-wise person; also to make less natural or innocent
+sophisticated	having or appealing to those having worldly knowledge and refinement and savoir-faire
+sophistication	uplifting enlightenment
 sophistry	a deliberately invalid argument displaying ingenuity in reasoning in the hope of deceiving someone
 sophomore	a second-year undergraduate; also used of the second year in United States high school or college
 sopite	to put to rest; to quash
@@ -52808,9 +55334,13 @@ souter	a shoemaker, a cobbler, also SOW'TER, SOU'TAR
 south	situated in or facing or moving toward or coming from the south; also in a southern direction
 southbound	moving toward the south
 southeast	to, toward, or in the southeast; also the compass point midway between south and east; at 135 degrees
+southeasterly	coming from the southeast
+southeastern	situated in or oriented toward the southeast
+southeastward	the compass point midway between south and east; at 135 degrees; also toward the southeast
 souther	a wind from the south
 southerly	a wind from the south; also situated in or oriented toward the south
 southern	in or characteristic of a region of the United States south of the Mason-Dixon line
+southernmost	situated farthest south
 southland	any region lying in or toward the south
 southmost	situated farthest south
 southpaw	a baseball pitcher who throws the ball with the left hand
@@ -52820,6 +55350,9 @@ southward	toward the south; also the cardinal compass point that is at 180 degre
 southwards	toward the south
 southwest	the compass point midway between south and west; at 225 degrees; also coming from the southwest
 southwester	a strong wind from the southwest
+southwesterly	coming from the southwest
+southwestern	situated in or oriented toward the southwest
+southwestward	the compass point midway between south and west; at 225 degrees; also toward the southwest
 souvenir	something of sentimental value
 souvlaki	made of lamb
 souvlakia	made of lamb
@@ -52876,6 +55409,7 @@ spacially	another form of SPATIALLY: with regard to space
 spacing	the time between occurrences of a repeating event
 spacious	very large in expanse or scope
 spaciously	with ample room
+spaciousness	spatial largeness and extensiveness
 spackle	powder that when mixed with water forms a plastic paste used to fill cracks and holes in plaster
 spacy	stupefied by some narcotic drug
 spadassin	a swordsman, a bravo
@@ -52967,6 +55501,7 @@ sparterie	articles made from esparto, mats, nets, ropes, and so on
 sparth	a halberd, mace
 spasm	a painful and involuntary muscular contraction
 spasmodic	affected by involuntary jerky muscular contractions; resembling a spasm
+spasmodically	with spasms
 spastic	a person suffering from spastic paralysis; also relating to or characterized by spasm
 spat	a quarrel about petty points; also to come down like raindrops
 spate	a large number or amount or extent
@@ -53012,6 +55547,7 @@ speary	having the form of a spear
 spec	a detailed description of design criteria for a piece of work
 special	unique or specific to a person or thing or category
 specialist	an expert who is devoted to one occupation or branch of learning
+specialization	the act of specializing; making something suitable for a special purpose
 specialize	to become more focused on an area of activity or field of study
 specialized	developed or designed for a special activity or function
 specially	in a special manner
@@ -53021,6 +55557,8 @@ specie	coins collectively
 species	taxonomic group whose members can interbreed
 specifiable	capable of being specified
 specific	applying to or characterized by or distinguishing something particular or special or unique
+specifically	in distinction from others
+specification	a detailed description of design criteria for a piece of work
 specified	clearly and explicitly stated
 specifier	someone who draws up specifications giving details
 specify	to specify as a condition or requirement in a contract or agreement
@@ -53037,12 +55575,16 @@ specs	optical instrument consisting of a frame that holds a pair of lenses for c
 spectacle	something or someone seen
 spectacles	optical instrument consisting of a frame that holds a pair of lenses for correcting defective vision
 spectacular	sensational in appearance or thrilling in effect; also a lavishly produced performance
+spectacularly	in a spectacular manner
 spectate	to be a spectator in a sports event
 spectator	a close observer; someone who looks at something
 specter	a mental representation of some haunting experience
 spectra	>spectrum
 spectral	of or relating to a spectrum
 spectre	a ghostly appearing figure
+spectroscope	an optical instrument for spectrographic analysis
+spectroscopic	of or relating to or involving spectroscopy
+spectroscopy	the use of spectroscopes to analyze spectra
 spectrum	an ordered array of the components of an emission or wave
 specular	capable of reflecting light like a mirror
 speculate	to believe especially on uncertain or tentative grounds
@@ -53079,6 +55621,7 @@ spell	a psychological state induced by a magical incantation; also to orally rec
 spellable	capable of being spelled
 spellbind	to render motionless, as with a fixed stare or by arousing terror or awe
 spellbinder	an orator who can hold his listeners spellbound
+spellbinding	attracting and holding interest as if by a spell
 spellbound	having your attention fixated as though by a spell
 spelldown	a contest in which you are eliminated if you fail to spell a word correctly
 speller	someone who spells words
@@ -53214,6 +55757,7 @@ spinose	having spines
 spinosity	thorniness
 spinous	having spines
 spinster	an elderly unmarried woman
+spinsterhood	the state of being a spinster
 spintext	a lengthy preacher
 spinula	a minute spine
 spinulate	covered with spinules or minute spines
@@ -53246,6 +55790,10 @@ spiritoso	with spirit or animation
 spiritous	containing or of the nature of alcohol
 spirits	an alcoholic beverage that is distilled rather than fermented
 spiritual	concerned with sacred matters or religion or the church; also a kind of religious song originated by Blacks in the southern United States
+spiritualism	any doctrine that asserts the separate existence of God
+spiritualist	someone who serves as an intermediary between the living and the dead; also of or relating to or connected with spiritualism
+spiritualistic	of or relating to or connected with spiritualism
+spirituality	property or income owned by a church
 spiritually	in a spiritual manner
 spirituous	containing or of the nature of alcohol
 spiritus	a breathing, an aspirate; any spirituous preparation
@@ -53262,6 +55810,7 @@ spitball	a projectile made by chewing a piece of paper and shaping it into a sph
 spite	feeling a need to see others suffer; also to hurt the feelings of
 spiteful	showing malicious ill will and a desire to hurt; motivated by spite
 spitefully	in a maliciously spiteful manner
+spitefulness	feeling a need to see others suffer
 spitfire	a highly emotional and quick-tempered person
 spitter	a person who spits
 spitting	the act of spitting
@@ -53339,6 +55888,8 @@ spoke	>speak
 spoken	>speak
 spokesman	a male spokesperson
 spokesmen	>spokesman
+spokespeople	people who speak for a group
+spokesperson	an advocate who represents someone else's policy or purpose
 spokeswoman	a female spokesperson
 spokeswomen	>spokeswoman
 spoliate	to spoil, to plunder, to pillage
@@ -53363,6 +55914,7 @@ sponsor	to assume sponsorship of; also someone who supports or champions somethi
 sponsorship	the act of sponsoring
 spontaneity	the quality of being spontaneous and coming from natural feelings without constraint
 spontaneous	happening or arising without apparent external cause
+spontaneously	in a spontaneous manner
 spontoon	a weapon somewhat like a halberd, which used to be carried by certain officers of foot
 spoof	a composition that imitates or misrepresents somebody's style, usually in a humorous way
 spook	someone unpleasantly strange or eccentric; also to frighten or scare, and often provoke into a violent action
@@ -53384,6 +55936,7 @@ spoonworm	a gephyrean worm of the genus Thalassema, having a spoonlike probiscis
 spoony	silly, weakly affectionate, foolishly fond
 spoor	the trail left by a person or an animal; what the hunter follows in pursuing game
 sporadic	recurring in scattered and irregular or unpredictable instances
+sporadically	in a sporadic manner
 spore	the reproductive body in flowerless plants like the fern, analogous to the seeds of ordinary flowering …
 sporidium	a secondary spore borne on a promycelium; an ascospore
 spork	a spoon with fork points
@@ -53400,7 +55953,10 @@ sporting	exhibiting or calling for sportsmanship or fair play
 sportive	relating to or interested in sports
 sportless	without sport or mirth; sad
 sportscast	a broadcast of sports news or commentary; also to broadcast a sports event
+sportscaster	an announcer who reads sports news or describes sporting events
 sportsman	someone who engages in sports
+sportsmanlike	exhibiting or calling for sportsmanship or fair play
+sportsmanship	fairness in following the rules of the game
 sportsmen	>sportsman
 sportswear	attire worn for sport or for casual wear
 sportswoman	someone who engages in sports
@@ -53411,6 +55967,7 @@ sporule	a small spore
 spot	a small round mark; also a place
 spotless	completely neat and clean
 spotlessly	in a spotless manner
+spotlessness	the state of being spotlessly clean
 spotlight	a focus of public attention; also to move into the foreground to make more visible or prominent
 spots	spots before the eyes caused by opaque cell fragments in the vitreous humor and lens
 spotted	having spots or patches
@@ -53459,6 +56016,7 @@ sprigged	decorated with designs of sprigs
 sprigger	a worker who strips the stems from moistened tobacco leaves and binds the leaves together into books
 spriggy	full of sprigs or young branches
 spright	another form of SPRITE: a small being, human in form, playful and having magical powers
+sprightliness	animation and energy in action or expression
 sprightly	full of spirit and vitality
 sprigtail	large grouse of prairies and open forests of western North America
 spring	the season of growth; also to move forward by leaps and bounds
@@ -53517,6 +56075,7 @@ spurgall	to gall or wound with a spur
 spurge	any of numerous plants of the genus Euphorbia; usually having milky often poisonous juice
 spurious	ostensibly valid, but not actually valid
 spuriously	in a false and spurious manner
+spuriousness	state of lacking genuineness
 spurless	having no spurs
 spurling	a tern
 spurn	to reject with contempt
@@ -53603,6 +56162,7 @@ squealer	one who reveals confidential information in return for money
 squealing	having or making a high-pitched sound such as that made by a mouse or a rusty hinge
 squeamish	excessively fastidious and easily disgusted
 squeamishly	in a squeamish manner
+squeamishness	a mild state of nausea
 squeegee	T-shaped cleaning implement with a rubber edge across the top; drawn across a surface to remove water
 squeeze	to compress with violence, out of natural shape or condition
 squeezer	a kitchen utensil for squeezing juice from fruit
@@ -53695,6 +56255,7 @@ staggard	the male red deer when four years old
 stagger	to walk as if unable to control one's movements
 staggerer	someone who walks unsteadily as if about to fall
 staggering	so surprisingly impressive as to stun or overwhelm
+staggeringly	extremely
 staggers	a disease of the central nervous system affecting especially horses and cattle
 staghound	a large heavy hound formerly used in hunting stags and other large game
 stagily	in a stagy and theatrical manner
@@ -53771,7 +56332,9 @@ stanchion	any vertical post or rod used as a support
 stanchly	in a staunch manner
 stand	to be standing; be upright
 standard	conforming to or constituting a standard of measurement or value; also a basis for comparison; a reference point against which other things can be evaluated
+standardization	the condition in which a standard has been successfully established
 standardize	to cause to conform to standard or norm
+standardized	brought into conformity with a standard
 standby	something that can be relied on when needed; also ready for emergency use
 standdown	a suspension and relaxation from an alert state or a state of readiness
 standee	someone who stands in a place where one might otherwise sit
@@ -53804,6 +56367,8 @@ stapedius	a stapedial muscle
 stapelia	any of various plants of the genus Stapelia having succulent leafless toothed stems resembling cacti …
 stapes	the stirrup-shaped ossicle that transmits sound from the incus to the cochlea
 staph	spherical Gram-positive parasitic bacteria that tend to form irregular colonies
+staphylococci	spherical Gram-positive parasitic bacteria that tend to form irregular colonies
+staphylococcus	spherical Gram-positive parasitic bacteria that tend to form irregular colonies
 staple	a necessary commodity for which demand is constant; also to secure or fasten with a staple or staples
 stapler	a machine that inserts staples into sheets of paper in order to fasten them together
 star	a point of light in the night sky; also a famous performer
@@ -53880,6 +56445,8 @@ stater	any of the various silver or gold coins of ancient Greece
 stateroom	a guest cabin
 stateside	in or toward the United States
 statesman	a man who is a respected leader in national or international affairs
+statesmanlike	marked by the qualities of or befitting a statesman
+statesmanship	wisdom in the management of public affairs
 statesmen	>statesman
 statewide	occurring or extending throughout a state
 static	not in physical motion; also a crackling or hissing noise caused by electrical interference
@@ -53896,6 +56463,8 @@ statism	the art of governing a state; statecraft; policy
 statist	a statesman, a politician
 statistic	a datum that can be represented numerically
 statistical	of or relating to statistics
+statistically	with respect to statistics
+statistician	a mathematician who specializes in statistics
 statistics	a branch of applied mathematics concerned with the collection and interpretation of quantitative data …
 stative	(used of verbs and most participial adjectives) expressing existence or a state rather than an action
 stator	mechanical device consisting of the stationary part of a motor or generator in or around which the rotor …
@@ -53923,6 +56492,7 @@ staysails	triangular sails, suspended on the ropes which stay the masts upon the
 stead	the post or function properly or customarily occupied or served by another
 steadfast	marked by firm determination or resolution; not shakable
 steadfastly	with resolute determination
+steadfastness	loyalty in the face of trouble and difficulty
 steadied	made steady or constant
 steadily	at a steady rate or pace
 steadiness	freedom from wavering or indecision; constancy of resolve or conduct
@@ -53979,6 +56549,7 @@ steepen	to become steeper
 steeper	a vessel used for steeping
 steepish	somewhat steep
 steeple	a tall tower that forms the superstructure of a building and that tapers to a point at the top
+steeplechase	a footrace of usually 3000 meters over a closed track with hurdles and a water jump
 steeply	in a steep manner
 steepness	the property possessed by a slope that is very steep
 steepy	steep; precipitous
@@ -54028,6 +56599,8 @@ stench	stink; a strong bad odour or smell
 stenchy	having a stench
 stencil	a sheet of material that has been perforated with a pattern; also to mark or print with a stencil
 stend	to rear, leap, walk with long strides
+stenographer	someone skilled in the transcription of speech
+stenographic	of or relating to or employing stenography
 stenography	a method of writing rapidly using an abbreviated symbolic system
 stenopaic	having a narrow opening
 stenosed	abnormally constricted body canal or passage
@@ -54043,6 +56616,7 @@ step	a movement of the foot in walking; also one stair
 stepchild	a child of your spouse by a former marriage
 stepdad	a stepfather
 stepdame	a stepmother
+stepdaughter	a daughter of your spouse by a former marriage
 stepdown	a lowering, as of voltage
 stepfather	the husband of your mother by a subsequent marriage
 stephane	an ancient Greek head-dress like a coronet
@@ -54059,13 +56633,16 @@ stepwise	one thing at a time; also proceeding in steps
 steradian	the unit of solid angle adopted under the Systeme International d'Unites
 sterculia	any tree of the genus Sterculia
 stereo	reproducer in which two microphones feed two or more loudspeakers to give a three-dimensional effect …
+stereophonic	designating the reproduction of sound using two or more independent audio channels
 stereoscope	an optical device for viewing stereoscopic photographs
 stereotype	a conventional or formulaic conception or image; also to treat or classify according to a mental stereotype
 stereotyped	lacking spontaneity or originality or individuality
+stereotypical	lacking spontaneity or originality or individuality
 sterigma	a stalk or support
 sterile	incapable of reproducing
 sterilise	to make free from bacteria
 sterility	the state of being free of pathogenic organisms
+sterilization	the act of making an organism barren or infertile
 sterilize	to make free from bacteria
 sterilized	made infertile
 sterilizer	a device for heating substances above their boiling point
@@ -54311,6 +56888,7 @@ stoner	an attacker who pelts the victim with stones
 stonerag	-RAW, a lichen, Parmelia saxatilis
 stoneshot	the distance which a stone may be thrown by the hand
 stonewall	to obstruct or hinder any discussion
+stonewalling	stalling or delaying especially by refusing to answer questions or cooperate
 stoneware	ceramic ware that is fired in high heat and vitrified and nonporous
 stonewash	to wash with stones to achieve a worn appearance
 stonework	masonry done with stone
@@ -54405,7 +56983,11 @@ straggler	someone who strays or falls behind
 straggling	spreading out in different directions or distributed irregularly
 straggly	spreading out in different directions or distributed irregularly
 straight	without deviation; also successive
+straightaway	a straight segment of a roadway or racecourse; also without delay or hesitation; with no time intervening
+straightedge	hand tool consisting of a flat rigid rectangular bar that can be used to draw straight lines
 straighten	to straighten up or out; make straight
+straightforward	free from ambiguity
+straightness	lack of a tendency to curl
 straik	a Scotch form of stroke
 strain	to exert much effort or energy; also deformation of a physical body under the action of applied forces
 strained	lacking natural ease
@@ -54414,6 +56996,7 @@ straining	an intense or violent exertion; also taxing to the utmost; testing pow
 straint	violent tension
 strait	a narrow channel of the sea joining two larger bodies of water; also narrow
 straiten	to bring into difficulties or distress, especially financial hardship
+straitjacket	anything immaterial that severely hinders or confines
 straitly	narrowly; strictly
 straits	a bad or difficult situation or state of affairs
 strake	thick plank forming a ridge along the side of a wooden ship
@@ -54428,10 +57011,12 @@ strangeness	unusualness as a consequence of not being well known
 stranger	anyone who does not belong in the environment in which they are found
 strangle	to kill by squeezing the throat of so as to cut off the air
 strangled	held in check with difficulty
+stranglehold	complete power over a person or situation
 strangler	an epiphytic vine or tree whose aerial roots extend down the trunk of a supporting tree and coalesce …
 strangles	an acute bacterial disease of horses characterized by inflammation of the mucous membranes
 strangling	the act of suffocating by constricting the windpipe
 strangulate	to kill by squeezing the throat of so as to cut off the air
+strangulation	the act of suffocating by constricting the windpipe
 strangury	painful retention of, or difficulty in discharging, urine
 strap	an elongated leather strip for binding things together or holding something in position
 strapless	a woman's garment that exposes the shoulders and has no shoulder straps
@@ -54442,12 +57027,15 @@ strass	paste for making false gems
 strata	>stratum
 stratagem	a maneuver in a game or conversation
 strategic	relating to or concerned with strategy
+strategically	with regard to strategy
 strategist	an expert in strategy
 strategy	an elaborate and systematic plan of action
 strath	in Scotland, an extensive valley through which a river runs
+stratification	the act or process or arranging persons into classes or social strata
 stratified	arranged in a sequence of grades or ranks
 stratify	to divide society into social classes or castes
 stratose	arranged in layers, stratified
+stratosphere	the atmospheric layer between the troposphere and the mesosphere
 stratum	one of several parallel layers of material arranged one on top of another
 stratus	a large dark low cloud
 straught	and pa
@@ -54484,11 +57072,18 @@ strelitz	one of the ancient Muscovite guards, a kind of hereditary standing army
 strene	race, offspring
 strength	the property of being physically or mentally strong
 strengthen	to make strong or stronger
+strengthened	given added strength or support
+strengthening	becoming stronger
 strenuity	strenuousness; activity
 strenuous	characterized by or performed with much energy or force
 strenuously	in a strenuous manner; strongly or vigorously
+strenuousness	extreme effortfulness
 strep	spherical Gram-positive bacteria occurring in pairs or chains; cause e.g. scarlet fever and tonsillitis
 strepent	noisy; loud
+streptococcal	of or relating to or caused by streptococci
+streptococci	spherical Gram-positive bacteria occurring in pairs or chains; cause e.g. scarlet fever and tonsillitis
+streptococcus	spherical Gram-positive bacteria occurring in pairs or chains; cause e.g. scarlet fever and tonsillitis
+streptomycin	an antibiotic produced by the actinomycete Streptomyces griseus and used to treat tuberculosis
 stress	the relative prominence of a syllable or musical note; also to stress, single out as important
 stressed	suffering severe physical strain or distress
 stressful	extremely irritating to the nerves
@@ -54607,6 +57202,7 @@ stroy	to destroy
 struck	>strike
 strucken	and pa
 structural	relating to or caused by structure, especially political or economic structure
+structurally	with respect to structure
 structure	a thing constructed; a complex entity constructed of many parts
 structured	having definite and highly organized structure
 strudel	thin sheet of filled dough rolled and baked
@@ -54631,6 +57227,7 @@ stubbled	having a short growth of beard
 stubbly	having a short growth of beard
 stubborn	tenaciously unwilling or marked by tenacious unwillingness to yield
 stubbornly	in a stubborn unregenerate manner
+stubbornness	the trait of being difficult to handle or overcome
 stubby	short and blunt
 stucco	a plaster now made mostly from Portland cement and sand and lime; also to decorate with stucco work
 stuck	>stick
@@ -54662,6 +57259,7 @@ stuffy	lacking fresh air
 stuggy	thick-set, stout
 stull	in mining, a cross-timber in an excavation
 stulm	a small shaft used to drain a mine
+stultification	derision of someone or something as foolish or absurd or inconsistent
 stultify	to prove to be of unsound mind or demonstrate someone's incompetence
 stumble	to walk unsteadily
 stumbler	a walker or runner who trips and almost falls
@@ -54686,10 +57284,12 @@ stunting	the performance of stunts while in flight in an aircraft
 stuntmen	>stuntman
 stupa	a dome-shaped shrine erected by Buddhists
 stupe	a person who is not very bright
+stupefaction	a feeling of stupefied astonishment
 stupefied	as if struck dumb with astonishment and surprise
 stupefy	to make dull or stupid or muddle with drunkenness or infatuation
 stupefying	so surprisingly impressive as to stun or overwhelm
 stupendous	so great in size or force or extent as to elicit awe
+stupendously	to a stupendous degree
 stupent	struck with stupor
 stupid	lacking or marked by lack of intellectual acuity; also a person who is not very bright
 stupidity	a poor ability to understand or to profit from experience
@@ -54721,6 +57321,7 @@ stylishly	in a stylish manner
 stylishness	elegance by virtue of being fashionable
 stylist	an artist who is a master of a particular style
 stylistic	of or relating to style
+stylistically	in a rhetorically stylistic manner
 stylite	an early Christian ascetic who lived on top of high pillars
 stylize	to represent according to a conventional style
 stylized	using artistic forms and conventions to create effects; not natural or spontaneous
@@ -54772,10 +57373,16 @@ subbreed	a race or strain differing in certain characters from the parent breed;
 subcaudal	beneath the tail
 subcellar	a cellar beneath another story wholly or partly underground; usually, a cellar under a cellar
 subclass	a taxonomic category below a class and above an order
+subcommittee	a subset of committee members organized for a specific purpose
 subcompact	a car smaller than a compact car
+subconscious	just below the level of consciousness; also psychic activity just below the level of awareness
+subconsciously	from the subconscious mind
+subcontinent	a large and distinctive landmass that is a distinct part of some continent
 subcontract	to arranged for contracted work to be done by others; also a contract assigning to another party some obligations of a prior contract
+subcontractor	someone who enters into a subcontract with the primary contractor
 subcostal	under or between the ribs
 subculture	a social group within a national culture that has distinctive patterns of behavior and beliefs
+subcutaneous	relating to or located below the epidermis
 subdeacon	a clergyman an order below deacon
 subdean	an assistant or substitute dean
 subdivide	to form into subdivisions
@@ -54815,6 +57422,8 @@ subjacent	lying nearby but lower
 subject	the subject matter of a conversation or discussion
 subjection	forced submission to control by others
 subjective	taking place within the mind and modified by individual bias
+subjectively	in a subjective way
+subjectivity	judgment based on individual personal impressions and feelings and opinions rather than external facts
 subjoin	to add to the end
 subjoining	the act of supplementing
 subjugate	to put down by force or intimidation
@@ -54892,11 +57501,13 @@ subscribe	to offer to buy, as of stocks and shares
 subscribed	having a signature written at the end
 subscriber	someone who expresses strong approval
 subscript	a character or symbol set or printed or written beneath or slightly below and to the side of another …
+subscription	a payment for consecutive issues of a newspaper or magazine for a given period of time
 subsecive	left over, remaining, extra
 subsection	a section of a section; a part of a part; i.e., a part of something already divided
 subsequent	following in time or order
 subsequently	happening at a time subsequent to a reference time
 subserve	to be helpful or useful
+subservience	the condition of being something that is useful in reaching an end or carrying out a plan
 subservient	compliant and obedient to authority
 subset	a set whose members are members of another set; a set contained within another set
 subshrub	low-growing woody shrub or perennial with woody base
@@ -54905,6 +57516,7 @@ subsidence	an abatement in intensity or degree
 subsidiary	an assistant subject to the authority or control of another; also functioning in a supporting capacity
 subsiding	a gradual sinking to a lower level
 subsidise	to secure the assistance of by granting a subsidy, as of nations or military forces
+subsidization	money obtained as a subsidy
 subsidize	to support through subsidies
 subsidized	having partial financial support from public funds
 subsidy	a grant paid by a government to an enterprise that benefits the public
@@ -54919,13 +57531,20 @@ substage	an attachment below the stage of the compound microscope, to support th
 substance	the real physical matter of which a person or thing consists
 substandard	falling short of some prescribed norm
 substantial	of considerable importance, size, or worth
+substantially	to a great extent or degree
+substantiate	to establish or strengthen as with new evidence or facts
+substantiating	serving to support or corroborate
+substantiation	additional proof that something that was believed is correct
 substantive	of or relating to the real nature or essential elements of something; also any word or group of words functioning as a noun
 substation	a subsidiary station where electricity is transformed for distribution by a low-voltage network
 substitute	to put in the place of another; switch seemingly equivalent items; also a person or thing that takes or can take the place of another
+substituting	working as a substitute for someone who is ill or on leave of absence
+substitution	an event in which one thing is substituted for another
 substract	to subtract; to withdraw
 substrate	the substance that is acted upon by an enzyme or ferment
 substratum	a surface on which an organism grows or is attached
 substruct	to build beneath
+substructure	the basic structure or features of a system or organization
 substylar	pertaining to the substyle
 substyle	the right line on which the style or gnomon of a dial is erected
 subsultus	a convulsive movement
@@ -54937,6 +57556,7 @@ subtenant	a tenant who hires or leases from one who is also a tenant
 subtend	to be opposite to; of angles and sides, in geometry
 subtense	a line subtending or stretching across
 subterfuge	something intended to misrepresent the true nature of an activity
+subterranean	being or operating under the surface of the earth
 subtile	delicately constructed; fine; thin or rare; piercing; shrewd
 subtilin	a polypeptide antibiotic obtained from a soil bacterium
 subtilise	to make more keen
@@ -54987,12 +57607,15 @@ succeeding	coming after or following
 succentor	a subcantor; the bass soloist in a choir
 success	an event that accomplishes its intended purpose
 successful	having succeeded or being marked by a favorable outcome
+successfully	with success; in a successful manner
 succession	a following of one thing after another in time
 successive	in regular succession without gaps
+successively	in proper order or sequence
 successor	a person who follows next in order
 succinate	a salt of succinic acid
 succinct	briefly giving the gist of something
 succinctly	with concise and precise brevity; to the point
+succinctness	terseness and economy in writing and speaking achieved by expressing a great deal in just a few words
 succinic	of or relating to or obtained from amber
 succinyl	a hypothetical radical characteristic of succinic acid and certain of its derivatives
 succise	appearing as if a part were cut off at the extremity
@@ -55066,6 +57689,7 @@ suffete	one of the suffetes or chief administrative officials of ancient Carthag
 suffice	to be sufficient; be adequate, either in quality or quantity
 sufficiency	sufficient resources to provide comfort and meet obligations
 sufficient	of a quantity that can fulfill a need or requirement but without being abundant
+sufficiently	to a sufficient degree
 suffix	an affix that is added at the end of the word; also to attach a suffix to
 suffixion	the act of suffixing, or the state of being suffixed
 sufflate	to blow up, inflate
@@ -55093,6 +57717,7 @@ suggester	someone who advances a suggestion or proposal
 suggestible	susceptible or responsive to suggestion
 suggestion	an idea that is suggested
 suggestive	tending to suggest or imply
+suggestively	in a suggestive manner
 sui	of itself, in Latin phrases
 suicidal	dangerous to yourself or your interests
 suicide	the act of killing yourself
@@ -55258,13 +57883,22 @@ supawn	mush, or Indian meal boiled in water, eaten with milk
 supe	a theatrical super; a toady
 super	of the highest quality; also to an extreme degree
 superable	capable of being surmounted or excelled
+superabundance	a quantity that is more than what is appropriate
+superabundant	most excessively abundant
 superadd	to add over and above
+superannuate	to retire and pension because of age or physical inability
+superannuated	too old to be useful
 superb	of surpassing excellence
 superbly	extremely well
 superbug	a strain of bacteria that is resistant to all antibiotics
 supercharge	to increase or raise
+supercharged	having the power increased by fitting with a supercharger
+supercharger	compressor that forces increased oxygen into the cylinders of an internal-combustion engine
+supercilious	having or showing arrogant superiority to and disdain of those one views as unworthy
 superego	that part of the unconscious mind that acts as a conscience
 superficial	concerned with or comprehending only what is apparent or obvious
+superficiality	lack of depth of knowledge or thought or feeling
+superficially	in a superficial manner
 superfine	of extremely fine size or texture
 superfluity	extreme excess
 superfluous	serving no useful purpose; having no excuse for being
@@ -55272,13 +57906,19 @@ superflux	superabundance; superfluity; an overflowing
 superfuse	to pour over something else
 superheat	to heat to excess
 superhet	a radio receiver that combines a locally generated frequency with the carrier frequency to produce …
+superhighway	a broad highway designed for high-speed traffic
 superhive	a removable upper part of a hive
 superhuman	above or beyond the human or demanding more than human power or endurance
 superimpose	to place on top of
+superimposed	placed on or over something else
 superintend	to watch and direct
+superintendence	management by overseeing the performance or operation of a person or group
+superintendency	oversight; direction; management
+superintendent	a person who directs and manages an organization
 superior	of high or superior quality or performance; also one of greater rank or station or quality
 superiority	the quality of being superior
 superlative	an exaggerated expression; also highest in quality
+superlatively	to a superlative degree
 superload	a variable load on a structure such as moving traffic
 superman	a person with great powers and abilities
 supermarket	a large self-service grocery store selling groceries and dairy products and household goods
@@ -55286,7 +57926,9 @@ supermen	>superman
 supermodel	a fashion model who has attained the status of a celebrity
 supermom	an informal term for a mother who can combine childcare and full-time employment
 supernal	being or coming from on high
+supernatural	not existing in nature or subject to explanation according to natural laws; not physical or material
 supernova	a star that explodes and becomes extremely luminous in the process
+supernumerary	a person serving no apparent function; also more than is needed, desired, or required
 superplus	surplus
 superpose	to place upon another so that their perimeters coincide
 superpower	a state powerful enough to influence events throughout the world
@@ -55296,6 +57938,10 @@ supersede	to take the place or move into the position of
 supersize	extra large
 supersonic	greater than the speed of sound in a given medium
 superstar	someone who is dazzlingly skilled in any field
+superstition	an irrational belief arising from ignorance or fear
+superstitious	showing ignorance of the laws of nature and faith in magic or chance
+superstitiously	in a superstitious manner
+superstructure	structure consisting of the part of a ship above the main deck
 supertanker	the largest class of oil tankers
 supertax	an additional tax on certain kinds of income that has already been taxed
 supervene	to take place as an additional or unexpected development
@@ -55312,12 +57958,15 @@ supplanting	act of taking the place of another especially using underhanded tact
 supple	to make pliant and flexible; also gracefully thin and bending and moving with ease
 supplely	in a supple manner; softly; pliantly; mildly
 supplement	to add as a supplement to what seems insufficient; also textual matter that is added onto a publication; usually at the end
+supplemental	functioning in a supporting capacity
+supplementary	functioning in a supporting capacity
 suppleness	the gracefulness of a person or animal that is flexible and supple
 supplial	the act of supplying, the thing supplied
 suppliant	one praying humbly for something; also humbly entreating
 supplicant	someone who prays to God; also humbly entreating
 supplicat	in the English universities, a petition
 supplicate	to ask humbly
+supplication	a prayer asking God's help as part of a religious service
 supplier	someone whose business is to supply a particular service or commodity
 supply	to give something useful or necessary to; also an amount of something available for use
 supplying	the activity of supplying or providing something
@@ -55339,6 +57988,7 @@ suppression	the failure to develop some part or organ
 suppurate	to cause to ripen and discharge pus
 suppuration	the formation of morbific matter in an abscess or a vesicle and the discharge of pus
 supra	at an earlier place
+supranational	transcending established national boundaries or spheres of interest
 supremacist	a person who advocates the supremacy of some particular group or racial group over all others
 supremacy	power to dominate or defeat
 supreme	final or last in your life or progress
@@ -55374,6 +58024,7 @@ surface	the outer boundary of an artifact or a material layer constituting or re
 surfacing	emerging to the surface and becoming apparent
 surfbird	sandpiper-like shorebird of Pacific coasts of North America and South America
 surfboard	a narrow buoyant board for riding surf; also to ride the waves of the sea with a surfboard
+surfboarding	the sport of riding a surfboard toward the shore on the crest of a wave
 surfboat	a boat that can be launched or landed in heavy surf
 surfeit	to supply or feed to surfeit; also the state of being more than full
 surfer	someone who engages in surfboarding
@@ -55404,6 +58055,7 @@ surmaster	a master in a school next in rank to a headmaster
 surmisal	a message expressing an opinion based on incomplete evidence
 surmise	to infer from incomplete evidence; also a message expressing an opinion based on incomplete evidence
 surmount	to get on top of; deal with successfully
+surmountable	capable of being surmounted or overcome
 surmounted	having something on top
 surmullet	brightly colored tropical fishes with chin barbels
 surname	the name used to identify the members of a family
@@ -55418,25 +58070,31 @@ surprise	to cause to be surprised; also the astonishment you feel when something
 surprised	taken unawares or suddenly and feeling wonder or astonishment
 surpriser	a captor who uses surprise to capture the victim
 surprising	causing surprise or wonder or amazement
+surprisingly	in a surprising manner
 surquedry	pride, arrogance, also SUR'QUIDRY
 surreal	characterized by fantastic imagery and incongruous juxtapositions
 surrealism	a 20th century movement of artists and writers who used fantastic images and incongruous juxtapositions …
 surrealist	an artist who is a member of the movement called surrealism
+surrealistic	characterized by fantastic imagery and incongruous juxtapositions
 surrebut	to reply to a defendant's rebutter
 surreined	injured by driving, overworked
 surrejoin	to reply, as a plaintiff to a defendant's rejoinder
 surrender	to give up or agree to forgo to the power or possession of another; also acceptance of despair
 surrendry	SURREN'DERY , a surrender
+surreptitious	marked by quiet and caution and secrecy; taking pains to avoid being observed
+surreptitiously	in a surreptitious manner
 surrey	a light four-wheeled horse-drawn carriage; has two or four seats
 surrogate	someone who takes the place of another person; also providing or receiving nurture or parental care though not related by blood or legal ties
 surround	to extend on all sides of simultaneously; encircle
 surrounded	confined on all sides
 surrounding	closely encircling
+surroundings	the environmental condition
 surroyal	one of the terminal branches or divisions of the beam of the antler of the stag or other large deer
 surtax	an additional tax on certain kinds of income that has already been taxed
 surtitle	translation of the words of a foreign opera projected on a screen above the stage
 surtout	a man's overcoat in the style of a frock coat
 surveil	to keep under surveillance
+surveillance	close observation of a person or group
 survey	to consider in a comprehensive way; also a detailed critical inspection
 surveyal	survey
 surveying	the practice of measuring angles and distances on the ground so that they can be accurately plotted …
@@ -55447,6 +58105,7 @@ survive	to continue to live and avoid dying
 surviving	still in existence
 survivor	one who lives through affliction
 sus	suspicious; also to work something out
+susceptibility	the state of being susceptible; easily affected
 susceptible	yielding readily to or capable of
 susceptor	one who undertakes anything; specifically, a godfather; a sponsor; a guardian
 suscitate	to excite, rouse
@@ -55463,6 +58122,7 @@ suspension	a mixture in which fine particles are suspended in a fluid where they
 suspensor	a suspensory bandage
 suspicion	an impression that something might be the case
 suspicious	openly distrustful and unwilling to confide
+suspiciously	with suspicion
 suspire	to heave or utter a sigh; breathe deeply and heavily
 suspired	ardently desired or longed for; earnestly coveted
 sustain	to lengthen or extend in duration or space
@@ -55543,6 +58203,8 @@ swartness	the quality or state of being swart
 swarty	swarthy; tawny
 swarve	to swerve
 swash	the movement or sound of water; also to make violent, noisy movements
+swashbuckler	a reckless impetuous irresponsible person
+swashbuckling	flamboyantly reckless and boastful behavior; also flamboyantly adventurous
 swashwork	lathe-work in which the cuts are inclined to the axis of rotation
 swashy	swaggering
 swastica	a symbol or ornament in the form of a Greek cross with the ends of the arms at right angles all …
@@ -55730,6 +58392,8 @@ syker	surely
 syllabary	a writing system whose characters represent syllables
 syllabi	>syllabus
 syllabic	of or relating to syllables
+syllabication	forming or dividing words into syllables
+syllabification	forming or dividing words into syllables
 syllabify	to divide into syllables
 syllabise	to divide into syllables
 syllabism	syllabic character, representation of syllables
@@ -55763,17 +58427,21 @@ symbiosis	the relation between two different species of organisms that are inter
 symbiotic	used of organisms living together but not necessarily in a relation beneficial to each
 symbol	an arbitrary sign that has acquired a conventional significance
 symbolic	relating to or using or proceeding by means of symbols
+symbolically	in a symbolic manner
 symbolise	to represent or identify by using a symbol; use symbols
 symbolism	a system of symbols and symbolic representations
 symbolist	a member of an artistic movement that expressed ideas indirectly via symbols
+symbolization	the use of symbols to convey meaning
 symbolize	to express indirectly by an image, form, or model; be a symbol
 symbolizing	the act of representing something with a symbol
 symbology	the study or the use of symbols and symbolism
 symmetral	commensurable, symmetrical
 symmetric	having similarity in size, shape, and relative position of corresponding parts
 symmetrical	having similarity in size, shape, and relative position of corresponding parts
+symmetrically	in a symmetrical manner
 symmetry	an attribute of a shape or relation
 sympathetic	of or relating to the sympathetic nervous system
+sympathetically	with respect to the sympathetic nervous system
 sympathize	to share the feelings of; understand the sentiments of
 sympathizer	a person who commiserates with someone who has had misfortune
 sympathy	an inclination to support or be loyal to or to agree with an opinion
@@ -55808,8 +58476,12 @@ synaxis	in the early Church, an assembly for worship, esp
 sync	to make synchronous and adjust in time or manner
 syncarp	fruit consisting of many individual small fruits or drupes derived from separate ovaries within a common …
 synchro	a system consisting of a generator and a motor so connected that the motor will assume the same relative …
+synchronization	the relation that exists when things occur at the same time
 synchronize	to make synchronous and adjust in time or manner
+synchronized	operating in unison
+synchronizing	the relation that exists when things occur at the same time
 synchronous	occurring or existing at the same time or having the same period or phase
+synchronously	in synchrony; in a synchronous manner
 synchrony	the relation that exists when things occur at the same time
 synchysis	confusion of meaning due to unusual arrangement; fluidity of the vitreous humour of the eye
 synclinal	sloping downward toward each other to create a trough
@@ -55860,6 +58532,7 @@ synovial	relating to or secreting synovia
 synovitis	inflammation of the synovial membrane that lines a synovial joint; results in pain and swelling
 syntactic	of or relating to or conforming to the rules of syntax
 syntactical	of or relating to or conforming to the rules of syntax
+syntactically	with respect to syntax
 syntagm	a syntactic string of words that forms a part of some larger syntactic unit
 syntagma	a syntactic string of words that forms a part of some larger syntactic unit
 syntax	the grammatical arrangement of words in sentences
@@ -55869,6 +58542,7 @@ synthesis	the process of producing a chemical compound
 synthesize	to combine so as to form a more complex, product
 synthesizer	an intellectual who synthesizes or uses synthetic methods
 synthetic	not of natural origin; prepared or made artificially; also a compound made artificially by chemical reactions
+synthetically	by synthesis; in a synthetic manner
 syntonin	a substance akin to fibrin
 syntonize	to adjust or devise so as to emit or respond to electric oscillations of a certain wave length; to tune
 syntonous	intense in quality
@@ -55890,6 +58564,7 @@ syssitia	the ancient Spartan custom of eating together in public the chief meal 
 systaltic	alternately contracting and dilating, pulsatory
 system	instrumentality that combines interrelated interacting artifacts designed to work as a coherent entity
 systematic	characterized by order and planning
+systematically	in a systematic or consistent manner
 systematize	to arrange according to a system or reduce to a system
 systemic	affecting an entire system
 systemise	to arrange according to a system or reduce to a system
@@ -55927,6 +58602,7 @@ tableful	as many as a table will hold
 tableland	a relatively flat highland
 tablemate	someone you dine with
 tablespoon	as much as a tablespoon will hold
+tablespoonful	as much as a tablespoon will hold
 tablet	a slab of stone or wood suitable for bearing an inscription
 tabletop	the top horizontal work surface of a table
 tableware	articles for use at the table
@@ -55990,6 +58666,7 @@ tactility	the faculty of perceiving pressure or heat or pain
 taction	act of touching; sense of touch
 tactless	lacking or showing a lack of what is fitting and considerate in dealing with others
 tactlessly	without tact; in a tactless manner
+tactlessness	the quality of lacking tact
 tactual	of or relating to or proceeding from the sense of touch
 tactually	by touch
 tad	a slight amount or degree of difference
@@ -56099,6 +58776,7 @@ talisman	a trinket or piece of jewelry usually hung about the neck and thought t
 talk	to exchange thoughts; talk with; also an exchange of ideas via conversation
 talkable	capable of talking, or of being talked about
 talkative	full of trivial conversation
+talkativeness	the quality of being wordy and talkative
 talker	someone who expresses in language; someone who talks
 talkie	a movie with synchronized speech and singing
 talking	an exchange of ideas via conversation
@@ -56232,6 +58910,7 @@ tantalism	the punishment of Tantalus; a tormenting
 tantalite	a mineral consisting of tantalum oxide of iron and manganese that occurs with niobite or in coarse …
 tantalize	to harass with persistent criticism or carping
 tantalizing	arousing desire or expectation for something unattainable or mockingly out of reach
+tantalizingly	in a tantalizing manner
 tantalum	a hard grey lustrous metallic element that is highly resistant to corrosion
 tantalus	a spirit-case that locks
 tantamount	being essentially equal to something
@@ -56360,6 +59039,7 @@ tasteful	having or showing or conforming to good taste
 tastefully	with taste; in a tasteful manner
 tasteless	lacking flavor
 tastelessly	without taste or in poor taste; in a tasteless manner
+tastelessness	the property of having no flavor
 taster	someone who samples food or drink for its quality
 tastily	in a tasty manner
 tastiness	a pleasing palatability
@@ -56400,6 +59080,7 @@ tauten	to become taut or tauter
 tautly	in a taut manner
 tautness	the physical condition of being stretched or strained
 tautog	large dark-colored food fish of the Atlantic coast of North America
+tautological	repetition of same sense in different words
 tautology	a statement that is necessarily true
 tav	a letter of the Hebrew alphabet
 tavern	a building with a bar that is licensed to sell alcoholic drinks
@@ -56507,6 +59188,7 @@ techily	in a techy manner
 techiness	the quality or state of being techy
 technic	pertaining to art, esp
 technical	of or relating to technique or proficiency in a practical skill
+technicality	the state of being technical as in the use of technical terms or methods
 technically	with regard to technique
 technician	someone whose occupation involves training in a specific technical process
 technics	the doctrine of arts in general; the branches that relate to the arts
@@ -56514,6 +59196,9 @@ technique	a practical method or art applied to some particular task
 techno	a style of fast heavy electronic dance music usually without vocals
 technocracy	a form of government in which scientists and technical experts are in control
 technocrat	an expert who is a member of a highly skilled elite group
+technological	based in scientific and industrial progress
+technologically	by means of technology
+technologist	a person who uses scientific knowledge to solve practical problems
 technology	the application of the knowledge and usage of tools and techniques to control one's environment
 techy	easily irritated or annoyed
 tectiform	roof-like; ridged in the middle and sloping down on the sides
@@ -56583,6 +59268,8 @@ telecast	a television broadcast; also to broadcast via television
 telecaster	a television broadcaster
 telecasting	broadcasting visual images of stationary or moving objects
 telecom	systems used in transmitting messages over a distance electronically
+telecommuting	employment at home while communicating with the workplace by phone or fax or modem
+teleconference	a conference of people who are in different locations that is made possible by the use of such …
 teledu	the stinking badger of Java
 telefax	to send something via a facsimile machine
 telefilm	a movie that is made to be shown on television
@@ -56595,6 +59282,7 @@ telegraphic	of or relating to or transmitted by telegraph
 telegraphy	communicating at a distance by electric transmission over wire
 telekinesis	the power to move something by thinking about it without the application of physical force
 telemark	a turn made in skiing; the outside ski is placed ahead and turned gradually inwards
+telemarketing	the use of the telephone as an interactive medium for promotion and sales
 telemen	>teleman
 telemeter	any scientific instrument for observing events at a distance and transmitting the information back …
 telemetry	automatic transmission and measurement of data from remote sources by wire or radio or other means
@@ -56618,6 +59306,8 @@ telesm	a kind of amulet or magical charm
 telestic	pertaining to the final end
 telestich	a poem in which the final letters of the lines make a name
 telethon	a long television show that raises money
+teletypewriter	a character printer connected to a telegraph that operates like a typewriter
+televangelist	an evangelist who conducts services on television
 televise	to broadcast via television
 television	broadcasting visual images of stationary or moving objects
 telex	a character printer connected to a telegraph that operates like a typewriter
@@ -56656,6 +59346,8 @@ temp	a worker hired on a temporary basis
 temper	a sudden outburst of anger
 tempera	pigment mixed with water-soluble glutinous materials such as size and egg yolk
 temperament	your usual mood
+temperamental	relating to or caused by temperament
+temperamentally	by temperament
 temperance	the trait of avoiding excesses
 temperate	free from extremes; mild; or characteristic of such weather or climate
 temperature	the degree of hotness or coldness of a body or environment
@@ -56663,6 +59355,7 @@ tempered	made hard or flexible or resilient especially by heat treatment
 tempering	hardening something by heat treatment; also moderating by making more temperate
 tempest	a violent commotion or disturbance
 tempestuous	characterized by violent emotions or behavior
+tempestuousness	a state of wild storminess
 template	a model or standard for making comparisons
 temple	place of worship consisting of an edifice for the worship of a deity
 templet	a model or standard for making comparisons
@@ -56706,8 +59399,11 @@ tendance	state of expectation; act of waiting or tending, also persons attendant
 tendence	tendency
 tendency	an attitude of mind especially one that favors one alternative over others
 tendentious	having or marked by a strong tendency especially a controversial one
+tendentiously	in a tendentious manner
+tendentiousness	an intentional and controversial bias
 tender	given to sympathy or gentleness or sentimentality
 tenderfoot	an inexperienced person
+tenderhearted	easily moved to love
 tenderise	to make tender or more tender as by marinating, pounding, or applying a tenderizer
 tenderize	to make tender or more tender as by marinating, pounding, or applying a tenderizer
 tenderized	made tender as by marinating or pounding
@@ -56813,6 +59509,7 @@ terbium	a metallic element of the rare earth group; used in lasers
 terce	the third canonical hour; about 9 a.m
 tercel	male hawk especially male peregrine or gyrfalcon
 tercelet	male hawk especially male peregrine or gyrfalcon
+tercentenary	the 300th anniversary
 tercet	the cardinal number that is the sum of one and one and one
 terebene	a light-yellow liquid, obtained by treating oil of turpentine with sulphuric acid, used as a disinfectant
 terebic	pertaining to turpentine
@@ -56843,6 +59540,7 @@ terminer	the act of determining
 termini	>terminus
 terminism	the theological doctrine that there is a limit in the life of each man and of mankind for the operation …
 terminist	one who believes in terminism
+terminological	of or concerning terminology
 terminology	a system of words used to name things in a particular discipline
 terminus	a place where something ends or is complete
 termitary	a mound of termites
@@ -56873,6 +59571,7 @@ terrible	causing fear or dread or terror
 terribly	used as intensifiers
 terrier	any of several usually small short-bodied breeds originally trained to hunt animals living underground
 terrific	very great or intense
+terrifically	extremely well
 terrified	thrown into a state of intense fear or desperation
 terrify	to fill with terror; frighten greatly
 terrifying	causing extreme terror
@@ -56906,6 +59605,7 @@ testable	capable of being given by will, capable of witnessing
 testacean	any of various rhizopods of the order Testacea characterized by having a shell
 testacy	state of being testate
 testament	a profession of belief
+testamentary	of or relating to a will or testament or bequeathed by a will or testament
 testamur	a certificate that one has passed an examination at an English university, from the opening word
 testate	a person who makes a will; also having made a legally valid will before death
 testation	a witnessing, a giving by will
@@ -56928,6 +59628,7 @@ testing	the act of subjecting to experimental test in order to determine how wel
 testis	one of the two male reproductive glands that produce spermatozoa and secrete androgens
 teston	a tester; a sixpence
 testoon	an Italian silver coin
+testosterone	a potent androgenic hormone produced chiefly by the testes
 testudo	a movable protective covering that provided protection from above
 testy	easily irritated or annoyed
 tet	a letter of the Hebrew alphabet
@@ -57003,9 +59704,11 @@ thaneship	the position of thane
 thank	to express gratitude or show appreciation to
 thankful	feeling or showing gratitude
 thankfully	in a thankful manner; with thanks
+thankfulness	warm friendly feelings of gratitude
 thankless	not feeling or showing gratitude
 thanklessly	in a thankless manner; unthankfully
 thanks	an acknowledgment of appreciation
+thanksgiving	a short prayer of thanks before a meal
 thanx	thanks, spelled for fun
 thar	a goatlike animal native of the Himalayas
 tharms	twisted guts
@@ -57024,6 +59727,7 @@ theater	a building where theatrical performances or motion-picture shows can be 
 theatre	a building where theatrical performances or motion-picture shows can be presented
 theatric	-AL, relating or suitable to a theatre, or to actors; pompous; artificial, affected
 theatrical	of or relating to the theater; also a performance of a play
+theatrically	in a stagy and theatrical manner
 theave	a ewe of the first year
 thebaine	an alkaloid obtained from opium
 thebe	100 thebe equal 1 pula in Botswana
@@ -57043,6 +59747,7 @@ theistic	of or relating to theism
 them	those people or things
 thema	that which constitutes a subject of thought
 thematic	relating to or constituting a topic of discourse
+thematically	with regard to thematic content
 theme	the subject matter of a conversation or discussion; also to provide with a particular theme or motive
 themselves	them, and no one else
 then	at that time; next
@@ -57050,6 +59755,7 @@ thenal	of or relating to the palm of the hand or to the area at the base of the 
 thenar	the fleshy area of the palm at the base of the thumb; also of or relating to the palm of the hand or to the area at the base of the thumb
 thence	from that place or from there
 thenceforth	from that time on
+thenceforward	from that time forward or onward
 theocracy	a political unit governed by a deity
 theocrasy	the mixed worship of polytheism; a mystic intimacy with deity reached through profound contemplation
 theocrat	THEOC'RATIST
@@ -57073,6 +59779,8 @@ theorem	a proposition deducible from basic postulates
 theoremic	theorematic
 theoretic	concerned primarily with theories or hypotheses rather than practical considerations
 theoretical	concerned primarily with theories or hypotheses rather than practical considerations
+theoretically	in theory; according to the assumed facts
+theoretician	someone who theorizes
 theoric	theory, speculation
 theorise	to believe especially on uncertain or tentative grounds
 theoriser	someone who theorizes
@@ -57083,6 +59791,8 @@ theory	a well-substantiated explanation of some aspect of the natural world
 theosoph	one who claims to believe in immediate divine illumination
 theosophy	a system of belief based on mystical insight into the nature of God and the soul
 therapeutic	tending to cure or restore to health; also a medicine or therapy that cures disease or relieve pain
+therapeutically	for therapeutic purposes
+therapeutics	branch of medicine concerned with the treatment of disease
 therapist	a person skilled in a particular type of therapy
 therapsid	probably warm-blooded; considered direct ancestor of mammals
 therapy	the act of caring for someone
@@ -57118,10 +59828,15 @@ thermic	relating to or associated with heat
 thermidor	the eleventh month of the French republican calendar
 thermion	an electrically charged particle emitted by a substance at a high temperature
 thermionic	of or relating to or characteristic of thermions
+thermodynamic	of or concerned with thermodynamics
+thermodynamics	the branch of physics concerned with the conversion of different forms of energy
 thermometer	measuring instrument for measuring temperature
+thermonuclear	using nuclear weapons based on fusion as distinguished from fission
+thermoplastic	a material that softens when heated and hardens again when cooled; also having the property of softening or fusing when heated and of hardening and becoming rigid again when …
 thermos	vacuum flask that preserves temperature of hot or cold drinks
 thermoset	having the property of becoming permanently hard and rigid when heated or cured
 thermostat	a regulator for automatically regulating temperature by starting or stopping the supply of heat
+thermostatic	of or relating to a thermostat
 thermotic	-AL, pertaining to heat
 theroid	resembling a beast in nature or habit; marked by animal characteristics
 theropod	any of numerous carnivorous dinosaurs of the Triassic to Cretaceous with short forelimbs that walked …
@@ -57241,7 +59956,11 @@ thornset	set or beset with thorns
 thorny	bristling with perplexities
 thoro	thorough
 thorough	painstakingly careful and accurate
+thoroughbred	a well-bred person; also having a list of ancestors as proof of being a purebred animal
+thoroughfare	a public road from one place to another
+thoroughgoing	performed comprehensively and completely; not superficial or partial
 thoroughly	in an exhaustive manner
+thoroughness	conscientiousness in performing all aspects of a task
 thorp	a homestead; a hamlet
 thorpe	a homestead; a hamlet
 those	the ones there
@@ -57249,7 +59968,11 @@ thou	an old word for you
 though	even if; however
 thought	the content of cognition; the main thing you are thinking about
 thoughtful	having intellectual depth
+thoughtfully	in a thoughtful manner
+thoughtfulness	a calm, lengthy, intent consideration
 thoughtless	showing lack of careful thought
+thoughtlessly	in a thoughtless manner
+thoughtlessness	the quality of failing to be considerate of others
 thous	a genus of canines, the African jackals
 thousand	the cardinal number that is the product of 10 and 100; also denoting a quantity consisting of 1,000 items or units
 thousandth	position 1,000 in a countable series of things; also the ordinal number of one thousand in counting order
@@ -57279,6 +60002,7 @@ threat	something that is a source of danger
 threaten	to pose a threat to; present a danger to
 threatened	likely in the near future to become endangered
 threatening	threatening or foreshadowing evil or tragic developments
+threateningly	in a menacing manner
 threatful	full of threats, having a menacing appearance
 threave	another form of THRAVE: twenty-four sheaves of grain set up in two stooks of twelve sheaves each
 three	being one more than two; also the cardinal number that is the sum of one and one and one
@@ -57376,10 +60100,14 @@ thumping	a heavy dull sound; also very large
 thunder	a deep prolonged loud noise; also to move fast, noisily, and heavily
 thunderbolt	a discharge of lightning accompanied by thunder
 thunderclap	a single sharp crash of thunder
+thundercloud	a dark cloud of great vertical extent charged with electricity; associated with thunderstorms
 thunderer	a noisemaker that makes a sound like thunder
 thunderhead	a rounded projecting mass of a cumulus cloud with shining edges; often appears before a thunderstorm
 thundering	sounding like thunder
 thunderous	loud enough to cause hearing loss
+thundershower	a short rainstorm accompanied by thunder and lightning
+thunderstorm	a storm resulting from strong rising air currents; heavy rain or hail along with thunder and lightning
+thunderstruck	as if struck dumb with astonishment and surprise
 thundery	loud enough to cause hearing loss
 thundrous	thunderous; sonorous
 thunk	a dull hollow sound
@@ -57536,6 +60264,7 @@ timecard	a card recording an employee's starting and quitting times each work da
 timed	regularly spaced in time
 timekeeper	an official who keeps track of the time elapsed
 timeless	unaffected by time
+timelessness	a state of eternal existence believed in some religions to characterize the afterlife
 timeline	a sequence of related events arranged in chronological order and displayed along a line
 timeliness	being at the right time
 timely	before a time limit expires; also at an opportune time
@@ -57653,9 +60382,11 @@ tiredly	in a weary manner
 tiredness	temporary loss of strength and energy resulting from hard physical or mental work
 tireless	showing sustained enthusiastic action with unflagging vitality
 tirelessly	with indefatigable energy
+tirelessness	tireless determination
 tireling	tired; fatigued
 tiresome	so lacking in interest as to cause mental weariness
 tiresomely	in a tedious manner
+tiresomeness	dullness owing to length or slowness
 tirewoman	a lady's-maid
 tirewomen	>tirewoman
 tiring	producing exhaustion
@@ -57777,6 +60508,7 @@ togated	dressed in a toga or gown
 toge	a robe
 toged	dressed in a toga or gown
 together	in contact with each other or in proximity
+togetherness	affectionate closeness
 togged	dressed especially in smart clothes
 toggery	clothes
 toggle	any instruction that works first one way and then the other; also to provide with a toggle or toggles
@@ -57896,6 +60628,7 @@ tons	>ton
 tonsil	either of two masses of lymphatic tissue one on each side of the oral pharynx
 tonsilar	TONSILIT'IC
 tonsillar	TONSILIT'IC
+tonsillectomy	surgical removal of the palatine tonsils; commonly performed along with adenoidectomy
 tonsillitis	inflammation of the tonsils
 tonsor	a barber
 tonsorial	of or relating to barbers and barbering
@@ -57959,9 +60692,11 @@ topmost	at or nearest to the top
 topnotch	of the highest quality
 topographer	one who describes a place, and so on; one skilled in topography
 topographic	concerned with topography
+topographical	concerned with topography
 topography	the configuration of a surface and the relations among its man-made and natural features
 topologic	of or relating to topology
 topological	of or relating to topology
+topologically	from the point of view of topology
 topology	topographic study of a given place
 toponym	the name by which a geographical place is known
 toponymy	the nomenclature of regional anatomy
@@ -58074,6 +60809,8 @@ totaled	used of automobiles; completely demolished
 totalise	to make into a total
 totaliser	computer that registers bets and divides the total amount bet among those who won
 totalism	the principle of complete and unrestricted power in government
+totalitarian	characterized by a government in which the political authority exercises absolute and centralized control
+totalitarianism	a form of government in which the ruler is an absolute dictator
 totality	the state of being total and complete
 totalize	to make into a total
 totalizer	computer that registers bets and divides the total amount bet among those who won
@@ -58184,6 +60921,7 @@ toxemic	TOX'MIC, septicemic
 toxic	of or relating to or caused by a toxin or poison
 toxicant	any substance that causes injury or illness or death of a living organism
 toxicity	the degree to which something is poisonous
+toxicologist	one who studies the nature and effects of poisons and their treatment
 toxicology	the branch of pharmacology that deals with the nature and effects and treatments of poisons
 toxicosis	a morbid condition caused by the action of a poison
 toxin	a poisonous substance produced during the metabolism and growth of certain microorganisms …
@@ -58252,6 +60990,8 @@ tradesmen	>tradesman
 trading	buying or selling securities or commodities
 tradition	an inherited pattern of thought or action
 traditional	consisting of or derived from tradition
+traditionalist	one who adheres to traditional views; also stubbornly conservative and narrow-minded
+traditionally	according to tradition; in a traditional manner
 traditive	traditional
 traditor	one of those early Christians who under persecution gave up copies of the Scriptures, the sacred vessels
 traduce	to speak unfavorably about
@@ -58314,13 +61054,20 @@ tranquil	free from disturbance by heavy waves
 tranquility	a disposition free from stress or emotion
 tranquilize	to make calm or still
 tranquilizer	a drug used to reduce stress or tension without reducing mental clarity
+tranquilizing	tending to soothe or tranquilize
 tranquilly	without emotional agitation
 transact	to conduct business
 transaction	the act of transacting within or between groups
+transactions	a written account of what transpired at a meeting
+transatlantic	crossing the Atlantic Ocean
 transcend	to be greater in scope or size than some standard
+transcendence	a state of being or existence above and beyond the limits of material experience
+transcendent	exceeding or surpassing usual limits especially in excellence
+transcendental	existing outside of or not in accordance with nature
 transcribe	to write out from speech, notes, etc
 transcribed	recorded for broadcast
 transcript	something that has been transcribed; a written record of dictated or recorded speech
+transcription	something written, especially copied from one medium to another, as a typewritten version of dictation
 transduce	to cause transduction
 transducer	an electrical device that converts one form of energy into another
 transe	another form of TRANCE: a psychological state induced by a magical incantation; also to attract
@@ -58330,16 +61077,22 @@ transept	structure forming the transverse part of a cruciform church; crosses th
 transeunt	of a mental act; causing effects outside the mind
 transfard	transferred
 transfer	the act of moving something from one location to another; also to transfer somebody to a different position or location of work
+transferable	capable of being moved or conveyed from one place to another
+transference	the process whereby emotions are passed on or displaced from one person to another
+transfiguration	a striking change in appearance or character or circumstances
 transfigure	to elevate or idealize, in allusion to Christ's transfiguration
 transfix	to render motionless, as with a fixed stare or by arousing terror or awe
 transfixed	having your attention fixated as though by a spell
 transform	to subject to a mathematical transformation
+transformation	a qualitative change
 transformed	given a completely different form or appearance
 transformer	an electrical device by which alternating current of one voltage is changed to another voltage
 transfuse	to impart gradually
 transfusion	the introduction of blood or blood plasma into a vein or artery
 transgene	an exogenous gene introduced into the genome of another organism
 transgress	to act in disregard of laws, rules, contracts, or promises
+transgression	the act of transgressing; the violation of a law or a duty or moral principle
+transgressor	someone who transgresses; someone who violates a law or command
 tranship	to convey from one ship into another, or from one conveyance to another
 transience	an impermanence that suggests the inevitability of ending or dying
 transiency	an impermanence that suggests the inevitability of ending or dying
@@ -58348,35 +61101,58 @@ transire	a customhouse clearance for a coasting vessel; a permit
 transistor	a semiconductor device capable of amplification
 transit	a surveying instrument for measuring horizontal and vertical angles, consisting of a small telescope …
 transition	the act of passing from one state or place to the next
+transitional	of or relating to or characterized by transition
 transitive	a verb that requires an object in order to be grammatical; also designating a verb that requires a direct object to complete the meaning
+transitively	in a transitive manner
 transitory	lasting a very short time
 translate	to restate from one language into another language
 translation	a written communication in a second language having the same meaning as the written communication …
 translator	a person who translates written messages from one language to another
+transliterate	to rewrite in a different script
+transliteration	a transcription from one alphabet to another
+translucence	the quality of allowing light to pass diffusely
 translucent	allowing light to pass through diffusely
 transmew	to transmute, to transpose
+transmigrate	to be born anew in another body after death
+transmigration	the passing of a soul into another body after death
+transmissible	capable of being transmitted by infection
+transmission	the act of sending a message; causing a message to be transmitted
 transmit	to transfer to another
+transmittable	capable of being transmitted by infection
 transmittal	the act of sending a message; causing a message to be transmitted
 transmitted	occurring among members of a family usually by heredity
 transmitter	someone who transmits a message
+transmitting	the act of sending a message; causing a message to be transmitted
 transmove	to transpose
 transmute	to change in outward structure or looks
+transnational	involving or operating in several nations or nationalities
+transoceanic	on or from the other side of an ocean
 transom	a window above a door that is usually hinged to a horizontal crosspiece over the door
 transonic	having or caused by speed approximately equal to that of sound in air at sea level
+transparency	permitting the free passage of electromagnetic radiation
 transparent	transmitting light; able to be seen through with clarity
+transparently	so as to be easily understood or seen through
+transpiration	the passage of gases through fine tubes because of differences in pressure or temperature
 transpire	to pass through the tissue or substance or its pores or interstices, as of gas
 transpiring	that is passing through
 transplant	to lift and reset in another soil or situation; also tissue or organ transplanted from a donor to a recipient
+transplantation	an operation moving an organ from one organism to another
+transplanting	the act of removing something from one location and introducing it in another location
 transponder	electrical device designed to receive a specific signal and automatically transmit a specific reply
 transport	to move something or somebody around; usually over long distances; also something that serves as a means of transportation
+transportable	capable of being moved or conveyed from one place to another
+transportation	a facility consisting of the means and equipment necessary for the movement of passengers or goods
 transporter	a long truck for carrying motor vehicles
 transpose	to change the order or arrangement of
 transposed	turned about in order or relation
+transposition	any abnormal position of the organs of the body
 transship	to transfer for further transportation from one ship or conveyance to another
+transshipment	the transfer from one conveyance to another for shipment
 transude	to release in drops or small quantities
 transume	to change; to convert
 transumpt	a copy of a writing
 transverse	extending or lying across; in a crosswise direction; at right angles to the long axis
+transversely	in a transverse manner
 trant	to go about
 tranter	a peddler
 trap	a device in which something can be caught and penned; also to place in a confining or embarrassing position
@@ -58432,6 +61208,7 @@ trayful	as much as a tray will hold; enough to fill a tray
 trazodone	oral antidepressant that is a nontricyclic drug used as a sedative
 treacher	a traitor
 treacherous	dangerously unstable and unpredictable
+treacherously	in a disloyal and faithless manner
 treachery	betrayal of a trust
 treachour	a traitor
 treacle	a pale cane syrup
@@ -58486,6 +61263,7 @@ trembles	disease of livestock and especially cattle poisoned by eating certain k
 trembling	vibrating slightly and irregularly; as e.g. with fear or cold or like the leaves of an aspen in a breeze
 trembly	tremulous
 tremendous	extraordinarily large in size or extent or amount or power or degree
+tremendously	extremely
 tremie	an apparatus for depositing and consolidating concrete under water, essentially a tube of wood or sheet …
 tremolite	a white or pale green mineral of the amphibole group used as a form of asbestos
 tremolo	a tremulous effect produced by rapid repetition of a single tone or rapid alternation of two tones
@@ -58538,6 +61316,7 @@ triality	threeness
 trialogue	a colloquy of three persons
 triangle	a three-sided polygon
 triangular	having three angles; forming or shaped like a triangle
+triangulation	a trigonometric method of determining the position of a fixed point from the angles to it from two fixed …
 triapsal	having three apses
 triarchy	government by three persons; a state governed by three persons
 triathlon	a race with swimming, cycling and running
@@ -58625,6 +61404,7 @@ trigamous	having three sorts of flowers, male, female, and hermaphrodite, in the
 trigamy	the state of having three husbands or wives at the same time
 trigger	lever that activates the firing mechanism of a gun; also to put in motion or move to act
 triglot	containing three languages
+triglyceride	glyceride occurring naturally in animal and vegetable tissues
 triglyph	a three-grooved tablet at equal distances along the frieze in Doric architecture
 trigness	the quality or state of being trig; smartness; neatness
 trigon	a three-sided polygon
@@ -58749,6 +61529,7 @@ triturate	to rub or grind to a fine powder
 triumph	a successful ending of a struggle or contest; also to prove superior
 triumphal	relating to or celebrating a triumph
 triumphant	joyful and proud especially because of triumph or success
+triumphantly	in a triumphant manner
 triumvir	one of a group of three sharing public administration or civil authority especially in ancient Rome
 triumvirate	a group of three men responsible for public administration or civil authority
 triumviri	TRIUM'VIRS
@@ -58839,6 +61620,7 @@ trottoir	footpath; pavement; sidewalk
 troubadour	a singer of folk songs
 trouble	a source of difficulty
 troubled	characterized by or indicative of distress or affliction or danger or need
+troublemaker	someone who deliberately stirs up trouble
 troubler	someone who deliberately stirs up trouble
 troublesome	causing difficulty or annoyance
 troubling	causing distress or worry or anxiety
@@ -58926,15 +61708,18 @@ trusteeship	a dependent country; administered by another country under the super
 truster	a supporter who accepts something as true
 trustful	inclined to believe or confide readily; full of trust
 trustfully	with trust; in a trusting manner
+trustfulness	the trait of believing in the honesty and reliability of others
 trustily	in a trusty manner
 trusting	inclined to believe or confide readily; full of trust
 trustless	treacherous, unfaithful
 trustor	a person who creates a trust by giving real or personal property in trust to a trustee for the benefit …
+trustworthiness	the trait of deserving trust and confidence
 trustworthy	worthy of trust or belief
 trusty	a convict who is considered trustworthy and granted special privileges; also worthy of trust or belief
 truth	a fact that has been verified
 truthful	expressing or given to expressing the truth
 truthfully	with truth
+truthfulness	the quality of being truthful
 truthless	devoid of truth; dishonest; dishonest; spurious; faithless
 truthy	truthful
 try	to make an effort or attempt; also earnest and conscientious activity intended to do or accomplish something
@@ -58975,6 +61760,7 @@ tuber	a fleshy underground stem or root serving for reproductive and food storag
 tubercle	a swelling that is the characteristic lesion of tuberculosis
 tubercular	a person with pulmonary tuberculosis; also characterized by the presence of tuberculosis lesions or tubercles
 tubercule	a little tuber; a small rounded elevation on a bodily organ
+tuberculosis	infection transmitted by inhalation or ingestion of tubercle bacilli and manifested in fever and small …
 tuberculous	constituting or afflicted with or caused by tuberculosis or the tubercle bacillus
 tuberose	a tuberous Mexican herb having grasslike leaves and cultivated for its spikes of highly fragrant …
 tuberous	of or relating to or resembling a tuber
@@ -59367,6 +62153,8 @@ typo	a mistake in printed matter resulting from mechanical failures of some kind
 typograph	a machine for making and setting type
 typographer	one who sets written material into type
 typographic	relating to or occurring or used in typography
+typographical	relating to or occurring or used in typography
+typographically	in a typographic way
 typography	the craft of composing type and printing from it
 typology	classification according to general type
 typomania	a craze for printing one's lucubrations
@@ -59375,9 +62163,11 @@ tyran	a tyrant
 tyranness	a female tyrant
 tyrannic	characteristic of an absolute ruler or absolute rule; having absolute sovereignty
 tyrannical	marked by unjust severity or arbitrary behavior
+tyrannically	TYR'ANNOUSLY
 tyrannise	to rule a country as a tyrant
 tyrannize	to rule a country as a tyrant
 tyrannosaur	large carnivorous bipedal dinosaur having enormous teeth with knifelike serrations
+tyrannosaurus	large carnivorous bipedal dinosaur having enormous teeth with knifelike serrations
 tyrannous	marked by unjust severity or arbitrary behavior
 tyranny	a form of government in which the ruler is an absolute dictator
 tyrant	a cruel and oppressive dictator
@@ -59463,6 +62253,7 @@ ultraist	one who carries to extremes the opinions or principles of his party
 ultramarine	blue pigment made of powdered lapis lazuli; also of a brilliant pure blue to purplish blue color
 ultrared	situated beyond or below the red rays
 ultrasonic	having frequencies above those of audible sound
+ultrasonically	by ultrasonic means
 ultrasound	very high frequency sound; used in ultrasonography
 ultraviolet	radiation lying in the ultraviolet range; wave lengths shorter than light but longer than X rays
 ulu	a curved knife used by Inuit women
@@ -59519,8 +62310,16 @@ unable	not having the necessary means or skill or know-how
 unabridged	a dictionary that has not been shortened by the omitting terms or definitions; a comprehensive dictionary
 unabused	not physically abused; treated properly
 unaccented	carrying no stress
+unacceptability	unsatisfactoriness by virtue of not conforming to approved standards
+unacceptable	not adequate to give satisfaction
+unacceptably	to an unacceptable degree
 unaccepted	not conforming to standard usage
+unaccompanied	being without an escort; also without anybody else or anything else
+unaccountable	not to be accounted for or explained
+unaccountably	in an unaccountable manner
+unaccustomed	unusual or unfamiliar
 unaching	not giving pain
+unacknowledged	not recognized or admitted
 unacquainted	not knowledgeable about something specified
 unactable	not actable
 unacted	not acted or performed
@@ -59528,6 +62327,7 @@ unactive	inactive; without efficacy
 unadapted	not changed in form or character for a purpose
 unadmired	not admired
 unadorned	not decorated with something to increase its beauty or distinction
+unadulterated	not mixed with impurities
 unadvised	without careful prior deliberation or counsel
 unaffected	undergoing no change when acted upon
 unafraid	oblivious of dangers or perils or calmly resolute in facing them
@@ -59544,6 +62344,7 @@ unalterable	not capable of being changed or altered
 unalterably	in an unalterable and unchangeable manner
 unaltered	remaining in an original state
 unambiguous	having or exhibiting a single clearly defined meaning
+unambiguously	in an unambiguous manner
 unamended	not amended
 unamiable	not amiable, ill-natured.-ns
 unanchor	to loose from anchorage
@@ -59552,11 +62353,17 @@ unanimity	everyone being of one mind
 unanimous	in complete agreement
 unanimously	of one mind; without dissent
 unannounced	without warning or announcement
+unanswerable	impossible to answer
 unanswered	not returned in kind
+unanticipated	not anticipated
 unanxious	without anxiety
 unapparel	to uncover, unclothe
 unappealing	tending to evoke antipathetic feelings
+unappetizing	not appetizing in appearance, aroma, or taste
 unapplied	not put to any special purpose
+unappreciated	not likely to be rewarded
+unappreciative	not feeling or expressing gratitude
+unapproachable	discouraging intimacies; reserved
 unapt	not suitable or qualified for; dull, inapt
 unargued	not argued or disputed
 unarm	to take away the weapons from; render harmless
@@ -59568,6 +62375,7 @@ unary	consisting of or involving a single element or component
 unashamed	used of persons or their behavior; feeling no shame
 unashamedly	without shame
 unasked	uninvited
+unassailable	immune to attack; incapable of being tampered with
 unassayed	not essayed or attempted; untested
 unassigned	not assigned
 unassisted	unsupported by other people
@@ -59575,9 +62383,12 @@ unassuming	not arrogant or presuming
 unassured	lacking boldness or confidence
 unatoned	not atoned for
 unattached	not fastened together
+unattainable	impossible to achieve
 unattended	not watched
 unattired	having removed clothing
+unattractive	lacking beauty or charm
 unau	a sloth of Central America that has two long claws on each forefoot and three long claws on each hindfoot
+unauthorized	not endowed with authority
 unavailable	not available or accessible or at hand
 unavailing	producing no result or effect
 unavenged	for which vengeance has not been taken
@@ -59621,6 +62432,8 @@ unbeing	not existing
 unbeknown	occurring or existing without the knowledge of; also without someone's knowledge
 unbeknownst	occurring or existing without the knowledge of; also without someone's knowledge
 unbelief	a rejection of belief
+unbelievable	beyond belief or understanding
+unbelievably	not easy to believe
 unbeliever	one who does not believe, esp
 unbeloved	unhappy in love; suffering from unrequited love
 unbelt	to undo the belt of
@@ -59718,17 +62531,21 @@ unce	a claw
 unceasing	continuing forever or indefinitely
 unceasingly	with unflagging resolve
 uncensored	not subject to censorship
+unceremonious	without ceremony or formality
+unceremoniously	in an unceremonious manner
 uncertain	lacking or indicating lack of confidence or assurance
 uncertainly	in an unsteady manner
 uncertainty	being unsettled or in doubt or dependent on chance
 uncessant	incessant
 unchain	to remove the chains from
 unchained	not bound by shackles and chains
+unchallenged	generally agreed upon; not subject to dispute
 unchancy	unlucky, uncanny; dangerous, inconvenient
 unchanged	not made or become different
 unchanging	conforming to the same principles or course of action over time
 uncharge	to free from a charge or burden; to acquit
 uncharged	of a particle or body or system; having no charge
+uncharitable	lacking love and generosity
 uncharity	want of charity
 uncharm	to free from the power of some charm
 uncharnel	to dig up from a grave
@@ -59752,6 +62569,7 @@ uncivilly	in an uncivil manner
 unclad	having removed clothing
 unclaimed	not claimed or called for by an owner or assignee
 unclasp	to release from a clasp
+unclassified	not subject to a security classification
 uncle	the brother of your father or mother; the husband of your aunt
 unclean	soiled or likely to soil with dirt or grime
 uncleanly	habitually unclean
@@ -59791,24 +62609,49 @@ uncolt	to unhorse, to deprive of a colt or horse
 uncombed	not combed
 uncombine	to separate
 uncomely	not in keeping with accepted standards of what is right or proper in polite society
+uncomfortable	conducive to or feeling mental discomfort
+uncomfortably	in physical discomfort
 uncommitted	not bound or pledged
 uncommon	not common or ordinarily encountered; unusually great in amount or remarkable in character or kind
 uncommonly	exceptionally
+uncommunicative	not inclined to talk or give information or express opinions
+uncomplaining	not complaining
 uncompleted	not yet finished
+uncomplicated	lacking complexity
+uncomplimentary	showing or representing unfavorably
+uncomprehending	lacking understanding
+uncompromising	not making concessions
 unconcern	the trait of remaining calm and seeming not to care; a casual lack of concern
 unconcerned	lacking in interest or care or feeling
+unconcernedly	in an unconcerned manner
+unconditional	not conditional
+unconditionally	not subject to a condition
 unconfirmed	not finally established or settled
 unconform	not conformed, unlike
 uncongeal	to thaw, melt
 unconnected	not joined or linked together
+unconquerable	not capable of being conquered or vanquished or overcome
+unconscionable	lacking a conscience
 unconscious	not conscious; lacking awareness and the capacity for sensory perception as if asleep or dead
+unconsciously	without awareness
+unconsciousness	a state lacking normal awareness of the self or environment
+unconsidered	without proper consideration or reflection
+uncontaminated	not corrupted by contact or association
 uncontested	not disputed and not made the object of contention or competition
+uncontroversial	not likely to arouse controversy
+unconventional	not conforming to accepted rules or standards
 unconvinced	lacking conviction
+unconvincing	not convincing
+unconvincingly	in an unconvincing manner
 uncooked	not cooked
 uncool	unfashionable and boring
+uncooperative	unwilling to cooperate
+uncoordinated	lacking in cooperative planning and organization
 uncord	to free from cords
 uncordial	lacking warmth or friendliness
 uncork	to release
+uncorrelated	not varying together
+uncorroborated	unsupported by other evidence
 uncorrupt	not corrupt
 uncostly	not high-priced
 uncountable	innumerable
@@ -59836,7 +62679,9 @@ uncrudded	not cruddled, or curdled
 unction	excessive but superficial compliments given with affected charm
 unctuous	unpleasantly and excessively suave or ingratiating in manner or speech
 unctuously	in an unctuous manner
+unctuousness	smug self-serving earnestness
 unculled	not gathered
+uncultivated	not prepared for raising crops
 uncultured	lacking art or knowledge
 uncurable	incurable
 uncurably	in an uncurable manner
@@ -59868,6 +62713,7 @@ undeceived	freed of a mistaken or misguided notion
 undecent	indecent
 undecidable	that cannot be decided
 undecided	not brought to a conclusion; subject to further thought
+undecipherable	not easily deciphered
 undeck	to divest of ornaments
 undecked	not adorned; having no deck, as a vessel
 undeclared	not announced or openly acknowledged
@@ -59880,9 +62726,14 @@ undefinable	not capable of being precisely or readily described; not easily put 
 undefined	not precisely limited, determined, or distinguished
 undeify	to deprive of the nature of a god; to deprive a god of his due honour
 undemanding	requiring little if any patience or effort or skill
+undemocratic	not in agreement with or according to democratic doctrine or practice or ideals
+undemonstrative	not given to open expression of emotion
 undeniable	not possible to deny
 undeniably	to an undeniable degree or in an undeniable manner
+undependable	not worthy of reliance or trust
 under	below
+underachieve	to perform less well or with less success than expected
+underachiever	a student who does not perform as well as expected or as well as the IQ indicates
 underact	to act with great restraint
 underage	not of legal age
 underarm	with hand brought forward and up from below shoulder level; also with the hand swung below shoulder level
@@ -59895,19 +62746,28 @@ underbred	lacking in refinement or grace
 underbrush	the brush growing beneath taller trees in a wood or forest
 underbud	a young girl who has not yet come out in society
 underbuy	to buy a thing at a price lower than that paid by another; to pay less than the value for
+undercarriage	framework that serves as a support for the body of a vehicle
 undercast	an air-passage crossing a road in a mine by means of an air-tight box or channel beneath it
 undercharge	a price that is too low; also to charge too little money
 underclass	the social class lowest in the social hierarchy; also belonging to the lowest and least privileged social stratum
+underclassman	an undergraduate who is not yet a senior
+underclassmen	>underclassman
 underclay	the bed of clay almost always found under coal-seams, considered as the soil in which grew the plants …
+underclothes	undergarment worn next to the skin and under the outer garments
+underclothing	undergarment worn next to the skin and under the outer garments
 undercoat	seal consisting of a coating of a tar or rubberlike material on the underside of a motor vehicle …
 undercover	conducted with or marked by hidden aims or methods
+undercurrent	a subdued emotional quality underlying an utterance; implicit meaning
 undercut	the material removed by a cut made underneath; also to sell cheaper than one's competition
+underdeveloped	relating to societies in which capital needed to industrialize is in short supply
 underdo	to do less than is requisite, esp
 underdoer	one who does less than is necessary
 underdog	one at a disadvantage and expected to lose
 underdone	insufficiently cooked
 underdose	a dose which is less than required; a small or insufficient dose
 underdraw	to represent inadequately in art, or by words
+underemployed	employed only part-time when one needs full-time employment or not making full use of your skills
+underestimate	to assign too low a value to
 underexpose	to expose to too little light
 underfed	not getting adequate food
 underfeed	to feed inadequately
@@ -59916,16 +62776,19 @@ underflow	a current flowing below the surface
 underfong	to undertake; to take in hand; to receive
 underfoot	under the feet
 underfur	thick soft fur lying beneath the longer and coarser guard hair
+undergarment	a garment worn under other garments
 undergird	to lend moral support to
 undergo	to pass through
 undergod	a lower or inferio
 undergone	>undergo
 undergown	a, gown worn under another
 undergrad	a university student who has not yet received a first degree
+undergraduate	a university student who has not yet received a first degree
 underground	under the level of the ground; also a secret group organized to overthrow a government or occupation force
 undergrowth	the brush growing beneath taller trees in a wood or forest
 underhand	with hand brought forward and up from below shoulder level; also slyly and secretly
 underhanded	marked by deception
+underhandedly	slyly and secretly
 underhung	supported from below especially resting on a track instead of suspended from above
 underived	not derived; primary or simple
 underjaw	the lower jaw
@@ -59949,6 +62812,7 @@ undermost	lowest in place or condition
 undern	nine o'clock in the morning, the third hour, the period from that till noon
 underneath	on the lower or downward side; on the underside of
 undernote	a subdued note, an undertone
+undernourished	not getting adequate food
 underpaid	>underpay
 underpants	an undergarment that covers the body from the waist no further than to the thighs
 underpart	a part lying on the lower side or underneath an animal's body
@@ -59958,6 +62822,7 @@ underpeep	to peep under
 underpin	to support from beneath
 underplay	to act with great restraint
 underplot	a plot under or subordinate to the main plot in a play or tale; a secret scheme, a trick
+underprivileged	lacking the rights and advantages of other members of society
 underprop	to prop from under or beneath; to support
 underrate	to make too low an estimate of
 underrating	an estimation that is too low; an estimate that is less than the true or actual value
@@ -59966,6 +62831,7 @@ underrun	to run or pass below
 underscore	to give extra weight to; also a line drawn underneath
 undersea	beneath the surface of the sea
 underseal	seal consisting of a coating of a tar or rubberlike material on the underside of a motor vehicle …
+undersecretary	a secretary immediately subordinate to the head of a department of government
 undersell	to sell cheaper than one's competition
 underset	to set under; to prop; to sublet
 undershirt	a collarless men's undergarment for the upper part of the body
@@ -59979,9 +62845,15 @@ undersky	a lower sky
 undersoil	the layer of soil between the topsoil and bedrock
 undersold	>undersell
 undersong	the burden or chorus of a song; an underlying meaning
+understaffed	inadequate in number of workers or assistants etc
 understand	to know and comprehend the nature or meaning of
+understandable	capable of being apprehended or understood
+understandably	in an intelligible manner
+understanding	the cognitive condition of someone who understands; also characterized by understanding based on comprehension and discernment and empathy
+understandingly	with understanding
 understate	to represent as less significant or important
 understated	exhibiting restrained good taste
+understatement	a statement that is restrained in ironic contrast to what might have been said
 understood	>understand
 understudy	an actor able to replace a regular performer when required; also to be an understudy or alternate for a role
 undertake	to enter upon an activity or enterprise
@@ -60007,13 +62879,17 @@ underwork	to work for a less price than; to undermine or destroy clandestinely
 underworld	the criminal class
 underwrite	to guarantee financial support of
 underwriter	a banker who deals chiefly in underwriting new securities
+underwritten	>underwrite
 underwrote	>underwrite
 undeserve	to fail to deserve
 undeserved	not deserved or earned
 undeserving	not deserving
+undesirability	the quality possessed by something that should be avoided
 undesirable	not wanted; also one whose presence is undesirable
 undesired	not desired
+undetectable	not easily seen
 undetected	not perceived or discerned
+undetermined	not yet having been ascertained or determined
 undeterred	not deterred
 undeveloped	not developed, mature, or fully formulated
 undevout	not devout
@@ -60023,18 +62899,23 @@ undight	to put off, as ornaments or apparel
 undignified	lacking dignity
 undignify	to make undignified
 undiluted	not diluted
+undiminished	not lessened or diminished
 undimmed	not made dim or less bright
 undine	any of various female water spirits
 undinted	not bearing the marks of blows
+undisciplined	not subjected to discipline
 undisclosed	not made known
+undiscovered	not discovered
 undisguised	plain to see
 undisputed	generally agreed upon; not subject to dispute
+undistinguished	not special in any way; lacking distinction
 undisturbed	untroubled by interference or disturbance
 undivided	not parted by conflict of opinion
 undivine	not divine
 undo	to cancel, annul, or reverse an action or its effect
 undoable	impossible to achieve
 undock	to move out of a dock
+undocumented	lacking necessary documents
 undoer	a seducer who ruins a woman
 undoing	an act that makes a previous act of no effect
 undone	>undo
@@ -60077,18 +62958,25 @@ uneatable	not suitable for food
 uneaten	not eaten
 uneath	not easily, hardly
 uneconomic	wasteful of resources
+uneconomical	inefficient in use of time and effort and materials
 unedge	to deprive of the edge, to blunt
 unedible	inedible
 unedited	not changed by editing
 uneducated	not having a good education
 unelected	not elected
+unembarrassed	not embarrassed
 unemotional	unsusceptible to or destitute of or showing no emotion
+unemployable	not acceptable for employment as a worker
 unemployed	not engaged in a gainful occupation; also people who are involuntarily out of work
+unemployment	the state of being unemployed or not having a job
 unended	not ended; lacking an end or conclusion
 unending	continuing forever or indefinitely
 unendowed	not equipped or provided
 unendurable	incapable of being tolerated or endured
+unenforceable	not enforceable; not capable of being brought about by compulsion
 unengaged	not busy or occupied; free
+unenlightened	not enlightened; ignorant
+unenthusiastic	not enthusiastic; lacking excitement or ardor
 unenviable	hard to deal with; especially causing pain or embarrassment
 unenvied	not envied
 unenvious	not envious
@@ -60097,6 +62985,7 @@ unequal	poorly balanced or matched in quantity or value or measure
 unequaled	radically distinctive and without equal
 unequally	in an unequal or partial manner
 unequivocal	admitting of no doubt or misunderstanding
+unequivocally	in an unambiguous manner
 unerring	not liable to error
 unerringly	without making errors
 unespied	not espied or discovered
@@ -60108,16 +62997,21 @@ uneven	not even or uniform as e.g. in shape or texture
 unevenly	in an uneven and irregular way
 unevenness	the quality of being uneven and lacking uniformity
 uneventful	marked by no noteworthy or significant events
+uneventfully	in an uneventful manner
 unexampled	having no previous example or precedent or parallel
+unexceptionable	completely acceptable; not open to exception or reproach
+unexceptional	not special in any way; lacking distinction
 unexcited	not excited
 unexciting	not stimulating
 unexcused	not excused
 unexpected	not expected or anticipated
+unexpectedly	in a way that was not expected
 unexpert	inexpert, ignorant
 unexpired	not having come to an end or been terminated by passage of time
 unexplained	not explained
 unexplored	not yet discovered
 unexposed	not exposed
+unexpurgated	not having material deleted
 uneyed	unnoticed
 unfabled	not fabled, real
 unfadable	not able to fade or perish
@@ -60129,11 +63023,16 @@ unfairly	in an unfair manner
 unfairness	partiality that is not fair or equitable
 unfaith	want of faith; faithlessness
 unfaithful	not true to duty or obligation or promises
+unfaithfully	in an unfaithful undependable unreliable manner
+unfaithfulness	the quality of being unfaithful
 unfamed	not made famous
 unfamiliar	not known or well known
+unfamiliarity	unusualness as a consequence of not being well known
+unfashionable	not in accord with or not following current fashion
 unfasten	to cause to become undone
 unfastened	not closed or secured
 unfastening	loosening the ties that fasten something
+unfathomable	of depth; not capable of being sounded or measured
 unfaulty	without fault
 unfavorable	not encouraging or approving or pleasing
 unfeared	not feared
@@ -60166,6 +63065,7 @@ unfix	to make not fixed; to loose the fixing of; to unsettle
 unfixed	not firmly placed or set or fastened
 unflagging	showing sustained enthusiastic action with unflagging vitality
 unflappable	not easily perturbed or excited or upset; marked by extreme calm and composure
+unflattering	showing or representing unfavorably
 unflawed	without a flaw
 unfledged	not yet having developed feathers
 unflesh	to remove the flesh from
@@ -60181,13 +63081,18 @@ unfollow	to stop getting someone’s posts online
 unfool	to restore from folly, or from being a fool
 unfooted	not trodden by the foot of man
 unforced	not brought about by coercion or force
+unforeseeable	incapable of being anticipated
 unforeseen	not anticipated
 unforged	not forged or made
+unforgettable	impossible to forget
+unforgettably	in a memorable manner
+unforgivable	not excusable
 unforgiving	unwilling or unable to forgive or show mercy
 unform	to unmake
 unformal	informal
 unformed	not having form or shape
 unfortunate	not favored by fortune; marked or accompanied by or resulting in ill fortune
+unfortunately	by bad luck
 unfought	not fought
 unfounded	without a basis in reason or fact
 unframed	not provided with a frame
@@ -60199,6 +63104,7 @@ unfrequented	devoid of creatures
 unfretted	without frets
 unfriend	one who is not a friend
 unfriended	not supported by friends
+unfriendliness	dislike experienced as an absence of friendliness
 unfriendly	not easy to understand or use
 unfrock	to divest of the frock; of church officials
 unfrozen	not frozen
@@ -60212,6 +63118,7 @@ unfurnish	to deprive of furniture, and so on
 unfurnished	not equipped with what is needed especially furniture
 unfused	not fused or melted; not supplied with a fuse
 ungain	ungainly, clumsy; perilous
+ungainliness	the carriage of someone whose movements and posture are extremely ungainly and inelegant
 ungainly	lacking grace in movement or posture
 ungallant	not gallant or courteous to women
 ungalled	not galled or hurt
@@ -60221,6 +63128,7 @@ ungeared	having gears not engaged or disconnected
 ungenial	not genial or kindly; not congenial; not favourable to natural growth
 ungenteel	not genteel or polite
 ungentle	not of the nobility
+ungentlemanly	not befitting a gentleman
 ungently	harshly
 ungenuine	not genuine
 unget	to treat one as if he had not been begotten, to disinherit
@@ -60241,11 +63149,15 @@ ungored	not stained with gore
 ungorged	not gorged or sated
 ungot	not gotten; not acquired
 ungotten	not gained, also UNGOT'; not begotten
+ungovernable	incapable of being controlled
 ungown	to degrade from the position of priest
 ungraced	not graced or honoured
 ungracious	lacking charm and good taste
 ungraded	not leveled or drained; unsuitable for all year travel
+ungrammatical	not grammatical; not conforming to the rules of grammar or accepted usage
 ungrateful	not feeling or showing gratitude
+ungratefully	in an ungrateful manner
+ungratefulness	a lack of gratitude
 ungreased	not lubricated
 ungroomed	not neat and smart in appearance
 ungrudging	without envy or reluctance
@@ -60309,6 +63221,8 @@ unhelm	to deprive of a helmet
 unhelmed	etym: [Properly p
 unhelpful	providing no assistance
 unheppen	clumsy
+unhesitating	characterized by quickness and firmness
+unhesitatingly	without hesitation
 unhewn	not given a finished form by or as if by hewing
 unhindered	not slowed or blocked or interfered with
 unhinge	to disturb in mind or make uneasy or cause to be worried or alarmed
@@ -60344,6 +63258,8 @@ unicorn	an imaginary creature represented as a white horse with a long horn grow
 unicycle	a vehicle with a single wheel that is driven by pedals; also to ride a unicycle
 unideaed	without ideas, thoughtless
 unideal	not ideal, realistic, prosaic
+unidentifiable	impossible to identify
+unidentified	not yet identified
 unifiable	capable of being made one
 unific	making one
 unification	an occurrence that involves the production of a union
@@ -60357,15 +63273,22 @@ unify	to become one
 unifying	combining into a single unit
 unijugate	having one pair of leaflets, of a pinnate leaf
 unilateral	involving only one part or side
+unilaterally	in a unilateral manner; by means of one part or party
 unillumed	not illumed
 unilobar	consisting of a single lobe
 unilobed	having but one lobe
+unimaginable	totally unlikely
+unimaginative	deficient in originality or creativity; lacking powers of invention
 unimpaired	not damaged or diminished in any respect
+unimpeachable	beyond doubt or reproach
 unimpeded	not slowed or prevented
 unimportant	not important
 unimposed	not imposed or exacted
 unimpressed	not moved to serious regard
+unimpressive	not capable of impressing
+uninformative	lacking information
 uninformed	not informed; lacking in knowledge or information
+uninhabitable	not fit for habitation
 uninhabited	not having inhabitants; not lived in
 uninhibited	not inhibited or restrained
 uninitiated	not initiated; deficient in relevant experience
@@ -60373,7 +63296,15 @@ uninjured	not injured physically or mentally
 uninspired	having no intellectual or emotional or spiritual excitement
 uninspiring	depressing to the spirit
 uninsured	not covered by insurance
+unintelligent	lacking intelligence
+unintelligible	poorly articulated or enunciated, or drowned by noise
+unintelligibly	in an unintelligible manner
 unintended	not deliberate
+unintentional	done or made or performed with purpose and intent
+unintentionally	without intention; in an unintentional manner
+uninterested	not having or showing interest
+uninteresting	arousing no interest or attention or curiosity or excitement
+uninterrupted	having undisturbed continuity
 uninvited	unwelcome or involuntary
 uninviting	neither attractive nor tempting
 union	an organization of employees formed to bargain with the employer; also of trade unions
@@ -60381,6 +63312,7 @@ unionise	to recruit for a union or organize into a union
 unionised	not converted into ions
 unionism	the system or principles and theory of labor unions
 unionist	a worker who belongs to a trade union
+unionization	act of forming labor unions
 unionize	to recruit for a union or organize into a union
 unionized	not converted into ions
 uniparous	producing only one offspring at a time
@@ -60417,6 +63349,7 @@ univalent	used of a chromosome that is not paired or united with its homologous 
 univalve	a class of mollusks typically having a one-piece coiled shell and flattened muscular foot with a head …
 univalved	having one valve
 universal	of worldwide scope or applicability; also a grammatical rule that is found in all languages
+universality	the quality of being universal; existing everywhere
 universally	everywhere
 universe	everything that exists anywhere
 university	the body of faculty and students at a university
@@ -60427,6 +63360,7 @@ unjointed	without joints or jointed segments
 unjoyful	not joyful
 unjoyous	not joyous or cheerful
 unjust	not fair; marked by injustice or partiality or deception
+unjustifiable	incapable of being justified or explained
 unjustified	lacking justification or authorization
 unjustly	in an unjust manner
 unked	strange, ugly, inconvenient
@@ -60483,6 +63417,7 @@ unlicked	not licked into shape, shapeless, not smooth, from the old notion that 
 unlighted	not set afire or burning
 unlikable	tending to evoke antipathetic feelings
 unlike	marked by dissimilarity
+unlikelihood	the improbability of a specified outcome
 unlikely	not likely to be true or to occur or to have occurred
 unlimber	to remove the limbers from, to take off the limbers of
 unlime	to remove the lime from
@@ -60526,6 +63461,7 @@ unmakable	that cannot be made
 unmake	to deprive of certain characteristics
 unman	to cause to lose one's nerve
 unmanacle	to release from manacles, to set free
+unmanageable	difficult to use or handle or manage because of size or weight or shape
 unmanaged	not controlled; not broken in
 unmanful	not possessing qualities befitting a man
 unmanlike	not possessing qualities befitting a man
@@ -60548,7 +63484,9 @@ unmeant	not meant
 unmeet	not meet, unfit
 unmelted	not melted
 unmemorable	not worth remembering
+unmentionable	a garment worn under other garments; also unsuitable or forbidden as a topic of conversation
 unmerciful	having or showing no mercy
+unmercifully	without pity; in a merciless manner
 unmerited	not merited or deserved
 unmeted	not meted or measured
 unmew	to release, as from a mew, to set free
@@ -60558,6 +63496,8 @@ unmined	not mined
 unmingle	to separate things mixed
 unmingled	not mixed with extraneous elements
 unmiry	not miry or muddy
+unmistakable	clearly evident to the mind
+unmistakably	without possibility of mistake
 unmiter	to deprive of a miter; to depose or degrade from the rank of a bishop
 unmitigated	not diminished or moderated in intensity or severity; sometimes used as an intensifier
 unmitre	to deprive of a mitre, to degrade from the dignity of bishop
@@ -60590,6 +63530,7 @@ unnamed	being or having an unknown or unnamed source
 unnative	not native or natural
 unnatural	not in accordance with or determined by nature; contrary to nature
 unnaturally	in an unnatural way
+unnecessarily	in an unnecessary manner
 unnecessary	not necessary
 unneeded	not necessary
 unneedful	not needful
@@ -60601,14 +63542,20 @@ unnethes	with difficulty
 unnetted	not enclosed in a net
 unnoble	ignoble
 unnoted	not taken into account
+unnoticeable	not noticeable; not drawing attention
 unnoticed	not noticed
 unnumbered	too numerous to be counted
+unobjectionable	free from objectionable elements; fit for all observers
 unobservant	not consciously observing
 unobserved	not seen or observed
+unobstructed	free from impediment or obstruction or hindrance
+unobtainable	not capable of being obtained
 unobtrusive	not obtrusive or undesirably noticeable
+unobtrusively	in an unobtrusive manner
 unobvious	not immediately apparent
 unoccupied	not held or filled or in use
 unofficial	not having official authority or sanction
+unofficially	without official authorization
 unoften	not often
 unoiled	in need of oil treatment
 unopen	not open
@@ -60633,6 +63580,8 @@ unpalatable	not pleasant or acceptable to the taste or mind
 unpanel	to unsaddle
 unpanged	not affected with pangs
 unpannel	to take the saddle off; to unsaddle
+unparalleled	radically distinctive and without equal
+unpardonable	not admitting of pardon
 unpartial	impartial
 unpathed	pathless
 unpatriotic	showing lack of love for your country
@@ -60666,6 +63615,8 @@ unplait	to loosen, undo
 unplanned	without apparent forethought or prompting or planning
 unplanted	not planted
 unpleasant	not pleasant; disagreeable
+unpleasantly	in an unpleasant manner
+unpleasantness	the feeling caused by disagreeable stimuli; one pole of a continuum of states of feeling
 unpleased	displeased
 unpledged	not promised in marriage
 unpliable	not pliable
@@ -60686,6 +63637,7 @@ unpolled	not polled
 unpolluted	free from admixture with noxious elements; clean
 unpope	to divest of papal authority
 unpopular	regarded with disfavor or lacking general approval
+unpopularity	the quality of lacking general approval or acceptance
 unposed	not arranged for pictorial purposes
 unposted	not having a fixed post; not posted up for public information; not posted or informed about anything
 unpotted	not planted in pots
@@ -60694,16 +63646,27 @@ unpraise	to deprive of praise
 unpray	to revoke a prayer
 unprayed	not prayed for
 unpreach	to recant something already preached
+unprecedented	having no precedent; novel
 unpredict	to recall what has been predicted or foretold
+unpredictable	not capable of being foretold
+unprejudiced	free from undue bias or preconceived opinions
+unpremeditated	not prepared or planned in advance
 unprepared	without preparation; not prepared for
 unpressed	not smoothed with heat
+unpretentious	lacking pretension or affectation
 unpretty	not pretty
 unpriced	having no fixed price; beyond price, priceless
 unpriest	to strip of the rank of priest
+unprincipled	lacking principles or moral scruples
 unprintable	too rude or shocking to print
 unprison	to release from prison
+unprivileged	not privileged
+unproductive	not producing or capable of producing
+unprofessional	not characteristic of or befitting a profession or one engaged in a profession
+unprofitable	producing little or no profit or gain
 unpromising	unlikely to bring about favorable results or enjoyment
 unprompted	proceeding from natural feeling or impulse without external stimulus
+unpronounceable	impossible or difficult to pronounce correctly
 unprop	to remove a prop or support from
 unproper	improper; common to all
 unpropped	not propped or supported
@@ -60723,7 +63686,11 @@ unqualified	not limited or restricted
 unqualify	to disqualify
 unqueen	to divest of the dignity of queen
 unquenchable	impossible to quench
+unquestionable	incapable of being questioned
+unquestionably	without question
 unquestioned	generally agreed upon; not subject to dispute
+unquestioning	not inclined to ask questions
+unquestioningly	in an unquestioning manner
 unquiet	characterized by unrest or disorder
 unquietly	with agitation or turbulence
 unquote	a word said to show that a quotation has ended
@@ -60742,15 +63709,21 @@ unreal	lacking in reality or substance or genuineness; not corresponding to ackn
 unrealise	to divest of reality
 unrealism	a representation having no reference to concrete objects or specific examples
 unrealistic	not realistic
+unrealistically	in an unrealistic manner
 unreality	the quality possessed by something that is unreal
 unrealize	to make unreal; to idealize
 unrealized	of persons; marked by failure to realize full potentialities
 unreally	in an unreal manner; ideally
 unreason	the state of being irrational; lacking powers of understanding
+unreasonable	not reasonable; not showing good judgment
+unreasonably	not in a reasonable or intelligent manner
 unreasoning	not based on reason or evidence
 unreave	to unwind
 unreaved	not torn, split, or parted; not torn to pieces
 unrebated	unbated
+unrecognizable	defying recognition as e.g. because of damage or alteration
+unrecognized	not recognized
+unreconstructed	adhering to an attitude or position widely held to be outmoded
 unrecorded	actually being performed at the time of hearing or viewing
 unred	untold
 unredrest	without redress; unrescued
@@ -60758,27 +63731,37 @@ unreduced	not altered by reduction
 unreel	to unwind from or as if from a reel
 unreeve	to withdraw a rope from any block, thimble, dead-eye, and so on
 unrefined	not refined or processed
+unregenerate	tenaciously unwilling or marked by tenacious unwillingness to yield
+unregistered	not recorded with or certified by an official breed association
 unregulated	not regulated; not subject to rule or discipline
 unrein	to loosen the rein of
 unreined	unchecked
 unrelated	lacking a logical or causal relation
 unrelaxed	nor relaxed
 unrelenting	not to be placated or appeased or moved by entreaty
+unrelentingly	in a relentless manner
+unreliability	the trait of not being dependable or reliable
 unreliable	liable to be erroneous or misleading
 unrelieved	not lessened or diminished
+unremarkable	found in the ordinary course of events
 unremitting	uninterrupted in time and indefinitely long continuing
 unremoved	not removed, unshaken
 unrenewed	not revived
 unrent	not rent
 unrepaid	not repaid
 unrepair	an unsound state
+unrepeatable	not able or fit to be repeated or quoted
 unrepentant	not penitent or remorseful
 unrequited	not returned in kind
 unreserve	absence of reserve
 unreserved	not reserved
+unreservedly	without reservation
 unresolved	not solved
+unresponsive	not responding to some influence or stimulus
 unrest	a state of agitation or turbulent change or development
 unrested	not rested or refreshed
+unrestrained	not subject to restraint
+unrestricted	not subject to or subjected to restriction
 unrevised	not improved or brought up to date
 unrevoked	not revoked
 unrewarding	not rewarding; not providing personal satisfaction
@@ -60824,11 +63807,14 @@ unsaintly	unbecoming to a saint
 unsalable	impossible to sell
 unsalted	without salt or seasoning
 unsaluted	not saluted
+unsanctioned	without explicit official permission
 unsanitary	not sanitary or healthful
 unsapped	not sapped
 unsated	not having been satisfied
 unsatiate	insatiate
+unsatisfactory	not giving satisfaction
 unsatisfied	not having been satisfied
+unsatisfying	not up to expectations
 unsaturated	not saturated; capable of dissolving more of a substance at a given temperature
 unsaved	in danger of the eternal punishment of Hell
 unsavory	not pleasing in odor or taste
@@ -60840,14 +63826,19 @@ unscarred	not marked with scars
 unscathed	not injured or harmed
 unscheduled	not scheduled or not on a regular schedule
 unschooled	lacking in schooling
+unscientific	not consistent with the methods or principles of science
 unscoured	not scoured or rubbed clean
 unscramble	to make intelligible
 unscrew	to loosen something by unscrewing it
+unscrupulous	without scruples or principles
+unscrupulously	without scruples
 unseal	to break the seal of
 unsealed	not established or confirmed
 unseam	to undo a piece of sewing, to split
 unseamed	having no seams
 unseason	to strike unseasonably, as the ear
+unseasonable	not in keeping with the season
+unseasonably	not in accordance with the season
 unseasoned	not aged or processed
 unseat	to remove from political office
 unsecret	to disclose; to divulge
@@ -60859,6 +63850,7 @@ unseeded	not seeded; used of players of lesser skill
 unseeing	not consciously observing
 unseel	to open the eyes, as of a hawk which has been seeled, to enlighten
 unseeming	unbeseeming; not fit or becoming
+unseemliness	a lack of consideration for others
 unseemly	not in keeping with accepted standards of what is right or proper in polite society
 unseen	not seen or perceived; also a belief that there is a realm controlled by a divine spirit
 unseized	not seized; not taken or put in possession
@@ -60866,9 +63858,11 @@ unseldom	not seldom
 unself	to deprive of individuality
 unselfish	disregarding your own advantages and welfare over those of others
 unselfishly	in an unselfish manner
+unselfishness	the quality of not putting yourself first but being willing to give your time or money or effort etc. …
 unsense	to free from the dominion of the senses, also UNSEN'SUALISE
 unsensed	wanting a distinct meaning; having no certain signification
 unsent	not dispatched or transmitted
+unsentimental	facing facts or difficulties realistically and with determination
 unset	not set or placed; unplanted; not mounted or placed in a setting; not set, as a broken limb
 unsettle	to disturb the composure of
 unsettled	still in doubt
@@ -60911,6 +63905,7 @@ unshutter	to take the shutters off
 unsifted	not sifted, untried
 unsight	doing or done without sight; not seeing or examining
 unsighted	unable to see
+unsightliness	ugliness that is unpleasant to look at
 unsightly	unpleasant to look at
 unsigned	lacking a signature
 unsinew	to take the strength from
@@ -60945,6 +63940,7 @@ unsolid	not solid, not sound, empty
 unsolved	not solved
 unsonsie	unlucky
 unsonsy	not soncy; not fortunate
+unsophisticated	not wise in the ways of the world
 unsorted	not arranged according to size
 unsought	not desired
 unsoul	to deprive of soul or spirit
@@ -60969,6 +63965,7 @@ unspilt	not spilt or shed
 unspoiled	not left to spoil
 unspoilt	not left to spoil
 unspoken	expressed without speech
+unsportsmanlike	violating accepted standards or rules
 unspotted	without soil or spot or stain
 unsquared	not made square; undressed; irregular, unbalanced
 unstable	lacking stability or fixity or firmness
@@ -60982,6 +63979,7 @@ unstate	to deprive of state or dignity
 unstated	not made explicit
 unstayed	not stayed or restrained
 unsteadily	in an unsteady manner
+unsteadiness	the quality of not being steady or securely fixed in place
 unsteady	subject to change or variation
 unsteel	to soften, to disarm
 unstep	to remove, as a mast, from its place
@@ -61000,6 +63998,7 @@ unstressed	not bearing a stress or accent
 unstring	to remove the strings from
 unstriped	not striped
 unstruck	not struck
+unstructured	lacking definite structure or organization
 unstrung	emotionally upset
 unstuck	free
 unstudied	not by design or artifice; unforced and impromptu
@@ -61008,8 +64007,12 @@ unstylish	lacking in style or elegance
 unsub	to cancel a subscription
 unsubdued	not brought under control
 unsubject	not subject
+unsubstantial	lacking material form or substance; unreal
+unsubstantiated	unsupported by other evidence
 unsubtle	lacking subtlety; obvious
 unsuccess	want of success; failure
+unsuccessful	not successful; having failed or having an unfavorable outcome
+unsuccessfully	without success
 unsucked	not sucked
 unsuit	to be unsuitable for
 unsuitable	not meant or adapted for a particular purpose
@@ -61020,10 +64023,13 @@ unsullied	spotlessly clean and fresh
 unsung	not famous or acclaimed
 unsunned	not exposed to the sun, not lighted
 unsunny	not sunny or bright
+unsupportable	not able to be supported or defended
 unsupported	not sustained or maintained by nonmaterial aid
 unsure	lacking self-confidence
 unsurpassed	not capable of being improved on
+unsurprising	not causing surprise
 unsuspected	not suspected or believed likely
+unsuspecting	not suspicious
 unswaddle	to remove swaddling-bands from, to unswathe
 unswathe	to take swathings or bandages from
 unswayed	not influenced or affected
@@ -61033,6 +64039,7 @@ unsweetened	not made sweet
 unswept	not swept or having sweep
 unswerving	going directly ahead from one point to another without veering or turning aside
 unsworn	not bound by or stated on oath
+unsympathetic	not sympathetic or disposed toward
 untack	to undo what is tacked or fastened
 untackle	to unhitch
 untactful	lacking or showing a lack of what is fitting and considerate in dealing with others
@@ -61069,6 +64076,7 @@ unthawed	still frozen
 unthink	to dismiss from the mind, as a thought
 unthinkable	incapable of being conceived or considered
 unthinking	not exhibiting or characterized by careful thought; also in a thoughtless manner
+unthinkingly	in a thoughtless manner
 unthought	so unexpected as to have not been imagined
 unthread	to take a thread from; to loosen; to find one's way through
 unthrift	UNTHRIF'TINESS
@@ -61082,6 +64090,7 @@ untied	not tied
 until	up to the time that
 untile	to take the tiles from
 untilled	not plowed or harrowed or hoed
+untimeliness	being at an inappropriate time
 untimely	badly timed; also too soon; in a premature manner
 untimeous	untimely, unseasonable
 untin	to take the tin from
@@ -61120,9 +64129,11 @@ untruss	to loosen or free from a truss
 untrussed	not trussed
 untrusser	one who untrusses persons for whipping
 untrust	distrust
+untrustworthy	not worthy of trust or belief
 untrusty	not worthy of trust or belief
 untruth	a false statement
 untruthful	not expressing or given to expressing the truth
+untruthfully	in a mendacious and untruthful manner
 untuck	to undo, as a tuck; to loose from a tuck
 untucked	lacking tucks or not being tucked
 untufted	not adorned with tufts
@@ -61199,12 +64210,14 @@ unwell	somewhat ill or prone to illness
 unwept	not mourned
 unwhipped	not whipped
 unwholesome	detrimental to physical or moral well-being
+unwieldiness	the quality of being difficult to direct or control by reason of complexity
 unwieldy	difficult to use or handle or manage because of size or weight or shape
 unwilful	not wilful
 unwill	to will the opposite of
 unwilled	without deliberate volition, desire, or intention
 unwilling	not disposed or inclined toward
 unwillingly	in an unwilling manner
+unwillingness	the trait of being unwilling
 unwind	to reverse the winding or twisting of
 unwinking	not winking, not ceasing to keep watch
 unwiped	not wiped
@@ -61236,6 +64249,7 @@ unwormed	not wormed, not having had the worm or lytta under the tongue cut out, 
 unworn	not worn
 unworried	free of trouble and worry and care
 unworth	unworthiness
+unworthiness	the quality or state of lacking merit or value
 unworthy	lacking in value or merit
 unwound	>unwind
 unwounded	not wounded
@@ -61354,6 +64368,7 @@ uprist	uprising
 upriver	toward the source or against the current
 uproar	a state of commotion and noise and confusion
 uproarious	uncontrollably noisy
+uproariously	in a hilarious manner
 uproll	to roll up
 uproot	to move forcibly from their homeland into a new and foreign environment
 uprootal	act of uprooting
@@ -61449,6 +64464,7 @@ urbanely	in an urbane manner
 urbanise	to impart urban habits, ways of life, or responsibilities upon
 urbanised	made urban in nature; taking on urban characteristics
 urbanity	polished courtesy; elegance of manner
+urbanization	the condition of being urbanized
 urbanize	to make more industrial or city-like
 urbanized	made urban in nature; taking on urban characteristics
 urceolate	urn-shaped; large below and contracted toward the mouth
@@ -61567,6 +64583,7 @@ utilise	to put into service; make work or employ for a particular purpose or for
 utilised	put to use
 utiliser	someone who puts to good use
 utilitarian	having a useful function; also someone who believes that the value of a thing depends on its utility
+utilitarianism	doctrine that the useful is the good; especially as elaborated by Jeremy Bentham and James Mill
 utility	a company that performs a public service; subject to government regulation
 utilization	the act of using
 utilize	to put into service; make work or employ for a particular purpose or for its inherent or natural purpose
@@ -61660,6 +64677,7 @@ vagus	a mixed nerve that supplies the pharynx and larynx and lungs and heart and
 vail	to let fall
 vails	money given to servants by a visitor
 vain	characteristic of false pride; having an exaggerated sense of self-importance
+vainglorious	feeling self-importance
 vainglory	outspoken conceit
 vainly	to no avail
 vainness	fruitlessness; empty pride, folly
@@ -61671,6 +64689,7 @@ vakeel	a native attorney or agent in the East Indies
 vakil	a native attorney or agent in the East Indies
 valance	a decorative framework to conceal curtain fixtures at the top of a window casing
 vale	a long depression in the surface of the land that usually contains a river
+valedictorian	the student with the best grades who usually delivers the valedictory address at commencement
 valedictory	a farewell oration; also of or relating to an occasion or expression of farewell
 valence	a relative capacity to unite or react or interact as with antigens or a biological substrate
 valencia	a kind of woven fabric for waistcoats, having the weft of wool and the warp of silk or cotton
@@ -61782,6 +64801,7 @@ vaporing	an instance of boastful talk
 vaporise	to cause to change into a vapor
 vaporiser	a device that puts out a substance in the form of a vapor
 vaporish	resembling or characteristic of vapor
+vaporization	annihilation by vaporizing something
 vaporize	to kill with or as if with a burst of gunfire or electric current or as if by shooting
 vaporized	converted into a gas or vapor
 vaporizer	a device that puts out a substance in the form of a vapor
@@ -61916,6 +64936,7 @@ vegan	a strict vegetarian; someone who eats no animal or dairy products at all
 vegetable	edible seeds or roots or stems or leaves or bulbs or tubers or nonsweet fruits of any of numerous …
 vegetal	composed of vegetation or plants
 vegetarian	eater of fruits and grains and nuts; someone who eats no meat or fish or any animal products
+vegetarianism	a diet excluding all meat and fish
 vegetate	to lead a passive existence without using one's body or mind
 vegetation	all the plant life in a particular region or period
 vegetative	composed of vegetation or plants
@@ -62047,6 +65068,8 @@ ventral	toward or on or near the belly
 ventrally	in a ventral location or direction
 ventricle	one of four connected cavities in the brain
 ventricular	of or relating to a ventricle
+ventriloquism	the art of projecting your voice so that it seems to come from another source
+ventriloquist	a performer who projects the voice into a wooden dummy
 venture	to proceed somewhere despite the risk of possible dangers; also any venturesome undertaking especially one with an uncertain outcome
 venturer	a merchant who undertakes a trading venture
 venturesome	disposed to venture or take risks
@@ -62104,11 +65127,13 @@ vergency	the act of verging or approaching; tendency; approach
 verger	a church officer who takes care of the interior of the building and acts as an attendant during …
 veridical	coinciding with reality
 verifiable	capable of being verified
+verification	additional proof that something that was believed is correct
 verified	proved to be true
 verifier	someone who vouches for another or for the correctness of a statement
 verify	to confirm the truth of
 verifying	serving to support or corroborate
 verily	in truth; certainly
+verisimilitude	the appearance of truth; the quality of seeming to be true
 veritable	often used as intensifiers
 veritas	the Bureau Veritas
 verity	conformity to reality or actuality
@@ -62155,6 +65180,7 @@ verseman	a writer of verses
 versemen	>verseman
 verset	a verse
 versicle	a short verse said or sung by a priest or minister in public worship and followed by a response …
+versification	a metrical adaptation of something
 versifier	a writer who composes rhymes; a maker of poor verses
 versiform	varying in form
 versify	to compose verses or put into verse
@@ -62223,6 +65249,7 @@ vetch	any of various climbing plants of the genus Vicia having pinnately compoun
 vetchling	any of various small plants of the genus Lathyrus; climb usually by means of tendrils
 vetchy	abounding with vetches; consisting of vetches
 veteran	rendered competent through trial and experience; also a serviceman who has seen considerable active service
+veterinarian	a doctor who practices veterinary medicine
 veterinary	of or relating to veterinarians or veterinary medicine; also a doctor who practices veterinary medicine
 vetiver	the dried roots of the cuscus-grass, with an odour like sandalwood, making baskets, fans, and mats
 veto	a vote that blocks a decision; also to vote against; refuse to endorse; refuse to assent
@@ -62300,6 +65327,7 @@ viciousness	the trait of extreme cruelty
 vicissitude	a variation in circumstances or fortune at different times in your life or in the development …
 victim	an unfortunate person who suffers from some adverse circumstance
 victimise	to make a victim of
+victimization	adversity resulting from being made a victim
 victimize	to make a victim of
 victimized	taken advantage of
 victor	a combatant who is able to defeat rivals
@@ -62307,6 +65335,7 @@ victoress	a victress
 victoria	a genus of gigantic aquatic plants of the water-lily family, native to South America, its one species …
 victorine	a kind of fur tippet worn by ladies; a variety of peach
 victorious	having won
+victoriously	in a victorious manner
 victory	a successful ending of a struggle or contest
 victress	a woman who wins a victory; a female victor
 victrix	victress
@@ -62321,6 +65350,7 @@ vide	imperative sing
 videlicet	as follows
 videndum	a thing to be seen
 video	the visible part of a television transmission
+videocassette	a cassette for videotape
 videodisc	a digital recording on an optical disk that can be played on a computer or a television set
 videodisk	a digital recording on an optical disk that can be played on a computer or a television set
 videotape	a video recording made on magnetic tape; also to record on videotape
@@ -62366,6 +65396,7 @@ vild	vile, wicked
 vile	morally reprehensible
 vilely	in a vile manner
 vileness	the quality of being wicked
+vilification	slanderous defamation
 vilifier	one who attacks the reputation of another by slander or libel
 vilify	to spread negative information about
 vilipend	to belittle
@@ -62406,6 +65437,8 @@ vindicated	freed from any question of guilt
 vindication	the act of vindicating or defending against criticism or censure etc
 vindicator	a person who argues to defend or justify some policy or institution
 vindictive	disposed to seek revenge or intended for revenge
+vindictively	in a vindictive, revengeful manner
+vindictiveness	a malevolent desire for revenge
 vine	a plant with a weak stem that derives support from climbing, twining, or creeping along a surface
 vinegar	sour-tasting liquid produced usually by oxidation of the alcohol in wine or cider …
 vinegary	tasting or smelling like vinegar
@@ -62491,6 +65524,7 @@ virtuosity	technical skill or fluency or style exhibited by a virtuoso
 virtuoso	someone who is dazzlingly skilled in any field; also having or revealing supreme mastery or skill
 virtuous	morally excellent
 virtuously	in a moral manner
+virtuousness	the quality of doing what is right and avoiding what is wrong
 virucidal	tending to destroy viruses
 virucide	an agent that inactivates or destroys viruses
 virulence	extreme harmfulness
@@ -62547,6 +65581,7 @@ vista	the visual percept of a region
 visto	a vista; a prospect
 visual	relating to or using sight
 visualise	to view the outline of by means of an X-ray
+visualization	a mental image that is similar to a visual perception
 visualize	to imagine; conceive of; see in one's mind
 visualized	seen in the mind as a mental image
 visually	with respect to vision
@@ -62591,6 +65626,8 @@ vitta	a fillet, or garland for the head
 vittate	bearing or containing vitt
 vitular	relating to a calf or to veal
 vituperate	to spread negative information about
+vituperation	abusive or venomous language used to express blame or censure or bitter deep-seated ill will
+vituperative	marked by harshly abusive criticism
 viva	an examination conducted by spoken communication
 vivace	very fast and lively; also lively, in music
 vivacious	vigorous and animated
@@ -62645,6 +65682,7 @@ vocaliser	an organism that can utter vocal sounds
 vocalism	the system of vowels used in a particular language
 vocalist	a person who sings
 vocality	utterableness; vowel character
+vocalization	the sound made by the vibration of vocal folds modified by the resonance of the vocal tract
 vocalize	to utter with vibrating vocal chords
 vocalizer	an organism that can utter vocal sounds
 vocalizing	the act of singing vocal music
@@ -62654,7 +65692,9 @@ vocation	the particular occupation for which you are trained
 vocational	of or relating to a vocation or occupation; especially providing or undergoing training in special skills
 vocative	the case used when the referent of the noun is being addressed; also relating to a case used in some languages
 vociferate	to utter in a very loud voice
+vociferation	a loud utterance; often in protest or opposition
 vociferous	making a loud outcry; noisy
+vociferously	in a vociferous manner
 vocule	a slight sound of the voice
 vodka	unaged colorless liquor originating in Russia
 vodoun	a religious cult practiced chiefly in Caribbean countries; involves witchcraft and animistic deities
@@ -62726,12 +65766,15 @@ volumed	consisting of or having a given number or kind of volumes
 volumeter	a meter to measure the volume of gases, liquids, or solids
 voluminal	pertaining to cubical content
 voluminous	large in volume or bulk
+voluminously	in a voluminous manner
 volumist	one who writes a volume; an author
 voluntarily	out of your own free will
 voluntary	of your own free will or design; done by choice; not forced or compelled
 volunteer	to tell voluntarily; also a person who freely enlists for service
 voluptuary	a person addicted to luxury and pleasures of the senses; also displaying luxury and furnishing gratification to the senses
 voluptuous	having a large bosom and pleasing curves
+voluptuously	in a shapely and voluptuous manner
+voluptuousness	the property of being lush and abundant and a pleasure to the senses
 voluspa	one of the poems of the Elder Edda; a sibyl or prophetess, a wrong use, though found in Scott's Pirate
 volute	ornament consisting of a curve on a plane that winds around a center with an increasing distance …
 voluted	in the shape of a coil
@@ -62804,16 +65847,19 @@ vulcanise	to undergo vulcanization
 vulcanism	volcanism
 vulcanist	a supporter of the Huttonian theory in geology which asserted the igneous origin of such rocks as basalt
 vulcanite	a hard nonresilient rubber formed by vulcanizing natural rubber
+vulcanization	process of treating rubber or rubberlike materials with sulphur at great heat to improve elasticity …
 vulcanize	to undergo vulcanization
 vulcanized	treated by a chemical or physical process to improve its properties
 vulgar	lacking refinement or cultivation or taste
 vulgarise	to cater to popular taste to make popular and present to the general public
 vulgarism	the quality of lacking taste and refinement
 vulgarity	the quality of lacking taste and refinement
+vulgarization	the act of rendering something coarse and unrefined
 vulgarize	to cater to popular taste to make popular and present to the general public
 vulgarly	in a smutty manner
 vulgate	an ancient Latin version of the Scriptures, so called from its common use in the R.C
 vuln	to wound
+vulnerability	the state of being vulnerable or exposed
 vulnerable	susceptible to attack
 vulnerably	in a vulnerable manner
 vulnerary	pertaining to wounds; useful in healing wounds
@@ -63071,6 +66117,7 @@ warming	imparting heat; also the process of becoming warmer; a rising temperatur
 warmly	in a hearty manner
 warmness	a positive feeling of liking
 warmonger	a person who advocates war or warlike policies
+warmongering	a policy of advocating war
 warmouth	an American freshwater bream, or sunfish
 warmth	the sensation caused by heat energy
 warn	to notify of danger, potential harm, or risk
@@ -63153,6 +66200,7 @@ wastebasket	a container with an open top; for discarded paper and other rubbish
 wasted	serving no useful purpose; having no excuse for being
 wasteful	inefficient in use of time and effort and materials
 wastefully	to a wasteful manner or to a wasteful degree
+wastefulness	the trait of wasting resources
 wastel	a kind of white and fine bread or cake
 wasteland	an uninhabited wilderness that is worthless for cultivation
 wasteness	the quality or state of being waste; a desolate state or condition; desolation
@@ -63171,6 +66219,7 @@ watcher	a close observer; someone who looks at something
 watchet	pale-blue
 watchful	engaged in or accustomed to close observation
 watchfully	in a watchful manner
+watchfulness	the process of paying close and continuous attention
 watching	the act of observing; taking a patient look
 watchmaker	someone who makes or repairs watches
 watchman	a guard who keeps watch
@@ -63210,6 +66259,8 @@ watermill	a mill driven by water
 waterpark	a park with pools and slides
 waterpox	varicella
 waterproof	not permitting the passage of water; also any fabric impervious to water
+waterproofed	not permitting the passage of water
+waterproofing	the act of treating something to make it repel water
 waters	the serous fluid in which the embryo is suspended inside the amnion
 watershed	a ridge of land that separates two adjacent river systems
 waterside	land bordering a body of water
@@ -63335,6 +66386,7 @@ weathered	worn by exposure to the weather
 weatherly	making very little leeway when close-hauled
 weatherman	predicts the weather
 weathermen	>weatherman
+weatherproof	to make resistant to bad weather; also able to withstand exposure to weather without damage
 weave	to interlace by or as if by weaving; also pattern of weaving or structure of a fabric
 weaver	a craftsman who weaves cloth
 weaving	creating fabric
@@ -63420,6 +66472,9 @@ weightily	in a serious manner
 weightiness	the relative importance granted to something
 weighting	a coefficient assigned to elements of a frequency distribution in order to represent their relative …
 weightless	having little or no weight or apparent gravitational pull; light
+weightlessness	the property of being comparatively small in weight
+weightlifter	an athlete who lifts barbells
+weightlifting	bodybuilding by exercise that involves lifting weights
 weighty	having relatively great weight; heavy
 weir	a low dam built across a stream to raise its level or divert its flow
 weird	suggesting the operation of supernatural influences
@@ -63466,6 +66521,7 @@ welsh	to cheat by avoiding payment of a gambling debt
 welsher	someone who swindles you by not repaying a debt or wager
 welt	a raised mark on the skin; characteristic of many allergic reactions; also to beat severely with a whip or rod
 welter	a confused multitude of things; also to toss, roll, or rise and fall in an uncontrolled way
+welterweight	a weight of 28 pounds; sometimes imposed as a handicap in a horse race
 wem	an old word for the womb or belly
 wen	a harmless lump under the skin
 wench	informal terms for a woman
@@ -63535,6 +66591,7 @@ whapping	very large; monstrous; astonishing
 wharf	a platform built out from the shore into the water and supported by piles
 wharfage	a fee charged for the use of a wharf or quay
 what	which thing
+whatchamacallit	something unspecified whose name is either forgotten or not known
 whaten	what kind of
 whatever	anything at all; no matter what
 whatnot	miscellaneous curios
@@ -63639,6 +66696,7 @@ whimper	to cry weakly or softly; also a complaint uttered in a plaintive whining
 whimple	hwim'pl
 whimsey	an odd or fanciful or capricious idea
 whimsical	determined by chance or impulse or whim rather than by necessity or reason
+whimsicality	the trait of acting unpredictably and more from whim or caprice than from reason or judgment
 whimsically	in a fanciful manner
 whimsy	an odd or fanciful or capricious idea
 whin	very spiny and dense evergreen shrub with fragrant golden-yellow flowers
@@ -63749,11 +66807,14 @@ whoa	stop; stand; hold
 whodunit	a story about a crime presented as a novel or play or movie
 whoever	any person who
 whole	including all components without exception; also all of something including all its component elements or parts
+wholehearted	with unconditional and enthusiastic devotion
+wholeheartedly	without reserve; without reservation
 wholemeal	of or relating to or derived from wheat
 wholeness	an undivided or unbroken completeness or totality with nothing wanting
 wholesale	the selling of goods to merchants; usually in large quantities for resale to consumers
 wholesaler	someone who buys large quantities of goods and resells to merchants rather than to the ultimate customers
 wholesome	conducive to or characteristic of physical or moral well-being
+wholesomeness	the quality of being beneficial and generally good for you
 wholly	to a complete degree or to the full or entire extent
 whom	which person, when something is done to them
 whomever	any person whom
@@ -64238,6 +67299,7 @@ woolding	the act of winding or wrapping anything with a rope, as a mast
 woolen	a fabric made from the hair of sheep; also of or related to or made of wool
 woolfat	lanolin
 woolfell	the skin with the wool still on it
+woolgathering	an idle indulgence in fantasy; also dreamy in mood or nature
 woollen	a fabric made from the hair of sheep; also of or related to or made of wool
 woolliness	the quality or state of being woolly
 woolly	having a fluffy character or appearance
@@ -64355,6 +67417,7 @@ worthful	having worth or merit or value
 worthily	in a worthy manner; with worthiness
 worthiness	the quality or state of having merit or value
 worthless	lacking in usefulness or value
+worthlessness	having no qualities that would render it valuable or useful
 worthwhile	sufficiently valuable to justify the investment of time or interest
 worthy	having worth or merit or value; being honorable or admirable; also an important, honorable person
 wos	>wo
@@ -64421,6 +67484,7 @@ wrestling	the act of engaging in close hand-to-hand combat
 wretch	performs some wicked deed
 wretched	of very poor quality or condition
 wretchedly	in a wretched manner
+wretchedness	a state of ill-being due to affliction or misfortune
 wrick	a painful muscle spasm especially in the neck or back; also to twist suddenly so as to sprain
 wriggle	to move in a twisting or contorted motion; also the act of wiggling
 wriggler	one who can't stay still
@@ -64452,7 +67516,9 @@ wrongdoer	a person who transgresses moral or civil law
 wrongdoing	departure from what is ethically acceptable
 wrongful	having no legally established claim
 wrongfully	in an unjust or unfair manner
+wrongfulness	that which is contrary to the principles of justice or law
 wrongheaded	obstinately perverse in judgment or opinion
+wrongheadedly	in a wrongheaded manner
 wrongly	without justice or fairness
 wrongness	inappropriate conduct
 wrongous	unjust, illegal
@@ -64759,6 +67825,7 @@ yourself	you, and no one else
 youth	a young person
 youthful	suggestive of youth; vigorous and fresh
 youthfully	in a youthful manner
+youthfulness	the freshness and vitality characteristic of a young person
 youthhead	YOUTH'HOOD , youth
 youthhood	the quality or state of being a youth; the period of youth
 youthly	young, youthful

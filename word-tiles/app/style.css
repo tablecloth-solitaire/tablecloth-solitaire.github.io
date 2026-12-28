@@ -26,6 +26,11 @@ main{margin:auto;padding:2px 0}
 
 /* The tray */
 .tray{position:relative;box-sizing:content-box;width:calc(var(--cell)*var(--n));padding:4px;border:4px solid var(--rim);border-radius:14px;background:var(--rim);box-shadow:inset 0 0 0 1px rgba(255,255,255,.28),0 4px 10px rgba(0,0,0,.4)}
+.window{width:calc(var(--cell)*var(--n));height:calc(var(--cell)*var(--n))}
+.zooms{overflow:hidden;border-radius:4px}
+.window .board{transform-origin:0 0;transition:transform .25s ease-out}
+.window.held .board{transition:none}
+.near .board button{touch-action:none}
 .board{width:calc(var(--cell)*var(--n));display:grid;grid-template-columns:repeat(var(--n),var(--cell));grid-auto-rows:var(--cell);-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .board button{position:relative;display:flex;align-items:center;justify-content:center;min-width:0;margin:0;padding:0;border:1px solid var(--rim);border-radius:4px;background:var(--tray);color:#FFE9B8;font-size:calc(var(--cell)*.37);line-height:1}
 .board .plus{background:var(--rim)}
@@ -37,6 +42,8 @@ main{margin:auto;padding:2px 0}
 .board.big .twice{font-size:calc(var(--cell)*.52)}
 .board.big .lump{font-size:calc(var(--cell)*.76)}
 .board.big .lump.qu{font-size:calc(var(--cell)*.58)}
+.board.full .lump{font-size:calc(var(--cell)*.8);inset:.5px}
+.board.full .lump.qu{font-size:calc(var(--cell)*.6)}
 .board .lit{box-shadow:inset 0 0 0 4px var(--butter)}
 .board .here{background:var(--butter);color:var(--ink)}
 .board svg{width:62%;height:62%}
@@ -57,6 +64,7 @@ main{margin:auto;padding:2px 0}
 
 /* What's happening, your letters and the buttons */
 .game footer{display:flex;flex-direction:column;align-items:center;gap:7px;background:var(--deep);padding:5px max(8px,env(safe-area-inset-right,0px)) calc(9px + env(safe-area-inset-bottom,0px)) max(8px,env(safe-area-inset-left,0px))}
+#zoom{min-height:44px;padding:0 22px;border:2px solid #fff;border-radius:10px;background:var(--blue);color:#fff;font-size:18px}
 #msg{display:flex;align-items:center;justify-content:center;width:100%;max-width:560px;min-height:46px;margin:0;font-size:18px;line-height:1.22;text-align:center;text-wrap:balance}
 .hand{width:100%;max-width:470px;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .hand button{aspect-ratio:1;min-height:42px;min-width:0;margin:0;padding:0;border:0;border-radius:16%;background:rgba(255,255,255,.1);font-size:min(9.2vw,40px);touch-action:none}
@@ -94,7 +102,7 @@ dialog input{display:block;width:100%;min-height:54px;margin-top:4px;padding:0 1
 .pick button{aspect-ratio:1;min-width:0;padding:0;border:0;font-size:min(8vw,34px);touch-action:manipulation}
 .pick .lump{box-shadow:inset 0 0 0 2px #9FB0BD,inset 0 -4px 0 #C9D4DD}
 .pick [aria-pressed=true]{background:var(--butter);box-shadow:inset 0 0 0 4px var(--ink)}
-.trays{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 18px}
+.trays{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 18px}
 .trays button{min-height:60px;padding:8px 6px;border:2px solid var(--blue);border-radius:12px;background:#fff;color:var(--blue);font-size:21px;line-height:1.2}
 .trays [aria-pressed=true]{background:var(--butter);color:var(--ink);box-shadow:inset 0 0 0 3px var(--blue)}
 #meaning h2{margin-bottom:4px;overflow-wrap:anywhere}
@@ -120,7 +128,7 @@ main{grid-area:1/1/4/2;margin:auto}
 .hand button{font-size:36px}
 }
 @media (orientation:landscape) and (min-height:600px){
-.game{column-gap:56px}
+.game{column-gap:56px;padding-left:44px;padding-right:8px}
 .game header{padding-top:32px}
 .game footer{align-self:center;border-radius:14px;padding:14px 12px;gap:14px}
 #msg{min-height:72px;font-size:21px}
@@ -158,7 +166,7 @@ main{grid-area:1/1/4/2;margin:auto}
 .hero .board .plus{background:var(--rim)}.hero .board .ten{background:var(--dark)}.hero .board .twice{background:#F5CFC4;color:var(--dark)}
 @media (orientation:landscape) and (min-height:600px){.hero .tray{margin:0 52px}}
 
-@media (prefers-reduced-motion:reduce){.board .drop{animation:none}}
+@media (prefers-reduced-motion:reduce){.board .drop{animation:none}.window .board{transition:none}}
 
 /* More free games */
 .more{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:8px 40px}

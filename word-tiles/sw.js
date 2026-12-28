@@ -1,9 +1,9 @@
 // Change VERSION each time any file changes. Phones and computers then fetch the new copy.
-const VERSION = '8';
+const VERSION = '9';
 const CACHE = 'tablecloth-word-tiles-' + VERSION;
 // What words mean: big, so it has a copy of its own that lasts from one version to the next. meanings.js fetches it and uses the same name. Change both when meanings-text.js changes.
-const MEANINGS = 'tablecloth-word-tiles-meanings-1';
-const FILES = ['./', 'index.html', 'play.html', 'manifest.webmanifest', 'app/style.css', 'app/words.js', 'app/rules.js', 'app/meanings.js', 'app/game.js', 'app/offline.js', 'app/install.js',
+const MEANINGS = 'tablecloth-word-tiles-meanings-2';
+const FILES = ['./', 'index.html', 'play.html', 'manifest.webmanifest', 'app/style.css', 'app/words.js', 'app/words-long.js', 'app/rules.js', 'app/meanings.js', 'app/game.js', 'app/offline.js', 'app/install.js',
   'fonts/atkinson-hyperlegible-latin-400-normal.woff2', 'fonts/atkinson-hyperlegible-latin-700-normal.woff2',
   'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'];
 

@@ -1,7 +1,7 @@
 // What words mean. The meanings are in meanings-text.js, fetched once the game is up, so the game itself opens fast.
 const Meanings = (() => {
 const FILE = 'app/meanings-text.js';
-const KEEP = 'tablecloth-word-tiles-meanings-1'; // the same name as in sw.js. Change both when meanings-text.js changes.
+const KEEP = 'tablecloth-word-tiles-meanings-2'; // the same name as in sw.js. Change both when meanings-text.js changes.
 let text = null, wait = null;
 // Puts the meanings by on this device, so they work offline and aren't fetched again with each update.
 function keep() {

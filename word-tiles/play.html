@@ -36,10 +36,11 @@
 <div id="side1"><span id="name1"></span><b id="score1"></b></div>
 </section>
 <main>
-<div class="tray"><div class="board" id="board" role="group" aria-label="The tray"></div></div>
+<div class="tray"><div class="window" id="window"><div class="board" id="board" role="group" aria-label="The tray"></div></div></div>
 <noscript><p>The game needs JavaScript turned on in your browser.</p></noscript>
 </main>
 <footer>
+<button type="button" id="zoom" hidden>Zoom in</button>
 <p id="msg" aria-live="polite"></p>
 <div class="hand" id="hand" role="group" aria-label="Your letters"></div>
 <div class="acts">
@@ -63,6 +64,8 @@
 <b class="lump" aria-label="Blank"></b><span>A blank can be any letter, for no points</span>
 </div>
 <p><strong>Use more letters at once</strong> for extra points: 5 more for five letters, 10 for six and 25 for all seven.</p>
+<p><strong>There are three trays.</strong> Tap New to pick one. A bigger tray has more letters and makes a longer game.</p>
+<p><strong>On a phone, the full tray zooms in</strong> where you tap. Slide an empty square to look around, or tap “Show the whole tray” to see all of it.</p>
 <p><strong>The game ends</strong> when the bowl is empty and someone runs out of letters, or nobody can find a word.</p>
 <button type="button" data-close>Back to my game</button>
 <p class="credit">Meanings come from WordNet® 3.1 by Princeton University, two old dictionaries (Chambers’s, 1908, and Webster’s, 1913) and our own notes.</p>
@@ -76,9 +79,11 @@
 <dialog id="ask" aria-labelledby="ask-title">
 <h2 id="ask-title">Who’s playing?</h2>
 <p id="clears">The game you’re playing will be cleared away.</p>
-<div class="trays" role="group" aria-label="Which tray?">
-<button type="button" data-size="regular" aria-pressed="true">Regular tray<small>51 letters</small></button>
-<button type="button" data-size="big" aria-pressed="false">Big tray<small>80 letters, a longer game</small></button>
+<p id="trays">Pick a tray:</p>
+<div class="trays" role="group" aria-labelledby="trays">
+<button type="button" data-size="regular" aria-pressed="true">Regular<small>9 across, 51 letters</small></button>
+<button type="button" data-size="big" aria-pressed="false">Big<small>11 across, 80 letters</small></button>
+<button type="button" data-size="full" aria-pressed="false">Full<small>15 across, 100 letters</small></button>
 </div>
 <p>Play the computer:</p>
 <button type="button" class="plain" data-who="easy">Verdie: easy<small>Everyday words, and stays close to your score</small></button>

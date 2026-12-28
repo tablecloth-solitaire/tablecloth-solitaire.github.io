@@ -3,12 +3,14 @@
 const Rules = (() => {
 const HAND = 7;
 const VALUES = { a: 1, b: 3, c: 3, d: 2, e: 1, f: 4, g: 3, h: 3, i: 1, j: 7, k: 5, l: 2, m: 3, n: 2, o: 1, p: 3, q: 9, r: 2, s: 1, t: 1, u: 2, v: 5, w: 3, x: 7, y: 4, z: 8, '?': 0 };
-// The two trays. across: squares from side to side. bowl: how many of each letter. marks: row, column and what it does. Each mark is then turned a quarter of the way round, three times, like a pinwheel.
+// The three trays. across: squares from side to side. bowl: how many of each letter. marks: row, column and what it does. Each mark is then turned a quarter of the way round, three times, like a pinwheel.
 const TRAYS = {
   regular: { across: 9, bowl: 'a4 b1 c1 d2 e6 f1 g1 h1 i4 j1 k1 l2 m1 n2 o4 p1 q1 r2 s3 t3 u2 v1 w1 x1 y1 z1 ?2',
     marks: [[0, 2, '2×'], [0, 7, '+10'], [2, 3, '+5'], [1, 5, '+5']] },
   big: { across: 11, bowl: 'a7 b2 c2 d3 e10 f2 g2 h2 i6 j1 k1 l3 m2 n4 o6 p2 q1 r4 s4 t4 u3 v1 w2 x1 y2 z1 ?2',
     marks: [[0, 3, '2×'], [3, 4, '2×'], [0, 8, '+10'], [2, 2, '+5'], [1, 6, '+5']] },
+  full: { across: 15, bowl: 'a9 b2 c3 d4 e12 f2 g2 h3 i8 j1 k2 l4 m3 n5 o7 p2 q1 r5 s5 t6 u3 v2 w2 x1 y3 z1 ?2',
+    marks: [[0, 4, '2×'], [4, 3, '2×'], [6, 1, '2×'], [0, 10, '+10'], [2, 12, '+10'], [2, 6, '+5'], [6, 4, '+5'], [0, 7, '+5'], [5, 6, '+5']] },
 };
 let N, MIDDLE, MARKS, COUNTS;
 function setTray(which) {
@@ -24,24 +26,33 @@ const extraFor = (count) => (count >= 7 ? 25 : count === 6 ? 10 : count === 5 ? 
 
 // ---- The words, unpacked from words.js into a tree of letters ----
 let first, next, letter, ends, lowest, size;
-function unpack(text) {
-  const room = text.length + 2;
+const HEADS = Array.from({ length: 87 }, (_, k) => String.fromCharCode(k + 40)).filter((c) => c !== '\\' && (c < 'a' || c > 'z')); // the marks before each word
+const HEAD = new Uint8Array(127); HEADS.forEach((c, k) => { HEAD[c.charCodeAt(0)] = k; });
+function unpack(...texts) { // words.js, and words-long.js for the full tray
+  const room = texts.reduce((n, t) => n + t.length, 2);
   first = new Int32Array(room); next = new Int32Array(room); letter = new Uint8Array(room); ends = new Uint8Array(room).fill(9); lowest = new Uint8Array(room).fill(9);
-  const last = new Int32Array(room), path = [0];
+  const last = new Int32Array(room);
   size = 1;
-  for (let i = 0; i < text.length;) {
-    const h = text.charCodeAt(i++), code = h - 40, level = Math.floor(code / 11);
-    path.length = code % 11 + 1;
-    let at = path[path.length - 1];
-    while (i < text.length && text.charCodeAt(i) >= 97) {
-      const n = size++;
-      letter[n] = text.charCodeAt(i++) - 97;
-      if (last[at]) next[last[at]] = n; else first[at] = n;
-      last[at] = n; at = n; path.push(n);
+  texts.forEach((text, more) => {
+    const path = [0];
+    for (let i = 0; i < text.length;) {
+      const code = HEAD[text.charCodeAt(i++)], level = Math.floor(code / 15);
+      path.length = code % 15 + 1;
+      let at = path[path.length - 1];
+      for (let c = text.charCodeAt(i); c >= 97 && c <= 122; c = text.charCodeAt(++i)) {
+        let n = more ? step(at, c - 97) : 0;
+        if (!n) {
+          n = size++;
+          letter[n] = c - 97;
+          if (last[at]) next[last[at]] = n; else first[at] = n;
+          last[at] = n;
+        }
+        at = n; path.push(n);
+      }
+      ends[at] = level;
+      for (const n of path) if (lowest[n] > level) lowest[n] = level;
     }
-    ends[at] = level;
-    for (const n of path) if (lowest[n] > level) lowest[n] = level;
-  }
+  });
 }
 const step = (node, l) => { let n = first[node]; while (n && letter[n] !== l) n = next[n]; return n; };
 // How well known a word is: 0 everyday, 1 common, 2 well known, 3 it counts but few people play it, 9 not a word.
@@ -92,7 +103,7 @@ function check(before, put) {
 }
 
 // ---- Every way to play a hand, using words no harder than `top` ----
-function everyPlay(board, hand, top) {
+function everyPlay(board, hand, top, justOne) { // justOne: stop at the first play found
   const have = new Array(26).fill(0), plays = [], empty = board.every((c) => !c);
   let blanks = 0;
   for (const c of hand) if (c === '?') blanks++; else have[c.charCodeAt(0) - 97]++;
@@ -119,6 +130,7 @@ function everyPlay(board, hand, top) {
       }
       const put = [];
       const walk = (k, node, joined) => {
+        if (justOne && plays.length) return;
         const here = k < N ? board[sq(k)] : '';
         if (here) {
           const n = step(node, code(here));
@@ -144,7 +156,7 @@ function everyPlay(board, hand, top) {
   }
   return plays;
 }
-const canPlay = (board, hand) => everyPlay(board, hand, 3).length > 0;
+const canPlay = (board, hand) => everyPlay(board, hand, 3, true).length > 0;
 
 // ---- The computer players ----
 const PLAYERS = {

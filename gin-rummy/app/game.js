@@ -73,6 +73,8 @@ function measure() {
 const overPiles = (x, y) => (size.side ? x < size.handX : y < size.piles + size.h + 24);
 
 // Puts the sets, the runs and the loose cards into rows without breaking a set or run in two.
+// Cards keep to the row they were in where they can, so the hand doesn't jump about when a card comes or goes.
+let rowWas = new Map();
 function rowsOf(melds, loose, rows) {
   const parts = [];
   for (const m of melds) {
@@ -85,10 +87,13 @@ function rowsOf(melds, loose, rows) {
     const count = (x) => x.reduce((n, m) => n + m.length, 0);
     for (let k = 0; k <= loose.length; k++) {
       const na = count(a) + k, nb = count(b) + loose.length - k;
-      const cost = Math.max(na, nb) * 100 + (na < nb ? 10 : 0) + pick + (b.length && k ? 5 : 0);
+      const cost = Math.max(na, nb) * 100 + (na < nb ? 10 : 0) + pick + (b.length && k ? 5 : 0)
+        + 8 * [].concat(...a, loose.slice(0, k)).filter((id) => rowWas.get(id) === 1).length + 8 * [].concat(...b, loose.slice(k)).filter((id) => rowWas.get(id) === 0).length;
       if (!best || cost < best.cost) best = { cost, rows: [a.concat(k ? [loose.slice(0, k)] : []), b.concat(k < loose.length ? [loose.slice(k)] : [])] };
     }
   }
+  rowWas = new Map();
+  best.rows.forEach((row, i) => [].concat(...row).forEach((id) => rowWas.set(id, i)));
   return best.rows;
 }
 const bySuit = (a, b) => a - b;
@@ -366,6 +371,7 @@ $('end').addEventListener('close', () => { if (game.phase === 'over') showEnd();
 function deal(next) {
   clearTimeout(timer);
   clear();
+  rowWas = new Map();
   game = next;
   commit(next, game.turn === 0 ? yours('') : 'You dealt, so the computer goes first.');
 }

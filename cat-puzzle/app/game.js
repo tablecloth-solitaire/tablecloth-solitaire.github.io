@@ -190,7 +190,7 @@ board.addEventListener('pointerdown', (e) => {
   lifted = 0; stroke = null;
   if (isWon() || !e.isPrimary || e.button > 0) return;
   const from = under(e);
-  if (from >= 0) stroke = { from, on: !crosses.includes(from), did: new Set(), going: false };
+  if (from >= 0) stroke = { from, at: from, on: !crosses.includes(from), did: new Set(), going: false };
 });
 addEventListener('pointermove', (e) => {
   if (!stroke || !e.isPrimary || catting) return;
@@ -199,7 +199,13 @@ addEventListener('pointermove', (e) => {
     if (i < 0 || i === stroke.from) return;
     stroke.going = true; last = null; keep(); mark(stroke.from);
   }
-  mark(i);
+  // A fast slide can jump past squares between two reports, so the ones on the way are marked too.
+  if (i >= 0) {
+    const n = puzzle.n, a = stroke.at < 0 ? i : stroke.at, down = Math.floor(i / n) - Math.floor(a / n), over = i % n - a % n, steps = Math.max(Math.abs(down), Math.abs(over));
+    for (let k = 1; k <= steps; k++) mark((Math.floor(a / n) + Math.round(down * k / steps)) * n + a % n + Math.round(over * k / steps));
+    mark(i);
+  }
+  stroke.at = i;
   say(stroke.on ? 'Marking X’s.' : 'Taking X’s off.');
 });
 function lift(e) {
@@ -256,7 +262,7 @@ function hint() {
     target = at = s ? s.put : puzzle.answer.map((c, r) => r * puzzle.n + c).find((i) => !cats.includes(i));
     marked = s ? s.show.filter((i) => i !== target) : [];
     const how = catting ? ' Tap it.' : ' Double tap it.';
-    return say((s ? 'Only one square is still open in the striped ' + s.unit + ', so its cat goes here.' : 'This takes several steps to work out. A cat goes here.') + how);
+    return say((s ? marked.length ? 'Only one square is still open in the striped ' + s.unit + ', so its cat goes here.' : 'This patch is just one square, so its cat goes here.' : 'This takes several steps to work out. A cat goes here.') + how);
   }
   keep();
   crosses = [...crosses, ...s.cross]; marked = s.show; circled = s.cross; at = s.cross[0];

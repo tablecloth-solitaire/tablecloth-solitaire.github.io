@@ -54,6 +54,7 @@
 <h2 id="help-title">How to play</h2>
 <p><strong>Take turns making words</strong> on the tray, across or down. Every new word has to touch one that’s already there. The most points wins.</p>
 <p><strong>To put letters down,</strong> tap a square, then tap your letters in order. Tap the arrow to go down instead of across. You can drag letters too.</p>
+<p><strong>To see what a word means,</strong> slide your finger across it on the tray, or tap it.</p>
 <p><strong>To take one back,</strong> tap it. Nothing counts until you tap Play, and a wrong guess costs you nothing.</p>
 <div class="squares">
 <b>+5</b><span>5 extra points</span>
@@ -64,11 +65,21 @@
 <p><strong>Use more letters at once</strong> for extra points: 5 more for five letters, 10 for six and 25 for all seven.</p>
 <p><strong>The game ends</strong> when the bowl is empty and someone runs out of letters, or nobody can find a word.</p>
 <button type="button" data-close>Back to my game</button>
+<p class="credit">Meanings come from WordNet® 3.1 by Princeton University, two old dictionaries (Chambers’s, 1908, and Webster’s, 1913) and our own notes.</p>
+</dialog>
+
+<dialog id="meaning" aria-label="What it means">
+<div id="meaning-words" aria-live="polite"></div>
+<button type="button" data-close>Back to my game</button>
 </dialog>
 
 <dialog id="ask" aria-labelledby="ask-title">
 <h2 id="ask-title">Who’s playing?</h2>
 <p id="clears">The game you’re playing will be cleared away.</p>
+<div class="trays" role="group" aria-label="Which tray?">
+<button type="button" data-size="regular" aria-pressed="true">Regular tray<small>51 letters</small></button>
+<button type="button" data-size="big" aria-pressed="false">Big tray<small>80 letters, a longer game</small></button>
+</div>
 <p>Play the computer:</p>
 <button type="button" class="plain" data-who="easy">Verdie: easy<small>Everyday words, and stays close to your score</small></button>
 <button type="button" class="plain" data-who="medium">Harlan: medium<small>Good words, but not always the best one</small></button>
@@ -120,6 +131,7 @@
 
 <script src="app/words.js"></script>
 <script src="app/rules.js"></script>
+<script src="app/meanings.js"></script>
 <script src="app/game.js"></script>
 <script src="app/offline.js"></script>
 </body>

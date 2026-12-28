@@ -14,6 +14,8 @@ To try it on your own computer, run `python3 -m http.server` in this folder and 
 - `play.html`: the game
 - `app/words.js`: the words that count, squeezed small
 - `app/rules.js`: letters, squares, scoring, and the three computer players, with nothing about the page in it
+- `app/meanings.js`: finds what a word means, or the word it comes from
+- `app/meanings-text.js`: the meanings, about 1.3 MB to download. It's fetched after the game is up and kept in its own offline copy. When it changes, raise the number in `tablecloth-word-tiles-meanings-1`, in both `app/meanings.js` and `sw.js`.
 - `app/game.js`: drawing, taps, drags, turns and saving
 - `sw.js`: offline play
 - `fonts/`: Atkinson Hyperlegible, made by the Braille Institute for people with low vision (license included)
@@ -25,6 +27,15 @@ To try it on your own computer, run `python3 -m http.server` in this folder and 
 - The Q tile is always QU, so words like "qi" can't be spelled.
 - Other newer words, British spellings and how well known each word is come from [SCOWL](http://wordlist.aspell.net/), Copyright 2000-2018 by Kevin Atkinson. Its notice is at the top of `app/words.js` and has to stay there.
 - Rude words and slurs are left out. The computer also skips words that most people wouldn't know.
+
+## What the words mean
+- Tap a word on the tray, or slide a finger across it.
+- Meanings come from [WordNet 3.1](https://wordnet.princeton.edu/), Copyright 2011 by Princeton University, then Chambers's Twentieth Century Dictionary (1908) and Webster's Unabridged (1913), both in the public domain. The short, odd, newest and most everyday words were written for this game. WordNet's notice is at the top of `app/meanings-text.js` and has to stay there.
+- Some rare words count but have no meaning. The game says so.
+
+## The two trays
+- Regular: 9 squares across, 51 letters. Big: 11 across, 80 letters. Both are at the top of `app/rules.js`.
+- A saved game from before there were two carries on as a regular one.
 
 ## Good to know
 - The game in progress is saved in that browser only. Nothing is sent anywhere.

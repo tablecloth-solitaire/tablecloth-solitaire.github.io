@@ -1,19 +1,25 @@
 // The rules: letters, the board, checking and scoring words, and the computer player. Nothing about the page is in here.
 // A square holds '' (empty), a small letter, or a capital letter for a blank that stands for that letter. q is always QU. '?' is a blank in the hand.
 const Rules = (() => {
-const N = 9, HAND = 7, MIDDLE = 40;
-//            letter: [points, how many]
-const LETTERS = {
-  a: [1, 4], b: [3, 1], c: [3, 1], d: [2, 2], e: [1, 6], f: [4, 1], g: [3, 1], h: [3, 1], i: [1, 4], j: [7, 1], k: [5, 1], l: [2, 2], m: [3, 1],
-  n: [2, 2], o: [1, 4], p: [3, 1], q: [9, 1], r: [2, 2], s: [1, 3], t: [1, 3], u: [2, 2], v: [5, 1], w: [3, 1], x: [7, 1], y: [4, 1], z: [8, 1], '?': [0, 2],
+const HAND = 7;
+const VALUES = { a: 1, b: 3, c: 3, d: 2, e: 1, f: 4, g: 3, h: 3, i: 1, j: 7, k: 5, l: 2, m: 3, n: 2, o: 1, p: 3, q: 9, r: 2, s: 1, t: 1, u: 2, v: 5, w: 3, x: 7, y: 4, z: 8, '?': 0 };
+// The two trays. across: squares from side to side. bowl: how many of each letter. marks: row, column and what it does. Each mark is then turned a quarter of the way round, three times, like a pinwheel.
+const TRAYS = {
+  regular: { across: 9, bowl: 'a4 b1 c1 d2 e6 f1 g1 h1 i4 j1 k1 l2 m1 n2 o4 p1 q1 r2 s3 t3 u2 v1 w1 x1 y1 z1 ?2',
+    marks: [[0, 2, '2×'], [0, 7, '+10'], [2, 3, '+5'], [1, 5, '+5']] },
+  big: { across: 11, bowl: 'a7 b2 c2 d3 e10 f2 g2 h2 i6 j1 k1 l3 m2 n4 o6 p2 q1 r4 s4 t4 u3 v1 w2 x1 y2 z1 ?2',
+    marks: [[0, 3, '2×'], [3, 4, '2×'], [0, 8, '+10'], [2, 2, '+5'], [1, 6, '+5']] },
 };
-const points = (c) => (c >= 'a' && c <= 'z' ? LETTERS[c][0] : 0);
+let N, MIDDLE, MARKS, COUNTS;
+function setTray(which) {
+  const t = TRAYS[which];
+  N = t.across; MIDDLE = (N * N - 1) / 2; MARKS = Array(N * N).fill('');
+  for (let [r, c, what] of t.marks) for (let k = 0; k < 4; k++) { MARKS[r * N + c] = what; [r, c] = [c, N - 1 - r]; }
+  COUNTS = t.bowl.split(' ').map((x) => [x[0], Number(x.slice(1))]);
+}
+setTray('regular');
+const points = (c) => (c >= 'a' && c <= 'z' ? VALUES[c] : 0);
 const isVowel = (c) => 'aeiou'.includes(c);
-// The marked squares turn like a pinwheel: each one is the last one moved a quarter of the way round.
-const MARKS = Array(N * N).fill('');
-[[0, 2, '2×'], [0, 7, '+10'], [2, 3, '+5'], [1, 5, '+5']].forEach(([r, c, what]) => {
-  for (let k = 0; k < 4; k++) { MARKS[r * N + c] = what; [r, c] = [c, N - 1 - r]; }
-});
 const extraFor = (count) => (count >= 7 ? 25 : count === 6 ? 10 : count === 5 ? 5 : 0);
 
 // ---- The words, unpacked from words.js into a tree of letters ----
@@ -24,8 +30,8 @@ function unpack(text) {
   const last = new Int32Array(room), path = [0];
   size = 1;
   for (let i = 0; i < text.length;) {
-    const h = text.charCodeAt(i++), code = h >= 65 ? h - 65 : h - 48 + 26, level = Math.floor(code / 9);
-    path.length = code % 9 + 1;
+    const h = text.charCodeAt(i++), code = h - 40, level = Math.floor(code / 11);
+    path.length = code % 11 + 1;
     let at = path[path.length - 1];
     while (i < text.length && text.charCodeAt(i) >= 97) {
       const n = size++;
@@ -183,7 +189,7 @@ function hint(board, hand) {
 }
 
 // ---- The bowl of letters ----
-const fullBowl = () => Object.keys(LETTERS).flatMap((c) => Array(LETTERS[c][1]).fill(c));
+const fullBowl = () => COUNTS.flatMap(([c, n]) => Array(n).fill(c));
 const takeOne = (bowl, random) => bowl.splice(Math.floor(random() * bowl.length), 1)[0];
 // Fills a hand up to seven. A hand never comes out with fewer than two vowels, or two other letters, while the bowl can help it.
 function fill(hand, bowl, random) {
@@ -200,6 +206,6 @@ function fill(hand, bowl, random) {
   }
   return hand;
 }
-return { N, HAND, MIDDLE, LETTERS, MARKS, PLAYERS, points, extraFor, unpack, levelOf, show, check, everyPlay, canPlay, choose, hint, lettersLeft, fullBowl, takeOne, fill };
+return { get N() { return N; }, get MIDDLE() { return MIDDLE; }, get MARKS() { return MARKS; }, HAND, TRAYS, setTray, wordThrough, spell, PLAYERS, points, extraFor, unpack, levelOf, show, check, everyPlay, canPlay, choose, hint, lettersLeft, fullBowl, takeOne, fill };
 })();
 if (typeof module !== 'undefined') module.exports = Rules;

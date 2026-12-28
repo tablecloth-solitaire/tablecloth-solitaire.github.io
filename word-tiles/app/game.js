@@ -16,7 +16,7 @@ const store = (key, value) => { try { localStorage.setItem(key, value); } catch 
 const seat = () => (two() ? game.turn : 0);
 const save = () => { game.hands[seat()] = slots.map((s) => s.c); store(SAVE, JSON.stringify(game)); };
 
-// game: who ('easy', 'medium', 'hard' or 'two'), names, board, hands, bowl, scores, turns, turn, last, dull, best, over
+// game: who ('easy', 'medium', 'hard' or 'two'), size ('regular' or 'big', the tray), names, board, hands, bowl, scores, turns, turn, last, dull, best, over
 // slots: the hand being played. Each one is { c: letter, i: square or -1, as: the letter it stands for }.
 let covered = false;
 let game, slots, picked, cursor, down, lit, hinted, drop, msg, clock;
@@ -28,10 +28,11 @@ const list = (words) => (words.length < 2 ? words.join('') : words.slice(0, -1).
 const count = (n, one, many) => n + ' ' + (n === 1 ? one : many);
 const pts = (n) => count(n, 'point', 'points');
 
-function begin(who, names) {
+function begin(who, names, size) {
   clearTimeout(clock);
+  R.setTray(size);
   const bowl = R.fullBowl();
-  game = { who, names, board: Array(R.N * R.N).fill(''), hands: [R.fill([], bowl, random), R.fill([], bowl, random)], bowl, scores: [0, 0], turns: [0, 0], turn: 0, last: [], dull: 0, best: null, over: false };
+  game = { who, size, names, board: Array(R.N * R.N).fill(''), hands: [R.fill([], bowl, random), R.fill([], bowl, random)], bowl, scores: [0, 0], turns: [0, 0], turn: 0, last: [], dull: 0, best: null, over: false };
   take(false);
   msg = 'Make a word that crosses the flower. Tap a square, then tap your letters.';
   if (two()) handOver('');
@@ -43,41 +44,52 @@ function take(keep) {
 }
 function resume() {
   try {
-    const g = JSON.parse(load(SAVE)), all = R.fullBowl().sort().join('');
+    const g = JSON.parse(load(SAVE));
+    if (g && !g.size) g.size = 'regular'; // saved before there was a bigger tray
+    if (g && Object.keys(R.TRAYS).includes(g.size)) R.setTray(g.size);
+    const all = R.fullBowl().sort().join('');
     const text = (a) => Array.isArray(a) && a.every((c) => typeof c === 'string');
     const pair = (a) => Array.isArray(a) && a.length === 2 && a.every((n) => Number.isInteger(n) && n >= 0);
-    if (g && (g.who === 'two' || R.PLAYERS[g.who]) && text(g.names) && g.names.length === 2 && text(g.board) && g.board.length === R.N * R.N && g.hands.length === 2 && g.hands.every(text) && text(g.bowl) && pair(g.scores) && pair(g.turns) && (g.turn === 0 || g.turn === 1) && Array.isArray(g.last)
+    if (g && Object.keys(R.TRAYS).includes(g.size) && (g.who === 'two' || R.PLAYERS[g.who]) && text(g.names) && g.names.length === 2 && text(g.board) && g.board.length === R.N * R.N && g.hands.length === 2 && g.hands.every(text) && text(g.bowl) && pair(g.scores) && pair(g.turns) && (g.turn === 0 || g.turn === 1) && Array.isArray(g.last)
       && (g.over || [...g.board.filter(Boolean).map((c) => (c < 'a' ? '?' : c)), ...g.hands.flat(), ...g.bowl].sort().join('') === all)) {
-      if (g.over) return begin(g.who, g.names);
+      if (g.over) return begin(g.who, g.names, g.size);
       game = g; take(false);
       msg = 'Here’s your game, where you left it.';
       if (two()) handOver(''); else if (game.turn === 1) computer();
       return;
     }
   } catch (e) { /* unreadable save: start a new game */ }
-  begin('easy', ['You', R.PLAYERS.easy.name]);
+  begin('easy', ['You', R.PLAYERS.easy.name], 'regular');
 }
 
 // ---- Drawing ----
-const cells = R.MARKS.map((mark, i) => {
-  const b = document.createElement('button');
-  b.type = 'button';
-  b.addEventListener('click', () => tapSquare(i));
-  $('board').append(b);
-  return b;
-});
+let cells = [];
+function lay() { // sets out the squares for this game's tray
+  if (cells.length === R.N * R.N) return;
+  cells = R.MARKS.map((mark, i) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.addEventListener('click', () => tapSquare(i));
+    return b;
+  });
+  $('board').replaceChildren(...cells);
+  $('board').classList.toggle('big', R.N > 9);
+  document.body.style.setProperty('--n', R.N);
+  fit();
+}
 const FLOWER = '<svg viewBox="-12 -12 24 24" aria-hidden="true">' + [0, 72, 144, 216, 288].map((a) => '<circle cy="-6.4" r="4.7" fill="#FFE9B8" transform="rotate(' + a + ')"/>').join('') + '<circle r="3.6" fill="#FFD25E"/></svg>';
 const ARROW = (turned) => '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h16M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"' + (turned ? ' transform="rotate(90 12 12)"' : '') + '/></svg>';
 const KIND = { '+5': 'plus', '+10': 'ten', '2×': 'twice' };
 const SAY = { '+5': '5 extra points', '+10': '10 extra points', '2×': 'doubles the word' };
 
 function draw() {
+  lay();
   const put = laid(), at = new Map(put.map((p) => [p.i, p.c]));
   cells.forEach((b, i) => {
     const mine = at.get(i), c = mine || game.board[i], mark = R.MARKS[i], here = i === cursor && !c;
     b.className = [!c && KIND[mark], here && 'here', lit.includes(i) && !c && 'lit'].filter(Boolean).join(' ');
     const k = game.last.indexOf(i);
-    b.innerHTML = c ? '<span class="lump' + (c < 'a' ? ' blank' : '') + (cap(c) === 'Qu' ? ' qu' : '') + (mine ? ' laid' : k >= 0 ? ' new' : '') + (drop && k >= 0 ? ' drop" style="--k:' + k : '') + '">' + cap(c) + '</span>'
+    b.innerHTML = c ? '<span class="lump' + (c < 'a' ? ' blank' : '') + (cap(c) === 'Qu' ? ' qu' : '') + (mine ? ' laid' : k >= 0 ? ' new' : '') + (looked.includes(i) ? ' looked' : '') + (drop && k >= 0 ? ' drop" style="--k:' + k : '') + '">' + cap(c) + '</span>'
       : here ? ARROW(down) : mark ? '<span>' + mark + '</span>' : i === R.MIDDLE ? FLOWER : '';
     b.tabIndex = i === (cursor >= 0 ? cursor : R.MIDDLE) ? 0 : -1;
     b.setAttribute('aria-label', 'Row ' + (Math.floor(i / R.N) + 1) + ', column ' + (i % R.N + 1) + ': ' + (c ? cap(c) + (mine ? ', yours, not played yet' : '') : SAY[mark] || (i === R.MIDDLE ? 'the flower' : 'empty')) + (here ? ', your letters go here, ' + (down ? 'downward' : 'across') : ''));
@@ -146,9 +158,9 @@ function giveBack(i) {
   picked = -1; clearHint(); weigh();
 }
 function tapSquare(i) {
+  if (game.board[i]) return look(wordsAt(i));
   if (!myTurn()) return;
   if (slots.some((s) => s.i === i)) return giveBack(i);
-  if (game.board[i]) return say('That one’s already been played. Tap an empty square.');
   if (picked >= 0) return place(picked, i, false);
   if (cursor === i) down = !down;
   else {
@@ -176,6 +188,63 @@ function askLetter(done) { answer = done; $('which').showModal(); }
   b.addEventListener('click', () => { $('which').close(); const done = answer; answer = null; if (done) done(c.toUpperCase()); });
   $('letters').append(b);
 });
+
+// ---- What a word means: tap it on the tray, or slide a finger across it ----
+let looked = [];
+const wordsAt = (i) => (game.board[i] ? [true, false].map((across) => R.wordThrough(game.board, i, across)).filter((w) => w.length > 1) : []);
+function look(words) { // words: lists of squares
+  if (!words.length || covered) return;
+  looked = words.flat(); draw();
+  const spelled = words.map((w) => R.spell(w, game.board));
+  const tell = (loaded) => {
+    $('meaning-words').replaceChildren(...spelled.flatMap((s) => {
+      const word = s.replace(/q/g, 'qu'), m = loaded === true ? Meanings.find(word) : null, h = document.createElement('h2'), p = document.createElement('p');
+      h.textContent = word.toUpperCase();
+      p.textContent = m ? (m.from ? 'From ' + m.from.toUpperCase() + ': ' : '') + m.text + (/[.?!…”]$/.test(m.text) ? '' : '.')
+        : loaded === null ? 'Looking it up.' : loaded ? 'It’s in our word list, so it counts, but we don’t have a meaning for it.' : 'The meanings haven’t downloaded yet. Try again when you’re online.';
+      if (m && !m.from) p.textContent = p.textContent[0].toUpperCase() + p.textContent.slice(1);
+      return [h, p];
+    }));
+  };
+  tell(null);
+  $('meaning').showModal();
+  Meanings.ready().then(tell);
+}
+$('meaning').addEventListener('close', () => { looked = []; draw(); });
+// The square under a point, or -1.
+function under(x, y) {
+  const box = $('board').getBoundingClientRect(), c = Math.floor((x - box.left) / box.width * R.N), r = Math.floor((y - box.top) / box.height * R.N);
+  return r >= 0 && c >= 0 && r < R.N && c < R.N ? r * R.N + c : -1;
+}
+let slide = null; // a finger moving over the tray, not holding a letter
+function slidWord(x, y) { // the played word that the slide has gone along
+  const wide = Math.abs(x - slide.x) >= Math.abs(y - slide.y), a = slide.from, b = wide ? under(x, slide.y) : under(slide.x, y);
+  if (b < 0) return slide.word;
+  const d = wide ? 1 : R.N, passed = [];
+  for (let i = Math.min(a, b); i <= Math.max(a, b); i += d) if (game.board[i]) passed.push(i);
+  const best = passed.map((i) => R.wordThrough(game.board, i, wide)).filter((w) => w.length > 1).sort((p, q) => q.filter((i) => passed.includes(i)).length - p.filter((i) => passed.includes(i)).length)[0];
+  return best && best.filter((i) => passed.includes(i)).length > 1 ? best : null;
+}
+addEventListener('pointerdown', (e) => {
+  if (slide || covered || e.button > 0 || document.querySelector('dialog[open]') || !e.target.closest || !e.target.closest('#board button')) return;
+  const from = under(e.clientX, e.clientY);
+  if (from >= 0 && !slots.some((s) => s.i === from)) slide = { id: e.pointerId, from, x: e.clientX, y: e.clientY, word: null };
+});
+addEventListener('pointermove', (e) => {
+  if (!slide || e.pointerId !== slide.id) return;
+  slide.word = slidWord(e.clientX, e.clientY);
+  cells.forEach((b, i) => { if (game.board[i]) b.firstChild.classList.toggle('looked', Boolean(slide.word && slide.word.includes(i))); });
+});
+function slid(e, cancelled) {
+  if (!slide || e.pointerId !== slide.id) return;
+  const { word } = slide;
+  slide = null;
+  if (!word) return;
+  dragged = Date.now();
+  if (cancelled) draw(); else look([word]);
+}
+addEventListener('pointerup', (e) => slid(e, false));
+addEventListener('pointercancel', (e) => slid(e, true));
 
 // Dragging: from the hand or the tray, to a square, back to the hand, or along the hand to change the order.
 let drag = null;
@@ -399,12 +468,15 @@ $('swap-go').addEventListener('click', () => {
 });
 $('swap-skip').addEventListener('click', () => { $('swap-box').close(); pass((two() ? game.names[game.turn] : 'You') + ' skipped a turn.'); });
 
-const fresh = (who, names) => { begin(who, names); draw(); save(); };
+const fresh = (who, names) => { begin(who, names, size); draw(); save(); };
+let size; // the tray picked for the next game
+function pickSize(s) { size = s; document.querySelectorAll('[data-size]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.size === s))); }
+document.querySelectorAll('[data-size]').forEach((b) => b.addEventListener('click', () => pickSize(b.dataset.size)));
 document.querySelectorAll('[data-who]').forEach((b) => b.addEventListener('click', () => { b.closest('dialog').close(); fresh(b.dataset.who, ['You', R.PLAYERS[b.dataset.who].name]); }));
-const chooseWho = () => { $('clears').hidden = game.over || !game.turns[0]; $('ask').showModal(); };
+const chooseWho = () => { pickSize(game.size); $('clears').hidden = game.over || !game.turns[0]; $('ask').showModal(); };
 $('new').addEventListener('click', chooseWho);
 $('other').addEventListener('click', () => { $('over').close(); chooseWho(); });
-$('again').addEventListener('click', () => { $('over').close(); fresh(game.who, game.names); });
+$('again').addEventListener('click', () => { $('over').close(); size = game.size; fresh(game.who, game.names); });
 $('ask-two').addEventListener('click', () => {
   $('ask').close();
   let was = null; try { was = JSON.parse(load(NAMES)); } catch (e) { /* no names yet */ }
@@ -452,7 +524,7 @@ function fit() {
   const rim = $('board').parentNode.offsetWidth - $('board').offsetWidth || 16;
   const w = wide ? across - 320 - (high >= 600 ? 160 : 24) : across - 4;
   const h = wide ? high - 12 : high - tall(document.querySelector('header')) - tall(document.querySelector('.scores')) - tall(document.querySelector('footer')) - 4;
-  document.body.style.setProperty('--cell', Math.max(32, Math.min(68, Math.floor(Math.min(w - rim, h - rim) / R.N * 4) / 4)) + 'px');
+  document.body.style.setProperty('--cell', Math.max(R.N > 9 ? 26 : 32, Math.min(68, Math.floor(Math.min(w - rim, h - rim) / R.N * 4) / 4)) + 'px');
 }
 addEventListener('resize', fit);
 resume();
@@ -461,4 +533,6 @@ save();
 fit();
 if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
 if (!two()) tellIfStuck();
+// Once the game is up and quiet, put the meanings by for later.
+setTimeout(Meanings.keep, 4000);
 })();

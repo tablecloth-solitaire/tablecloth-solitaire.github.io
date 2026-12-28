@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Play Cake Stand Mahjong: free, no ads</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- The browser refuses anything that isn't one of this app's own files, so no ad or tracker can load. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Play free mahjong solitaire in your browser. Match the tiles, two at a time, and clear the table. Big tiles, undo, hints and shuffles. No ads and no sign-up.">
+<meta name="theme-color" content="#17405A">
+<link rel="canonical" href="https://tablecloth-solitaire.github.io/mahjong/play.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cake Stand Mahjong">
+<meta property="og:title" content="Play Cake Stand Mahjong: free, no ads">
+<meta property="og:description" content="Play free mahjong solitaire in your browser. Match the tiles, two at a time, and clear the table. Big tiles, undo, hints and shuffles. No ads and no sign-up.">
+<meta property="og:url" content="https://tablecloth-solitaire.github.io/mahjong/play.html">
+<meta property="og:image" content="https://tablecloth-solitaire.github.io/mahjong/icons/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mahjong tiles with kitchen pictures stacked on a cake stand, beside the words Free mahjong with no ads">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="app/style.css">
+</head>
+<body class="game cloth">
+<header>
+<h1><a href="./">Cake Stand Mahjong</a> <small id="level"></small></h1>
+<button type="button" id="new">New</button>
+<button type="button" id="help-open">Help</button>
+</header>
+<main id="table">
+<div class="board" id="board" role="group" aria-label="Tiles"></div>
+<noscript><p>The game needs JavaScript turned on in your browser.</p></noscript>
+</main>
+<footer>
+<p id="msg" aria-live="polite"></p>
+<div class="pad">
+<button type="button" id="undo">Undo</button>
+<button type="button" id="hint">Hint</button>
+<button type="button" id="mix">Shuffle</button>
+</div>
+</footer>
+
+<dialog id="help" aria-labelledby="help-title">
+<h2 id="help-title">How to play</h2>
+<p><strong>To win,</strong> clear the table. Tap two tiles that match and they both go away.</p>
+<p><strong>A tile can move</strong> when nothing is on top of it and its left or right side is open. Those tiles are bright. The gray ones have to wait.</p>
+<p><strong>When you’re stuck,</strong> tap Hint for a pair that helps, or Undo to try another way.</p>
+<p><strong>When no pairs are left,</strong> tap Shuffle. It mixes the tiles that remain, and there’s always a way to clear the table after that. Use it as often as you like.</p>
+<p><strong>There’s no clock and no score.</strong> Close the game whenever you want, and it will be here when you come back.</p>
+<h2>Your tiles</h2>
+<div class="sets"></div>
+<label><input type="checkbox" id="dim" checked> <span>Show tiles that can’t move in gray</span></label>
+<button type="button" data-close>Back to my game</button>
+</dialog>
+
+<dialog id="ask" aria-labelledby="ask-title">
+<h2 id="ask-title">Start a new game?</h2>
+<p id="clears">The one you’re playing will be cleared away.</p>
+<div class="sets"></div>
+<button type="button" class="plain" data-level="easy">Easy<small>48 big tiles</small></button>
+<button type="button" class="plain" data-level="medium">Medium<small>72 tiles</small></button>
+<button type="button" class="plain" data-level="hard">Hard<small>100 tiles</small></button>
+<button type="button" class="plain" data-level="full">Full set<small>All 144 tiles, stacked high</small></button>
+<button type="button" class="plain" id="over">Play these tiles again<small>From the start</small></button>
+<button type="button" data-close autofocus>Keep playing this one</button>
+</dialog>
+
+<dialog id="stuck" aria-labelledby="stuck-title">
+<h2 id="stuck-title">No pairs left to take</h2>
+<p id="left"></p>
+<button type="button" id="mix2" autofocus>Shuffle what’s left<small>There’s always a way to finish after that</small></button>
+<button type="button" class="plain" id="back">Go back a little<small>To where the table could still be cleared</small></button>
+<button type="button" class="plain" data-close>Let me look at it</button>
+</dialog>
+
+<dialog id="won" aria-labelledby="won-title">
+<h2 id="won-title">You cleared the table!</h2>
+<p>Every tile is put away. Shall we set it again?</p>
+<button type="button" class="plain" data-level="easy">Easy<small>48 big tiles</small></button>
+<button type="button" class="plain" data-level="medium">Medium<small>72 tiles</small></button>
+<button type="button" class="plain" data-level="hard">Hard<small>100 tiles</small></button>
+<button type="button" class="plain" data-level="full">Full set<small>All 144 tiles, stacked high</small></button>
+</dialog>
+
+<script src="app/faces.js"></script>
+<script src="app/rules.js"></script>
+<script src="app/game.js"></script>
+<script src="app/offline.js"></script>
+</body>
+</html>

@@ -44,7 +44,7 @@
 </footer>
 
 <dialog id="help" aria-labelledby="help-title">
-<h2 id="help-title">How to play</h2>
+<h2 id="help-title" tabindex="-1" autofocus>How to play</h2>
 <p><strong>To win,</strong> clear the table. Tap two tiles that match and they both go away.</p>
 <p><strong>A tile can move</strong> when nothing is on top of it and its left or right side is open. Those tiles are bright. The gray ones have to wait.</p>
 <p><strong>When you’re stuck,</strong> tap Hint for a pair that helps, or Undo to try another way.</p>
@@ -57,7 +57,7 @@
 </dialog>
 
 <dialog id="ask" aria-labelledby="ask-title">
-<h2 id="ask-title">Start a new game?</h2>
+<h2 id="ask-title" tabindex="-1" autofocus>Start a new game?</h2>
 <p id="clears">The one you’re playing will be cleared away.</p>
 <div class="sets"></div>
 <button type="button" class="plain" data-level="easy">Easy<small>48 big tiles</small></button>
@@ -65,19 +65,19 @@
 <button type="button" class="plain" data-level="hard">Hard<small>100 tiles</small></button>
 <button type="button" class="plain" data-level="full">Full set<small>All 144 tiles, stacked high</small></button>
 <button type="button" class="plain" id="over">Play these tiles again<small>From the start</small></button>
-<button type="button" data-close autofocus>Keep playing this one</button>
+<button type="button" data-close>Keep playing this one</button>
 </dialog>
 
 <dialog id="stuck" aria-labelledby="stuck-title">
-<h2 id="stuck-title">No pairs left to take</h2>
+<h2 id="stuck-title" tabindex="-1" autofocus>No pairs left to take</h2>
 <p id="left"></p>
-<button type="button" id="mix2" autofocus>Shuffle what’s left<small>There’s always a way to finish after that</small></button>
+<button type="button" id="mix2">Shuffle what’s left<small>There’s always a way to finish after that</small></button>
 <button type="button" class="plain" id="back">Go back a little<small>To where the table could still be cleared</small></button>
 <button type="button" class="plain" data-close>Let me look at it</button>
 </dialog>
 
 <dialog id="won" aria-labelledby="won-title">
-<h2 id="won-title">You cleared the table!</h2>
+<h2 id="won-title" tabindex="-1" autofocus>You cleared the table!</h2>
 <p>Every tile is put away. Shall we set it again?</p>
 <button type="button" class="plain" data-level="easy">Easy<small>48 big tiles</small></button>
 <button type="button" class="plain" data-level="medium">Medium<small>72 tiles</small></button>

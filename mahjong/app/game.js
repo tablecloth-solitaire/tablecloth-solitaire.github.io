@@ -118,7 +118,12 @@ function draw() {
 }
 function say(text) { msg = text; draw(); }
 
-const canGo = () => { const n = R.pairs(near, on, kind).length; return n === 1 ? 'Only one pair can go now.' : n + ' pairs can go now.'; };
+// Three alike make one pair, not three: this counts what you could take away right now.
+const canGo = () => {
+  const c = {}; for (const i of R.freeOnes(near, on)) c[kind[i]] = (c[kind[i]] || 0) + 1;
+  const n = Object.values(c).reduce((sum, x) => sum + (x >> 1), 0);
+  return n === 1 ? 'Only one pair can go now.' : n + ' pairs can go now.';
+};
 
 function tap(i) {
   if (!on[i]) return;

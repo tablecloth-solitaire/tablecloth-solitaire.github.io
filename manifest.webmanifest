@@ -5,7 +5,7 @@
   "description": "Free solitaire with big cards and no ads.",
   "lang": "en",
   "start_url": "./play.html",
-  "scope": "./",
+  "scope": "./play.html",
   "display": "standalone",
   "background_color": "#17405A",
   "theme_color": "#17405A",

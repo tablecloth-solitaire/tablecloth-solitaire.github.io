@@ -20,7 +20,10 @@ To try it on your own computer, run `python3 -m http.server` in this folder and 
 
 ## The words
 - Most come from ENABLE, a word list that Alan Beale and M. Cooper put in the public domain. Thank you.
-- Newer words, British spellings and how well known each word is come from [SCOWL](http://wordlist.aspell.net/), Copyright 2000-2018 by Kevin Atkinson. Its notice is at the top of `app/words.js` and has to stay there.
+- More, British ones above all, come from YAWL by Mendel Leo Cooper (public domain) and the [Letterpress word list](https://github.com/lorenbrichter/Words) by Loren Brichter (CC0). Thank you both.
+- The two and three letter words were checked against what British and American word games accept.
+- The Q tile is always QU, so words like "qi" can't be spelled.
+- Other newer words, British spellings and how well known each word is come from [SCOWL](http://wordlist.aspell.net/), Copyright 2000-2018 by Kevin Atkinson. Its notice is at the top of `app/words.js` and has to stay there.
 - Rude words and slurs are left out. The computer also skips words that most people wouldn't know.
 
 ## Good to know

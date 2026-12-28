@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Play Tea Tray Words: free, no ads</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- The browser refuses anything that isn't one of this app's own files, so no ad or tracker can load. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Make words with letter tiles, against the computer or someone beside you. Big letters, hints, no ads and no sign-up.">
+<meta name="theme-color" content="#17405A">
+<link rel="canonical" href="https://tablecloth-solitaire.github.io/word-tiles/play.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tea Tray Words">
+<meta property="og:title" content="Play Tea Tray Words: free, no ads">
+<meta property="og:description" content="Make words with letter tiles, against the computer or someone beside you. Big letters, hints, no ads and no sign-up.">
+<meta property="og:url" content="https://tablecloth-solitaire.github.io/word-tiles/play.html">
+<meta property="og:image" content="https://tablecloth-solitaire.github.io/word-tiles/icons/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Letters on white sugar lumps spell crossing words on a red tea tray, on a blue checked tablecloth">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="app/style.css">
+</head>
+<body class="game cloth">
+<header>
+<h1><a href="./">Tea Tray Words</a></h1>
+<button type="button" id="new">New</button>
+<button type="button" id="help-open">Help</button>
+</header>
+<section class="scores" aria-label="Scores">
+<div id="side0"><span id="name0"></span><b id="score0"></b></div>
+<p id="left"></p>
+<div id="side1"><span id="name1"></span><b id="score1"></b></div>
+</section>
+<main>
+<div class="tray"><div class="board" id="board" role="group" aria-label="The tray"></div></div>
+<noscript><p>The game needs JavaScript turned on in your browser.</p></noscript>
+</main>
+<footer>
+<p id="msg" aria-live="polite"></p>
+<div class="hand" id="hand" role="group" aria-label="Your letters"></div>
+<div class="acts">
+<button type="button" id="shuffle">Shuffle</button>
+<button type="button" id="swap">Swap</button>
+<button type="button" id="hint">Hint</button>
+<button type="button" id="play">Play</button>
+</div>
+</footer>
+
+<dialog id="help" aria-labelledby="help-title">
+<h2 id="help-title">How to play</h2>
+<p><strong>Take turns making words</strong> on the tray, across or down. Every new word has to touch one that’s already there. The most points wins.</p>
+<p><strong>To put letters down,</strong> tap a square, then tap your letters in order. Tap the arrow to go down instead of across. You can drag letters too.</p>
+<p><strong>To take one back,</strong> tap it. Nothing counts until you tap Play, and a wrong guess costs you nothing.</p>
+<div class="squares">
+<b>+5</b><span>5 extra points</span>
+<b class="ten">+10</b><span>10 extra points</span>
+<b class="twice">2×</b><span>Doubles the word</span>
+<b class="lump" aria-label="Blank"></b><span>A blank can be any letter, for no points</span>
+</div>
+<p><strong>Use more letters at once</strong> for extra points: 5 more for five letters, 10 for six and 25 for all seven.</p>
+<p><strong>The game ends</strong> when the bowl is empty and someone runs out of letters, or nobody can find a word.</p>
+<button type="button" data-close>Back to my game</button>
+</dialog>
+
+<dialog id="ask" aria-labelledby="ask-title">
+<h2 id="ask-title">Who’s playing?</h2>
+<p id="clears">The game you’re playing will be cleared away.</p>
+<p>Play the computer:</p>
+<button type="button" class="plain" data-who="easy">Verdie: easy<small>Everyday words, and stays close to your score</small></button>
+<button type="button" class="plain" data-who="medium">Harlan: medium<small>Good words, but not always the best one</small></button>
+<button type="button" class="plain" data-who="hard">Imogene: hard<small>Long words, and hard to beat</small></button>
+<p style="margin:18px 0 0">Or play each other:</p>
+<button type="button" class="plain" id="ask-two">Two people<small>Pass the phone back and forth</small></button>
+<button type="button" data-close>Keep my game</button>
+</dialog>
+
+<dialog id="people" aria-labelledby="people-title">
+<h2 id="people-title">Two people</h2>
+<p>Type your names if you like. They stay on this phone.</p>
+<label for="who0">Goes first</label><input id="who0" maxlength="14" autocomplete="off" placeholder="Player 1">
+<label for="who1">Goes second</label><input id="who1" maxlength="14" autocomplete="off" placeholder="Player 2">
+<button type="button" id="people-go" style="margin-top:20px">Start</button>
+<button type="button" class="plain" data-close>Never mind</button>
+</dialog>
+
+<dialog id="pass" aria-labelledby="pass-title">
+<h2 id="pass-title"></h2>
+<p id="pass-news"></p>
+<p id="pass-text"></p>
+<button type="button" id="pass-go"></button>
+</dialog>
+
+<dialog id="which" aria-labelledby="which-title">
+<h2 id="which-title">Which letter should it be?</h2>
+<div class="pick letters" id="letters"></div>
+<button type="button" class="plain" data-close>Never mind</button>
+</dialog>
+
+<dialog id="swap-box" aria-labelledby="swap-title">
+<h2 id="swap-title"></h2>
+<p id="swap-text"></p>
+<div class="pick" id="swap-pick"></div>
+<button type="button" id="swap-go">Swap</button>
+<button type="button" class="plain" id="swap-skip">Skip my turn</button>
+<button type="button" class="plain" data-close>Never mind</button>
+</dialog>
+
+<dialog id="over" aria-labelledby="over-title">
+<div class="row" id="over-art" aria-hidden="true"></div>
+<h2 id="over-title"></h2>
+<div class="end"><div id="end0"><span id="end-name0"></span><b id="end-score0"></b></div><div id="end1"><span id="end-name1"></span><b id="end-score1"></b></div></div>
+<p id="over-best"></p>
+<button type="button" id="again">Play again</button>
+<button type="button" class="plain" id="other">Play someone else</button>
+</dialog>
+
+<script src="app/words.js"></script>
+<script src="app/rules.js"></script>
+<script src="app/game.js"></script>
+<script src="app/offline.js"></script>
+</body>
+</html>

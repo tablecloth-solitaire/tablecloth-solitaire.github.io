@@ -1,0 +1,28 @@
+/* The board that the checkers and chess games share. Described in BOARD.md. Keep both copies the same. */
+:root{--light:#FFF8E6;--dark:#6C9AB5;--seam:#0B2333}
+/* --s is the side of one square. game.js sets it: the widest whole number that fits, less 6px of edge on each side. */
+.board{position:relative;flex:none;width:calc(var(--s)*8);height:calc(var(--s)*8);background:var(--light);box-shadow:0 0 0 4px var(--light),0 0 0 6px var(--seam),0 8px 16px 6px rgba(0,0,0,.35);-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:none}
+.sq{position:absolute;width:var(--s);height:var(--s);margin:0;padding:0;border:0;border-radius:0;background:var(--light);color:var(--ink)}
+.sq.dark{background:var(--dark)}
+/* Where the last move went from and to: a dark blue frame */
+.sq.last{box-shadow:inset 0 0 0 calc(var(--s)*.075) var(--blue)}
+/* The piece you tapped, or the one a hint means: the whole square turns yellow, with a dark frame */
+.sq.picked,.sq.hinted{background:var(--butter);box-shadow:inset 0 0 0 calc(var(--s)*.06) var(--ink)}
+/* A square it can go to: a big yellow dot with a dark edge */
+.sq.go::after{content:"";box-sizing:border-box;position:absolute;left:24%;top:24%;width:52%;height:52%;border:calc(var(--s)*.05) solid var(--ink);border-radius:50%;background:var(--butter)}
+/* A piece it can take by landing on it (chess only): a yellow ring with a dark edge, around the piece */
+.sq.take::after{content:"";box-sizing:border-box;position:absolute;left:2%;top:2%;width:96%;height:96%;border:calc(var(--s)*.09) solid var(--butter);border-radius:50%;box-shadow:0 0 0 calc(var(--s)*.03) var(--ink),inset 0 0 0 calc(var(--s)*.03) var(--ink)}
+/* Trouble you have to deal with now (chess: your king is in check): a red frame inside a white one */
+.sq.alarm{box-shadow:inset 0 0 0 calc(var(--s)*.09) var(--red),inset 0 0 0 calc(var(--s)*.14) #fff}
+.sq:focus-visible{outline:4px solid #fff;outline-offset:-4px;box-shadow:inset 0 0 0 8px var(--ink);z-index:1}
+/* The pieces lie in a layer above the squares and let taps through. --x and --y count squares from the top left. */
+.piece{position:absolute;left:0;top:0;width:var(--s);height:var(--s);pointer-events:none;transform:translate(calc(var(--s)*var(--x)),calc(var(--s)*var(--y)));transition:transform .26s ease-out,opacity .26s}
+.piece svg{display:block;width:100%;height:100%;overflow:visible}
+.piece.lift{z-index:3}
+.piece.lift svg{transform:translateY(-5%) scale(1.06);filter:drop-shadow(0 calc(var(--s)*.08) calc(var(--s)*.05) rgba(0,0,0,.45))}
+.piece.held{transition:none;z-index:4}
+.piece.gone{opacity:0}
+.piece.nod svg{animation:nod .5s ease-in-out 2}
+@keyframes nod{50%{transform:translateY(-12%)}}
+@media (prefers-reduced-motion:reduce){.piece{transition:none}.piece.nod svg{animation:none}}
+/* End of the shared board */

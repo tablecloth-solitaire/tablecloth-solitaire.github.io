@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Play Chess Pie: free chess, no ads</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- The browser refuses anything that isn't one of this app's own files, so no ad or tracker can load. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Play free chess in your browser, against a computer you can beat or with a friend on the same screen. Big pieces, undo and hints. No ads and no sign-up.">
+<meta name="theme-color" content="#17405A">
+<link rel="canonical" href="https://tablecloth-solitaire.github.io/chess/play.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Chess Pie">
+<meta property="og:title" content="Play Chess Pie: free chess, no ads">
+<meta property="og:description" content="Play free chess in your browser, against a computer you can beat or with a friend on the same screen. Big pieces, undo and hints. No ads and no sign-up.">
+<meta property="og:url" content="https://tablecloth-solitaire.github.io/chess/play.html">
+<meta property="og:image" content="https://tablecloth-solitaire.github.io/chess/icons/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Chess pieces on a pie with a checked filling, beside the words Free chess with no ads">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="app/style.css">
+</head>
+<body class="game cloth">
+<header>
+<h1><a href="./">Chess Pie</a> <small id="level"></small></h1>
+<button type="button" id="new">New</button>
+<button type="button" id="help-open">Help</button>
+</header>
+<main id="table">
+<div class="taken" id="top-taken" role="img"></div>
+<div class="board" id="board" role="group" aria-label="Chess board"></div>
+<div class="taken" id="low-taken" role="img"></div>
+<noscript><p>The game needs JavaScript turned on in your browser.</p></noscript>
+</main>
+<footer>
+<p id="msg" aria-live="polite"></p>
+<div class="pad">
+<button type="button" id="undo">Undo</button>
+<button type="button" id="hint">Hint</button>
+</div>
+</footer>
+
+<dialog id="help" aria-labelledby="help-title">
+<h2 id="help-title" tabindex="-1" autofocus>How to play</h2>
+<p><strong>To win,</strong> attack the other king so that it can’t get away. That’s checkmate.</p>
+<p><strong>To move,</strong> tap one of your pieces, then tap a yellow dot. Or drag it there. A yellow ring marks a piece you can take.</p>
+<p><strong>Not sure?</strong> Hint shows a good move and says why. Undo takes back your last move and the computer’s. Use both as often as you like.</p>
+<h3>How the pieces go</h3>
+<ul class="men">
+<li data-man="Pw"><span><strong>Pawn:</strong> goes one square forward, or two on its first move. It takes at a slant, one square ahead.</span></li>
+<li data-man="Nb"><span><strong>Knight:</strong> jumps in an L: two squares one way and one to the side. It can hop over other pieces.</span></li>
+<li data-man="Bw"><span><strong>Bishop:</strong> goes any distance at a slant.</span></li>
+<li data-man="Rb"><span><strong>Rook:</strong> goes any distance straight, forward, back or sideways.</span></li>
+<li data-man="Qw"><span><strong>Queen:</strong> goes any distance, straight or at a slant.</span></li>
+<li data-man="Kb"><span><strong>King:</strong> goes one square any way. Keep it safe.</span></li>
+</ul>
+<p><strong>Check</strong> means a king is under attack. You have to save it right away: move it, block the way, or take the attacker.</p>
+<p><strong>A pawn that reaches the far side</strong> turns into a queen, or another piece if you like.</p>
+<p><strong>Castling:</strong> once in a game, if neither has moved, tap your king and the dot two squares over. The rook hops to its other side. The squares between must be empty, and the king can’t start in check or pass through it.</p>
+<p><strong>Taking in passing:</strong> if a pawn goes two squares and lands right beside yours, your pawn can take it as if it had gone one. Only on the very next move.</p>
+<p><strong>A draw</strong> is when a side has no move but isn’t in check, when too few pieces are left, when the board has looked the same three times, or after 50 moves each with no pawn moved and nothing taken.</p>
+<p><strong>There’s no clock.</strong> Close the game whenever you want, and it will be here when you come back.</p>
+<h3>Your choices</h3>
+<label><input type="checkbox" id="warn" data-switch="warn" checked> <span>Warn me when a piece is in danger</span></label>
+<label><input type="checkbox" id="turn" data-switch="turn"> <span>With two players, turn the board around for each turn</span></label>
+<button type="button" data-close>Back to my game</button>
+</dialog>
+
+<dialog id="ask" aria-labelledby="ask-title">
+<h2 id="ask-title" tabindex="-1" autofocus>Start a new game?</h2>
+<p id="clears">The one you’re playing will be cleared away.</p>
+<h3>Against the computer, you play</h3>
+<div class="sides"><button type="button" data-side="white" data-man="Kw">White</button><button type="button" data-side="black" data-man="Kb">Black</button></div>
+<button type="button" class="plain" data-level="easy">Easy<small>Makes plenty of mistakes</small></button>
+<button type="button" class="plain" data-level="medium">Medium<small>Slips up now and then</small></button>
+<button type="button" class="plain" data-level="hard">Hard<small>Doesn’t miss much</small></button>
+<button type="button" class="plain" data-level="top">Toughest<small>Thinks several moves ahead</small></button>
+<button type="button" class="plain" data-level="two">Two players<small>Take turns on this screen</small></button>
+<label><input type="checkbox" id="turn2" data-switch="turn"> <span>With two players, turn the board around for each turn</span></label>
+<button type="button" id="keep" data-close>Keep playing this one</button>
+</dialog>
+
+<dialog id="become" aria-labelledby="become-title">
+<h2 id="become-title" tabindex="-1" autofocus>Your pawn made it across!</h2>
+<p>What should it turn into? The queen is nearly always best.</p>
+<div class="become"><button type="button" data-into="Q"></button><button type="button" data-into="R"></button><button type="button" data-into="B"></button><button type="button" data-into="N"></button></div>
+<button type="button" class="plain" data-close>Not yet</button>
+</dialog>
+
+<dialog id="sure" aria-labelledby="sure-title">
+<h2 id="sure-title" tabindex="-1" autofocus>That would be a draw</h2>
+<p>The computer would have no move left, but its king wouldn’t be in check. That ends the game with no winner, and you’re ahead.</p>
+<button type="button" data-close>Pick another move</button>
+<button type="button" class="plain" id="anyway">Play it anyway</button>
+</dialog>
+
+<dialog id="end" aria-labelledby="end-title">
+<h2 id="end-title" tabindex="-1" autofocus></h2>
+<p id="end-text"></p>
+<button type="button" id="end-again">Play again</button>
+<button type="button" class="plain" id="end-back">Take back my last move</button>
+<button type="button" class="plain" id="end-other">Choose another game</button>
+<button type="button" class="plain" data-close>Look at the board</button>
+</dialog>
+
+<script src="app/pieces.js"></script>
+<script src="app/rules.js"></script>
+<script src="app/game.js"></script>
+<script src="app/offline.js"></script>
+</body>
+</html>

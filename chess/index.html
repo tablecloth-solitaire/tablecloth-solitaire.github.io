@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Chess Pie: free chess with no ads</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- The browser refuses anything that isn't one of this app's own files, so no ad or tracker can load. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Free chess with big pieces and no ads. Play a computer you can beat, or a friend on the same screen. Undo, hints and a warning when a piece is in danger. No sign-up. Works offline.">
+<meta name="theme-color" content="#17405A">
+<link rel="canonical" href="https://tablecloth-solitaire.github.io/chess/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Chess Pie">
+<meta property="og:title" content="Chess Pie: free chess with no ads">
+<meta property="og:description" content="Free chess with big pieces and no ads. Play a computer you can beat, or a friend on the same screen. Undo, hints and a warning when a piece is in danger. No sign-up. Works offline.">
+<meta property="og:url" content="https://tablecloth-solitaire.github.io/chess/">
+<meta property="og:image" content="https://tablecloth-solitaire.github.io/chess/icons/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Chess pieces on a pie with a checked filling, beside the words Free chess with no ads">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="app/style.css">
+</head>
+<body class="home">
+<section class="hero cloth">
+<div class="wrap">
+<div class="words">
+<p class="name">Chess Pie</p>
+<h1>Free chess with no ads</h1>
+<p>A gentle game of chess, with big pieces and a computer you can beat. Or play someone across the table.</p>
+<div class="go"><a class="play" href="play.html">Play now</a><button type="button" id="install" hidden>Install the app</button></div>
+</div>
+<svg class="picture" viewBox="0 0 440 440" aria-hidden="true"><g transform="translate(220 230) scale(2.05)"><circle cx="3" cy="8" r="102" fill="#061621" fill-opacity=".4"/><circle r="102" fill="#fff" stroke="#12283A" stroke-width="2.5"/><circle r="97" fill="none" stroke="#B3202A" stroke-width="2.5"/><path d="M88.6 -6.0Q85.6 0.0 88.6 6.0Q91.6 12.1 87.1 17.1Q82.7 22.2 84.0 28.8Q85.4 35.4 79.7 39.1Q74.1 42.8 73.7 49.5Q73.3 56.2 66.9 58.4Q60.5 60.5 58.4 66.9Q56.2 73.3 49.5 73.7Q42.8 74.1 39.1 79.7Q35.4 85.4 28.8 84.0Q22.2 82.7 17.1 87.1Q12.1 91.6 6.0 88.6Q0.0 85.6 -6.0 88.6Q-12.1 91.6 -17.1 87.1Q-22.2 82.7 -28.8 84.0Q-35.4 85.4 -39.1 79.7Q-42.8 74.1 -49.5 73.7Q-56.2 73.3 -58.4 66.9Q-60.5 60.5 -66.9 58.4Q-73.3 56.2 -73.7 49.5Q-74.1 42.8 -79.7 39.1Q-85.4 35.4 -84.0 28.8Q-82.7 22.2 -87.1 17.1Q-91.6 12.1 -88.6 6.0Q-85.6 0.0 -88.6 -6.0Q-91.6 -12.1 -87.1 -17.1Q-82.7 -22.2 -84.0 -28.8Q-85.4 -35.4 -79.7 -39.1Q-74.1 -42.8 -73.7 -49.5Q-73.3 -56.2 -66.9 -58.4Q-60.5 -60.5 -58.4 -66.9Q-56.2 -73.3 -49.5 -73.7Q-42.8 -74.1 -39.1 -79.7Q-35.4 -85.4 -28.8 -84.0Q-22.2 -82.7 -17.1 -87.1Q-12.1 -91.6 -6.0 -88.6Q-0.0 -85.6 6.0 -88.6Q12.1 -91.6 17.1 -87.1Q22.2 -82.7 28.8 -84.0Q35.4 -85.4 39.1 -79.7Q42.8 -74.1 49.5 -73.7Q56.2 -73.3 58.4 -66.9Q60.5 -60.5 66.9 -58.4Q73.3 -56.2 73.7 -49.5Q74.1 -42.8 79.7 -39.1Q85.4 -35.4 84.0 -28.8Q82.7 -22.2 87.1 -17.1Q91.6 -12.1 88.6 -6.0Z" fill="#E3A64C" stroke="#12283A" stroke-width="3" stroke-linejoin="round"/><g stroke="#8A4B12" stroke-width="3" stroke-linecap="round"><path d="M81.0 0.0L91.0 0.0"/><path d="M78.2 21.0L87.9 23.6"/><path d="M70.1 40.5L78.8 45.5"/><path d="M57.3 57.3L64.3 64.3"/><path d="M40.5 70.1L45.5 78.8"/><path d="M21.0 78.2L23.6 87.9"/><path d="M0.0 81.0L0.0 91.0"/><path d="M-21.0 78.2L-23.6 87.9"/><path d="M-40.5 70.1L-45.5 78.8"/><path d="M-57.3 57.3L-64.3 64.3"/><path d="M-70.1 40.5L-78.8 45.5"/><path d="M-78.2 21.0L-87.9 23.6"/><path d="M-81.0 0.0L-91.0 0.0"/><path d="M-78.2 -21.0L-87.9 -23.6"/><path d="M-70.1 -40.5L-78.8 -45.5"/><path d="M-57.3 -57.3L-64.3 -64.3"/><path d="M-40.5 -70.1L-45.5 -78.8"/><path d="M-21.0 -78.2L-23.6 -87.9"/><path d="M-0.0 -81.0L-0.0 -91.0"/><path d="M21.0 -78.2L23.6 -87.9"/><path d="M40.5 -70.1L45.5 -78.8"/><path d="M57.3 -57.3L64.3 -64.3"/><path d="M70.1 -40.5L78.8 -45.5"/><path d="M78.2 -21.0L87.9 -23.6"/></g><clipPath id="pie-top"><circle r="76"/></clipPath><circle r="76" fill="#FFE39A"/><g clip-path="url(#pie-top)" fill="#6B4028"><rect x="-52.00" y="-78.00" width="26.20" height="26.20"/><rect x="0.00" y="-78.00" width="26.20" height="26.20"/><rect x="52.00" y="-78.00" width="26.20" height="26.20"/><rect x="-78.00" y="-52.00" width="26.20" height="26.20"/><rect x="-26.00" y="-52.00" width="26.20" height="26.20"/><rect x="26.00" y="-52.00" width="26.20" height="26.20"/><rect x="-52.00" y="-26.00" width="26.20" height="26.20"/><rect x="0.00" y="-26.00" width="26.20" height="26.20"/><rect x="52.00" y="-26.00" width="26.20" height="26.20"/><rect x="-78.00" y="0.00" width="26.20" height="26.20"/><rect x="-26.00" y="0.00" width="26.20" height="26.20"/><rect x="26.00" y="0.00" width="26.20" height="26.20"/><rect x="-52.00" y="26.00" width="26.20" height="26.20"/><rect x="0.00" y="26.00" width="26.20" height="26.20"/><rect x="52.00" y="26.00" width="26.20" height="26.20"/><rect x="-78.00" y="52.00" width="26.20" height="26.20"/><rect x="-26.00" y="52.00" width="26.20" height="26.20"/><rect x="26.00" y="52.00" width="26.20" height="26.20"/></g><circle r="76" fill="none" stroke="#12283A" stroke-width="3"/></g><g transform="translate(74 74) scale(1.6)" fill="#FFF0C9" stroke="#12283A" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M34 60H66L70 78H30Z"/><path d="M21 92Q19 83 27 80Q31 76 37 78Q43 74 50 77Q57 74 63 78Q69 76 73 80Q81 83 79 92Z"/><path fill="none" stroke="#8A4B12" stroke-width="3.6" d="M33 86v6M42 84v8M50 83v9M58 84v8M67 86v6"/><path d="M45 3H55V11H63V20H55V32H45V20H37V11H45Z"/><path d="M50 36C55 26 82 24 82 41C82 51 73 55 71 63H29C27 55 18 51 18 41C18 24 45 26 50 36Z"/><path fill="none" stroke="#8A4B12" stroke-width="3.6" d="M50 38V54M31 55H69M35 69H65"/></g><g transform="translate(206 90) scale(1.55)" fill="#4A2A1B" stroke="#12283A" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M32 78C32 64 50 60 49 46C43 53 36 51 32 56C28 62 17 60 16 51C15 44 24 37 26 29C28 21 34 16 41 14L42 5L52 13C71 15 80 36 74 78Z"/><path d="M21 92Q19 83 27 80Q31 76 37 78Q43 74 50 77Q57 74 63 78Q69 76 73 80Q81 83 79 92Z"/><path fill="none" stroke="#F6D9A0" stroke-width="3.6" d="M33 86v6M42 84v8M50 83v9M58 84v8M67 86v6"/><path fill="none" stroke="#F6D9A0" stroke-width="3.6" d="M57 21C68 32 68 52 64 70M24 50L29 47"/><circle fill="#F6D9A0" stroke="none" cx="39" cy="29" r="3.600"/></g><g transform="translate(160 222) scale(1.2)" fill="#FFF0C9" stroke="#12283A" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M43 45H57C57 58 62 68 67 78H33C38 68 43 58 43 45Z"/><path d="M21 92Q19 83 27 80Q31 76 37 78Q43 74 50 77Q57 74 63 78Q69 76 73 80Q81 83 79 92Z"/><path fill="none" stroke="#8A4B12" stroke-width="3.6" d="M33 86v6M42 84v8M50 83v9M58 84v8M67 86v6"/><path d="M35 43Q35 39 39 39H61Q65 39 65 43Q65 48 61 48H39Q35 48 35 43Z"/><circle cx="50" cy="27" r="14"/></g></svg>
+</div>
+</section>
+<section class="wrap">
+<h2>What it will never do</h2>
+<ul class="never">
+<li><strong>Show you an ad.</strong> Not a banner, a video or a popup.</li>
+<li><strong>Ask for money.</strong> Hints and undos are free, and they never run out.</li>
+<li><strong>Ask who you are.</strong> No account, email or phone number.</li>
+</ul>
+<p class="warn"><strong>If a page asks for your card number or a password, it isn’t us.</strong> Close it and come back here.</p>
+</section>
+<section class="wrap">
+<h2>Chess for seniors, beginners, and anyone who likes big, clear pieces</h2>
+<p>Tap a piece, and yellow dots show where it can go. Easy makes plenty of mistakes, so you can win even if you’re new or out of practice, and there are three harder levels after that. The game tells you when one of your pieces is in danger, hints say why a move is good, and you can take back moves whenever you like. With two players, one phone or tablet works like a board between you. There’s no clock. The lettering was designed by the Braille Institute for people with low vision.</p>
+<p>Chess pie is a Southern dessert, by the way. There’s no recipe here, only the game.</p>
+</section>
+<section class="wrap">
+<h2>Keep it on your own screen</h2>
+<p>You get an icon to tap. Open it once while you’re online, and after that it plays without the internet.</p>
+<div class="steps">
+<div><h3>iPhone or iPad</h3><ol><li>Open this page in Safari.</li><li>Tap the Share button.</li><li>Tap <strong>Add to Home Screen</strong>.</li><li>Open it once while you’re online.</li></ol></div>
+<div><h3>Android</h3><ol><li>Open this page in Chrome.</li><li>Tap the three dots at the top.</li><li>Tap <strong>Install</strong>. Some phones call it “Install and create shortcut” or “Add to Home screen”.</li><li>If it asks, tap <strong>Install</strong> again.</li><li>Open it once while you’re online.</li></ol></div>
+<div><h3>Computer</h3><ol><li>Open this page in Chrome or Edge.</li><li>Click the install icon at the end of the address bar.</li><li>Click <strong>Install</strong>.</li><li>Open it once while you’re online.</li></ol></div>
+</div>
+</section>
+<!-- More free games: written by more_games.py -->
+<section class="wrap">
+<h2>More free games</h2>
+<ul class="more">
+<li><a href="../"><strong>Tablecloth Solitaire</strong> The classic card game with seven columns.</a></li>
+<li><a href="../sudoku/"><strong>Trivet Sudoku</strong> Number puzzles, from easy to hard.</a></li>
+<li><a href="../word-search/"><strong>Placemat Word Search</strong> Find the hidden words, on a topic you pick.</a></li>
+<li><a href="../word-tiles/"><strong>Tea Tray Words</strong> Build words from letter tiles, against the computer or a friend.</a></li>
+<li><a href="../gin-rummy/"><strong>Gingham Rummy</strong> Collect sets and runs, against the computer.</a></li>
+<li><a href="../cat-puzzle/"><strong>Tabbycloth</strong> Find a spot for every sleeping cat on the quilt.</a></li>
+<li><a href="../mahjong/"><strong>Cake Stand Mahjong</strong> Match the tiles, two at a time, and clear the table.</a></li>
+</ul>
+</section>
+<!-- End of more free games -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Chess Pie", "url": "https://tablecloth-solitaire.github.io/chess/", "description": "A free chess game with big pieces and no ads.", "applicationCategory": "GameApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script src="app/install.js"></script>
+<script src="app/offline.js"></script>
+</body>
+</html>

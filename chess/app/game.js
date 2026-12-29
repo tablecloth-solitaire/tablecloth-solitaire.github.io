@@ -85,7 +85,10 @@ function fit() {
   if (w <= 0 || h <= 0) return;
   const rows = h - 104 >= Math.min(w, 768) - 8;
   $('top-taken').hidden = $('low-taken').hidden = !rows;
-  board.style.setProperty('--s', Math.max(28, Math.min(96, Math.floor(Math.min(w, h) / 8))) + 'px');
+  const size = Math.max(28, Math.min(96, Math.floor(Math.min(w, h) / 8))) + 'px';
+  if (board.style.getPropertyValue('--s') === size) return;
+  // The board changes size at once. Only moves slide.
+  board.classList.add('still'); board.style.setProperty('--s', size); void board.offsetWidth; board.classList.remove('still');
 }
 
 /* Playing */

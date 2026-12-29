@@ -189,6 +189,8 @@ function worth(p) {
     let v = WORTH[k];
     if (k === P) {
       v += (f === 3 || f === 4) ? [0, -12, 4, 22, 28, 34, 50, 0][row] : (f === 2 || f === 5) ? row * 4 : row * 2;
+      // A piece parked in front of the king's or queen's pawn shuts in everything behind it.
+      if (row === 1 && (f === 3 || f === 4) && b[s + (c ? -16 : 16)]) v -= 28;
       if (pawns[c][f] > 1) v -= 12;
       if (!(f && pawns[c][f - 1]) && !(f < 7 && pawns[c][f + 1])) v -= 10;
       let passed = true;
@@ -270,8 +272,8 @@ function look(p, deep, lo, hi, ply) {
 // skip: the chance of overlooking a capture (or a checkmate) of its own. loose: how much worse than the best its pick may be.
 const LEVELS = {
   easy: { name: 'Easy', deep: 2, slip: 0.8, skip: 0.7, loose: 150 },
-  medium: { name: 'Medium', deep: 2, slip: 0.4, skip: 0.35, loose: 60 },
-  hard: { name: 'Hard', deep: 2, slip: 0.12, skip: 0.1, loose: 30 },
+  medium: { name: 'Medium', deep: 2, slip: 0.5, skip: 0.45, loose: 75 },
+  hard: { name: 'Hard', deep: 2, slip: 0.2, skip: 0.18, loose: 35 },
   top: { name: 'Toughest', deep: 8, slip: 0, skip: 0, loose: 8, time: 1300 },
   hint: { name: '', deep: 5, slip: 0, skip: 0, loose: 0, time: 700 },
 };

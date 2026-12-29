@@ -268,7 +268,7 @@ function hint() {
   crosses = [...crosses, ...s.cross]; marked = s.show; circled = s.cross; at = s.cross[0];
   const one = s.cross.length === 1, many = WORDS[s.size];
   say(s.why === 'room'
-    ? 'A striped square must hold this ' + s.unit + '’s cat. A cat ' + (one ? 'on the circled one' : 'on any circled one') + ' would block them all, so ' + (one ? 'it has' : 'they have') + ' an X now.'
+    ? 'Only one striped square gets this ' + s.unit + '’s cat. We can’t tell which yet, but a cat on ' + (one ? 'the' : 'any') + ' circled X would block them all.'
     : s.from === 'patch'
       ? 'The ' + many + ' striped patches need a cat each, and that fills these ' + many + ' ' + s.to + 's. The circled squares have an X now.'
       : 'These ' + many + ' ' + s.from + 's need a cat each, and only ' + many + ' patches reach the striped squares. The circled squares have an X now.');

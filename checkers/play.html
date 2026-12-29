@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Play Picnic Checkers: free, no ads</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- The browser refuses anything that isn't one of this app's own files, so no ad or tracker can load. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Play free checkers in your browser, against the computer or with a friend on the same screen. Big pieces, undo and hints. No ads and no sign-up.">
+<meta name="theme-color" content="#17405A">
+<link rel="canonical" href="https://tablecloth-solitaire.github.io/checkers/play.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Picnic Checkers">
+<meta property="og:title" content="Play Picnic Checkers: free, no ads">
+<meta property="og:description" content="Play free checkers in your browser, against the computer or with a friend on the same screen. Big pieces, undo and hints. No ads and no sign-up.">
+<meta property="og:url" content="https://tablecloth-solitaire.github.io/checkers/play.html">
+<meta property="og:image" content="https://tablecloth-solitaire.github.io/checkers/icons/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Red and cream bottle caps on a checked cloth board, beside the words Free checkers with no ads">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="app/style.css">
+</head>
+<body class="game cloth">
+<header>
+<h1><a href="./">Picnic Checkers</a> <small id="level"></small></h1>
+<button type="button" id="new">New</button>
+<button type="button" id="help-open">Help</button>
+</header>
+<p class="left"><span><svg viewBox="0 0 100 100" aria-hidden="true"><ellipse cx="50" cy="58" rx="45" ry="40" fill="#061621" fill-opacity=".28"/><g transform="translate(0 -2)"><path d="M93.5 50.0Q95.4 53.4 92.0 56.3Q88.5 58.8 90.6 62.5Q92.4 66.6 88.3 68.4Q84.2 69.8 85.1 73.9Q85.6 78.4 81.2 78.9Q76.9 79.0 76.5 83.2Q75.6 87.6 71.3 86.8Q67.1 85.6 65.5 89.6Q63.4 93.5 59.5 91.4Q55.9 89.1 53.2 92.4Q50.0 95.5 46.8 92.4Q44.1 89.1 40.5 91.4Q36.6 93.5 34.5 89.6Q32.9 85.6 28.8 86.8Q24.4 87.6 23.5 83.2Q23.1 79.0 18.8 78.9Q14.4 78.4 14.9 73.9Q15.8 69.8 11.7 68.4Q7.6 66.6 9.4 62.5Q11.5 58.8 8.0 56.3Q4.6 53.4 7.5 50.0Q10.6 47.0 8.0 43.7Q5.6 39.9 9.4 37.5Q13.2 35.6 11.7 31.6Q10.6 27.2 14.9 26.1Q19.1 25.4 18.8 21.1Q19.1 16.6 23.5 16.8Q27.7 17.4 28.7 13.2Q30.3 9.0 34.5 10.4Q38.4 12.3 40.5 8.6Q43.2 5.0 46.8 7.6Q50.0 10.5 53.2 7.6Q56.8 5.0 59.5 8.6Q61.6 12.3 65.5 10.4Q69.7 9.0 71.3 13.2Q72.3 17.4 76.5 16.8Q80.9 16.6 81.2 21.1Q80.9 25.4 85.1 26.1Q89.4 27.2 88.3 31.6Q86.8 35.6 90.6 37.5Q94.4 39.9 92.0 43.7Q89.4 47.0 92.5 50.0Z" transform="translate(0 6)" fill="#7C131B" stroke="#12283A" stroke-width="3" stroke-linejoin="round"/><path d="M93.5 50.0Q95.4 53.4 92.0 56.3Q88.5 58.8 90.6 62.5Q92.4 66.6 88.3 68.4Q84.2 69.8 85.1 73.9Q85.6 78.4 81.2 78.9Q76.9 79.0 76.5 83.2Q75.6 87.6 71.3 86.8Q67.1 85.6 65.5 89.6Q63.4 93.5 59.5 91.4Q55.9 89.1 53.2 92.4Q50.0 95.5 46.8 92.4Q44.1 89.1 40.5 91.4Q36.6 93.5 34.5 89.6Q32.9 85.6 28.8 86.8Q24.4 87.6 23.5 83.2Q23.1 79.0 18.8 78.9Q14.4 78.4 14.9 73.9Q15.8 69.8 11.7 68.4Q7.6 66.6 9.4 62.5Q11.5 58.8 8.0 56.3Q4.6 53.4 7.5 50.0Q10.6 47.0 8.0 43.7Q5.6 39.9 9.4 37.5Q13.2 35.6 11.7 31.6Q10.6 27.2 14.9 26.1Q19.1 25.4 18.8 21.1Q19.1 16.6 23.5 16.8Q27.7 17.4 28.7 13.2Q30.3 9.0 34.5 10.4Q38.4 12.3 40.5 8.6Q43.2 5.0 46.8 7.6Q50.0 10.5 53.2 7.6Q56.8 5.0 59.5 8.6Q61.6 12.3 65.5 10.4Q69.7 9.0 71.3 13.2Q72.3 17.4 76.5 16.8Q80.9 16.6 81.2 21.1Q80.9 25.4 85.1 26.1Q89.4 27.2 88.3 31.6Q86.8 35.6 90.6 37.5Q94.4 39.9 92.0 43.7Q89.4 47.0 92.5 50.0Z" fill="#B3202A" stroke="#12283A" stroke-width="3" stroke-linejoin="round"/><circle cx="50" cy="50" r="32" fill="none" stroke="#FFF1C4" stroke-width="4"/><circle cx="50" cy="50" r="17" fill="#FFF1C4"/></g></svg> <b id="red-name">You</b> <strong id="red">12</strong></span> <span><svg viewBox="0 0 100 100" aria-hidden="true"><ellipse cx="50" cy="58" rx="45" ry="40" fill="#061621" fill-opacity=".28"/><g transform="translate(0 -2)"><path d="M93.5 50.0Q95.4 53.4 92.0 56.3Q88.5 58.8 90.6 62.5Q92.4 66.6 88.3 68.4Q84.2 69.8 85.1 73.9Q85.6 78.4 81.2 78.9Q76.9 79.0 76.5 83.2Q75.6 87.6 71.3 86.8Q67.1 85.6 65.5 89.6Q63.4 93.5 59.5 91.4Q55.9 89.1 53.2 92.4Q50.0 95.5 46.8 92.4Q44.1 89.1 40.5 91.4Q36.6 93.5 34.5 89.6Q32.9 85.6 28.8 86.8Q24.4 87.6 23.5 83.2Q23.1 79.0 18.8 78.9Q14.4 78.4 14.9 73.9Q15.8 69.8 11.7 68.4Q7.6 66.6 9.4 62.5Q11.5 58.8 8.0 56.3Q4.6 53.4 7.5 50.0Q10.6 47.0 8.0 43.7Q5.6 39.9 9.4 37.5Q13.2 35.6 11.7 31.6Q10.6 27.2 14.9 26.1Q19.1 25.4 18.8 21.1Q19.1 16.6 23.5 16.8Q27.7 17.4 28.7 13.2Q30.3 9.0 34.5 10.4Q38.4 12.3 40.5 8.6Q43.2 5.0 46.8 7.6Q50.0 10.5 53.2 7.6Q56.8 5.0 59.5 8.6Q61.6 12.3 65.5 10.4Q69.7 9.0 71.3 13.2Q72.3 17.4 76.5 16.8Q80.9 16.6 81.2 21.1Q80.9 25.4 85.1 26.1Q89.4 27.2 88.3 31.6Q86.8 35.6 90.6 37.5Q94.4 39.9 92.0 43.7Q89.4 47.0 92.5 50.0Z" transform="translate(0 6)" fill="#D9B864" stroke="#12283A" stroke-width="3" stroke-linejoin="round"/><path d="M93.5 50.0Q95.4 53.4 92.0 56.3Q88.5 58.8 90.6 62.5Q92.4 66.6 88.3 68.4Q84.2 69.8 85.1 73.9Q85.6 78.4 81.2 78.9Q76.9 79.0 76.5 83.2Q75.6 87.6 71.3 86.8Q67.1 85.6 65.5 89.6Q63.4 93.5 59.5 91.4Q55.9 89.1 53.2 92.4Q50.0 95.5 46.8 92.4Q44.1 89.1 40.5 91.4Q36.6 93.5 34.5 89.6Q32.9 85.6 28.8 86.8Q24.4 87.6 23.5 83.2Q23.1 79.0 18.8 78.9Q14.4 78.4 14.9 73.9Q15.8 69.8 11.7 68.4Q7.6 66.6 9.4 62.5Q11.5 58.8 8.0 56.3Q4.6 53.4 7.5 50.0Q10.6 47.0 8.0 43.7Q5.6 39.9 9.4 37.5Q13.2 35.6 11.7 31.6Q10.6 27.2 14.9 26.1Q19.1 25.4 18.8 21.1Q19.1 16.6 23.5 16.8Q27.7 17.4 28.7 13.2Q30.3 9.0 34.5 10.4Q38.4 12.3 40.5 8.6Q43.2 5.0 46.8 7.6Q50.0 10.5 53.2 7.6Q56.8 5.0 59.5 8.6Q61.6 12.3 65.5 10.4Q69.7 9.0 71.3 13.2Q72.3 17.4 76.5 16.8Q80.9 16.6 81.2 21.1Q80.9 25.4 85.1 26.1Q89.4 27.2 88.3 31.6Q86.8 35.6 90.6 37.5Q94.4 39.9 92.0 43.7Q89.4 47.0 92.5 50.0Z" fill="#FFF1C4" stroke="#12283A" stroke-width="3" stroke-linejoin="round"/><circle cx="50" cy="50" r="32" fill="none" stroke="#17405A" stroke-width="4"/><circle cx="50" cy="50" r="17" fill="#17405A"/></g></svg> <b id="cream-name">Computer</b> <strong id="cream">12</strong></span></p>
+<main id="table">
+<div class="board" id="board" role="group" aria-label="Checkers board"></div>
+<noscript><p>The game needs JavaScript turned on in your browser.</p></noscript>
+</main>
+<footer>
+<p id="msg" aria-live="polite"></p>
+<div class="pad">
+<button type="button" id="undo">Undo</button>
+<button type="button" id="hint">Hint</button>
+</div>
+</footer>
+
+<dialog id="help" aria-labelledby="help-title">
+<h2 id="help-title" tabindex="-1" autofocus>How to play</h2>
+<p><strong>To win,</strong> take all of the other side’s pieces, or leave them with no move.</p>
+<p><strong>To move,</strong> tap one of your pieces, then tap a yellow dot. Or drag it there. Pieces move one square at a time, at a slant, and only forward.</p>
+<p><strong>To jump,</strong> hop over a piece next to yours into the empty square behind it. That takes the piece off the board. If your piece can jump again from there, it keeps going.</p>
+<p><strong>When you can jump, you have to.</strong> If there’s more than one jump, take whichever you like.</p>
+<p><strong>Kings:</strong> a piece that reaches the far side gets a crown, and its turn ends there. From then on it can go backward too.</p>
+<p><strong>A draw</strong> is when the board has looked the same three times, or when 40 turns each go by with no jump and only kings moving.</p>
+<p><strong>There’s no clock.</strong> Close the game whenever you want, and it will be here when you come back.</p>
+<label><input type="checkbox" id="turn"> <span>With two players, turn the board around for each turn</span></label>
+<button type="button" data-close>Back to my game</button>
+</dialog>
+
+<dialog id="ask" aria-labelledby="ask-title">
+<h2 id="ask-title" tabindex="-1" autofocus>Start a new game?</h2>
+<p id="clears">The one you’re playing will be cleared away.</p>
+<button type="button" class="plain" data-level="easy">Easy<small>Makes plenty of mistakes</small></button>
+<button type="button" class="plain" data-level="medium">Medium<small>Slips up now and then</small></button>
+<button type="button" class="plain" data-level="hard">Hard<small>Thinks several moves ahead</small></button>
+<button type="button" class="plain" data-level="two">Two players<small>Take turns on this screen</small></button>
+<label><input type="checkbox" id="turn2"> <span>With two players, turn the board around for each turn</span></label>
+<button type="button" data-close>Keep playing this one</button>
+</dialog>
+
+<dialog id="end" aria-labelledby="end-title">
+<h2 id="end-title" tabindex="-1" autofocus></h2>
+<p id="end-text"></p>
+<button type="button" id="again"><span>Play again</span><small></small></button>
+<button type="button" class="plain" id="back">Take back my last move</button>
+<button type="button" class="plain" id="other">Choose another game</button>
+<button type="button" class="plain" data-close>Look at the board</button>
+</dialog>
+
+<script src="app/caps.js"></script>
+<script src="app/rules.js"></script>
+<script src="app/game.js"></script>
+<script src="app/offline.js"></script>
+</body>
+</html>

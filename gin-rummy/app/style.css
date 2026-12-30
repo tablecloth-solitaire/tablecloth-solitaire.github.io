@@ -97,8 +97,9 @@ dialog input{width:30px;height:30px;flex:none;margin:0;accent-color:var(--blue)}
 .sum div{padding:3px 0}
 .sum dd{margin:0;font-weight:700}
 .sum .total{margin-top:4px;padding-top:7px;border-top:3px solid var(--ink);font-size:24px;font-weight:700}
-.totals{justify-content:space-around;margin:0;padding:10px;border-radius:12px;background:#E3ECF3;text-align:center}
+.totals{justify-content:space-around;align-items:flex-end;margin:0;padding:10px;border-radius:12px;background:#E3ECF3;text-align:center}
 .totals strong{display:block;font-size:30px;line-height:1.1}
+.totals small{display:block;font-size:18px;white-space:nowrap}
 
 /* A phone turned sideways */
 @media (max-height:500px) and (orientation:landscape){

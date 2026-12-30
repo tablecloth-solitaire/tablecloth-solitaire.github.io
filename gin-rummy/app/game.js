@@ -359,6 +359,10 @@ function showEnd() {
   }
   $('end-title').textContent = title;
   $('end-body').innerHTML = body;
+  // What this hand added to each score, like 57 + 18 = 75, so it's plain that only the winner's score goes up.
+  const sum = (p) => { const add = r.winner === p ? r.points : 0; return (game.scores[p] - add) + ' + ' + add + ' ='; };
+  $('end-me-sum').textContent = sum(0);
+  $('end-it-sum').textContent = sum(1);
   $('end-me').textContent = game.scores[0];
   $('end-it').textContent = game.scores[1];
   $('end-next').hidden = winner >= 0;

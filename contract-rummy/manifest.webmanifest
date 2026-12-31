@@ -1,0 +1,33 @@
+{
+  "id": "/contract-rummy/play.html",
+  "name": "Patty Meld",
+  "short_name": "Patty Meld",
+  "description": "Free contract rummy with big cards and no ads.",
+  "lang": "en",
+  "start_url": "./play.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#17405A",
+  "theme_color": "#17405A",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

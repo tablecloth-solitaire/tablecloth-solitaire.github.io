@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lazy Susan’s Crazy Eights: free card game with no ads</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- The browser refuses anything that isn't one of this app's own files, so no ad or tracker can load. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Play Crazy Eights free against the computer, with big cards you can read. Classic rules, one to three opponents, hints and undo. No ads and no sign-up. Works offline.">
+<meta name="theme-color" content="#17405A">
+<link rel="canonical" href="https://tablecloth-solitaire.github.io/crazy-eights/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lazy Susan’s Crazy Eights">
+<meta property="og:title" content="Lazy Susan’s Crazy Eights: free card game with no ads">
+<meta property="og:description" content="Play Crazy Eights free against the computer, with big cards you can read. Classic rules, one to three opponents, hints and undo. No ads and no sign-up. Works offline.">
+<meta property="og:url" content="https://tablecloth-solitaire.github.io/crazy-eights/">
+<meta property="og:image" content="https://tablecloth-solitaire.github.io/crazy-eights/icons/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Playing cards on a round wooden lazy Susan, beside the words Free Crazy Eights with no ads">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="apple-mobile-web-app-title" content="Lazy Susan">
+<link rel="stylesheet" href="app/style.css">
+</head>
+<body class="home">
+<section class="hero cloth">
+<div class="wrap">
+<div class="words">
+<p class="name">Lazy Susan’s Crazy Eights</p>
+<h1>Free Crazy Eights with no ads</h1>
+<p>Match the suit or the number, save your eights for when you’re stuck, and be the first to run out of cards.</p>
+<div class="go"><a class="play" href="play.html">Play now</a><button type="button" id="install" hidden>Install the app</button></div>
+</div>
+<svg class="picture" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="194" fill="#7A4513"/><circle cx="200" cy="200" r="186" fill="#9A5A1C"/><circle cx="200" cy="200" r="168" fill="#D9984A"/><path d="M104 64.6V335.4" stroke="#A8641F" stroke-width="3"/><path d="M168 37.1V362.9" stroke="#A8641F" stroke-width="3"/><path d="M232 37.1V362.9" stroke="#A8641F" stroke-width="3"/><path d="M296 64.6V335.4" stroke="#A8641F" stroke-width="3"/><path d="M72 150C80 190 66 220 74 262" fill="none" stroke="#B87430" stroke-width="2.5" stroke-linecap="round"/><path d="M136 84C146 140 128 170 138 236" fill="none" stroke="#B87430" stroke-width="2.5" stroke-linecap="round"/><path d="M136 270C142 300 132 316 138 330" fill="none" stroke="#B87430" stroke-width="2.5" stroke-linecap="round"/><path d="M200 60C208 90 194 104 200 130" fill="none" stroke="#B87430" stroke-width="2.5" stroke-linecap="round"/><path d="M264 90C254 150 274 190 262 250" fill="none" stroke="#B87430" stroke-width="2.5" stroke-linecap="round"/><path d="M328 140C320 180 336 220 326 260" fill="none" stroke="#B87430" stroke-width="2.5" stroke-linecap="round"/><path d="M200 268C192 300 208 320 200 346" fill="none" stroke="#B87430" stroke-width="2.5" stroke-linecap="round"/><circle cx="200" cy="200" r="167" fill="none" stroke="#7A4513" stroke-width="4"/><path d="M29.0 137.8A182 182 0 0 1 137.8 29.0" fill="none" stroke="#FFD25E" stroke-width="15" stroke-linecap="round"/><path d="M106.5 16.5L165.3 21.3L128.3 59.2Z" fill="#FFD25E" stroke="#FFD25E" stroke-width="6" stroke-linejoin="round"/><g transform="translate(118 212) rotate(-22) scale(0.92) translate(-75 -110)"><rect width="150" height="220" rx="15" fill="#fff" stroke="#12283A" stroke-width="4"/><text x="14" y="86" fill="#B3202A" font-family="AH, Atkinson Hyperlegible, Verdana, sans-serif" font-size="92" font-weight="700" letter-spacing="-4">9</text><path d="M12 1.5L20.5 12L12 22.5L3.5 12Z" transform="translate(76 18) scale(2.6)" fill="#B3202A"/><path d="M12 1.5L20.5 12L12 22.5L3.5 12Z" transform="translate(70 140) scale(2.9)" fill="#B3202A"/></g><g transform="translate(196 194) rotate(-3) scale(0.92) translate(-75 -110)"><rect width="150" height="220" rx="15" fill="#fff" stroke="#12283A" stroke-width="4"/><text x="14" y="86" fill="#B3202A" font-family="AH, Atkinson Hyperlegible, Verdana, sans-serif" font-size="92" font-weight="700" letter-spacing="-4">9</text><path d="M12 21.5C5 15.5 2 11.8 2 8 2 5 4.2 3 6.8 3 9 3 11 4.2 12 6.2 13 4.2 15 3 17.2 3 19.8 3 22 5 22 8 22 11.8 19 15.5 12 21.5Z" transform="translate(76 18) scale(2.6)" fill="#B3202A"/><path d="M12 21.5C5 15.5 2 11.8 2 8 2 5 4.2 3 6.8 3 9 3 11 4.2 12 6.2 13 4.2 15 3 17.2 3 19.8 3 22 5 22 8 22 11.8 19 15.5 12 21.5Z" transform="translate(70 140) scale(2.9)" fill="#B3202A"/></g><g transform="translate(278 212) rotate(16) scale(0.92) translate(-75 -110)"><rect width="150" height="220" rx="15" fill="#FFF3CF" stroke="#12283A" stroke-width="4"/><text x="14" y="86" fill="#B3202A" font-family="AH, Atkinson Hyperlegible, Verdana, sans-serif" font-size="92" font-weight="700" letter-spacing="-4">8</text><path d="M12 21.5C5 15.5 2 11.8 2 8 2 5 4.2 3 6.8 3 9 3 11 4.2 12 6.2 13 4.2 15 3 17.2 3 19.8 3 22 5 22 8 22 11.8 19 15.5 12 21.5Z" transform="translate(76 18) scale(2.6)" fill="#B3202A"/><rect x="12" y="172" width="126" height="40" rx="9" fill="#12283A"/><text x="75" y="203" text-anchor="middle" fill="#fff" font-family="AH, Atkinson Hyperlegible, Verdana, sans-serif" font-size="32" font-weight="700">Wild</text></g></svg>
+</div>
+</section>
+<section class="wrap">
+<h2>What it will never do</h2>
+<ul class="never">
+<li><strong>Show you an ad.</strong> Not a banner, a video or a popup.</li>
+<li><strong>Ask for money.</strong> There are no coins and nothing to buy, and hints are free.</li>
+<li><strong>Ask who you are.</strong> No account, email or phone number.</li>
+</ul>
+<p class="warn"><strong>If a page asks for your card number or a password, it isn’t us.</strong> Close it and come back here.</p>
+</section>
+<section class="wrap">
+<h2>Crazy Eights for seniors, and anyone who likes big cards</h2>
+<p>A sign on the table always says what you can play, even after an eight changes the suit. The cards that fit turn yellow, and they stay easy to read when your hand gets long. Tap or drag, take a card back, or ask for a hint. Play against one, two or three others, on easy, medium or hard. There’s no clock. The lettering was designed by the Braille Institute for people with low vision.</p>
+</section>
+<section class="wrap">
+<h2>The rules it uses</h2>
+<p>These are the classic ones, with a regular deck. You get seven cards each with two players, or five with three or four. Play a card of the same suit or number, or any eight, and draw until you can. Whoever runs out first scores the cards the others still hold. If your family played with special cards, you can turn those on: twos make the next player draw two, queens skip a turn, and aces send play the other way. New to it? Tap Help in the game.</p>
+</section>
+<section class="wrap">
+<h2>Keep it on your own screen</h2>
+<p>You get an icon to tap. Open it once while you’re online, and after that it plays without the internet.</p>
+<div class="steps">
+<div><h3>iPhone or iPad</h3><ol><li>Open this page in Safari.</li><li>Tap the Share button.</li><li>Tap <strong>Add to Home Screen</strong>.</li><li>Open it once while you’re online.</li></ol></div>
+<div><h3>Android</h3><ol><li>Open this page in Chrome.</li><li>Tap the three dots at the top.</li><li>Tap <strong>Install</strong>. Some phones call it “Install and create shortcut” or “Add to Home screen”.</li><li>If it asks, tap <strong>Install</strong> again.</li><li>Open it once while you’re online.</li></ol></div>
+<div><h3>Computer</h3><ol><li>Open this page in Chrome or Edge.</li><li>Click the install icon at the end of the address bar.</li><li>Click <strong>Install</strong>.</li><li>Open it once while you’re online.</li></ol></div>
+</div>
+</section>
+<!-- More free games: written by more_games.py -->
+<section class="wrap">
+<h2>More free games</h2>
+<ul class="more">
+<li><a href="../"><strong>Tablecloth Solitaire</strong> The classic card game with seven columns.</a></li>
+<li><a href="../sudoku/"><strong>Trivet Sudoku</strong> Number puzzles, from easy to hard.</a></li>
+<li><a href="../word-search/"><strong>Placemat Word Search</strong> Find the hidden words, on a topic you pick.</a></li>
+<li><a href="../word-tiles/"><strong>Tea Tray Words</strong> Build words from letter tiles, against the computer or a friend.</a></li>
+<li><a href="../gin-rummy/"><strong>Gingham Rummy</strong> Collect sets and runs, against the computer.</a></li>
+<li><a href="../cat-puzzle/"><strong>Tabbycloth</strong> Find a spot for every sleeping cat on the quilt.</a></li>
+<li><a href="../mahjong/"><strong>Cake Stand Mahjong</strong> Match the tiles, two at a time, and clear the table.</a></li>
+<li><a href="../checkers/"><strong>Picnic Checkers</strong> Jump your way across, against the computer or a friend.</a></li>
+<li><a href="../chess/"><strong>Chess Pie</strong> Play chess against a computer you can beat, or a friend.</a></li>
+<li><a href="../dice/"><strong>Dinner Rolls</strong> Roll five dice and fill your card, alone or against someone.</a></li>
+<li><a href="../jigsaw/"><strong>Cobbler Jigsaw</strong> Big pieces, from old photos or one of your own.</a></li>
+<li><a href="../spite-and-malice/"><strong>Dishpan Hands</strong> Race the computer to empty your pile, with kings wild.</a></li>
+<li><a href="../contract-rummy/"><strong>Patty Meld</strong> Rummy with a new goal every round, against the computer.</a></li>
+</ul>
+</section>
+<!-- End of more free games -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Lazy Susan\u2019s Crazy Eights", "url": "https://tablecloth-solitaire.github.io/crazy-eights/", "description": "Free Crazy Eights with big cards and no ads.", "applicationCategory": "GameApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script src="app/install.js"></script>
+<script src="app/offline.js"></script>
+</body>
+</html>

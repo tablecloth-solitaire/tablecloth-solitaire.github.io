@@ -1,0 +1,200 @@
+/* The same tablecloth, lettering, cards and colors as the other games. Edit build/style_top.css, not app/style.css, which pages.py writes. */
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:400;font-display:swap;src:url(../fonts/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:700;font-display:swap;src:url(../fonts/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2")}
+:root{color-scheme:light;--blue:#17405A;--deep:#0F2E42;--ink:#12283A;--butter:#FFD25E;--red:#B3202A;--black:#14181C}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;font-family:"Atkinson Hyperlegible",Verdana,sans-serif;color:var(--ink);-webkit-text-size-adjust:100%}
+button{font:inherit;font-weight:700;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:4px solid var(--butter);outline-offset:3px}
+[hidden]{display:none!important}
+.cloth{background-color:var(--blue);background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.045) 0 22px,transparent 22px 44px),repeating-linear-gradient(90deg,rgba(255,255,255,.045) 0 22px,transparent 22px 44px)}
+
+/* The page: name and buttons, the score, the table, then the message and buttons. The table takes the height that's left over. */
+.game{height:100vh;min-height:520px;display:flex;flex-direction:column;color:#fff;overflow-x:hidden}
+@supports (height:100dvh){.game{height:100dvh}}
+.game header{flex:none;display:flex;align-items:center;gap:8px;padding:calc(4px + env(safe-area-inset-top,0px)) max(10px,env(safe-area-inset-right,0px)) 4px max(10px,env(safe-area-inset-left,0px))}
+.game h1{flex:1;min-width:0;margin:0;font-size:clamp(17px,5.2vw,21px);line-height:1.12}
+.game h1 span{display:inline-block}
+.game h1 a{color:inherit;text-decoration:none}
+.game header button{min-height:46px;padding:0 12px;border:2px solid #fff;border-radius:10px;background:var(--blue);color:#fff;font-size:18px;white-space:nowrap}
+.score{flex:none;display:flex;justify-content:center;align-items:baseline;gap:clamp(8px,3.6vw,18px);width:100%;margin:0;padding:3px 6px;border:0;background:var(--deep);color:#fff;font-size:17px;font-weight:400;line-height:1.35;white-space:nowrap}
+.score strong{font-size:21px}
+.score u{text-underline-offset:3px}
+main{flex:1 1 0;min-height:0;padding:6px 6px 0}
+.board{display:flex;flex-direction:column;justify-content:space-between;gap:8px;width:100%;max-width:900px;height:100%;margin:0 auto;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.upper{flex:none;display:flex;flex-direction:column;gap:8px}
+.board.beside{flex-direction:row;gap:14px}
+.beside .upper{width:46%;justify-content:center;gap:14px}
+.beside .hand{flex:1;min-width:0;justify-content:center}
+
+/* The cards */
+.card{--c:var(--black);position:relative;display:block;flex:none;width:var(--w);height:calc(var(--w)*1.4);margin:0;padding:0;border:1px solid #5B6670;border-radius:calc(var(--w)*.1);background:#fff;color:var(--c);touch-action:none}
+.card.red,.mini.red{--c:var(--red)}
+.card svg{fill:var(--c);display:block}
+.card .top{position:absolute;left:7%;top:5%;display:flex;flex-direction:column;align-items:center;gap:calc(var(--w)*.03);width:calc(var(--w)*.46);font-size:calc(var(--w)*.46);line-height:.95;letter-spacing:-.06em}
+.card .top svg{width:calc(var(--w)*.32)}
+.card .pip{position:absolute;right:7%;bottom:6%;width:46%}
+.card .back{display:block;height:100%;border:3px solid #fff;border-radius:inherit;background:repeating-linear-gradient(0deg,rgba(150,80,30,.6) 0 6px,transparent 6px 12px),repeating-linear-gradient(90deg,rgba(150,80,30,.6) 0 6px,transparent 6px 12px),#fff}
+.card.none{border:2px dashed rgba(255,255,255,.6);background:rgba(0,0,0,.15)}
+.card.ready{box-shadow:0 0 0 3px rgba(255,255,255,.95)}
+.card.hint{box-shadow:0 0 0 5px var(--butter)}
+.card.held{z-index:50!important;box-shadow:0 10px 14px rgba(0,0,0,.45);pointer-events:none}
+
+/* The others at the table. Whoever's turn it is gets a white edge. */
+.them{display:flex;gap:6px;width:100%;max-width:640px;margin:0 auto}
+.seat{flex:1;min-width:0;position:relative;display:flex;align-items:center;gap:0 8px;height:48px;padding:0 10px;border:2px solid transparent;border-radius:10px;background:var(--deep);font-size:17px;line-height:21px;white-space:nowrap}
+.seat.now{border-color:#fff}
+.seat strong{font-size:18px}
+.seat .one{padding:0 6px;border-radius:6px;background:var(--butter);color:var(--ink);font-weight:700}
+.seat em{margin-left:auto;font-style:normal;display:inline-flex;align-items:center;gap:3px}
+.seat em svg{width:18px;height:18px;fill:#fff}
+.seat em svg:has([href="#hearts"]),.seat em svg:has([href="#diamonds"]){fill:#FF9C9C}
+.many .seat{flex-direction:column;align-items:flex-start;justify-content:center;height:72px;padding:0 7px}
+.many .seat em{margin-left:0;font-size:16px}
+.backs{display:flex;padding-left:20px;overflow:hidden}
+.backs i{flex:none;width:24px;height:33px;border:2px solid #fff;border-radius:4px;box-shadow:0 0 0 1px #5B6670;background:repeating-linear-gradient(0deg,rgba(150,80,30,.6) 0 4px,transparent 4px 8px),repeating-linear-gradient(90deg,rgba(150,80,30,.6) 0 4px,transparent 4px 8px),#fff}
+
+/* The lazy Susan, with the deck and the played cards on it, and the sign that says what to match */
+.table{display:flex;align-items:center;justify-content:center;gap:10px;width:100%}
+.round{position:relative;flex:none;display:flex;align-items:center;justify-content:center;gap:6px;width:var(--d);height:var(--d)}
+#tray svg{display:block;width:100%;height:100%}
+#tray{position:absolute;left:0;top:0;width:100%;height:100%;transition:transform .6s ease-in-out;filter:drop-shadow(0 5px 5px rgba(0,0,0,.35))}
+#tray .arrow{display:none}
+#tray.arrows .arrow{display:block}
+.round .card{--w:var(--q);box-shadow:0 2px 4px rgba(0,0,0,.45)}
+#deck b{position:absolute;text-align:center;left:14%;right:14%;top:50%;transform:translateY(-50%);padding:1px 0;border-radius:7px;background:#fff;color:var(--ink);font-size:calc(var(--q)*.34);line-height:1.2}
+#deck.none b{background:none;color:#fff;font-size:calc(var(--q)*.27);left:0;right:0}
+.sign{flex:1 1 0;min-width:0;max-width:270px;padding:8px 6px 9px;border-radius:12px;background:#F4F8E6;color:var(--ink);font-size:18px;line-height:1.25;text-align:center}
+.sign.loud{background:var(--butter)}
+.sign p{margin:0}
+.sign strong{display:flex;align-items:center;justify-content:center;gap:6px;margin:2px 0;font-size:clamp(23px,7vw,32px);line-height:1.15;color:var(--black)}
+.sign strong svg{flex:none;width:1.15em;height:1.15em;fill:currentColor}
+.sign strong.red{color:var(--red)}
+.sign strong.take{color:var(--ink)}
+
+/* Small cards, in the score window */
+.mini{--c:var(--black);position:relative;display:flex;flex:none;flex-direction:column;align-items:flex-start;width:var(--m);height:calc(var(--m)*1.36);padding:calc(var(--m)*.07) 0 0 calc(var(--m)*.09);border:1px solid #5B6670;border-radius:calc(var(--m)*.14);background:#fff;color:var(--c)}
+.mini+.mini{margin-left:var(--s)}
+.mini b{font-size:calc(var(--m)*.66);line-height:1;letter-spacing:-.07em}
+.mini svg{width:calc(var(--m)*.5);height:calc(var(--m)*.5);margin-top:calc(var(--m)*.03);fill:var(--c)}
+
+/* Your hand. Yellow cards are the ones you can play. */
+.hand{flex:none;display:flex;flex-direction:column;padding:9px 3px 4px}
+.row{display:flex;justify-content:center}
+.row+.row{margin-top:var(--v)}
+.row .card+.card{margin-left:var(--s)}
+.card.can{background:#FFE69A;border:2px solid #7A5C00;transform:translateY(-6px)}
+.card.fresh::after{content:"New";position:absolute;right:0;bottom:0;padding:0 .35em;border-radius:calc(var(--w)*.08) 0 calc(var(--w)*.08) 0;background:#1D4FB8;color:#fff;font-size:calc(var(--w)*.25);line-height:1.35}
+.card .wild{position:absolute;left:6%;right:6%;bottom:6%;border-radius:calc(var(--w)*.07);background:var(--ink);color:#fff;font-size:calc(var(--w)*.27);line-height:1.3;text-align:center}
+.card.fresh .wild{bottom:27%}
+
+/* What's happening, and the buttons */
+.game footer{flex:none;position:relative;z-index:60;display:flex;flex-direction:column;align-items:center;gap:6px;margin-top:6px;background:var(--deep);padding:6px max(8px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(8px,env(safe-area-inset-left,0px))}
+.game footer p{display:flex;align-items:center;justify-content:center;margin:0;min-height:50px;max-width:700px;font-size:18px;line-height:1.3;text-align:center;text-wrap:balance}
+.game footer p.long{font-size:16px}
+.game footer p.longer{font-size:15px;line-height:1.12}
+.keys{width:100%;max-width:640px;display:grid;grid-template-columns:minmax(0,10fr) minmax(0,9fr) minmax(0,9fr) minmax(0,15fr);gap:6px}
+.keys button{min-height:58px;padding:0 2px;border:0;border-radius:12px;background:var(--butter);color:var(--ink);font-size:clamp(16px,4.9vw,20px);white-space:nowrap}
+.keys button:disabled{background:#2B4A5E;color:#B9C8D2;cursor:default}
+.keys .glad{background:#fff;box-shadow:0 0 0 4px var(--butter)}
+
+dialog{width:calc(100% - 24px);max-width:560px;max-height:calc(100% - 24px);overflow:auto;padding:24px 20px;border:0;border-radius:18px;background:#fff;color:var(--ink);font-size:20px;line-height:1.4}
+dialog::backdrop{background:rgba(6,22,33,.72)}
+dialog h2{margin:0 0 12px;font-size:28px;line-height:1.15;outline:0}
+dialog p{margin:0 0 14px}
+dialog button{display:block;width:100%;min-height:60px;margin-top:12px;border:2px solid var(--blue);border-radius:12px;background:var(--blue);color:#fff;font-size:22px}
+dialog button.plain{background:#fff;color:var(--blue)}
+dialog button small{display:block;font-size:17px;font-weight:400;line-height:1.25;padding-bottom:4px}
+dialog :focus-visible{outline-color:#D98A00}
+dialog label{display:flex;align-items:center;gap:14px;min-height:48px;cursor:pointer}
+dialog input{width:30px;height:30px;flex:none;margin:0;accent-color:var(--blue)}
+
+.choice{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 6px;padding:0;border:0}
+.choice legend{padding:0 0 6px;font-weight:700}
+.choice label{min-height:64px;padding:6px 10px;border:2px solid var(--blue);border-radius:12px;line-height:1.2}
+.choice small{display:block;font-size:17px}
+
+/* The score window */
+#end h2:focus,#card h2:focus{outline:none}
+#end section{margin:0 0 12px}
+#end h3{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 12px;margin:0 0 5px;font-size:20px}
+#end h3 span{font-weight:400}
+.left{--m:32px;--s:2px;display:flex;flex-wrap:wrap;gap:4px 0}
+.sum{width:100%;margin:0;border-collapse:collapse;font-size:18px;line-height:1.2}
+.sum th{padding:5px 4px 5px 6px;font-weight:400;text-align:left}
+.sum td{padding:5px 8px 5px 4px;font-size:21px;text-align:right;white-space:nowrap}
+.sum thead th{font-size:17px;border-bottom:3px solid var(--ink)}
+.sum thead th+th{text-align:right;padding-right:8px}
+.sum tbody tr+tr{border-top:1px solid #C3CFD8}
+.sum .now{background:#FFF0B8}
+.sum .now th,.sum .now td{font-weight:700}
+.sum tfoot{border-top:3px solid var(--ink)}
+.sum tfoot th,.sum tfoot td{font-weight:700;font-size:26px;vertical-align:bottom}
+.sum tfoot small{display:block;font-size:17px;font-weight:400}
+
+.goal{margin:12px 0 0;font-size:19px}
+.sum thead td{border-bottom:3px solid var(--ink)}
+.sum thead th{padding:5px 8px 5px 4px;text-align:right;font-weight:700}
+
+/* A new game, and the suit after an eight */
+.choice.three{grid-template-columns:1fr 1fr 1fr}
+.choice.three label{flex-direction:column;justify-content:center;gap:2px;text-align:center;font-weight:700;font-size:24px}
+.choice.three small{font-weight:400}
+.choice.list{grid-template-columns:1fr}
+.choice.list label{min-height:58px}
+.off{opacity:.55}
+#suits{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+#suits button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:124px;margin:0;padding:8px 4px;color:var(--black);text-align:center;font-size:24px;line-height:1.15}
+#suits button.red{color:var(--red)}
+#suits svg{flex:none;width:44px;height:44px;fill:currentColor}
+#suits small{margin-top:2px;padding:0;color:var(--ink);font-size:17px}
+#suits .tip{box-shadow:0 0 0 5px var(--butter)}
+
+@media (max-height:600px) and (orientation:portrait){
+.sign{padding:5px 6px;font-size:17px}
+.game header button{min-height:44px}
+.game footer{gap:4px;padding-top:4px;padding-bottom:calc(6px + env(safe-area-inset-bottom,0px))}
+.keys button{min-height:52px}
+}
+/* A phone turned sideways */
+@media (max-height:500px) and (orientation:landscape){
+.game{min-height:320px}
+.score{padding:0 10px}
+.game header{padding-top:2px;padding-bottom:2px}
+.game header button{min-height:44px}
+.game footer{flex-direction:row;padding-top:6px;padding-bottom:calc(6px + env(safe-area-inset-bottom,0px))}
+.game footer p{flex:1;font-size:17px;min-height:44px}
+.keys{flex:1.2}
+.keys button{min-height:46px;font-size:18px}
+}
+/* The start page */
+.home{background:#fff}
+.wrap{max-width:1120px;margin:0 auto;padding:48px 24px 24px}
+.hero{color:#fff;overflow:hidden}
+.hero .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:48px;padding:56px 24px}
+.hero .words{flex:1 1 420px;min-width:0}
+.hero .name{margin:0 0 22px;font-size:24px;font-weight:700}
+.hero h1{margin:0 0 22px;font-size:clamp(44px,6vw,76px);line-height:1.02;letter-spacing:-.02em}
+.hero p{margin:0 0 26px;max-width:30em;font-size:22px;line-height:1.45}
+.play{display:inline-flex;align-items:center;justify-content:center;min-height:76px;padding:0 44px;border-radius:14px;background:var(--butter);color:var(--ink);font-size:28px;font-weight:700;text-decoration:none}
+.go{display:flex;flex-wrap:wrap;gap:16px}
+.go button{min-height:76px;padding:0 32px;border:2px solid #fff;border-radius:14px;background:var(--blue);color:#fff;font-size:24px}
+.play:focus-visible{outline-color:#fff}
+.home h2{margin:0 0 20px;font-size:34px;line-height:1.15}
+.home section:not(.hero){font-size:21px;line-height:1.4}
+.never{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:16px 40px}
+.warn{margin:28px 0 0;padding:20px 24px;border-radius:14px;background:#FFF0C2}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:32px 40px;margin:24px 0 32px}
+.steps div{border-top:3px solid var(--blue);padding-top:14px}
+.steps h3{margin:0 0 8px;font-size:24px}
+.steps ol{margin:0;padding-left:26px}
+.hero .picture{display:block;flex:none;width:min(84vw,430px);height:auto;margin:-10px auto}
+@media (max-width:700px){.hero .wrap{gap:28px;padding:36px 24px}}
+
+/* More free games */
+.more{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:8px 40px}
+.more a{display:block;padding:12px 0;color:var(--ink);text-decoration:none}
+.more strong{display:block;color:var(--blue);font-size:24px;text-decoration:underline;text-underline-offset:4px}
+.more a:focus-visible{outline-color:#D98A00}
+/* End of more free games */

@@ -1,6 +1,6 @@
 // Change VERSION each time any file changes. Phones and computers then fetch the new copy.
 // The games share one web address, so this only ever touches copies whose name starts with OURS.
-const VERSION = '1';
+const VERSION = '2';
 const OURS = 'tablecloth-jigsaw-';
 const CACHE = OURS + VERSION;
 const FILES = ['./', 'index.html', 'play.html', 'manifest.webmanifest', 'app/style.css', 'app/pictures.js', 'app/pieces.js', 'app/photos.js', 'app/game.js', 'app/offline.js', 'app/install.js',

@@ -14,7 +14,7 @@ const a = (rank) => ([0, 7].includes(rank) ? 'an ' : 'a ') + R.nameOf(rank);
 const the = (id) => 'the ' + R.nameOf(R.rankOf(id));
 const cards_ = (n) => n + (n === 1 ? ' card' : ' cards');
 
-let game, msg = '', picked = null, aim = null, past = [], sweep = null, moving = null, timer = 0, next = null, fast = false, tally = null;
+let game, msg = '', picked = null, aim = null, past = [], sweep = null, moving = null, timer = 0, next = null, fast = false, tally = null, hush = 0;
 
 // Saved in this browser only, so a game is still there after the app is closed.
 const load = (key) => { try { return localStorage.getItem(key); } catch (e) { return null; } };
@@ -176,6 +176,8 @@ function draw() {
   $('level').textContent = LEVELS[g.level];
   const skip = !g.over && g.turn === 1 && !past.length;
   $('undo').disabled = !past.length;
+  // A tap meant for Skip ahead can land just as the button turns into something else, so the new one waits a moment.
+  if ($('hint').textContent === 'Skip ahead' && !skip) { clearTimeout(hush); hush = setTimeout(() => { hush = 0; }, 700); }
   $('hint').textContent = g.over ? 'Play again' : skip ? 'Skip ahead' : 'Hint';
   $('hint').disabled = g.over ? false : skip ? fast : !mine();
   if ($('msg').textContent !== msg) $('msg').textContent = msg;
@@ -311,6 +313,7 @@ function hint() {
   say(what + (c.from === 'side' ? 'It uncovers what’s beneath.' : 'You’ll draw a new card in its place.'));
 }
 $('hint').addEventListener('click', () => {
+  if (hush) return;
   if (game.over) return start(game.level, game.size);
   if (game.turn === 1 && !past.length) { fast = true; if (next) next(); return; }
   if (mine()) hint();

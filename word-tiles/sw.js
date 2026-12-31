@@ -1,5 +1,5 @@
 // Change VERSION each time any file changes. Phones and computers then fetch the new copy.
-const VERSION = '15';
+const VERSION = '16';
 const CACHE = 'tablecloth-word-tiles-' + VERSION;
 // What words mean: big, so it has a copy of its own that lasts from one version to the next. meanings.js fetches it and uses the same name. Change both when meanings-text.js changes.
 const MEANINGS = 'tablecloth-word-tiles-meanings-2';

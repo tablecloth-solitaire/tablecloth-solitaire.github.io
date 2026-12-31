@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Play Puchre: free Euchre card game, no ads</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- The browser refuses anything that isn't one of this app's own files, so no ad or tracker can load. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Play Euchre free in your browser, with a computer partner against two others. Big cards, hints, and your own house rules. No ads, no coins and no sign-up.">
+<meta name="theme-color" content="#17405A">
+<link rel="canonical" href="https://tablecloth-solitaire.github.io/euchre/play.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Puchre">
+<meta property="og:title" content="Play Puchre: free Euchre card game, no ads">
+<meta property="og:description" content="Play Euchre free in your browser, with a computer partner against two others. Big cards, hints, and your own house rules. No ads, no coins and no sign-up.">
+<meta property="og:url" content="https://tablecloth-solitaire.github.io/euchre/play.html">
+<meta property="og:image" content="https://tablecloth-solitaire.github.io/euchre/icons/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A jack of hearts with a green face and bulging cheeks on a blue checked tablecloth, beside the words Free Euchre with no ads">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="app/style.css">
+</head>
+<body class="game cloth">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<path id="spades" d="M12 2C17 7.5 22 10.5 22 14.6 22 17.2 20 19 17.6 19 15.8 19 14.2 18.2 13.2 16.8 13.4 19 14.2 21 15.6 22H8.4C9.8 21 10.6 19 10.8 16.8 9.8 18.2 8.2 19 6.4 19 4 19 2 17.2 2 14.6 2 10.5 7 7.5 12 2Z"/>
+<path id="hearts" d="M12 21.5C5 15.5 2 11.8 2 8 2 5 4.2 3 6.8 3 9 3 11 4.2 12 6.2 13 4.2 15 3 17.2 3 19.8 3 22 5 22 8 22 11.8 19 15.5 12 21.5Z"/>
+<path id="clubs" d="M12 2A5 5 0 0 1 16.3 9.6A5 5 0 1 1 13.3 16.6C13.5 19 14.2 21 15.6 22H8.4C9.8 21 10.5 19 10.7 16.6A5 5 0 1 1 7.7 9.6A5 5 0 0 1 12 2Z"/>
+<path id="diamonds" d="M12 1.5L20.5 12L12 22.5L3.5 12Z"/>
+</defs></svg>
+<header>
+<h1><a href="./">Puchre</a> <small id="level"></small></h1>
+<button type="button" id="new">New</button>
+<button type="button" id="help-open">Help</button>
+</header>
+<section class="top" aria-label="Score and trump">
+<div class="side" id="us"></div>
+<div id="trump"></div>
+<div class="side" id="them"></div>
+</section>
+<main>
+<div class="board" id="board">
+<div class="spot" id="spot0"></div><div class="spot" id="spot1"></div><div class="spot" id="spot2"></div><div class="spot" id="spot3"></div>
+<p class="seat" id="seat1"></p><p class="seat" id="seat2"></p><p class="seat" id="seat3"></p><p class="seat" id="seat0"></p>
+<div id="cards"></div>
+<div id="call" hidden>
+<div id="suits"><button type="button" data-suit="0"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#spades"></use></svg>Spades</button><button type="button" data-suit="1" class="red"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#hearts"></use></svg>Hearts</button><button type="button" data-suit="2"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#clubs"></use></svg>Clubs</button><button type="button" data-suit="3" class="red"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#diamonds"></use></svg>Diamonds</button></div>
+<button type="button" id="no">Pass</button>
+<button type="button" id="yes">Order it up</button>
+<label id="solo"><input type="checkbox" id="alone"> <span>Go alone</span></label>
+</div>
+</div>
+<noscript><p>The game needs JavaScript turned on in your browser.</p></noscript>
+</main>
+<footer>
+<p id="msg" aria-live="polite"></p>
+<div class="keys">
+<button type="button" id="undo">Undo</button>
+<button type="button" id="last">Last trick</button>
+<button type="button" id="hint">Hint</button>
+</div>
+</footer>
+
+<dialog id="help" aria-labelledby="help-title">
+<h2 id="help-title" tabindex="-1" autofocus>How to play</h2>
+<fieldset class="sizes"><legend>Speed</legend>
+<label><input type="radio" name="pace" value="wait"><span>Wait<small>for my tap</small></span></label>
+<label><input type="radio" name="pace" value="steady" checked><span>Steady<small>by itself</small></span></label>
+<label><input type="radio" name="pace" value="quick"><span>Quick<small>I know it well</small></span></label>
+</fieldset>
+<label><input type="checkbox" id="marks" checked> <span>Show which cards I can play</span></label>
+<label><input type="checkbox" id="twice"> <span>Tap a card twice to play it, so I can’t play one by mistake</span></label>
+<h3>The idea</h3>
+<p>You and Biscuit, across the table, play against Salt and Pepper. Everyone gets five cards. Each round of four cards is a <strong>trick</strong>, and the highest card wins it. Your side wants at least three of the five.</p>
+<h3>Trump</h3>
+<p>One suit is <strong>trump</strong>, and it beats the other three. The side that picks it has to win three tricks, so call when your hand is good.</p>
+<p>A card is turned up first. Say <strong>Order it up</strong> to make its suit trump, and the dealer takes the card and puts one away. If everyone passes, each player can name another suit. If everyone passes again, the next player deals.</p>
+<h3>The two big jacks</h3>
+<p>The jack of trump is the highest card of all, called the <strong>right bower</strong>. The other jack of the same color is second, the <strong>left bower</strong>. It counts as a trump, not as the suit printed on it.</p>
+<p>If hearts are trump, they go: jack of hearts, jack of diamonds, then ace, king, queen, 10 and 9 of hearts. Every other suit goes from the ace down to the 9.</p>
+<h3>Playing a card</h3>
+<p>Play the suit that was led if you have it. If you don’t, you can play a trump or throw away any card. Tap a card, or drag it onto the table. Whoever wins a trick leads the next one.</p>
+<h3>Points</h3>
+<p>The side that called trump gets <strong>1 point</strong> for three or four tricks and <strong>2 points</strong> for all five. If they win fewer than three they’ve been euchred, and the other side gets <strong>2 points</strong>.</p>
+<p>With a very strong hand you can <strong>go alone</strong>, and Biscuit sits out. All five tricks by yourself are worth <strong>4 points</strong>. Three or four are still 1.</p>
+<h3>Good to know</h3>
+<p><strong>Undo</strong> takes back what you just did, until somebody else moves. <strong>Last trick</strong> shows it again.</p>
+<p><strong>The cards are shuffled fairly.</strong> Nobody can see your hand, not even Biscuit, and hints only use what you can see.</p>
+<p><strong>There’s no clock.</strong> Close the game whenever you want, and it will be here when you come back.</p>
+<button type="button" data-close>Back to my game</button>
+</dialog>
+
+<dialog id="ask" aria-labelledby="ask-title">
+<h2 id="ask-title" tabindex="-1" autofocus>Start a new game?</h2>
+<p id="clears">The one you’re playing will be cleared away.</p>
+<fieldset class="sizes"><legend>Points to win</legend>
+<label><input type="radio" name="goal" value="5"><span>5<small>Short game</small></span></label>
+<label><input type="radio" name="goal" value="10" checked><span>10<small>Full game</small></span></label>
+</fieldset>
+<h3>House rules</h3>
+<label><input type="checkbox" id="stick"> <span><b>Stick the dealer</b><small>If everyone passes twice, the dealer has to pick trump.</small></span></label>
+<label><input type="checkbox" id="canada"> <span><b>Canadian loner</b><small>If your partner deals, ordering the card up means playing alone.</small></span></label>
+<label><input type="checkbox" id="farmer"> <span><b>Farmer’s hand</b><small>Dealt three 9s or three 10s? Trade three for the hidden cards.</small></span></label>
+<h3>Pick a level to start</h3>
+<button type="button" class="plain" data-level="easy">Easy<small>Salt and Pepper make mistakes</small></button>
+<button type="button" class="plain" data-level="medium">Medium<small>They play a steady game</small></button>
+<button type="button" class="plain" data-level="hard">Hard<small>They think ahead, like Biscuit does</small></button>
+<button type="button" id="keep" data-close>Keep the one I have</button>
+</dialog>
+
+<dialog id="end" aria-labelledby="end-title">
+<h2 id="end-title" tabindex="-1" autofocus></h2>
+<p id="end-text"></p>
+<div class="tally"><div id="end-us"></div><div id="end-them"></div></div>
+<p id="end-goal"></p>
+<button type="button" id="end-next">Next hand</button>
+<button type="button" class="plain" id="end-other">Choose another game</button>
+<button type="button" class="plain" data-close>Look at the table</button>
+</dialog>
+
+<script src="app/rules.js"></script>
+<script src="app/game.js"></script>
+<script src="app/offline.js"></script>
+</body>
+</html>

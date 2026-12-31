@@ -1,0 +1,183 @@
+/* The same tablecloth, lettering and colors as the other games. */
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:400;font-display:swap;src:url(../fonts/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:700;font-display:swap;src:url(../fonts/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2")}
+:root{color-scheme:light;--blue:#17405A;--deep:#0F2E42;--ink:#12283A;--butter:#FFD25E;--red:#B3202A;--black:#14181C}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;font-family:"Atkinson Hyperlegible",Verdana,sans-serif;color:var(--ink);-webkit-text-size-adjust:100%}
+button{font:inherit;font-weight:700;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:4px solid var(--butter);outline-offset:3px}
+[hidden]{display:none!important}
+.cloth{background-color:var(--blue);background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.045) 0 22px,transparent 22px 44px),repeating-linear-gradient(90deg,rgba(255,255,255,.045) 0 22px,transparent 22px 44px)}
+
+/* The page: name and buttons, the score and trump, the table, then the message and buttons. The table takes the height that's left over. */
+.game{height:100%;min-height:540px;display:flex;flex-direction:column;color:#fff;overflow-x:hidden}
+.game header{flex:none;display:flex;align-items:center;gap:8px;padding:calc(4px + env(safe-area-inset-top,0px)) max(10px,env(safe-area-inset-right,0px)) 4px max(10px,env(safe-area-inset-left,0px))}
+.game h1{flex:1;min-width:0;margin:0;font-size:clamp(17px,5.2vw,22px);line-height:1.1;white-space:nowrap}
+.game h1 a{color:inherit;text-decoration:none}
+.game h1 small{display:block;font-size:17px;font-weight:400}
+.game header button{min-height:46px;padding:0 12px;border:2px solid #fff;border-radius:10px;background:var(--blue);color:#fff;font-size:18px;white-space:nowrap}
+
+/* Always in view: the score, the tricks this hand, trump and who called it */
+.top{flex:none;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr) minmax(0,1fr);gap:6px;align-items:stretch;padding:5px max(8px,env(safe-area-inset-right,0px)) 5px max(8px,env(safe-area-inset-left,0px));background:var(--deep);white-space:nowrap}
+.top>div{height:50px}
+.side{font-size:18px;line-height:27px;text-align:center}
+.side strong{margin-left:3px;font-size:26px}
+.side small{display:block;font-size:17px;line-height:20px}
+#trump{display:flex;align-items:center;justify-content:center;gap:8px;max-width:340px;width:100%;margin:0 auto;border-radius:10px;background:#fff;color:var(--ink)}
+#trump svg{flex:none;width:36px;height:36px;fill:var(--black)}
+#trump.red svg{fill:var(--red)}
+#trump strong{display:block;font-size:21px;line-height:24px}
+#trump small{display:block;font-size:17px;line-height:20px}
+#trump.none{background:transparent;color:#fff;text-align:center;box-shadow:inset 0 0 0 2px rgba(255,255,255,.45)}
+
+main{flex:1 1 0;min-height:0;padding:4px 4px 0}
+.board{position:relative;width:100%;max-width:1160px;height:100%;margin:0 auto;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+
+/* The cards. --cw is a card's own width. */
+.card{--c:var(--black);position:absolute;width:var(--cw);height:var(--ch);border-radius:calc(var(--cw)*.1);transition:left .34s ease-out,top .34s ease-out,width .34s ease-out,height .34s ease-out,opacity .34s ease-in}
+.card.red{--c:var(--red)}
+.card button{position:relative;display:block;width:100%;height:100%;margin:0;padding:0;border:1px solid #4A555F;border-radius:inherit;background:#fff;color:var(--c);touch-action:none;overflow:hidden}
+.card button:disabled{cursor:default}
+.card svg{display:block;width:100%;fill:var(--c)}
+.card b{position:absolute;left:7%;top:5%;font-size:calc(var(--cw)*.5);line-height:.95;letter-spacing:-.06em}
+.card .small{position:absolute;right:7%;top:8%;width:31%}
+.card .large{position:absolute;left:25%;bottom:7%;width:50%}
+.band{display:none;position:absolute;left:0;right:0;bottom:0;padding:3% 0 4%;background:var(--ink);color:#fff;font-size:calc(var(--cw)*.25);line-height:1.2;text-align:center;white-space:nowrap}
+.band.warm{background:var(--red)}
+.band i{display:block;font-size:calc(var(--cw)*.17);font-style:normal;font-weight:400;line-height:1.2}
+.band span{display:flex;align-items:center;justify-content:center;font-size:calc(var(--cw)*.22);line-height:1.3}
+.band svg{width:calc(var(--cw)*.22);height:calc(var(--cw)*.22);margin-left:.2em;fill:#fff}
+.card.trump button{background:#FFF1C4}
+.card.trump .band{display:block}
+.card.trump .large{left:33%;bottom:27%;width:34%}
+.card.bower .large{display:none}
+.card .back{display:none;height:100%;border:calc(var(--cw)*.06) solid #fff;border-radius:inherit;box-shadow:0 0 0 1px #4A555F;background:repeating-linear-gradient(0deg,rgba(190,45,40,.55) 0 6px,transparent 6px 12px),repeating-linear-gradient(90deg,rgba(190,45,40,.55) 0 6px,transparent 6px 12px),#fff}
+.card.down button{display:none}
+.card.down .back{display:block}
+.card.gone{opacity:0;pointer-events:none}
+.card.dim button,.card.dim .back{filter:brightness(.7)}
+/* A yellow edge means the card can be played. A white one round it means it's picked up, or it's the one the hint means. */
+.card.can button{box-shadow:0 0 0 4px var(--butter)}
+.card.picked button,.card.glow button{box-shadow:0 0 0 4px var(--butter),0 0 0 8px #fff,0 8px 10px 4px rgba(0,0,0,.4)}
+.card.best button{box-shadow:0 0 0 4px var(--butter)}
+.card.held{transition:none;filter:drop-shadow(0 10px 12px rgba(0,0,0,.4))}
+.pill{position:absolute;left:50%;top:-13px;transform:translateX(-50%);padding:0 9px;border-radius:12px;background:#fff;color:var(--ink);font-size:17px;font-weight:700;line-height:24px;white-space:nowrap;box-shadow:0 0 0 2px var(--ink)}
+.best .pill{background:var(--butter)}
+.tiny .pill{top:-15px;padding:0 6px;font-size:15px;line-height:20px}
+.pill:empty,.gone .pill{display:none}
+
+/* The empty places, the players' names, and the box for calling trump */
+.spot{position:absolute;border:2px dashed rgba(255,255,255,.38);background:rgba(0,0,0,.12)}
+.seat{position:absolute;margin:0;font-size:17px;line-height:24px;text-align:center;white-space:nowrap}
+.seat strong{font-size:20px}
+.seat em{display:inline-block;padding:0 7px;border-radius:6px;background:#fff;color:var(--ink);font-size:17px;font-style:normal;font-weight:700;line-height:22px}
+.seat.turn strong{color:var(--butter);text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px}
+#call{position:absolute;z-index:200;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#call button,#call label{height:var(--row);border:2px solid var(--blue);border-radius:12px;background:#fff;color:var(--ink);font-size:20px;font-weight:700}
+#call #yes{background:var(--butter);border-color:var(--butter)}
+#suits{grid-column:1 / span 2;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+#suits button{display:flex;align-items:center;justify-content:center;gap:4px;padding:0;font-size:clamp(15px,4.4vw,20px)}
+#suits svg{flex:none;width:21px;height:21px;fill:var(--black)}
+#suits .red svg{fill:var(--red)}
+#call label{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--deep);border-color:#fff;color:#fff;cursor:pointer}
+#call input{width:26px;height:26px;margin:0;accent-color:var(--butter)}
+#call.one #solo{grid-column:1 / span 2}
+#no[hidden]~#solo{grid-column:1 / span 2}
+#call .glow{box-shadow:0 0 0 4px var(--butter),0 0 0 8px #fff}
+
+/* What's happening, and the buttons */
+.game footer{flex:none;position:relative;z-index:600;display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:6px;background:var(--deep);padding:8px max(10px,env(safe-area-inset-right,0px)) calc(12px + env(safe-area-inset-bottom,0px)) max(10px,env(safe-area-inset-left,0px))}
+.game footer p{display:flex;align-items:center;justify-content:center;margin:0;min-height:48px;max-width:700px;font-size:19px;line-height:1.25;text-align:center;text-wrap:balance}
+.keys{width:100%;max-width:640px;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,5fr);gap:8px}
+.keys button{min-height:58px;padding:0 4px;border:0;border-radius:12px;background:var(--butter);color:var(--ink);font-size:20px}
+.keys button:disabled{background:#2B4A5E;color:#B9C8D2;cursor:default}
+.keys .glad{background:#fff;box-shadow:0 0 0 4px var(--butter)}
+
+dialog{width:calc(100% - 24px);max-width:560px;max-height:calc(100% - 24px);overflow:auto;padding:24px 20px;border:0;border-radius:18px;background:#fff;color:var(--ink);font-size:20px;line-height:1.4}
+dialog::backdrop{background:rgba(6,22,33,.72)}
+dialog h2{margin:0 0 12px;font-size:28px;line-height:1.15;outline:0}
+dialog p{margin:0 0 14px}
+dialog button{display:block;width:100%;min-height:60px;margin-top:12px;border:2px solid var(--blue);border-radius:12px;background:var(--blue);color:#fff;font-size:22px}
+dialog h3{margin:18px 0 8px;font-size:22px}
+dialog button.plain{background:#fff;color:var(--blue)}
+dialog button small{display:block;font-size:17px;font-weight:400;line-height:1.25;padding-bottom:4px}
+dialog :focus-visible{outline-color:#D98A00}
+dialog label{display:flex;align-items:center;gap:14px;min-height:48px;margin:0 0 8px;cursor:pointer}
+dialog label small{display:block;font-size:17px;line-height:1.3}
+dialog input{width:30px;height:30px;flex:none;margin:0;accent-color:var(--blue)}
+.tally{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 14px;text-align:center}
+.tally div{padding:8px;border-radius:12px;background:#E6EEF3;font-size:22px;font-weight:700}
+.tally small{display:block;font-size:20px;font-weight:400}
+.tally strong{display:block;font-size:44px;line-height:1.1}
+
+.sizes{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:8px;margin:0 0 16px;padding:0;border:0}
+.sizes legend{margin:0 0 8px;padding:0;font-size:22px;font-weight:700}
+.sizes label{position:relative;display:block;min-height:0;margin:0;text-align:center}
+.sizes input{position:absolute;opacity:0;width:100%;height:100%;left:0;top:0;cursor:pointer}
+.sizes span{display:block;height:100%;padding:8px 2px;border:2px solid var(--blue);border-radius:12px;color:var(--blue);font-size:20px;font-weight:700;line-height:1.2}
+.sizes small{display:block;font-size:17px;font-weight:400}
+.sizes input:checked+span{background:var(--butter);border-color:var(--ink);color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.sizes input:focus-visible+span{outline:4px solid #D98A00;outline-offset:2px}
+@media (max-width:389px){.game footer p{font-size:18px;min-height:46px}.keys button{font-size:18px}#trump strong{font-size:19px}#trump svg{width:30px;height:30px}}
+@media (max-width:349px){.game footer p{min-height:68px}.side strong{font-size:23px}#trump small{font-size:15px}.keys button{font-size:17px}}
+/* A short screen, like a small phone with the browser's bars showing */
+@media (max-height:620px) and (orientation:portrait){
+.game{min-height:500px}
+.game header button{min-height:42px}
+.top{padding-top:3px;padding-bottom:3px}
+.top>div{height:46px}
+.game footer{gap:4px;margin-top:3px;padding-top:4px;padding-bottom:calc(6px + env(safe-area-inset-bottom,0px))}
+.keys button{min-height:50px}
+}
+
+/* A phone turned sideways */
+@media (max-height:500px) and (orientation:landscape){
+.game{min-height:300px}
+.game header{padding-top:3px;padding-bottom:2px}
+.game header button{min-height:40px}
+.game h1{display:flex;align-items:baseline;gap:10px}
+.top{padding-top:2px;padding-bottom:2px}
+.top>div{height:32px;line-height:32px}
+.side small,#trump strong,#trump small{display:inline;margin-left:8px;line-height:32px}
+#trump svg{width:26px;height:26px}
+.game footer{flex-direction:row;margin-top:4px;padding-top:5px;padding-bottom:calc(5px + env(safe-area-inset-bottom,0px))}
+.game footer p{flex:1.2;font-size:17px;min-height:42px}
+.keys{flex:1}
+.keys button{min-height:44px;font-size:18px}
+}
+@media (min-width:700px) and (min-height:700px){.game footer p{font-size:22px}}
+@media (min-width:760px){.top{grid-template-columns:minmax(0,1fr) 320px minmax(0,1fr)}}
+
+/* The start page */
+.home{background:#fff}
+.wrap{max-width:1120px;margin:0 auto;padding:48px 24px 24px}
+.hero{color:#fff;overflow:hidden}
+.hero .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:48px;padding:56px 24px}
+.hero .words{flex:1 1 420px;min-width:0}
+.hero .name{margin:0 0 22px;font-size:24px;font-weight:700}
+.hero h1{margin:0 0 22px;font-size:clamp(44px,6vw,76px);line-height:1.02;letter-spacing:-.02em}
+.hero p{margin:0 0 26px;max-width:30em;font-size:22px;line-height:1.45}
+.play{display:inline-flex;align-items:center;justify-content:center;min-height:76px;padding:0 44px;border-radius:14px;background:var(--butter);color:var(--ink);font-size:28px;font-weight:700;text-decoration:none}
+.go{display:flex;flex-wrap:wrap;gap:16px}
+.go button{min-height:76px;padding:0 32px;border:2px solid #fff;border-radius:14px;background:var(--blue);color:#fff;font-size:24px}
+.play:focus-visible{outline-color:#fff}
+.home h2{margin:0 0 20px;font-size:34px;line-height:1.15}
+.home section:not(.hero){font-size:21px;line-height:1.4}
+.never{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:16px 40px}
+.warn{margin:28px 0 0;padding:20px 24px;border-radius:14px;background:#FFF0C2}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:32px 40px;margin:24px 0 32px}
+.steps div{border-top:3px solid var(--blue);padding-top:14px}
+.steps h3{margin:0 0 8px;font-size:24px}
+.steps ol{margin:0;padding-left:26px}
+.hero .cards{display:block;flex:none;width:min(84vw,430px);height:auto;margin:-10px auto}
+@media (max-width:700px){.hero .wrap{gap:28px;padding:36px 24px}}
+
+@media (prefers-reduced-motion:reduce){.card{transition:none}}
+
+/* More free games */
+.more{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:8px 40px}
+.more a{display:block;padding:12px 0;color:var(--ink);text-decoration:none}
+.more strong{display:block;color:var(--blue);font-size:24px;text-decoration:underline;text-underline-offset:4px}
+.more a:focus-visible{outline-color:#D98A00}
+/* End of more free games */

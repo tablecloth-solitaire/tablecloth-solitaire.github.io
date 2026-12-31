@@ -128,6 +128,7 @@ function place(id, x, y, z, k = {}) {
   text(c.wild, k.as !== undefined ? 'King' : 'Wild');
   c.el.classList.toggle('more', !!k.more);
   c.button.disabled = !k.live;
+  c.button.setAttribute('aria-hidden', String(!k.live)); // cards nobody can use aren't read out
   c.button.tabIndex = k.live && !k.under ? 0 : -1;
   c.button.setAttribute('aria-label', k.label || '');
   if (k.hand) c.button.setAttribute('aria-pressed', String(id === picked)); else c.button.removeAttribute('aria-pressed');
@@ -166,8 +167,8 @@ function draw() {
     holes.me[j].setAttribute('aria-label', holes.me[j].dataset.name + ', empty');
     holes.it[j].setAttribute('aria-label', holes.it[j].dataset.name + ', empty');
   });
-  // An empty place that's covered can't be reached with the keyboard.
-  for (const [row, stacks] of [['mid', g.mid], ['me', g.sides[0]], ['it', g.sides[1]]]) holes[row].forEach((b, i) => { b.tabIndex = stacks[i].length ? -1 : 0; });
+  // An empty place that's covered can't be reached with the keyboard, and isn't read out.
+  for (const [row, stacks] of [['mid', g.mid], ['me', g.sides[0]], ['it', g.sides[1]]]) holes[row].forEach((b, i) => { b.tabIndex = stacks[i].length ? -1 : 0; b.setAttribute('aria-hidden', String(!!stacks[i].length)); });
   g.hands[0].forEach((id, i) => place(id, S.col(S.right, slots.get(id)), S.hand, 20 + i, { hand: true, live: true, can: up && R.canPlay(g, id), label: 'Your ' + R.nameOf(R.rankOf(id)) + (on && R.canPlay(g, id) ? ', can be played' : '') }));
 
   $('you').innerHTML = 'You<strong>' + n + ' left</strong>';
@@ -422,11 +423,19 @@ function target(x, y) {
 }
 function letGo(e, cancelled) {
   if (!held || e.pointerId !== held.pointer) return;
-  const { id } = held;
+  const from = held, id = held.id;
   held = null;
   if (!dragged) return;
   setTimeout(() => { dragged = false; }, 0);
   clear();
+  // The card slides on from where it was let go, not from where it was picked up.
+  const el = cards[id].el;
+  if (!cancelled) {
+    el.style.left = parseFloat(el.style.left) + e.clientX - from.x + 'px';
+    el.style.top = parseFloat(el.style.top) + e.clientY - from.y + 'px';
+  }
+  el.style.transform = '';
+  void el.offsetWidth;
   if (cancelled || !mine() || !R.find(game, id)) return draw();
   const box = board.getBoundingClientRect(), to = target(e.clientX - box.left, e.clientY - box.top), rank = R.rankOf(id);
   if (!to) return draw();

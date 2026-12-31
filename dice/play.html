@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Play Dinner Rolls: free dice game, no ads</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- The browser refuses anything that isn't one of this app's own files, so no ad or tracker can load. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Play a free dice game in your browser, alone, against the computer or with a friend. Big dice, a score card that adds itself up, and hints. No ads and no sign-up.">
+<meta name="theme-color" content="#17405A">
+<link rel="canonical" href="https://tablecloth-solitaire.github.io/dice/play.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dinner Rolls">
+<meta property="og:title" content="Play Dinner Rolls: free dice game, no ads">
+<meta property="og:description" content="Play a free dice game in your browser, alone, against the computer or with a friend. Big dice, a score card that adds itself up, and hints. No ads and no sign-up.">
+<meta property="og:url" content="https://tablecloth-solitaire.github.io/dice/play.html">
+<meta property="og:image" content="https://tablecloth-solitaire.github.io/dice/icons/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A basket of dinner rolls marked like dice, beside the words Free dice game with no ads">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="app/style.css">
+</head>
+<body class="game cloth">
+<header>
+<h1><a href="./">Dinner Rolls</a> <small id="level"></small></h1>
+<button type="button" id="new">New</button>
+<button type="button" id="help-open">Help</button>
+</header>
+<div class="sides"><button type="button" id="side0"></button><button type="button" id="side1"></button><p id="best"></p></div>
+<main>
+<div class="card" id="card" role="group"></div>
+<noscript><p>The game needs JavaScript turned on in your browser.</p></noscript>
+</main>
+<footer>
+<p id="msg" aria-live="polite"></p>
+<div class="dice" id="dice" role="group" aria-label="Your dice"></div>
+<div class="keys">
+<button type="button" id="hint">Hint</button>
+<button type="button" id="score">Score</button>
+<button type="button" id="roll"></button>
+</div>
+</footer>
+
+<dialog id="help" aria-labelledby="help-title">
+<h2 id="help-title" tabindex="-1" autofocus>How to play</h2>
+<p><strong>What you’re after:</strong> the most points once all 13 boxes on your card are filled.</p>
+<p><strong>On your turn,</strong> roll all five dice. Tap the ones you want to keep, and roll the rest again. You get three rolls, and you can stop sooner.</p>
+<p><strong>Then tap a box</strong> and press Score. The blue numbers show what each box would pay for the dice you have. Each box is used once, so sometimes you have to take a 0.</p>
+<p><strong>Not sure?</strong> Hint picks for you and says why. Use it as often as you like.</p>
+<h3>What the boxes pay</h3>
+<dl class="pays">
+<div><dt><span>Ones to Sixes</span> <span>matching dice</span></dt><dd>Only that number counts. Three 4s in Fours make 12.</dd></div>
+<div><dt><span>Three alike</span> <span>all five dice</span></dt><dd>At least three the same.</dd></div>
+<div><dt><span>Four alike</span> <span>all five dice</span></dt><dd>At least four the same.</dd></div>
+<div><dt><span>Full house</span> <span>25</span></dt><dd>Three of one number and two of another.</dd></div>
+<div><dt><span>Short run</span> <span>30</span></dt><dd>Four numbers in a row, like 2 3 4 5.</dd></div>
+<div><dt><span>Long run</span> <span>40</span></dt><dd>All five in a row, like 2 3 4 5 6.</dd></div>
+<div><dt><span>Five alike</span> <span>50</span></dt><dd>All five the same. That’s a full basket!</dd></div>
+<div><dt><span>Anything</span> <span>all five dice</span></dt><dd>No pattern needed. Handy for a roll that fits nowhere else.</dd></div>
+</dl>
+<p><strong>The bonus:</strong> get 63 or more in Ones to Sixes together, and you earn 35 extra. Three of each number gets you there exactly.</p>
+<p><strong>More than one five alike?</strong> Once that box is filled, the next one also counts as a full house or a run. If the box got you 50, each new one earns 100 extra too.</p>
+<p><strong>The dice are fair.</strong> Every number has the same chance on every roll, for you and for the computer.</p>
+<p><strong>There’s no clock.</strong> Close the game whenever you want, and it will be here when you come back.</p>
+<button type="button" data-close>Back to my game</button>
+</dialog>
+
+<dialog id="ask" aria-labelledby="ask-title">
+<h2 id="ask-title" tabindex="-1" autofocus>Start a new game?</h2>
+<p id="clears">The one you’re playing will be cleared away.</p>
+<button type="button" class="plain" data-mode="solo">Just me<small>Play for your best score</small></button>
+<button type="button" class="plain" data-mode="two">Two players<small>Take turns on this screen</small></button>
+<h3>Against the computer</h3>
+<button type="button" class="plain" data-mode="easy">Easy<small>Often lets a good start go</small></button>
+<button type="button" class="plain" data-mode="medium">Medium<small>Plays a steady game</small></button>
+<button type="button" class="plain" data-mode="hard">Hard<small>Works out the odds every time</small></button>
+<button type="button" id="keep" data-close>Keep the one I have</button>
+</dialog>
+
+<dialog id="end" aria-labelledby="end-title">
+<h2 id="end-title" tabindex="-1" autofocus></h2>
+<p id="end-text"></p>
+<table class="sum" id="end-sum"></table>
+<button type="button" id="end-again">Play again</button>
+<button type="button" class="plain" id="end-other">Choose another game</button>
+<button type="button" class="plain" data-close>Look at the card</button>
+</dialog>
+
+<script src="app/rules.js"></script>
+<script src="app/game.js"></script>
+<script src="app/offline.js"></script>
+</body>
+</html>

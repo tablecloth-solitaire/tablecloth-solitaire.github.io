@@ -1,0 +1,33 @@
+{
+  "id": "/dice/play.html",
+  "name": "Dinner Rolls",
+  "short_name": "Dinner Rolls",
+  "description": "A free dice game with big dice and no ads.",
+  "lang": "en",
+  "start_url": "./play.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#17405A",
+  "theme_color": "#17405A",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

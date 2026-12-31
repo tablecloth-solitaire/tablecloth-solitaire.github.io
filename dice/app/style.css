@@ -1,0 +1,189 @@
+/* The same tablecloth, lettering and colors as the other games. */
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:400;font-display:swap;src:url(../fonts/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:700;font-display:swap;src:url(../fonts/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2")}
+:root{color-scheme:light;--blue:#17405A;--deep:#0F2E42;--ink:#12283A;--butter:#FFD25E;--now:#1D4FB8;--die:60px;--act:58px;--msg:48px}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Atkinson Hyperlegible",Verdana,sans-serif;color:var(--ink);-webkit-text-size-adjust:100%}
+button{font:inherit;font-weight:700;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:4px solid var(--butter);outline-offset:2px}
+[hidden]{display:none!important}
+.cloth{background-color:var(--blue);background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.045) 0 22px,transparent 22px 44px),repeating-linear-gradient(90deg,rgba(255,255,255,.045) 0 22px,transparent 22px 44px)}
+
+/* The page: name and buttons, the totals, the card, then the dice and the buttons. The card gets the height that's left over. */
+.game{height:100vh;min-height:540px;display:flex;flex-direction:column;color:#fff;touch-action:manipulation}
+@supports (height:100dvh){.game{height:100dvh}}
+.game header{display:flex;align-items:center;gap:8px;padding:calc(4px + env(safe-area-inset-top,0px)) max(10px,env(safe-area-inset-right,0px)) 4px max(10px,env(safe-area-inset-left,0px))}
+.game h1{flex:1;min-width:0;margin:0;font-size:clamp(17px,5.2vw,22px);line-height:1.1;white-space:nowrap}
+.game h1 a{color:inherit;text-decoration:none}
+.game h1 small{display:block;font-size:17px;font-weight:400}
+.game header button{min-height:46px;padding:0 12px;border:2px solid #fff;border-radius:10px;background:var(--blue);color:#fff;font-size:18px;white-space:nowrap}
+
+/* Whose card is showing, with the totals */
+.sides{display:flex;align-items:flex-end;gap:6px;width:100%;max-width:640px;margin:2px auto 0;padding:0 8px}
+.sides button{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;gap:10px;min-height:44px;margin:0;padding:0 6px;border:0;border-radius:12px 12px 0 0;background:#0F2E42;color:#fff;font-size:18px;white-space:nowrap}
+.sides button strong{font-size:26px;line-height:1}
+.sides button.on{background:#fff;color:var(--ink)}
+.sides #side1.on{background:#DCEBF4}
+.sides button:disabled{cursor:default}
+.sides p{flex:1 1 0;display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;margin:0;font-size:17px;white-space:nowrap}
+.sides p strong{font-size:22px}
+
+/* The score card */
+main{flex:1 1 0;min-height:0;width:100%;max-width:640px;margin:0 auto;padding:0 8px;display:flex;flex-direction:column}
+.card{flex:0 1 470px;min-height:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(7,minmax(0,1fr));grid-auto-flow:column;gap:4px;padding:6px;border-radius:0 0 12px 12px;background:#fff}
+.card.other{background:#DCEBF4}
+.box,.bonus{display:flex;align-items:center;gap:7px;min-width:0;min-height:0;margin:0;padding:0 5px 0 8px;border:2px solid #9FB4C2;border-radius:8px;background:#fff;color:var(--ink);font-size:18px;line-height:1;text-align:left;white-space:nowrap}
+.box .name,.bonus .name{flex:1;min-width:0}
+.box .small{flex:none;display:flex;width:24px}
+.box .small svg{width:24px;height:24px}
+.box .value{flex:none;margin-left:auto;display:flex;align-items:center;justify-content:center;min-width:40px;height:74%;max-height:38px;padding:0 4px;border-radius:7px;font-size:23px}
+.box.done{border-color:#E3ECF1;background:#E3ECF1}
+.other .box.done{border-color:#C3DAE7;background:#C3DAE7}
+.card .box.last{border-color:#D98A00;box-shadow:0 0 0 1px #D98A00}
+.box.now .value{border:2px dashed var(--now);color:var(--now)}
+.box.now.zero .value{border-color:#8795A0;color:#5B6A76;font-weight:400}
+.box.picked{border-color:var(--ink);background:var(--butter)}
+.box.picked .value{border:2px solid var(--ink);background:#fff}
+.bonus{border:0;background:none;padding-left:4px}
+.bonus .name{font-weight:400}
+.bonus .far{margin-left:auto;padding-right:4px;font-size:18px}
+.bonus strong{font-size:23px;padding:0 8px}
+.bonus.done .name{font-weight:700}
+.card :focus-visible{outline-color:#D98A00;outline-offset:0}
+
+/* What's happening, the dice and the buttons */
+.game footer{display:flex;flex-direction:column;align-items:center;gap:6px;margin-top:8px;background:var(--deep);padding:6px max(9px,env(safe-area-inset-right,0px)) calc(8px + env(safe-area-inset-bottom,0px)) max(9px,env(safe-area-inset-left,0px))}
+#msg{display:flex;align-items:center;justify-content:center;width:100%;max-width:640px;min-height:var(--msg);margin:0;font-size:18px;line-height:1.25;text-align:center;text-wrap:balance}
+.dice{display:flex;justify-content:center;gap:10px;width:100%;max-width:520px}
+.dice button{position:relative;flex:none;width:var(--die);height:calc(var(--die) + 26px);margin:0;padding:0;border:0;background:none;color:var(--ink)}
+.dice button:disabled{cursor:default}
+.cube{display:block;width:var(--die);height:var(--die)}
+.cube svg{display:block;width:100%;height:100%}
+.cube rect,.small rect{fill:#fff;stroke:var(--ink);stroke-width:4}
+.cube circle,.small circle{fill:var(--ink)}
+.small rect{stroke-width:7}
+.none .cube{border:3px dashed rgba(255,255,255,.45);border-radius:20%}
+.tag{display:none;position:absolute;left:0;right:0;bottom:1px;height:22px;border-radius:11px;background:var(--butter);font-size:16px;line-height:22px;text-align:center}
+.kept .tag{display:block}
+.kept .cube rect{fill:var(--butter);stroke:#fff;stroke-width:6}
+.hint .cube{border-radius:20%;box-shadow:0 0 0 4px #fff}
+.roll svg{animation:tumble .6s cubic-bezier(.2,.7,.3,1)}
+.dice button:nth-child(2n) .roll svg{animation-name:tumble-back}
+@keyframes tumble{0%{transform:translateY(-26px) rotate(-300deg) scale(.8)}55%{transform:translateY(5px) rotate(24deg)}100%{transform:none}}
+@keyframes tumble-back{0%{transform:translateY(-34px) rotate(320deg) scale(.8)}60%{transform:translateY(5px) rotate(-20deg)}100%{transform:none}}
+.keys{width:100%;max-width:640px;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,5fr);gap:8px}
+.keys button{margin:0;padding:0 2px;min-height:var(--act);border:0;border-radius:12px;background:var(--butter);color:var(--ink);font-size:20px;line-height:1.15;white-space:nowrap}
+.keys button small{display:block;font-size:16px;font-weight:400}
+.keys button:disabled{background:#2B4A5E;color:#B9C8D2;cursor:default}
+.keys .glad{background:#fff;box-shadow:0 0 0 4px var(--butter)}
+@media (min-width:380px){
+.box,.bonus{font-size:19px}
+}
+@media (max-height:600px) and (max-width:619px){
+:root{--die:50px;--act:52px;--msg:46px}
+.game header{padding-bottom:2px}
+.game header button{min-height:42px}
+.sides button,.sides p{min-height:38px}
+.game footer{gap:4px;margin-top:5px;padding-top:4px}
+.dice button{height:calc(var(--die) + 23px)}
+.card{gap:3px;padding:4px}
+.box .value{font-size:21px}
+}
+@media (min-height:760px){
+:root{--die:66px;--act:62px;--msg:56px}
+#msg{font-size:20px}
+.keys button{font-size:22px}
+.keys button small{font-size:17px}
+.sides button,.sides p{min-height:50px}
+.box .value{font-size:26px}
+}
+@media (max-width:379px){.dice{gap:7px}}
+@media (max-width:345px){
+.box,.bonus{gap:4px;padding:0 3px 0 5px;font-size:16px}
+.box .value{min-width:34px;padding:0 1px;font-size:20px}
+.box .small,.box .small svg{width:20px;height:20px}
+.bonus .far{padding:0;font-size:16px}
+}
+@media (min-width:600px) and (min-height:900px){
+:root{--die:86px;--act:72px;--msg:64px}
+.card{flex-basis:620px}
+.box,.bonus{font-size:23px;padding-left:12px}
+.box .value{font-size:29px;min-width:58px;max-height:50px}
+.box .small,.box .small svg{width:34px;height:34px}
+#msg{font-size:23px}
+.dice{gap:16px}
+}
+/* Sideways, and on a computer: the card on the left, everything else beside it */
+@media (orientation:landscape) and (min-width:620px){
+:root{--die:52px;--msg:66px;--act:54px}
+.game{display:grid;grid-template-areas:"card head" "card side" "card foot";grid-template-columns:minmax(0,1fr) minmax(312px,42%);grid-template-rows:auto auto minmax(0,1fr);column-gap:12px;min-height:330px;padding:6px max(8px,env(safe-area-inset-right,0px)) 6px max(8px,env(safe-area-inset-left,0px))}
+.game header{grid-area:head;padding:0 0 4px}
+.game header button{min-height:44px}
+.sides{grid-area:side;align-items:stretch;margin:0;padding:0}
+.sides button{border-radius:12px}
+main{grid-area:card;max-width:none;padding:0}
+.card{flex:1 1 0;border-radius:12px}
+.game footer{grid-area:foot;align-self:start;margin-top:6px;padding:4px 8px 8px;border-radius:14px}
+}
+@media (orientation:landscape) and (min-width:900px) and (min-height:600px){
+:root{--die:78px;--act:72px;--msg:92px}
+.game{grid-template-columns:minmax(0,1fr) minmax(440px,500px);grid-template-rows:auto auto auto;align-content:center;column-gap:32px;max-width:1240px;margin:0 auto;padding:24px 32px}
+.game header{padding-bottom:20px}
+.game h1{font-size:28px}
+.card{flex:none;height:min(600px,calc(100vh - 48px))}
+.box,.bonus{font-size:22px;padding-left:14px}
+.box .value{font-size:28px;min-width:56px;max-height:46px}
+.box .small,.box .small svg{width:32px;height:32px}
+.game footer{margin-top:20px;padding:16px;gap:16px}
+#msg{font-size:22px}
+}
+
+dialog{width:calc(100% - 24px);max-width:560px;max-height:calc(100% - 24px);overflow:auto;padding:24px 20px;border:0;border-radius:18px;background:#fff;color:var(--ink);font-size:20px;line-height:1.4}
+dialog::backdrop{background:rgba(6,22,33,.72)}
+dialog h2{margin:0 0 12px;font-size:28px;line-height:1.15;outline:0}
+dialog h3{margin:18px 0 8px;font-size:22px}
+dialog p{margin:0 0 14px}
+dialog button{display:block;width:100%;min-height:60px;margin-top:12px;border:2px solid var(--blue);border-radius:12px;background:var(--blue);color:#fff;font-size:22px}
+dialog button.plain{background:#fff;color:var(--blue)}
+dialog button small{display:block;font-size:17px;font-weight:400;line-height:1.25;padding-bottom:4px}
+dialog :focus-visible{outline-color:#D98A00}
+.pays{margin:0 0 14px;padding:0}
+.pays div{padding:9px 0;border-top:1px solid #C3D0D8}
+.pays dt{display:flex;justify-content:space-between;gap:12px;font-weight:700}
+.pays dd{margin:0}
+.sum{width:100%;margin:0 0 6px;border-collapse:collapse}
+.sum th{padding:7px 0;text-align:left;font-weight:400}
+.sum td,.sum th[scope=col]{padding:7px 0 7px 10px;text-align:right;font-weight:700}
+.sum .total th,.sum .total td{border-top:3px solid var(--ink);font-size:26px;font-weight:700}
+@media (prefers-reduced-motion:reduce){.roll svg{animation:none!important;opacity:.35}}
+
+/* The start page */
+.home{background:#fff}
+.wrap{max-width:1120px;margin:0 auto;padding:48px 24px 24px}
+.hero{color:#fff;overflow:hidden}
+.hero .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:48px;padding:56px 24px}
+.hero .words{flex:1 1 420px;min-width:0}
+.hero .name{margin:0 0 22px;font-size:24px;font-weight:700}
+.hero h1{margin:0 0 22px;font-size:clamp(44px,6vw,76px);line-height:1.02;letter-spacing:-.02em}
+.hero p{margin:0 0 26px;max-width:30em;font-size:22px;line-height:1.45}
+.play{display:inline-flex;align-items:center;justify-content:center;min-height:76px;padding:0 44px;border-radius:14px;background:var(--butter);color:var(--ink);font-size:28px;font-weight:700;text-decoration:none}
+.go{display:flex;flex-wrap:wrap;gap:16px}
+.go button{min-height:76px;padding:0 32px;border:2px solid #fff;border-radius:14px;background:var(--blue);color:#fff;font-size:24px}
+.play:focus-visible{outline-color:#fff}
+.home h2{margin:0 0 20px;font-size:34px;line-height:1.15}
+.home section:not(.hero){font-size:21px;line-height:1.4}
+.never{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:16px 40px}
+.warn{margin:28px 0 0;padding:20px 24px;border-radius:14px;background:#FFF0C2}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:32px 40px;margin:24px 0 32px}
+.steps div{border-top:3px solid var(--blue);padding-top:14px}
+.steps h3{margin:0 0 8px;font-size:24px}
+.steps ol{margin:0;padding-left:26px}
+.picture{display:block;flex:none;width:min(80vw,380px);height:auto;margin:0 auto;overflow:visible}
+@media (max-width:700px){.hero .wrap{gap:28px;padding:36px 24px}}
+
+/* More free games */
+.more{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:8px 40px}
+.more a{display:block;padding:12px 0;color:var(--ink);text-decoration:none}
+.more strong{display:block;color:var(--blue);font-size:24px;text-decoration:underline;text-underline-offset:4px}
+.more a:focus-visible{outline-color:#D98A00}
+/* End of more free games */

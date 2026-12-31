@@ -126,7 +126,17 @@ main{grid-area:card;max-width:none;padding:0}
 .card{flex:1 1 0;border-radius:12px}
 .game footer{grid-area:foot;align-self:start;margin-top:6px;padding:4px 8px 8px;border-radius:14px}
 }
-@media (orientation:landscape) and (min-width:900px) and (min-height:600px){
+@media (orientation:landscape) and (min-width:900px) and (max-width:1149px) and (min-height:560px){
+:root{--die:66px;--act:66px;--msg:86px}
+.game{grid-template-columns:minmax(0,1fr) minmax(400px,46%);grid-template-rows:auto auto auto;align-content:center;column-gap:20px;padding:16px}
+.game header{padding-bottom:14px}
+.card{flex:none;height:min(600px,calc(100vh - 32px))}
+.box,.bonus{font-size:20px}
+.box .value{font-size:26px}
+.game footer{margin-top:14px;padding:12px;gap:12px}
+#msg{font-size:20px}
+}
+@media (orientation:landscape) and (min-width:1150px) and (min-height:600px){
 :root{--die:78px;--act:72px;--msg:92px}
 .game{grid-template-columns:minmax(0,1fr) minmax(440px,500px);grid-template-rows:auto auto auto;align-content:center;column-gap:32px;max-width:1240px;margin:0 auto;padding:24px 32px}
 .game header{padding-bottom:20px}

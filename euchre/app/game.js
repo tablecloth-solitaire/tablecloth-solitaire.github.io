@@ -22,7 +22,7 @@ const load = (key) => { try { return localStorage.getItem(key); } catch (e) { re
 const store = (key, value) => { try { localStorage.setItem(key, value); } catch (e) { /* private window: play on without saving */ } };
 const read = (key, plain) => { try { const o = JSON.parse(load(key)); return { ...plain, ...Object.fromEntries(Object.entries(o || {}).filter(([k, v]) => typeof v === typeof plain[k])) }; } catch (e) { return plain; } };
 const save = () => store(SAVE, R.pack(game));
-const how = read(PLAY, { pace: 'steady', marks: true, twice: false });
+const how = read(PLAY, { pace: 'steady', marks: true, twice: false, triumph: false });
 if (!Object.hasOwn(PACE, how.pace)) how.pace = 'steady';
 
 // A fair whole number from 0 to n - 1, from the browser's own random source.
@@ -45,8 +45,10 @@ const cards = Array.from({ length: R.DECK }, (_, id) => {
   $('cards').append(el);
   return { id, el, button, band: el.querySelector('.band'), pill: el.querySelector('.pill'), base: 'card' + (s % 2 ? ' red' : '') };
 });
-const text = (el, t) => { if (el.textContent !== t) el.textContent = t; };
-const html = (el, t) => { if (el.dataset.was !== t) { el.dataset.was = t; el.innerHTML = t; } };
+// With "Don't say trump" checked, every word on its way to the screen or a screen reader goes through here. Triumph is what the old games called it.
+const word = (t) => (!how.triumph ? t : t.replace(/you can trump them/g, 'you can triumph').replace(/(its suit|to pick|side that called) trump\b/g, '$1 the triumph').replace(/\b([Tt])rump(s?)\b/g, '$1riumph$2'));
+const text = (el, t) => { t = word(t); if (el.textContent !== t) el.textContent = t; };
+const html = (el, t) => { t = word(t); if (el.dataset.was !== t) { el.dataset.was = t; el.innerHTML = t; } };
 
 // Works out every size from the room there is. On a phone turned sideways your cards go beside the table instead of under it.
 let S = null;
@@ -102,7 +104,7 @@ function place(id, x, y, z, w, h, k = {}) {
   c.button.disabled = !live;
   c.button.setAttribute('aria-hidden', String(!live && !k.label));
   c.button.tabIndex = live ? 0 : -1;
-  c.button.setAttribute('aria-label', k.label || '');
+  c.button.setAttribute('aria-label', word(k.label || ''));
 }
 const known = (id) => R.nameOf(id) + (game.trump === null ? '' : R.isRight(id, game.trump) ? ', the highest trump' : R.isLeft(id, game.trump) ? ', which counts as a ' + one(game.trump) + ', the second highest trump' : R.suitOf(id) === game.trump ? ', trump' : '');
 function draw() {
@@ -149,7 +151,7 @@ function draw() {
   text($('hint'), label);
   $('hint').disabled = skip && fast;
   $('hint').classList.toggle('glad', wait && !PACE[how.pace][1]);
-  if ($('msg').textContent !== msg) $('msg').textContent = msg;
+  text($('msg'), msg);
 }
 function drawCall(on) {
   const g = game, open = on && (calling() || g.phase === 'trade');
@@ -441,6 +443,18 @@ document.querySelectorAll('input[name=pace]').forEach((r) => {
   r.addEventListener('change', () => { how.pace = r.value; keepHow(); if (game.phase === 'trick' || game.phase === 'thrown') { if (PACE[how.pace][1]) later(goOn, PACE[how.pace][1]); else { stop(); say('Tap Go on when you’re ready.'); } } });
 });
 for (const k of ['marks', 'twice']) { $(k).checked = how[k]; $(k).addEventListener('change', () => { how[k] = $(k).checked; picked = null; keepHow(); }); }
+
+// The words that are already in the page: the Help and New windows and the name of the score bar. The checkbox itself keeps the word it's about.
+const fixed = [];
+{
+  const all = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  for (let n; (n = all.nextNode());) if (/trump/i.test(n.data) && !n.parentElement.closest('script, style, #triumph-label')) { const node = n, was = n.data; fixed.push(() => { node.data = word(was); }); }
+  document.querySelectorAll('[aria-label*=trump]').forEach((el) => { const was = el.getAttribute('aria-label'); fixed.push(() => el.setAttribute('aria-label', word(was))); });
+}
+const reword = () => { document.body.classList.toggle('triumph', how.triumph); fixed.forEach((f) => f()); };
+$('triumph').checked = how.triumph;
+$('triumph').addEventListener('change', () => { how.triumph = $('triumph').checked; reword(); keepHow(); });
+reword();
 
 function resume() {
   const was = R.unpack(load(SAVE));

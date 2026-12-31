@@ -3,12 +3,14 @@
 const R = Rules;
 const SAVE = 'tablecloth-solitaire.game.v1';
 const FOUR = 'tablecloth-solitaire.fourColors';
+const WINNABLE = 'tablecloth-solitaire.winnableOnly';
 const RANKS = ['A', '2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K'];
 const SUITS = ['spades', 'hearts', 'clubs', 'diamonds'];
 const $ = (id) => document.getElementById(id);
 const pip = (s) => '<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#' + SUITS[s] + '"></use></svg>';
 const board = $('board');
 const deck = $('deck');
+const winnable = $('winnable');
 const START = 'Tap a card to move it.';
 
 let game, past, msg, moved, hinted, deckHint, wonShown;
@@ -21,7 +23,7 @@ const save = () => store(SAVE, JSON.stringify({ game, past: past.slice(-200) }))
 const random = () => crypto.getRandomValues(new Uint32Array(1))[0];
 
 function begin(text) {
-  game = R.dealGame(R.winnableSeed(random));
+  game = R.dealGame(winnable.checked ? R.winnableSeed(random) : random());
   past = []; msg = text; moved = []; hinted = []; deckHint = false; wonShown = false;
 }
 function resume() {
@@ -205,6 +207,10 @@ four.checked = load(FOUR) === 'yes';
 const paint = () => board.classList.toggle('four', four.checked);
 four.addEventListener('change', () => { store(FOUR, four.checked ? 'yes' : 'no'); paint(); });
 paint();
+
+// Changing this leaves the cards on the table alone. The next deal follows it.
+winnable.checked = load(WINNABLE) !== 'no';
+winnable.addEventListener('change', () => store(WINNABLE, winnable.checked ? 'yes' : 'no'));
 
 resume();
 draw();

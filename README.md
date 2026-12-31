@@ -22,7 +22,7 @@ To try it on your own computer, run `python3 -m http.server` in this folder and 
 - `fonts/`: Atkinson Hyperlegible, made by the Braille Institute for people with low vision (license included)
 
 ## Good to know
-- Every deal can be won. The app plays each shuffle through to the end before dealing it, and skips the ones it can't win.
+- Every deal can be won, unless the player unchecks "Only deal games that can be won" under How to play. While it's checked, the app plays each shuffle through to the end before dealing it, and skips the ones it can't win. Unchecked, it deals whatever the shuffle gives.
 - The game in progress is saved in that browser only. Nothing is sent anywhere.
 - Each page tells the browser to refuse files from any other site, so an ad or tracker can't load.
 - To move or rename it, search for `tablecloth-solitaire.github.io` and `Tablecloth Solitaire`. They're in the two pages, `sitemap.xml`, `manifest.webmanifest` and this file.
